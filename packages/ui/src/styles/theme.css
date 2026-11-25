@@ -1,0 +1,552 @@
+/*
+ * POpilot, the design system: fonts, tokens, base styles and the few component styles that
+ * Tailwind classes cannot say well (the side peek's container queries, the prose of a rendered
+ * Markdown, the live animations). An app imports it right after Tailwind:
+ *
+ *   @import "tailwindcss";
+ *   @import "@popilot/ui/theme.css";
+ *
+ * Identity (docs/v2/design-system.md): the cockpit. Cyan (« pilot », since 25/11: Blaise found
+ * the former magenta too pink) is what the autopilot manages: what the agent proposed, wrote or
+ * changed. Green is what the PO validated, amber what waits for an eye, red what is wrong, blue
+ * information and priority. Everything else is ink, a deep blue-violet, on a paper with a faint
+ * cool tint.
+ */
+@import "@fontsource-variable/bricolage-grotesque/opsz.css";
+@import "@fontsource-variable/instrument-sans";
+@import "@fontsource-variable/jetbrains-mono";
+
+/* The design system's own sources, so that their classes are generated in every app. */
+@source "../";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display:
+    "Bricolage Grotesque Variable", "Instrument Sans Variable", ui-sans-serif, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /*
+   * Pilot: the agent's cyan (hue 212, between Jalon's sea green and Mail's blue, the only free
+   * range of the wheel that is not pink; docs/v2/design-system.md). 500 for the brand marks (white
+   * glyph 3.3:1), 600 under white text (5.1:1), 700 for text (7.2:1). Before 25/11: magenta, 355.
+   */
+  --color-pilot-50: oklch(0.975 0.02 212);
+  --color-pilot-100: oklch(0.95 0.04 212);
+  --color-pilot-200: oklch(0.9 0.075 212);
+  --color-pilot-300: oklch(0.83 0.11 212);
+  --color-pilot-400: oklch(0.735 0.126 212);
+  --color-pilot-500: oklch(0.635 0.109 212);
+  --color-pilot-600: oklch(0.53 0.091 212);
+  --color-pilot-700: oklch(0.45 0.077 212);
+  --color-pilot-800: oklch(0.38 0.066 212);
+  --color-pilot-900: oklch(0.32 0.056 212);
+  --color-pilot-950: oklch(0.24 0.043 212);
+
+  /* Ink: the neutrals, with a cool blue-violet hint (hue 285). */
+  --color-ink-25: oklch(0.989 0.003 285);
+  --color-ink-50: oklch(0.977 0.005 285);
+  --color-ink-100: oklch(0.957 0.008 285);
+  --color-ink-150: oklch(0.935 0.01 285);
+  --color-ink-200: oklch(0.908 0.012 285);
+  --color-ink-300: oklch(0.845 0.016 285);
+  --color-ink-400: oklch(0.715 0.022 285);
+  --color-ink-500: oklch(0.55 0.027 285);
+  --color-ink-600: oklch(0.475 0.03 285);
+  --color-ink-700: oklch(0.385 0.033 285);
+  --color-ink-800: oklch(0.295 0.035 285);
+  --color-ink-850: oklch(0.25 0.035 285);
+  --color-ink-900: oklch(0.21 0.035 285);
+  --color-ink-950: oklch(0.168 0.03 285);
+
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.125rem;
+  --radius-3xl: 1.5rem;
+
+  --shadow-xs: 0 1px 1px 0 oklch(0.21 0.035 285 / 0.05);
+  --shadow-card:
+    0 1px 2px 0 oklch(0.21 0.035 285 / 0.05), 0 6px 16px -8px oklch(0.21 0.035 285 / 0.1);
+  --shadow-raised:
+    0 1px 2px 0 oklch(0.21 0.035 285 / 0.06), 0 14px 32px -14px oklch(0.21 0.035 285 / 0.22);
+  --shadow-pop:
+    0 2px 6px -1px oklch(0.21 0.035 285 / 0.1), 0 28px 64px -20px oklch(0.21 0.035 285 / 0.38);
+  --shadow-pilot: 0 1px 0 0 oklch(1 0 0 / 0.22) inset, 0 6px 18px -6px oklch(0.53 0.091 212 / 0.55);
+  --shadow-inset: inset 0 1px 2px 0 oklch(0.21 0.035 285 / 0.06);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-live-dot: pp-live-dot 1.8s var(--ease-out-soft) infinite;
+  --animate-shimmer: pp-shimmer 1.6s linear infinite;
+  --animate-enter: pp-enter 0.32s var(--ease-out-soft) both;
+  --animate-peek-in: pp-peek-in 0.26s var(--ease-out-soft) both;
+  --animate-spin-slow: spin 1.4s linear infinite;
+
+  @keyframes pp-live-dot {
+    0% {
+      box-shadow: 0 0 0 0 color-mix(in oklch, currentColor 55%, transparent);
+    }
+    70%,
+    100% {
+      box-shadow: 0 0 0 7px color-mix(in oklch, currentColor 0%, transparent);
+    }
+  }
+  @keyframes pp-shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+  @keyframes pp-enter {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes pp-peek-in {
+    from {
+      opacity: 0;
+      transform: translateX(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Semantic tokens: what each color is for. The dark theme redefines them, never the components. */
+:root {
+  color-scheme: light;
+  --background: oklch(0.982 0.004 285);
+  --foreground: var(--color-ink-900);
+  --card: #ffffff;
+  --card-foreground: var(--color-ink-900);
+  --popover: #ffffff;
+  --popover-foreground: var(--color-ink-900);
+  --muted: var(--color-ink-100);
+  --muted-foreground: var(--color-ink-500);
+  --secondary-foreground: var(--color-ink-600);
+  --accent: var(--color-ink-100);
+  --accent-foreground: var(--color-ink-900);
+  --border: var(--color-ink-200);
+  --border-strong: var(--color-ink-300);
+  --input: var(--color-ink-200);
+  --ring: var(--color-pilot-500);
+  --primary: var(--color-pilot-600);
+  --primary-hover: var(--color-pilot-700);
+  --primary-foreground: #ffffff;
+  --sidebar: #ffffff;
+  --sidebar-foreground: var(--color-ink-700);
+  --sidebar-active: var(--color-pilot-50);
+  --sidebar-active-foreground: var(--color-pilot-700);
+
+  /* Agent: what the autopilot proposed or changed (cyan). */
+  --agent: var(--color-pilot-600);
+  --agent-soft: var(--color-pilot-50);
+  --agent-ink: var(--color-pilot-700);
+  --agent-line: var(--color-pilot-200);
+  /* Success: validated, done. */
+  --success: oklch(0.54 0.125 158);
+  --success-soft: oklch(0.966 0.03 160);
+  --success-ink: oklch(0.47 0.11 158);
+  --success-line: oklch(0.87 0.07 160);
+  /* Warning: waits for an eye. */
+  --warning: oklch(0.78 0.155 72);
+  --warning-soft: oklch(0.973 0.04 85);
+  --warning-ink: oklch(0.5 0.11 60);
+  --warning-line: oklch(0.89 0.09 80);
+  /* Danger: wrong, blocked, removed. */
+  --danger: oklch(0.57 0.2 25);
+  --danger-soft: oklch(0.968 0.02 20);
+  --danger-ink: oklch(0.5 0.18 25);
+  --danger-line: oklch(0.88 0.06 20);
+  /* Info: neutral news. */
+  --info: oklch(0.56 0.16 255);
+  --info-soft: oklch(0.966 0.02 250);
+  --info-ink: oklch(0.47 0.14 255);
+  --info-line: oklch(0.88 0.05 250);
+
+  /* Charts: the « Cockpit » theme (series in this order, never cycled), validated light and dark. */
+  --chart-1: #0b90a4;
+  --chart-2: #eda100;
+  --chart-3: #1baf7a;
+  --chart-4: #eb6834;
+  --chart-5: #2a78d6;
+  --chart-6: #008300;
+  --chart-7: #6250d6;
+  --chart-8: #e34948;
+  --chart-grid: oklch(0.93 0.01 285);
+  --chart-axis: var(--color-ink-400);
+  --chart-surface: #ffffff;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.155 0.022 285);
+  --foreground: oklch(0.955 0.006 285);
+  --card: oklch(0.205 0.026 285);
+  --card-foreground: oklch(0.955 0.006 285);
+  --popover: oklch(0.225 0.028 285);
+  --popover-foreground: oklch(0.955 0.006 285);
+  --muted: oklch(0.255 0.028 285);
+  --muted-foreground: oklch(0.7 0.02 285);
+  --secondary-foreground: oklch(0.8 0.016 285);
+  --accent: oklch(0.27 0.03 285);
+  --accent-foreground: oklch(0.955 0.006 285);
+  --border: oklch(1 0 0 / 0.09);
+  --border-strong: oklch(1 0 0 / 0.16);
+  --input: oklch(1 0 0 / 0.12);
+  --ring: var(--color-pilot-400);
+  /* White text on the cyan needs the 600 (5.1:1), in the dark theme too. */
+  --primary: var(--color-pilot-600);
+  --primary-hover: var(--color-pilot-700);
+  --primary-foreground: #ffffff;
+  --sidebar: oklch(0.185 0.025 285);
+  --sidebar-foreground: oklch(0.82 0.014 285);
+  --sidebar-active: oklch(0.635 0.109 212 / 0.18);
+  --sidebar-active-foreground: var(--color-pilot-300);
+
+  --agent: var(--color-pilot-400);
+  --agent-soft: oklch(0.635 0.109 212 / 0.16);
+  --agent-ink: var(--color-pilot-300);
+  --agent-line: oklch(0.635 0.109 212 / 0.4);
+  --success: oklch(0.7 0.15 158);
+  --success-soft: oklch(0.7 0.15 158 / 0.14);
+  --success-ink: oklch(0.8 0.13 158);
+  --success-line: oklch(0.7 0.15 158 / 0.35);
+  --warning: oklch(0.8 0.15 75);
+  --warning-soft: oklch(0.8 0.15 75 / 0.14);
+  --warning-ink: oklch(0.85 0.13 80);
+  --warning-line: oklch(0.8 0.15 75 / 0.35);
+  --danger: oklch(0.66 0.19 25);
+  --danger-soft: oklch(0.66 0.19 25 / 0.15);
+  --danger-ink: oklch(0.78 0.13 25);
+  --danger-line: oklch(0.66 0.19 25 / 0.38);
+  --info: oklch(0.68 0.14 252);
+  --info-soft: oklch(0.68 0.14 252 / 0.15);
+  --info-ink: oklch(0.8 0.1 252);
+  --info-line: oklch(0.68 0.14 252 / 0.38);
+
+  --chart-1: #0e9db3;
+  --chart-2: #c98500;
+  --chart-3: #199e70;
+  --chart-4: #d95926;
+  --chart-5: #3987e5;
+  --chart-6: #0ca30c;
+  --chart-7: #9085e9;
+  --chart-8: #e66767;
+  --chart-grid: oklch(1 0 0 / 0.07);
+  --chart-axis: oklch(0.62 0.02 285);
+  --chart-surface: oklch(0.205 0.026 285);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-sidebar-active-foreground: var(--sidebar-active-foreground);
+  --color-agent: var(--agent);
+  --color-agent-soft: var(--agent-soft);
+  --color-agent-ink: var(--agent-ink);
+  --color-agent-line: var(--agent-line);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-ink: var(--success-ink);
+  --color-success-line: var(--success-line);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-warning-line: var(--warning-line);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-ink: var(--danger-ink);
+  --color-danger-line: var(--danger-line);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-ink: var(--info-ink);
+  --color-info-line: var(--info-line);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-chart-7: var(--chart-7);
+  --color-chart-8: var(--chart-8);
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: oklch(0.9 0.075 212);
+    color: var(--color-ink-950);
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: default;
+  }
+}
+
+@layer components {
+  /* Thin scrollbars, for the panels that scroll on their own. */
+  .pp-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  /*
+   * The side peek, by levels (cahier V2, § 1): the list takes the whole width; with
+   * one panel open, the list a third and the panel two thirds; with a second panel, 1/5, 2/5 and
+   * 2/5. Measured on the peek's own width (a container query), not the window's: it lays out the
+   * same in a tab of the fake browser, in a page or in the style guide's narrow frame. Between
+   * 640 and 1000 px wide, the second panel comes over the first; under 640 px, each level takes
+   * the whole width and shows « ← ».
+   */
+  .pp-peek {
+    container: pp-peek / inline-size;
+    height: 100%;
+    min-height: 0;
+    position: relative;
+  }
+  .pp-peek-layout {
+    display: flex;
+    height: 100%;
+    min-height: 0;
+    position: relative;
+  }
+  .pp-peek-pane {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .pp-peek-panel {
+    display: none;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    background: var(--card);
+    border-left: 1px solid var(--border);
+  }
+  .pp-peek-panel[data-open="true"] {
+    display: flex;
+    flex: 2 1 0;
+    animation: var(--animate-peek-in);
+  }
+  .pp-peek-panel[data-level="1"] {
+    background: var(--background);
+  }
+  /* The panel's « ← » and « × »: their display is set here only (no display utility on them). */
+  .pp-peek-back {
+    display: none;
+  }
+  .pp-peek-close {
+    display: inline-flex;
+  }
+
+  /* Medium: the second panel comes over the first, from the right. */
+  @container pp-peek (max-width: 999px) {
+    .pp-peek-panel[data-level="2"][data-open="true"] {
+      position: absolute;
+      inset: 0 0 0 auto;
+      width: min(640px, 66%);
+      z-index: 20;
+      box-shadow: var(--shadow-pop);
+    }
+    .pp-peek-panel[data-level="2"] .pp-peek-back {
+      display: inline-flex;
+    }
+    .pp-peek-panel[data-level="2"] .pp-peek-close {
+      display: none;
+    }
+  }
+  /* Narrow: each level takes the whole width, with « ← » to go back. */
+  @container pp-peek (max-width: 640px) {
+    .pp-peek-panel[data-open="true"] {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      z-index: 10;
+      box-shadow: none;
+    }
+    .pp-peek-panel[data-level="2"][data-open="true"] {
+      inset: 0;
+      width: 100%;
+      z-index: 20;
+      box-shadow: none;
+    }
+    .pp-peek-panel .pp-peek-back {
+      display: inline-flex;
+    }
+    .pp-peek-panel .pp-peek-close {
+      display: none;
+    }
+  }
+  /* The prose of a rendered Markdown (an update to validate, a ticket's text). */
+  .pp-prose {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    color: var(--foreground);
+  }
+  .pp-prose > * + * {
+    margin-top: 0.75em;
+  }
+  .pp-prose h2,
+  .pp-prose h3 {
+    font-family: var(--font-display);
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    margin-top: 1.4em;
+  }
+  .pp-prose h2 {
+    font-size: 1.125rem;
+  }
+  .pp-prose h3 {
+    font-size: 1rem;
+  }
+  .pp-prose ul,
+  .pp-prose ol {
+    padding-left: 1.25em;
+  }
+  .pp-prose ul {
+    list-style: disc;
+  }
+  .pp-prose ol {
+    list-style: decimal;
+  }
+  .pp-prose li + li {
+    margin-top: 0.3em;
+  }
+  .pp-prose li::marker {
+    color: var(--muted-foreground);
+  }
+  .pp-prose a {
+    color: var(--agent-ink);
+    text-decoration: underline;
+    text-decoration-color: var(--agent-line);
+    text-underline-offset: 3px;
+  }
+  .pp-prose strong {
+    font-weight: 620;
+  }
+  .pp-prose code {
+    font-family: var(--font-mono);
+    font-size: 0.85em;
+    padding: 0.1em 0.35em;
+    border-radius: 0.375rem;
+    background: var(--muted);
+  }
+  .pp-prose blockquote {
+    border-left: 3px solid var(--border-strong);
+    padding-left: 0.9em;
+    color: var(--secondary-foreground);
+  }
+  /* What an update replaces: struck, quieter, the « before » of a diff. */
+  .pp-prose del {
+    color: var(--muted-foreground);
+    text-decoration-line: line-through;
+    text-decoration-color: color-mix(in oklch, var(--danger) 55%, transparent);
+  }
+
+  /* A running step: a light that sweeps across. */
+  .pp-shimmer {
+    background-image: linear-gradient(
+      100deg,
+      transparent 20%,
+      color-mix(in oklch, var(--agent) 14%, transparent) 50%,
+      transparent 80%
+    );
+    background-size: 200% 100%;
+    animation: var(--animate-shimmer);
+  }
+}
+
+/*
+ * When the side peek's list is at 1/5, its cards keep only what fits: the title and where it
+ * stands. `data-peek-compact="hide"` goes then, `data-peek-compact="show"` comes (hidden
+ * otherwise). Unlayered on purpose: it must win over a `flex` or `grid` utility on the element.
+ */
+.pp-peek [data-peek-compact="show"] {
+  display: none;
+}
+@container pp-peek (min-width: 1000px) {
+  .pp-peek[data-depth="2"] .pp-peek-pane [data-peek-compact="hide"] {
+    display: none;
+  }
+  .pp-peek[data-depth="2"] .pp-peek-pane [data-peek-compact="show"] {
+    display: block;
+  }
+}
+
+/* Motion off when the system asks for it: !important is the point, it must win over every rule. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    /* biome-ignore lint/complexity/noImportantStyles: must beat every animation of the app */
+    animation-duration: 0.01ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: idem */
+    animation-iteration-count: 1 !important;
+    /* biome-ignore lint/complexity/noImportantStyles: idem */
+    transition-duration: 0.01ms !important;
+  }
+}

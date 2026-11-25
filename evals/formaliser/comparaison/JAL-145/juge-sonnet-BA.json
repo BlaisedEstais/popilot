@@ -1,0 +1,60 @@
+{
+  "judge": "claude-sonnet-5-5",
+  "order": "BA",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "B",
+        "why": "B reprend Altimance, Néréis (120 consultants, Lucca, import fichier) et l'échéance du 15 janvier, et inclut l'import dans le périmètre ; A reporte l'import en story 2."
+      },
+      {
+        "criterion": "G2",
+        "better": "B",
+        "why": "B reste dans les sources ; A invente un « export Lucca anonymisé », des « 3 semaines » et fixe des règles RGPD non sourcées, même si certaines sont des propositions."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A donne des scénarios chiffrés avec dates et une seule action chacun ; B reste vague (« deux semaines », « 3 lignes ») et mêle plusieurs résultats."
+      },
+      {
+        "criterion": "G4",
+        "better": "A",
+        "why": "A isole une tranche de saisie indépendante, petite et testable ; B garde 8 points dont l'import, découpés ensuite en 5 + 3, ce qui est plus couplé."
+      },
+      {
+        "criterion": "G5",
+        "better": "B",
+        "why": "B compare JAL-131, JAL-115 et JAL-127 et liste des facteurs ; A justifie par des facteurs seulement, sans ancre de l'équipe."
+      },
+      {
+        "criterion": "G6",
+        "better": "B",
+        "why": "B pose des questions ouvertes précises (format de fichier, droits, motif visible, seuil) ; A tranche déjà les droits et la confidentialité, avec un long cadrage."
+      }
+    ],
+    "overall": {
+      "better": "B",
+      "why": "B couvre les besoins des deux clients (saisie et import fichier), reste fidèle aux sources, s'ancre sur des références et laisse les bonnes questions ouvertes. A a des critères plus testables mais invente quelques éléments et repousse l'import attendu par Néréis."
+    }
+  },
+  "meta": {
+    "callId": "49ed40ba-dabb-4eeb-89cf-ebf2509419cf",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.023215,
+    "durationMs": 5377,
+    "tokens": {
+      "input": 8214,
+      "output": 614,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

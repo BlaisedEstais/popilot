@@ -1,0 +1,98 @@
+[
+  {
+    "id": "DOC-01",
+    "title": "Planning Gantt (v2)",
+    "area": "gantt",
+    "updatedAt": "2026-11-24",
+    "ticketIds": ["JAL-157", "JAL-159", "JAL-156", "JAL-164"],
+    "content": "Le **Gantt v2** remplace l’ancien moteur depuis le **mardi 17/11/2026**, pour tous les comptes ; l’ancien Gantt n’est plus accessible.\n\n- Zoom continu (jours, semaines, mois, trimestres), glisser-déposer des barres avec recalcul en cascade des tâches dépendantes, jalons redessinés.\n- Dépendances : **fin-début uniquement**, sans décalage. Pas de liens début-début ni fin-fin, pas de chemin critique (JAL-159). Contournement conseillé par le support : un jalon au début de la tâche A, puis la tâche B liée à ce jalon.\n- Impression : celle du navigateur (zoom « Mois », échelle 60 %, A3 paysage). Pas d’export PDF du planning.\n- Plan Free : pas de Gantt.\n\n**Correctif 2.0.1 (24/11)** : jalons sous Safari, ouverture plus rapide des plannings de moins de 300 tâches.\n\n**Problème connu** : au-delà de 600 à 1 000 tâches, ouverture de 15 s à plus d’une minute, navigateur figé au glisser-déposer, plantage au zoom « Trimestres » ou sous Firefox (JAL-157, en cours)."
+  },
+  {
+    "id": "DOC-02",
+    "title": "Kanban 2",
+    "area": "kanban",
+    "updatedAt": "2026-10-06",
+    "ticketIds": ["JAL-153", "JAL-162"],
+    "content": "Depuis le **06/10/2026** : couloirs (par client, par lot, par pays…), glisser-déposer plus fluide, cartes compactes, **filtres enregistrés** (conservés dans l’adresse de la page, donc partageables).\n\n- Couleur d’une carte : celle de son étiquette (Réglages du projet > Étiquettes).\n- Pas de limite de cartes par colonne (WIP).\n- **Bug connu** : le compteur en tête de colonne ignore le filtre actif (JAL-153)."
+  },
+  {
+    "id": "DOC-03",
+    "title": "Rôles, droits et invités",
+    "area": "admin-securite",
+    "updatedAt": "2026-10-02",
+    "ticketIds": ["JAL-147", "JAL-164"],
+    "content": "Quatre rôles fixes, **non personnalisables** : Propriétaire (un seul), Administrateur, Membre, Invité.\n\n- Un membre peut créer, modifier et **supprimer des tâches** (y compris par sélection multiple) et modifier le planning ; seuls le propriétaire et les administrateurs gèrent les membres, les intégrations et l’API ; seul le propriétaire gère l’abonnement.\n- **Invités** : accès à un ou plusieurs projets, gratuits sur les plans Business et Enterprise, **un siège chacun sur le plan Pro**. Un invité voit tout le projet, **temps passés compris**, et la liste des membres avec leurs adresses ; il commente et modifie les tâches qui lui sont assignées. Aucun réglage pour lui masquer quelque chose (JAL-147).\n- Pas de rôle « lecteur » ni de lien de consultation sans compte (JAL-164).\n- Invitations : lien valable **7 jours**, renvoi possible depuis Administration > Membres."
+  },
+  {
+    "id": "DOC-04",
+    "title": "Sécurité et administration",
+    "area": "admin-securite",
+    "updatedAt": "2026-11-06",
+    "ticketIds": ["JAL-134", "JAL-135", "JAL-136"],
+    "content": "- Mot de passe de 10 caractères au moins (réglable), double authentification par application (facultative ou imposée), sessions de 30 jours (réglables).\n- **Pas de connexion unique (SSO)** : JAL-134 (SAML, Entra ID d’abord) est au programme du cycle hiver pour la connexion, au T1 pour l’imposer. Ne pas annoncer de date sans validation du PO.\n- **Pas de journal d’audit** consultable par le client (JAL-135, T1). Le support peut retrouver dans les journaux techniques qui a supprimé quoi, et **restaurer** des éléments supprimés depuis la sauvegarde de la nuit, dans les 30 jours. Pas de corbeille.\n- Export des membres (CSV) : nom, e-mail, rôle, statut, date de dernière connexion (Administration > Membres).\n- Pas de provisionnement automatique des comptes (SCIM, JAL-136).\n- Propriété du compte : transférée par le support à la demande d’un administrateur."
+  },
+  {
+    "id": "DOC-05",
+    "title": "Temps passés et vue Charge",
+    "area": "temps",
+    "updatedAt": "2026-10-20",
+    "ticketIds": ["JAL-145", "JAL-161", "JAL-155"],
+    "content": "- Saisie des temps sur le web et, depuis l’appli 3.4 (20/10), sur mobile.\n- **Export CSV** (Temps > Export) : une ligne par saisie, filtrable par période, projet, équipe et personne ; UTF-8, séparateur point-virgule. Pas de regroupement par client ou par mission, pas de taux ni de montants (JAL-161).\n- **Vue Charge** : capacité de **35 h par personne et par semaine, pour tout le monde**. Ni absences, ni temps partiels, ni jours fériés (JAL-145).\n- Performance : la vue Temps dépasse 2 s sur les très gros comptes (JAL-155)."
+  },
+  {
+    "id": "DOC-06",
+    "title": "Notifications",
+    "area": "notifications",
+    "updatedAt": "2026-09-29",
+    "ticketIds": ["JAL-140"],
+    "content": "- Par e-mail, en push mobile et, depuis le 29/09, dans Slack.\n- Réglage **par type d’événement** (commentaire, mention, tâche assignée, changement de statut, échéance, fichier) dans Mon profil > Notifications, pour tous les projets à la fois.\n- Pas de réglage par projet, pas de résumé quotidien, pas de choix entre Slack et e-mail par projet (JAL-140).\n- Une adresse qui rebondit plusieurs fois passe en liste de blocage : plus aucun envoi tant que le support ne l’a pas retirée."
+  },
+  {
+    "id": "DOC-07",
+    "title": "Intégrations, imports, exports et API",
+    "area": "integrations",
+    "updatedAt": "2026-11-06",
+    "ticketIds": ["JAL-141", "JAL-149", "JAL-152", "JAL-158"],
+    "content": "- **Slack** (29/09) : notifications d’un projet dans un canal, création de tâche depuis un message. **Pas d’intégration Microsoft Teams** (JAL-141).\n- **Google Drive** : joindre un fichier Drive à une tâche (contournement de la limite de 25 Mo par fichier).\n- **Import Excel** : bug connu des dates JJ/MM/AAAA dont le jour est ≤ 12 (JAL-152, en cours) ; contournement : dates au format AAAA-MM-JJ.\n- **Import MS Project** (XML) : tâches, durées, dépendances fin-début, jalons ; pas les ressources. **Pas d’export vers MS Project** (JAL-158).\n- **Exports CSV** des tâches et des temps, en UTF-8 : sous Excel pour Mac, passer par Fichier > Importer > Fichier texte.\n- **API REST** : 100 requêtes par minute et par jeton, jetons valables **12 mois**, paramètre `updated_since` pour ne lire que ce qui a changé. **Pas de webhooks** (JAL-149)."
+  },
+  {
+    "id": "DOC-08",
+    "title": "Appli mobile",
+    "area": "mobile",
+    "updatedAt": "2026-11-06",
+    "ticketIds": ["JAL-151", "JAL-124"],
+    "content": "Version **3.4** (20/10/2026), iOS et Android : saisie des temps, widget « Mes tâches du jour », photos compressées avant l’envoi (environ 600 Ko).\n\n- **Pas de mode hors connexion** : sans réseau, l’appli affiche une page blanche et une saisie en cours est perdue (JAL-124). Contournement : rédiger dans les notes du téléphone.\n- **Android 3.4** : le jeton de session n’est pas toujours rafraîchi et force des reconnexions (JAL-151). Depuis le 05/11, une mesure côté serveur a réduit ces reconnexions de 70 % en attendant la 3.4.1."
+  },
+  {
+    "id": "DOC-09",
+    "title": "Plans, facturation et limites",
+    "area": "facturation",
+    "updatedAt": "2026-11-13",
+    "ticketIds": ["JAL-163"],
+    "content": "| Plan | Prix par siège et par mois | Limites |\n|---|---|---|\n| Free | 0 € | 5 membres au plus, pas de Gantt, pas de vue Charge |\n| Pro | 10 € | un invité occupe un siège |\n| Business | 20 € | invités gratuits, vue Charge, fonctions IA |\n| Enterprise | 32 € (négocié) | invités gratuits, accompagnement dédié |\n\n- Engagement annuel au prix catalogue, payé **chaque mois** (prélèvement ou carte) ou **une fois par an d’avance** par virement, avec un escompte de 5 %.\n- Tarif associatif : **-30 %** sur Pro et Business (associations loi 1901).\n- Fichiers : **25 Mo** au plus par fichier, quel que soit le plan.\n- Clients publics : l’ADV dépose les factures à la main sur Chorus Pro (JAL-163 pour l’automatiser)."
+  },
+  {
+    "id": "DOC-10",
+    "title": "Fonctions IA de Jalon",
+    "area": "projets-taches",
+    "updatedAt": "2026-10-20",
+    "ticketIds": [],
+    "content": "Sur les plans Business et Enterprise, désactivables par l’administrateur (Administration > Fonctions IA) :\n\n- **Résumé d’avancement** (bêta, 15/06/2026) : résume la semaine d’un projet pour l’équipe ; ne se partage pas avec un client.\n- **Découper une tâche en sous-tâches** (disponible depuis le 16/03/2026).\n- **Alerte de glissement des jalons** (bêta, 20/10/2026) : signale les jalons menacés par des tâches en retard, d’après les liens fin-début."
+  },
+  {
+    "id": "DOC-11",
+    "title": "Projets et tâches",
+    "area": "projets-taches",
+    "updatedAt": "2026-10-15",
+    "ticketIds": ["JAL-138", "JAL-143", "JAL-160", "JAL-148"],
+    "content": "- Dupliquer un projet (tâches et dépendances ; les dates et les personnes assignées suivent), archiver un projet terminé, **déplacer une tâche** vers un autre projet (commentaires et pièces jointes compris).\n- Étiquettes colorées par projet.\n- **Recherche** : sur les titres des tâches seulement (JAL-160).\n- Pas de **tâches récurrentes** (JAL-138, en cours), pas de **modèles de projet** (JAL-143), pas de **champs personnalisés** (JAL-148).\n- Raccourci clavier « N » pour créer une tâche."
+  },
+  {
+    "id": "DOC-12",
+    "title": "Estimer en points et en coût Claude",
+    "area": "plateforme",
+    "updatedAt": "2026-11-20",
+    "ticketIds": ["JAL-104", "JAL-109", "JAL-112", "JAL-115", "JAL-121", "JAL-127", "JAL-131"],
+    "content": "L’équipe développe avec Claude Code. Chaque version d’un ticket porte une estimation en **points** (Fibonacci, par comparaison aux stories de référence) et en **coût Claude** (dollars d’API équivalents), calibrée sur le coût réel mesuré des sept stories de référence livrées :\n\n| Points | Référence livrée (coût réel) | Estimation retenue |\n|---:|---|---:|\n| 1 | JAL-104 (1,90 $) | 2 $ |\n| 2 | JAL-109 (4,30 $) | 4,50 $ |\n| 3 | JAL-112 (6,80 $) | 7 $ |\n| 5 | JAL-115 (13,20 $) | 13,50 $ |\n| 8 | JAL-121 (27,90 $), JAL-131 (31,50 $) | 30 $ |\n| 13 | JAL-127 (54,10 $) | 55 $ |\n| 20 | (extrapolé) | 90 $ |\n| 40 | (extrapolé) | 190 $ |\n\nVélocité : 26 points par sprint de deux semaines. Effort RICE en semaines d’équipe = points ÷ 13."
+  }
+]

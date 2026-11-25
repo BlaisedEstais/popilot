@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "@popilot/ui/theme.css";
+
+/* The analytics' own sources. */
+@source "./";
+
+/*
+ * The analytics tool wears the yellow of its tab (#eda100) for its marks, on an ink frame: the
+ * design system's accent scale is redrawn in amber (600 dark enough to carry white text).
+ */
+:root {
+  --color-pilot-50: oklch(0.98 0.025 85);
+  --color-pilot-100: oklch(0.955 0.055 85);
+  --color-pilot-200: oklch(0.91 0.1 84);
+  --color-pilot-300: oklch(0.86 0.14 82);
+  --color-pilot-400: oklch(0.8 0.16 78);
+  --color-pilot-500: oklch(0.74 0.16 72);
+  --color-pilot-600: oklch(0.55 0.13 62);
+  --color-pilot-700: oklch(0.48 0.11 60);
+  --color-pilot-800: oklch(0.4 0.09 58);
+  --color-pilot-900: oklch(0.33 0.07 56);
+  --color-pilot-950: oklch(0.24 0.05 55);
+  --shadow-pilot: 0 1px 0 0 oklch(1 0 0 / 0.22) inset, 0 6px 18px -6px oklch(0.55 0.13 62 / 0.5);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}

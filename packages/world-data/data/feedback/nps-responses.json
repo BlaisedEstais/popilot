@@ -1,0 +1,218 @@
+[
+  {
+    "id": "nps-0201",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-09-29T09:14:00+02:00",
+    "accountId": "ACC-028",
+    "userEmail": "kevin@moreau-elec.example",
+    "score": 6,
+    "comment": "L'appli mobile sans réseau ne sert à rien. Nos gars sont souvent en cave ou en chaufferie."
+  },
+  {
+    "id": "nps-0202",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-09-30T12:40:00+02:00",
+    "accountId": "ACC-026",
+    "userEmail": "bertrand.kessler@kiosque-conseil.example",
+    "score": 8,
+    "comment": "Bon outil, un peu cher pour une petite structure comme la nôtre."
+  },
+  {
+    "id": "nps-0203",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-10-01T08:55:00+02:00",
+    "accountId": "ACC-035",
+    "userEmail": "justine.robert@mistral-com.example",
+    "score": 7,
+    "comment": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo."
+  },
+  {
+    "id": "nps-0204",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-10-02T17:20:00+02:00",
+    "accountId": "ACC-008",
+    "userEmail": "lucas@ateliernovembre.example",
+    "score": 9,
+    "comment": "Le Kanban est super intuitif, toute l'équipe l'a adopté en une semaine."
+  },
+  {
+    "id": "nps-0205",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-10-05T10:03:00+02:00",
+    "accountId": "ACC-025",
+    "userEmail": "julien@studio-orage.example",
+    "score": 10,
+    "comment": "Simple et efficace, on a quitté Trello sans regret."
+  },
+  {
+    "id": "nps-0206",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-10-06T14:47:00+02:00",
+    "accountId": "ACC-006",
+    "userEmail": "k.belkacem@hestia-retail.example",
+    "score": 7,
+    "comment": "Bien dans l'ensemble. Mais pas de SSO : nos 220 utilisateurs gèrent un mot de passe de plus, et la DSI tique."
+  },
+  {
+    "id": "nps-0207",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-10-07T09:31:00+02:00",
+    "accountId": "ACC-007",
+    "userEmail": "vincent.carrel@altimance.example",
+    "score": 3,
+    "comment": "Outil sympa pour le Kanban mais la gestion de la charge est inutilisable pour une ESN (congés, temps partiels...). On regarde Monday."
+  },
+  {
+    "id": "nps-0208",
+    "campaignId": "NPS-2026-09",
+    "submittedAt": "2026-10-08T18:05:00+02:00",
+    "accountId": "ACC-023",
+    "userEmail": "jade@brindille.example",
+    "score": 9,
+    "comment": "Simple, rapide, l'équipe l'a adopté tout de suite."
+  },
+  {
+    "id": "nps-0209",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-10-27T10:22:00+01:00",
+    "accountId": "ACC-033",
+    "userEmail": "julien@imprimerie-vasseur.example",
+    "score": 8,
+    "comment": "RAS"
+  },
+  {
+    "id": "nps-0210",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-10-28T13:15:00+01:00",
+    "accountId": "ACC-040",
+    "userEmail": "theo@studio-lagune.example",
+    "score": 9,
+    "comment": "Kanban + temps passés = parfait pour un petit studio comme le nôtre."
+  },
+  {
+    "id": "nps-0211",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-10-29T08:40:00+01:00",
+    "accountId": "ACC-030",
+    "userEmail": "lea.martinez@nexum-formation.example",
+    "score": 7,
+    "comment": "Les notifications par mail sont trop nombreuses, on finit par ne plus les lire."
+  },
+  {
+    "id": "nps-0212",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-11-02T11:58:00+01:00",
+    "accountId": "ACC-029",
+    "userEmail": "coordination@jardins-mirabel.example",
+    "score": 10,
+    "comment": "Interface claire : même nos salariés en insertion l'utilisent sans formation. Merci !"
+  },
+  {
+    "id": "nps-0213",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-11-03T07:22:00+01:00",
+    "accountId": "ACC-041",
+    "userEmail": "ronan@thermique-ouest.example",
+    "score": 6,
+    "comment": "L'appli se déconnecte sans arrêt sur Android, et toujours rien sans réseau."
+  },
+  {
+    "id": "nps-0214",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-11-04T16:10:00+01:00",
+    "accountId": "ACC-001",
+    "userEmail": "nathalie.brun@ardanel.example",
+    "score": 8,
+    "comment": "Le Kanban a été adopté par toutes nos équipes travaux, c'est une vraie réussite. Reste à fiabiliser le mobile sur chantier."
+  },
+  {
+    "id": "nps-0215",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-11-05T12:31:00+01:00",
+    "accountId": "ACC-027",
+    "userEmail": "gwenael@paysages-lefloch.example",
+    "score": 8,
+    "comment": "Super outil. Il manque juste un export PDF propre du planning pour les mairies."
+  },
+  {
+    "id": "nps-0216",
+    "campaignId": "NPS-2026-10",
+    "submittedAt": "2026-11-06T09:45:00+01:00",
+    "accountId": "ACC-044",
+    "userEmail": "arnaud.petit@datavera.example",
+    "score": 6,
+    "comment": "La recherche est très limitée (seulement les titres)."
+  },
+  {
+    "id": "nps-0217",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-17T10:05:00+01:00",
+    "accountId": "ACC-039",
+    "userEmail": "i.rouxel@terranova-coop.example",
+    "score": 8,
+    "comment": "Il manque les tâches récurrentes, sinon très bien."
+  },
+  {
+    "id": "nps-0218",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-18T14:22:00+01:00",
+    "accountId": "ACC-043",
+    "userEmail": "chloe@pollen-rp.example",
+    "score": 9,
+    "comment": "Toujours aussi agréable au quotidien."
+  },
+  {
+    "id": "nps-0219",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-19T07:58:00+01:00",
+    "accountId": "ACC-022",
+    "userEmail": "r.fontanel@fontanel-ingenierie.example",
+    "score": 2,
+    "comment": "Toujours pas d'export MS Project malgré mes demandes répétées. Inadmissible."
+  },
+  {
+    "id": "nps-0220",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-19T16:30:00+01:00",
+    "accountId": "ACC-038",
+    "userEmail": "agathe@riviere-geometres.example",
+    "score": 7,
+    "comment": "Bien, mais un mode hors-ligne serait indispensable sur le terrain."
+  },
+  {
+    "id": "nps-0221",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-20T10:47:00+01:00",
+    "accountId": "ACC-019",
+    "userEmail": "e.chauvin@cc-troisvallons.example",
+    "score": 7,
+    "comment": "Une intégration avec Teams serait appréciée par nos agents."
+  },
+  {
+    "id": "nps-0222",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-24T19:12:00+01:00",
+    "accountId": "ACC-045",
+    "userEmail": "stephanie@renovhabitat.example",
+    "score": 5,
+    "comment": "Depuis le nouveau Gantt tout est lent sur nos gros chantiers, sinon l'outil est très bien."
+  },
+  {
+    "id": "nps-0223",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-25T12:05:00+01:00",
+    "accountId": "ACC-052",
+    "userEmail": "bonjour@courtscircuits.example",
+    "score": 9,
+    "comment": "Merci pour la version gratuite, le Kanban suffit largement à notre asso."
+  },
+  {
+    "id": "nps-0224",
+    "campaignId": "NPS-2026-11",
+    "submittedAt": "2026-11-26T08:30:00+01:00",
+    "accountId": "ACC-017",
+    "userEmail": "k.haddadi@batisud-renovation.example",
+    "score": 4,
+    "comment": "Le nouveau Gantt est inutilisable sur nos plannings de plus de 1 000 tâches."
+  }
+]

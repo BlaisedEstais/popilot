@@ -1,0 +1,29 @@
+[
+  {
+    "id": "NPS-2026-09",
+    "name": "Enquête NPS de septembre",
+    "sentAt": "2026-09-29T09:00:00+02:00",
+    "audience": "Utilisateurs actifs depuis plus de 60 jours, échantillon de 15 %",
+    "sent": 2950,
+    "answered": 214,
+    "npsScore": 31
+  },
+  {
+    "id": "NPS-2026-10",
+    "name": "Enquête NPS d’octobre",
+    "sentAt": "2026-10-27T09:00:00+01:00",
+    "audience": "Utilisateurs actifs depuis plus de 60 jours, échantillon de 15 %",
+    "sent": 3010,
+    "answered": 198,
+    "npsScore": 29
+  },
+  {
+    "id": "NPS-2026-11",
+    "name": "Enquête NPS de novembre",
+    "sentAt": "2026-11-17T09:00:00+01:00",
+    "audience": "Utilisateurs actifs depuis plus de 60 jours, échantillon de 15 %",
+    "sent": 3040,
+    "answered": 187,
+    "npsScore": 18
+  }
+]

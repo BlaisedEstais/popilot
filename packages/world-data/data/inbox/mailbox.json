@@ -1,0 +1,69 @@
+{
+  "owner": {
+    "name": "Camille Martin",
+    "email": "camille.martin@jalon.example",
+    "employeeId": "EMP-02"
+  },
+  "lists": [
+    {
+      "address": "support@jalon.example",
+      "name": "Support Jalon",
+      "since": "2025-09-01",
+      "reason": "Camille lit la boîte partagée du support pour suivre ce que les clients demandent ; les agents créent un ticket quand une demande appelle un suivi."
+    },
+    {
+      "address": "contact@jalon.example",
+      "name": "Contact Jalon",
+      "since": "2025-09-01",
+      "reason": "Adresse publique du site, partagée avec le marketing."
+    },
+    {
+      "address": "facturation@jalon.example",
+      "name": "Facturation Jalon",
+      "since": "2026-09-01",
+      "reason": "Lecture seule, pour suivre les demandes de facturation qui touchent au produit (sièges, Chorus Pro)."
+    },
+    {
+      "address": "equipe@jalon.example",
+      "name": "Toute l’équipe",
+      "since": "2024-02-05",
+      "reason": "Liste de tous les salariés."
+    },
+    {
+      "address": "produit-tech@jalon.example",
+      "name": "Produit et tech",
+      "since": "2024-02-05",
+      "reason": "Équipes produit, design et développement."
+    }
+  ],
+  "labels": [
+    {
+      "id": "INBOX",
+      "name": "Boîte de réception"
+    },
+    {
+      "id": "support@",
+      "name": "support@"
+    },
+    {
+      "id": "contact@",
+      "name": "contact@"
+    },
+    {
+      "id": "facturation@",
+      "name": "facturation@"
+    },
+    {
+      "id": "equipe@",
+      "name": "equipe@"
+    },
+    {
+      "id": "produit-tech@",
+      "name": "produit-tech@"
+    },
+    {
+      "id": "transferts",
+      "name": "Transferts de l’équipe"
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "story": {
+    "id": "US-001",
+    "itemId": "JAL-140",
+    "backlogId": "JAL-140",
+    "needIds": ["N-008"],
+    "area": "notifications",
+    "parentId": null,
+    "title": "Notifications : réglage par projet, sans doublon Slack, résumé quotidien",
+    "personaId": "chef-projet-agence",
+    "asA": "membre de nombreux projets qui reçoit les notifications de tous",
+    "iWant": "choisir projet par projet si et par quel canal je suis notifié, et regrouper mes e-mails en un résumé quotidien",
+    "soThat": "recevoir moins d’e-mails, sans doublon avec Slack",
+    "situation": "je suis membre de nombreux projets et je reçois les notifications de tous, parfois en double avec Slack",
+    "context": "3 retours de 3 comptes clients (1 Business, 2 Pro), pour un ARR de 8 280 €, décrivent trop de notifications. Chez Horizon Syndic, un gestionnaire membre de 34 projets veut en couper certains sans tout couper [FB-0067] ; Pollen RP demande un mail par jour [FB-0038] ; Pixelune reçoit tout en double depuis le branchement de Slack [FB-0105]. Écart avec JAL-140 : l’item ne couvre pas le choix du canal par projet demandé par [FB-0105] ; la story l’inclut et JAL-140 devient deux tranches du découpage.",
+    "evidence": [
+      {
+        "feedbackId": "FB-0105",
+        "quote": "Depuis qu’on a branché Slack on reçoit tout en double (Slack + mail).",
+        "channel": "comment",
+        "receivedAt": "2026-11-06T15:51:00+01:00",
+        "accountId": "ACC-015",
+        "prospectId": null,
+        "who": "Pixelune",
+        "plan": "business"
+      },
+      {
+        "feedbackId": "FB-0067",
+        "quote": "Je suis membre de 34 projets (un par copropriété) et je reçois les notifications de tous.",
+        "channel": "ticket",
+        "receivedAt": "2026-10-21T15:25:00+02:00",
+        "accountId": "ACC-034",
+        "prospectId": null,
+        "who": "Horizon Syndic",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0038",
+        "quote": "trop de notifs tue la notif 😅 on peut regrouper ça en un mail par jour ?",
+        "channel": "comment",
+        "receivedAt": "2026-10-07T11:48:00+02:00",
+        "accountId": "ACC-043",
+        "prospectId": null,
+        "who": "Pollen RP",
+        "plan": "pro"
+      }
+    ],
+    "acceptanceCriteria": [
+      {
+        "title": "Couper les notifications d’un seul projet",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "la personne est membre de 34 projets"
+          },
+          {
+            "keyword": "Et",
+            "text": "elle a coupé les notifications du projet Copropriété A"
+          },
+          {
+            "keyword": "Quand",
+            "text": "une tâche du projet Copropriété A est modifiée"
+          },
+          {
+            "keyword": "Alors",
+            "text": "elle ne reçoit aucun e-mail pour cette modification"
+          },
+          {
+            "keyword": "Et",
+            "text": "elle reçoit toujours les notifications de ses autres projets"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0067"]
+      },
+      {
+        "title": "Ne plus recevoir d’e-mail pour un projet suivi dans Slack",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le projet est relié à un canal Slack"
+          },
+          {
+            "keyword": "Et",
+            "text": "la personne a choisi de ne plus être notifiée par e-mail pour ce projet"
+          },
+          {
+            "keyword": "Quand",
+            "text": "un commentaire est ajouté sur une tâche du projet"
+          },
+          {
+            "keyword": "Alors",
+            "text": "le commentaire est publié dans le canal Slack"
+          },
+          {
+            "keyword": "Et",
+            "text": "la personne ne reçoit aucun e-mail pour ce commentaire"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0105"]
+      },
+      {
+        "title": "Recevoir un résumé quotidien regroupé par projet",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "la personne a choisi le résumé quotidien par e-mail"
+          },
+          {
+            "keyword": "Et",
+            "text": "des événements ont eu lieu la veille sur trois de ses projets"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le résumé quotidien est envoyé à 8 h"
+          },
+          {
+            "keyword": "Alors",
+            "text": "elle reçoit un seul e-mail listant chacun de ces événements, regroupés par projet"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0038", "FB-0067"]
+      },
+      {
+        "title": "Pas de résumé un jour sans événement",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "la personne a choisi le résumé quotidien par e-mail"
+          },
+          {
+            "keyword": "Et",
+            "text": "aucun événement n’a eu lieu la veille sur ses projets notifiés"
+          },
+          {
+            "keyword": "Quand",
+            "text": "l’heure d’envoi du résumé quotidien arrive"
+          },
+          {
+            "keyword": "Alors",
+            "text": "elle ne reçoit aucun e-mail"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0038"]
+      },
+      {
+        "title": "Lien Slack révoqué pour un projet sans e-mail",
+        "kind": "error",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "la personne a coupé les e-mails d’un projet relié à un canal Slack"
+          },
+          {
+            "keyword": "Et",
+            "text": "le lien entre le projet et le canal Slack a été révoqué"
+          },
+          {
+            "keyword": "Quand",
+            "text": "une tâche du projet lui est assignée"
+          },
+          {
+            "keyword": "Alors",
+            "text": "un message dans l’appli lui indique que le lien Slack du projet est rompu"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0105"]
+      }
+    ],
+    "rules": [
+      "Les réglages sont propres à chaque personne et à chaque projet ; ils ne changent rien pour les autres membres.",
+      "Sans réglage explicite, une personne garde le comportement actuel : toutes les notifications de ses projets par e-mail.",
+      "Le résumé quotidien remplace les e-mails par événement des projets concernés, sauf exceptions décidées en affinage.",
+      "Les types d’événements concernés sont l’assignation, le commentaire, le changement de statut et le changement d’échéance d’une tâche.",
+      "Les messages publiés dans un canal Slack restent régis par le lien projet-canal, pas par les réglages individuels."
+    ],
+    "edgeCases": [
+      "La personne est retirée d’un projet entre un événement et l’envoi du résumé quotidien.",
+      "La personne change ses réglages en cours de journée alors que des événements attendent le résumé.",
+      "Le projet est archivé ou supprimé alors que des événements attendent le résumé."
+    ],
+    "outOfScope": [
+      "Réglages des notifications push de l’appli mobile.",
+      "Notifications dans Microsoft Teams (JAL-141).",
+      "Choix des événements publiés dans le canal Slack d’un projet."
+    ],
+    "dependencies": [
+      "Intégration Slack livrée (JAL-127) : le choix du canal s’appuie sur le lien projet-canal existant."
+    ],
+    "openQuestions": [
+      "Confirmez-vous l’envoi du résumé quotidien à 8 h, heure du fuseau de la personne, ou faut-il laisser l’heure au choix ?",
+      "Quand le lien Slack est révoqué, faut-il rétablir automatiquement les e-mails de la personne, ou seulement l’avertir ?",
+      "Les assignations et mentions directes doivent-elles partir immédiatement, même pour une personne au résumé quotidien ?",
+      "Les quatre types d’événements proposés suffisent-ils, et le réglage par projet reste-t-il tout ou rien plutôt que par type ?",
+      "Faut-il un réglage groupé pour couper plusieurs projets d’un coup, vu les 34 projets cités par Horizon Syndic ?"
+    ],
+    "estimation": {
+      "points": 8,
+      "anchors": [
+        {
+          "backlogId": "JAL-115",
+          "points": 5,
+          "comparison": "larger",
+          "rationale": "Au-delà d’un filtrage de données, il faut stocker des préférences, modifier l’envoi existant et planifier un e-mail agrégé."
+        },
+        {
+          "backlogId": "JAL-131",
+          "points": 8,
+          "comparison": "similar",
+          "rationale": "Même ordre de risque : une logique en cascade (préférences, canal, résumé) qui touche un mécanisme déjà en production."
+        },
+        {
+          "backlogId": "JAL-127",
+          "points": 13,
+          "comparison": "smaller",
+          "rationale": "Pas de nouvelle intégration externe ni d’OAuth, on réutilise le lien Slack existant."
+        }
+      ],
+      "complexityFactors": [
+        "Envoi planifié et agrégation par personne",
+        "Interaction avec le lien Slack existant",
+        "Fuseaux horaires et heure d’envoi",
+        "Migration des préférences actuelles"
+      ],
+      "confidence": "medium",
+      "rationale": "8 points, contre 5 au backlog : désaccord, car le choix du canal par projet contre les doublons Slack et e-mail [FB-0105] s’ajoute au périmètre de JAL-140.",
+      "origin": "model",
+      "proposedPoints": null
+    },
+    "split": {
+      "reason": "La story dépasse le périmètre estimé de JAL-140 ; chaque règle de filtrage (projet, canal, moment d’envoi) apporte seule de la valeur et la coupure par projet peut sortir d’abord.",
+      "pattern": "rules",
+      "stories": [
+        {
+          "title": "Couper les notifications projet par projet",
+          "asA": "membre de nombreux projets",
+          "iWant": "activer ou couper les notifications de chaque projet",
+          "soThat": "ne recevoir que celles des projets que je suis",
+          "scope": "Réglage tout ou rien par personne et par projet, appliqué aux e-mails (première moitié de JAL-140).",
+          "points": 3
+        },
+        {
+          "title": "Ne plus recevoir d’e-mail pour un projet suivi dans Slack",
+          "asA": "membre d’un projet relié à Slack",
+          "iWant": "couper les e-mails d’un projet relié à un canal Slack",
+          "soThat": "ne plus recevoir chaque événement en double",
+          "scope": "Choix du canal e-mail par projet relié à Slack, avec avertissement si le lien est révoqué.",
+          "points": 3
+        },
+        {
+          "title": "Résumé quotidien par e-mail",
+          "asA": "membre de nombreux projets submergé d’e-mails",
+          "iWant": "recevoir un seul e-mail par jour regroupant mes notifications",
+          "soThat": "recevoir moins d’e-mails",
+          "scope": "E-mail quotidien agrégé par projet, remplaçant les e-mails par événement, non envoyé les jours sans événement (seconde moitié de JAL-140).",
+          "points": 3
+        }
+      ],
+      "createdStoryIds": []
+    },
+    "invest": [
+      {
+        "criterion": "independent",
+        "ok": true,
+        "comment": "Ne dépend que de l’intégration Slack déjà livrée (JAL-127).",
+        "source": "model"
+      },
+      {
+        "criterion": "negotiable",
+        "ok": true,
+        "comment": "Les règles indécises (repli Slack, exceptions au résumé, réglage groupé) restent des questions ouvertes.",
+        "source": "model"
+      },
+      {
+        "criterion": "valuable",
+        "ok": true,
+        "comment": "Chaque tranche réduit les notifications reçues, comme le demandent les trois comptes.",
+        "source": "model"
+      },
+      {
+        "criterion": "estimable",
+        "ok": true,
+        "comment": "Estimable à 8 points par triangulation, avec une confiance moyenne liée aux questions ouvertes.",
+        "source": "model"
+      },
+      {
+        "criterion": "small",
+        "ok": true,
+        "comment": "8 points, soit 31 % d’un sprint de l’équipe : tient dans un sprint.",
+        "source": "code"
+      },
+      {
+        "criterion": "testable",
+        "ok": true,
+        "comment": "5 scénarios Gherkin complets, aux résultats mesurables.",
+        "source": "code"
+      }
+    ],
+    "definitionOfReady": [
+      {
+        "item": "Persona identifié",
+        "ok": true,
+        "note": "chef-projet-agence"
+      },
+      {
+        "item": "Valeur explicite (« afin de… »)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Fondée sur des retours clients",
+        "ok": true,
+        "note": "3 verbatims cités"
+      },
+      {
+        "item": "Critères d’acceptation testables",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Estimée par comparaison à deux stories de référence",
+        "ok": true,
+        "note": "JAL-115, JAL-131, JAL-127"
+      },
+      {
+        "item": "Assez petite pour un sprint, ou découpée",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Dépendances identifiées",
+        "ok": true,
+        "note": "Intégration Slack livrée (JAL-127) : le choix du canal s’appuie sur le lien projet-canal existant."
+      },
+      {
+        "item": "Questions ouvertes tranchées",
+        "ok": false,
+        "note": "5 questions à trancher avec l’équipe."
+      },
+      {
+        "item": "Contrôles automatiques réussis",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Relue et validée par le PO",
+        "ok": false,
+        "note": "Brouillon de Boussole : à relire et valider."
+      }
+    ],
+    "status": "draft",
+    "version": 1,
+    "generation": {
+      "steps": [
+        {
+          "step": "write",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "18c339dd-0c0f-497a-93d5-af8327bc828a",
+          "costUsd": 0.160389,
+          "durationMs": 48962,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "critique",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "7af3f4d2-3914-47c1-9a92-1ca0680b2520",
+          "costUsd": 0.048552,
+          "durationMs": 15862,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "revise",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "33c25d92-de43-43ee-b413-3e686454952d",
+          "costUsd": 0.171332,
+          "durationMs": 39226,
+          "replayed": false,
+          "fallback": false
+        }
+      ],
+      "review": {
+        "version": 1,
+        "verdict": "needs_revision",
+        "summary": "La story est bien découpée, mais le persona et le contexte vont au-delà des verbatims, deux scénarios figent des règles encore en question et un cas limite cache un besoin de réglage groupé.",
+        "findings": [
+          {
+            "id": "R1",
+            "section": "story",
+            "criterion": "evidence",
+            "severity": "major",
+            "problem": "Le persona chef-projet-agence et « membre de nombreux projets clients » ne correspondent pas au verbatim principal FB-0067, qui vient d’un gestionnaire de syndic membre de 34 projets (un par copropriété), et le « afin de… ne plus manquer celles qui comptent » n’est demandé par aucun verbatim.",
+            "suggestion": "Formuler la story pour un membre de nombreux projets, sans la restreindre à l’agence, et ramener la valeur à ce que disent les verbatims : moins d’e-mails, sans doublon.",
+            "resolution": "fixed",
+            "resolutionNote": "asA reformulé pour tout membre de nombreux projets ; soThat ramené à moins d’e-mails, sans doublon."
+          },
+          {
+            "id": "R2",
+            "section": "context",
+            "criterion": "evidence",
+            "severity": "major",
+            "problem": "Le contexte attribue FB-0038 à « une agence » alors que rien dans le verbatim de Pollen RP ne le dit, et la Situation parle de « dizaines de projets » quand un seul compte cite 34 projets.",
+            "suggestion": "Citer les comptes par leur nom ou sans qualification non sourcée, et s’en tenir au chiffre de 34 projets d’un seul compte.",
+            "resolution": "fixed",
+            "resolutionNote": "Comptes cités par leur nom, sans qualification ; la situation ne mentionne plus de « dizaines de projets »."
+          },
+          {
+            "id": "R3",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "major",
+            "problem": "Le scénario d’erreur « Lien Slack révoqué » décrit dans son Alors le rétablissement automatique des e-mails, alors que la question ouverte demande si l’on rétablit les e-mails ou si l’on avertit seulement ; le scénario fige donc une règle encore indécise, absente des Règles.",
+            "suggestion": "Ajouter la règle de repli comme proposition explicite, liée à la question ouverte, ou réduire le Alors à l’avertissement en attendant la décision.",
+            "resolution": "fixed",
+            "resolutionNote": "Le résultat du scénario d’erreur se limite à l’avertissement ; le rétablissement des e-mails reste une question ouverte. L’échec provoqué est conservé."
+          },
+          {
+            "id": "R4",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "major",
+            "problem": "Le scénario du résumé quotidien affirme « aucun e-mail par événement la veille » alors que la question ouverte sur les assignations et mentions directes, qui pourraient partir immédiatement, reste en suspens, et le Alors teste ici deux choses.",
+            "suggestion": "Séparer l’absence d’e-mails par événement dans une règle ou un scénario distinct, en précisant les événements exclus une fois la question tranchée.",
+            "resolution": "fixed",
+            "resolutionNote": "Le scénario du résumé ne teste plus que le contenu du résumé ; le remplacement des e-mails par événement est une règle, avec l’exception des assignations et mentions laissée en question."
+          },
+          {
+            "id": "R5",
+            "section": "scope",
+            "criterion": "clarity",
+            "severity": "major",
+            "problem": "Le cas limite « membre de plus de 30 projets, doit régler chacun sans les ouvrir un par un » impose une exigence de réglage groupé que la question ouverte présente comme indécise et qu’aucun scénario ne couvre.",
+            "suggestion": "Le retirer des cas limites, ou en faire un scénario ou une tranche dédiée si l’équipe le retient.",
+            "resolution": "fixed",
+            "resolutionNote": "Cas limite du réglage groupé retiré ; il reste une question ouverte."
+          },
+          {
+            "id": "R6",
+            "section": "criteria",
+            "criterion": "clarity",
+            "severity": "minor",
+            "problem": "Le terme « événement » (modification de tâche, commentaire, assignation) n’est jamais défini, alors que les scénarios en utilisent plusieurs sortes et que le résumé doit les compter.",
+            "suggestion": "Lister dans les Règles les types d’événements notifiés concernés par les réglages et le résumé.",
+            "resolution": "fixed",
+            "resolutionNote": "Règle ajoutée listant les types d’événements proposés, à confirmer en question ouverte."
+          },
+          {
+            "id": "R7",
+            "section": "split",
+            "criterion": "consistency",
+            "severity": "minor",
+            "problem": "Le motif « rules » est discutable : les tranches découpent surtout par canal et par moment d’envoi (motif interfaces ou data plutôt), et la somme des tranches, 3+2+3 = 8, ne laisse aucune marge alors que la tranche 2 inclut le repli sur révocation.",
+            "suggestion": "Justifier le motif choisi ou le reformuler, et revérifier les 2 points de la tranche Slack avec son scénario d’erreur.",
+            "resolution": "fixed",
+            "resolutionNote": "Motif rules gardé et justifié : chaque tranche livre une règle de filtrage (projet, canal, moment d’envoi). Tranche Slack passée à 3 points, total 9 pour 8, dans le quart."
+          }
+        ],
+        "revised": true,
+        "draftChecks": {
+          "passed": 20,
+          "total": 22
+        }
+      },
+      "knownNumbers": ["0", "1", "2", "3", "34", "5", "8", "8,3", "8280"],
+      "editedByPo": false
+    },
+    "createdAt": "2026-11-27T09:00:00.000Z",
+    "updatedAt": "2026-11-27T09:00:00.000Z"
+  },
+  "checks": [
+    {
+      "id": "persona",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "sentence",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "scenario-count",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "scenario-structure",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "step-order",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "single-action",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "scenario-meaning",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "vague-words",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "declarative",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "edge-cases",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "points",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "anchors",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "anchor-coherence",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "split",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "split-sum",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "evidence-present",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "evidence-exact",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "references",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "backlog-refs",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "context-figures",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "proposed-thresholds",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "title",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    }
+  ],
+  "metas": [
+    {
+      "callId": "18c339dd-0c0f-497a-93d5-af8327bc828a",
+      "task": "write_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.160389,
+      "durationMs": 48962,
+      "tokens": {
+        "input": 991,
+        "output": 5058,
+        "cacheRead": 0,
+        "cacheWrite": 11053,
+        "reasoning": 1913
+      }
+    },
+    {
+      "callId": "7af3f4d2-3914-47c1-9a92-1ca0680b2520",
+      "task": "critique_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.048552,
+      "durationMs": 15862,
+      "tokens": {
+        "input": 3977,
+        "output": 1562,
+        "cacheRead": 7020,
+        "cacheWrite": 0,
+        "reasoning": 0
+      }
+    },
+    {
+      "callId": "33c25d92-de43-43ee-b413-3e686454952d",
+      "task": "write_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.171332,
+      "durationMs": 39226,
+      "tokens": {
+        "input": 5703,
+        "output": 4461,
+        "cacheRead": 0,
+        "cacheWrite": 11860,
+        "reasoning": 681
+      }
+    }
+  ],
+  "durationMs": 104072
+}

@@ -1,0 +1,1128 @@
+[
+  {
+    "itemId": "JAL-118",
+    "proposal": {
+      "impact": {
+        "value": 1,
+        "rationale": "Les clients perdent du temps chaque semaine à préparer des comptes rendus à la main (captures d'écran, impressions), mais ils y arrivent. Un PDF de tableau de bord ne couvre qu'une partie du besoin : beaucoup demandent le planning ou un lien en lecture seule.",
+        "feedbackIds": ["FB-0010", "FB-0002", "FB-0007", "FB-0021", "FB-0053"]
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Les clients continuent les captures d'écran et les envois manuels. Le PDF seul ne suffirait pas à débloquer Ingéplan, qui veut partager les plannings (lien ou PDF). Aucun compte n'est bloqué ni ne menace de partir.",
+        "workaround": "Captures d'écran du Kanban, impression du planning en A3, point d'avancement rédigé et envoyé à la main.",
+        "rule": "Should : besoin récurrent chez 13 comptes, mais un contournement manuel existe et aucun blocage."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 2,
+          "rationale": "La demande vient surtout de comptes Pro et Business qui perdent du temps en reporting client, une gêne qui pèse sur la satisfaction."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 1,
+          "rationale": "Groupe Ardanel (Enterprise) est concerné et renouvelle le 28/02/2027, mais le retour lié ne dit pas que le renouvellement en dépend."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 0,
+          "rationale": "Le partage d'un rapport ne change pas le nombre de membres actifs ni la mise à jour des projets à J30."
+        }
+      ],
+      "effort": {
+        "points": 8,
+        "anchors": [
+          {
+            "backlogId": "JAL-115",
+            "points": 5,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "similar"
+          },
+          {
+            "backlogId": "JAL-127",
+            "points": 13,
+            "comparison": "larger"
+          }
+        ],
+        "rationale": "Il faut rendre en PDF des graphiques avec logo et période, avec une mise en page propre. C'est plus qu'un export CSV, mais moins qu'une intégration externe avec OAuth."
+      },
+      "reasons": [
+        {
+          "text": "Le besoin de montrer l'avancement à des personnes sans compte touche 13 comptes clients, pour 184 848 € d'ARR.",
+          "feedbackIds": [
+            "FB-0079",
+            "FB-0021",
+            "FB-0007",
+            "FB-0002",
+            "FB-0024",
+            "FB-0053",
+            "FB-0042"
+          ]
+        },
+        {
+          "text": "Le contournement actuel coûte du temps chaque semaine : captures d'écran du Kanban, impression en A3, point d'avancement envoyé à 12 clients actifs.",
+          "feedbackIds": ["FB-0010", "FB-0007", "FB-0002"]
+        },
+        {
+          "text": "Le partage avec les clients est le critère n°1 du prospect Ingéplan (28 800 € d'ARR potentiel) et la raison n°1 d'une affaire perdue, mais ils demandent surtout le planning ou un lien en lecture seule.",
+          "feedbackIds": ["FB-0055", "FB-0025"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Si Ingéplan ou Groupe Ardanel confirmaient qu'un PDF de tableau de bord suffit à signer ou à renouveler, je passerais l'item en Must.",
+        "Si le périmètre était élargi au PDF du planning ou à un lien en lecture seule, l'impact monterait, mais l'effort aussi.",
+        "Si l'estimation de l'équipe dépassait 13 points, je le passerais en Could pour ce cycle."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:37.099Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": [
+        "FB-0002",
+        "FB-0007",
+        "FB-0010",
+        "FB-0012",
+        "FB-0021",
+        "FB-0024",
+        "FB-0025",
+        "FB-0031",
+        "FB-0041",
+        "FB-0042",
+        "FB-0048",
+        "FB-0053",
+        "FB-0055",
+        "FB-0063",
+        "FB-0079"
+      ]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-124",
+    "proposal": {
+      "impact": {
+        "value": 3,
+        "rationale": "Sans réseau, l'appli n'affiche rien et les saisies sont perdues : le travail sur le terrain est bloqué et des comptes rendus disparaissent. Chez Domotiq Services, la demande est signalée comme bloquant une signature ou une extension.",
+        "feedbackIds": ["FB-0022", "FB-0069", "FB-0056", "FB-0075", "FB-0003", "FB-0033"]
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Les équipes terrain continuent de perdre des saisies en zone blanche et de travailler sur papier. Le sujet pèse sur Ferrovia Maintenance (urgence haute), sur Domotiq Services (vente bloquée) et sur des comptes Pro qui renouvellent entre mars et mai 2027. Le cycle garde toutefois son sens sans cette fonction.",
+        "workaround": "Noter les comptes rendus et les temps sur papier ou dans une appli de notes, puis les ressaisir au retour du réseau. Consulter ou exporter le planning avant de descendre sur le chantier. C'est pénible et source d'erreurs.",
+        "rule": "Should : impact fort sur 8 comptes et une vente bloquée, mais un contournement manuel existe et l'épopée doit être découpée."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 2,
+          "rationale": "5 comptes Pro et 2 comptes Business se plaignent d'une appli « inutilisable » sans réseau, un motif de départ plausible pour des PME de terrain."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 1,
+          "rationale": "Le renouvellement de Groupe Ardanel (Enterprise) et l'extension bloquée chez Domotiq Services sont concernés, mais il ne s'agit pas directement de nouvel ARR Enterprise."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 1,
+          "rationale": "Une appli utilisable sur le terrain aide indirectement les nouveaux comptes du BTP et de la maintenance à rester actifs chaque semaine."
+        }
+      ],
+      "effort": {
+        "points": 40,
+        "anchors": [
+          {
+            "backlogId": "JAL-127",
+            "points": 13,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-131",
+            "points": 8,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "larger"
+          }
+        ],
+        "rationale": "Il faut stocker les données sur le téléphone, mettre en file les saisies, synchroniser au retour du réseau et gérer les conflits, sur iOS et Android. C'est bien plus gros que l'intégration Slack : une épopée à découper, par exemple en commençant par la sauvegarde locale des saisies pour ne plus perdre de données."
+      },
+      "reasons": [
+        {
+          "text": "Perte de données répétée chez Ferrovia Maintenance (urgence haute) : « deux comptes rendus d'intervention ont été perdus », demande n°1 depuis le printemps.",
+          "feedbackIds": ["FB-0022", "FB-0026", "FB-0069"]
+        },
+        {
+          "text": "8 comptes et 585 utilisateurs touchés, pour 170 208 € d'ARR, dont Groupe Ardanel (137 088 € d'ARR, renouvellement le 28/02/2027).",
+          "feedbackIds": [
+            "FB-0056",
+            "FB-0042",
+            "FB-0075",
+            "FB-0071",
+            "FB-0046",
+            "FB-0045",
+            "FB-0008",
+            "FB-0003"
+          ]
+        },
+        {
+          "text": "La demande est signalée comme bloquant une signature ou une extension chez Domotiq Services (13 200 € d'ARR).",
+          "feedbackIds": ["FB-0033"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Groupe Ardanel conditionne son renouvellement du 28/02/2027 au mode hors-ligne : passer en Must pour un premier lot.",
+        "Une estimation de l'équipe découpe l'épopée en un premier lot (saisie locale sans perte) qui tient dans la capacité de 64 points du cycle.",
+        "Un des comptes Pro concernés menace de partir, ou la perte de données s'étend à d'autres comptes."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:37.543Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": [
+        "FB-0003",
+        "FB-0008",
+        "FB-0022",
+        "FB-0026",
+        "FB-0033",
+        "FB-0042",
+        "FB-0045",
+        "FB-0046",
+        "FB-0056",
+        "FB-0069",
+        "FB-0071",
+        "FB-0075"
+      ]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-134",
+    "proposal": {
+      "impact": {
+        "value": 3,
+        "rationale": "Le SSO décide de contrats : sans lui, Keralis n'ouvre pas Jalon à ses filiales et trois prospects Enterprise restent bloqués au questionnaire sécurité ou à l'appel d'offres. Hestia Retail devra aussi passer par son SSO à partir du 30 juin 2027.",
+        "feedbackIds": ["FB-0011", "FB-0062", "FB-0005", "FB-0061", "FB-0030", "FB-0051"]
+      },
+      "moscow": {
+        "category": "must",
+        "ifNotDone": "Keralis tranche au comité d'architecture du 14 janvier, juste après la fin du cycle : sans SSO, Jalon ne sera pas retenu pour les filiales. L'appel d'offres de Saint-Clarens (réponse le 11/12/2026) et la proposition à Mutuelle Varenne restent bloqués. L'objectif O2 (+400 k€ d'ARR Enterprise) devient hors d'atteinte.",
+        "workaround": null,
+        "rule": "Must : prérequis de sécurité sans contournement, qui bloque 1 extension et 3 signatures Enterprise, vital pour O2 ; 13 points sur 64."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 0,
+          "rationale": "Les comptes concernés sont Enterprise, pas des PME Pro ou Business."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 3,
+          "rationale": "C'est le prérequis bloquant de l'extension Keralis et de trois prospects Enterprise, pour 332 736 € d'ARR potentiel."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 1,
+          "rationale": "Lien indirect : la connexion par l'annuaire peut faciliter l'arrivée des membres dans les grands comptes, mais ce n'est pas le cœur de l'activation."
+        }
+      ],
+      "effort": null,
+      "reasons": [
+        {
+          "text": "Trois prospects Enterprise conditionnent leur signature au SSO SAML, pour 332 736 € d'ARR potentiel, dont Mutuelle Varenne bloquée au questionnaire sécurité.",
+          "feedbackIds": ["FB-0005", "FB-0030", "FB-0061"]
+        },
+        {
+          "text": "Keralis Assurances (96 768 € d'ARR) n'ouvrira pas Jalon à ses trois filiales sans SAML 2.0 via Entra ID, avec une décision au comité d'architecture du 14 janvier.",
+          "feedbackIds": ["FB-0011", "FB-0018", "FB-0039", "FB-0062"]
+        },
+        {
+          "text": "Hestia Retail (76 032 € d'ARR, renouvellement le 30/04/2027) imposera son SSO à toute application de plus de 50 collaborateurs à partir du 30 juin 2027.",
+          "feedbackIds": ["FB-0051", "FB-0015"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Keralis et Saint-Clarens acceptent un engagement daté de livraison au lieu d'une livraison dans le cycle : le SSO pourrait alors glisser d'un cycle et passer en Should.",
+        "Le journal d'audit exportable, exigé aussi par Mutuelle Varenne et Keralis, s'avère indispensable pour signer : il faudrait alors le planifier avec le SSO, sinon le SSO seul ne débloque pas ces contrats.",
+        "L'estimation de 13 points augmente nettement, ou les Must du cycle dépassent 60 % des 64 points."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:37.565Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": [
+        "FB-0005",
+        "FB-0011",
+        "FB-0015",
+        "FB-0018",
+        "FB-0030",
+        "FB-0039",
+        "FB-0051",
+        "FB-0061",
+        "FB-0062"
+      ]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-135",
+    "proposal": {
+      "impact": {
+        "value": 3,
+        "rationale": "Le journal d'audit décide de contrats : une extension Enterprise et deux signatures de prospects sont bloquées faute de traçabilité. Pour Néréis, c'est une preuve exigée par l'auditeur ISO 27001 fin janvier.",
+        "feedbackIds": ["FB-0018", "FB-0011", "FB-0005", "FB-0061", "FB-0064"]
+      },
+      "moscow": {
+        "category": "must",
+        "ifNotDone": "L'extension de Keralis Assurances reste bloquée. Mutuelle Varenne reste bloquée au questionnaire sécurité. La réponse à l'appel d'offres de Saint-Clarens, à rendre le 11/12/2026, part sans le journal d'audit exigé. Néréis arrive à son audit ISO 27001 de fin janvier sans preuve de traçabilité des accès.",
+        "workaround": null,
+        "rule": "Must : bloque une extension et deux signatures Enterprise, décisif pour O2, aucun contournement dans le produit"
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 0,
+          "rationale": "Les comptes concernés sont tous Enterprise, pas des PME en Pro ou Business."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 3,
+          "rationale": "Il débloque l'extension de Keralis et les signatures de Mutuelle Varenne et de Saint-Clarens, soit 251 136 € d'ARR potentiel."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 0,
+          "rationale": "Aucun lien avec l'activation des nouveaux comptes à J30."
+        }
+      ],
+      "effort": {
+        "points": 13,
+        "anchors": [
+          {
+            "backlogId": "JAL-127",
+            "points": 13,
+            "comparison": "similar"
+          },
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-115",
+            "points": 5,
+            "comparison": "larger"
+          }
+        ],
+        "rationale": "Il faut enregistrer quatre familles d'événements dans plusieurs zones du produit (connexions, suppressions, droits, exports), puis construire un écran de consultation filtrable et un export. C'est plus gros qu'un simple export CSV et proche de l'intégration Slack."
+      },
+      "reasons": [
+        {
+          "text": "Signature ou extension bloquée chez Keralis Assurances, Mutuelle Varenne et Ville de Saint-Clarens, pour 251 136 € d'ARR potentiel côté prospects.",
+          "feedbackIds": ["FB-0018", "FB-0011", "FB-0005", "FB-0061"]
+        },
+        {
+          "text": "Échéance proche : la réponse à l'appel d'offres de Saint-Clarens est à rendre le 11/12/2026, avec un journal d'audit exigé.",
+          "feedbackIds": ["FB-0061"]
+        },
+        {
+          "text": "Trois comptes Enterprise en ont besoin, soit 342 528 € d'ARR, dont Néréis pour son audit ISO 27001 de fin janvier.",
+          "feedbackIds": ["FB-0064", "FB-0037", "FB-0011"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Le support peut extraire à la demande les journaux de connexion et de droits pour un client : ce contournement manuel ferait passer l'item en Should.",
+        "Les prospects acceptent un engagement de date sur la feuille de route au lieu d'une livraison ce cycle.",
+        "Le découpage technique dépasse 13 points : il faudrait alors livrer d'abord connexions et changements de droits, puis le reste."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:38.226Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0005", "FB-0011", "FB-0018", "FB-0037", "FB-0061", "FB-0064"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-140",
+    "proposal": {
+      "impact": {
+        "value": 1,
+        "rationale": "Le trop-plein de notifications gêne au quotidien et fait rater des informations, mais ne bloque pas le travail. Des contournements existent (couper les e-mails, filtrer la boîte mail).",
+        "feedbackIds": ["FB-0059", "FB-0054", "FB-0040", "FB-0029", "FB-0017", "FB-0006"]
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Les utilisateurs continuent de recevoir trop d'e-mails et de doublons Slack + mail. Ils finissent par ne plus lire les notifications, mais aucun compte n'est bloqué ni ne menace de partir.",
+        "workaround": "Désactiver les notifications par e-mail quand Slack est branché, ou trier les e-mails avec des règles de la messagerie. C'est pénible et on perd le tri par projet.",
+        "rule": "Should : gêne répétée chez 6 comptes, contournement pénible, aucun signal d'urgence"
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 2,
+          "rationale": "La lassitude face aux notifications touche surtout des comptes Pro et Business, dont Nexum Formation qui renouvelle le 01/12/2026."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 0,
+          "rationale": "Aucun compte Enterprise ni prospect ne porte ce besoin."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 1,
+          "rationale": "Des notifications mieux dosées peuvent aider les nouveaux membres à rester actifs, mais le lien est indirect."
+        }
+      ],
+      "effort": null,
+      "reasons": [
+        {
+          "text": "6 comptes Pro et Business, soit 161 utilisateurs et 31 080 € d'ARR, se plaignent du volume de notifications.",
+          "feedbackIds": ["FB-0059", "FB-0054", "FB-0040", "FB-0029", "FB-0017", "FB-0006"]
+        },
+        {
+          "text": "La gêne grandit avec la taille des comptes : 40 personnes sur les projets chez Fondation Lumen, 34 projets suivis chez Horizon Syndic.",
+          "feedbackIds": ["FB-0059", "FB-0029"]
+        },
+        {
+          "text": "Le trop-plein fait que les notifications ne sont plus lues, ce qui use l'usage des comptes Pro et Business visés par O1.",
+          "feedbackIds": ["FB-0040", "FB-0017", "FB-0054"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Un compte, par exemple Nexum Formation qui renouvelle le 01/12/2026, lie son renouvellement à ce sujet ou menace de partir.",
+        "Un prospect ou un compte Enterprise fait de ce besoin une condition de signature.",
+        "Le cycle déborde et des items plus urgents ou plus alignés sur O2 ou O3 doivent passer devant."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:38.262Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0006", "FB-0017", "FB-0029", "FB-0040", "FB-0054", "FB-0059"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-141",
+    "proposal": {
+      "impact": {
+        "value": 1,
+        "rationale": "Recevoir les notifications dans Teams fait gagner du temps et du confort, mais personne n'est bloqué. Toutes les demandes sont d'urgence basse ou moyenne, sans menace de départ.",
+        "feedbackIds": ["FB-0001", "FB-0035", "FB-0052", "FB-0020", "FB-0073"]
+      },
+      "moscow": {
+        "category": "wont",
+        "ifNotDone": "Rien de grave ce cycle : aucun compte bloqué, aucune menace de départ, aucune signature en jeu. Le renouvellement de Hestia Retail (30/04/2027) laisse le temps de traiter le sujet au cycle suivant.",
+        "workaround": "Les notifications par e-mail de Jalon, éventuellement transférées vers l'adresse e-mail d'un canal Teams ; consulter Jalon directement.",
+        "rule": "Won't ce cycle : demande modérée sans urgence, épopée de grande taille à découper, contournement possible"
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 1,
+          "rationale": "Quatre comptes Pro et Business le demandent, mais sans signe de départ : l'effet sur le churn reste indirect."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 1,
+          "rationale": "Teams est courant chez les grands comptes et Hestia Retail (Enterprise) le demande, mais aucun nouvel ARR ni extension n'en dépend."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 1,
+          "rationale": "Les notifications dans l'outil de chat peuvent ramener des membres dans Jalon, mais le lien avec l'activation à J30 est indirect."
+        }
+      ],
+      "effort": {
+        "points": 20,
+        "anchors": [
+          {
+            "backlogId": "JAL-127",
+            "points": 13,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "larger"
+          }
+        ],
+        "rationale": "Les notifications Teams équivalent à peu près à l'intégration Slack, avec OAuth Microsoft et canaux. L'onglet Jalon dans Teams s'y ajoute : c'est une épopée à découper, en commençant par les notifications."
+      },
+      "reasons": [
+        {
+          "text": "La demande vient de 5 comptes clients et 350 utilisateurs, pour 102 192 € d'ARR, sur 4 canaux.",
+          "feedbackIds": ["FB-0001", "FB-0020", "FB-0035", "FB-0052", "FB-0073"]
+        },
+        {
+          "text": "Hestia Retail (Enterprise, 76 032 € d'ARR, renouvellement le 30/04/2027) veut ces notifications pour « Nos 30 chefs de projet travaux », avec un canal par ouverture de magasin.",
+          "feedbackIds": ["FB-0001"]
+        },
+        {
+          "text": "Les clients passés sous Microsoft 365 demandent l'équivalent de l'intégration Slack, déjà appréciée.",
+          "feedbackIds": ["FB-0035", "FB-0052"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Hestia Retail ou un autre compte lie son renouvellement ou une extension à l'intégration Teams.",
+        "Un prospect Enterprise pose Teams comme condition de signature, ce qui renforcerait l'objectif O2.",
+        "Un découpage chiffre le lot « notifications seules » à 8 points ou moins, ce qui le ferait passer en Could."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:38.308Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0001", "FB-0020", "FB-0035", "FB-0052", "FB-0073"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-143",
+    "proposal": {
+      "impact": {
+        "value": 1,
+        "rationale": "Les modèles font gagner un temps net à chaque nouveau projet, par exemple les mêmes 40 tâches à chaque session chez Nexum. Mais dupliquer un ancien projet reste un contournement raisonnable, et aucun compte n'est bloqué.",
+        "feedbackIds": ["FB-0004", "FB-0014", "FB-0044"]
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Les clients continuent de dupliquer d'anciens projets à la main. On ne prévoit ni perte de contrat ni blocage. La demande de la Métropole de Lorvennes, sur une trame imposée par l'administrateur, reste sans réponse un cycle de plus.",
+        "workaround": "Dupliquer un ancien projet puis recaler les dates et nettoyer les tâches à la main.",
+        "rule": "Should : demande utile de 4 comptes, dont un Enterprise, mais un contournement existe et aucun signal d'urgence."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 1,
+          "rationale": "Gain de confort pour des comptes Pro et Business (Nexum Formation, Sefora Événements), sans menace de départ exprimée."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 1,
+          "rationale": "Les modèles gérés par l'administrateur répondent à un besoin de gouvernance de la Métropole de Lorvennes, mais aucune extension ni signature n'en dépend."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 2,
+          "rationale": "Partir d'un modèle aide un nouveau compte à monter vite un premier projet structuré, ce qui favorise l'activité à J30."
+        }
+      ],
+      "effort": null,
+      "reasons": [
+        {
+          "text": "Le besoin touche 4 comptes clients et 100 560 € d'ARR, sur des secteurs variés (collectivité, événementiel, formation).",
+          "feedbackIds": ["FB-0004", "FB-0014", "FB-0044", "FB-0058"]
+        },
+        {
+          "text": "La Métropole de Lorvennes, compte Enterprise à 92 160 € d'ARR, veut imposer une trame commune gérée par l'administrateur.",
+          "feedbackIds": ["FB-0044"]
+        },
+        {
+          "text": "Le travail répété est concret : les mêmes 40 tâches à chaque session de formation chez Nexum Formation, et des dates relatives à la date de l'événement chez Sefora.",
+          "feedbackIds": ["FB-0004", "FB-0014"]
+        }
+      ],
+      "wouldChangeIf": [
+        "La Métropole de Lorvennes ou un prospect Enterprise lie une extension ou une signature aux modèles de projet : passage vers Must et O2 plus fort.",
+        "Nexum Formation, qui renouvelle le 01/12/2026, signale un risque de départ lié à ce manque.",
+        "Les données d'activation montrent que les nouveaux comptes partant d'un modèle sont nettement plus actifs à J30."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:38.914Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0004", "FB-0014", "FB-0044", "FB-0058"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-144",
+    "proposal": {
+      "impact": {
+        "value": 1,
+        "rationale": "Pour un nouveau compte, un projet d'exemple fait gagner du temps pour comprendre l'outil dès la première connexion. Ce n'est pas bloquant : on peut créer son propre projet ou suivre l'aide.",
+        "feedbackIds": []
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Les nouveaux comptes continuent de démarrer sur un espace vide. L'activation à J30 progresse moins vite, sans blocage pour personne.",
+        "workaround": "Créer soi-même un premier projet, avec l'aide en ligne ou l'accompagnement de l'équipe.",
+        "rule": "Should : contribue nettement à O3, mais un contournement existe et rien ne bloque."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 1,
+          "rationale": "Un meilleur démarrage peut réduire les départs précoces des petites équipes, mais le lien est indirect."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 0,
+          "rationale": "Aucun lien avec la signature de comptes Enterprise."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 2,
+          "rationale": "Aide les nouveaux comptes à comprendre l'outil et à mettre un projet à jour dès le départ, ce qui sert l'activation à J30."
+        }
+      ],
+      "effort": null,
+      "reasons": [
+        {
+          "text": "Item d'activation : il vise directement la part des comptes actifs à J30, que l'objectif O3 veut porter de 38 % à 50 %.",
+          "feedbackIds": []
+        },
+        {
+          "text": "Il est déjà estimé à 3 points et prêt, une petite part de la capacité de 64 points du cycle.",
+          "feedbackIds": []
+        },
+        {
+          "text": "Aucun retour client ni signal d'urgence : la priorité repose sur l'objectif, pas sur une demande.",
+          "feedbackIds": []
+        }
+      ],
+      "wouldChangeIf": [
+        "Des données d'usage montrant que les comptes inactifs à J30 bloquent dès la création du premier projet (vers Must ou Should renforcé).",
+        "Des retours de nouveaux comptes qui jugent l'outil difficile à prendre en main au démarrage.",
+        "Une réestimation nettement au-dessus de 3 points, ou un autre levier d'activation jugé plus efficace pour O3."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:38.937Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": []
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-145",
+    "proposal": {
+      "impact": {
+        "value": 2,
+        "rationale": "Sans absences ni temps partiels, la vue Charge donne une capacité fausse. Les managers staffent des gens absents et refont tout dans Excel. Le contournement existe mais coûte cher et revient à chaque staffing.",
+        "feedbackIds": ["FB-0049", "FB-0009", "FB-0023", "FB-0038", "FB-0016"]
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Altimance, qui menace de partir et renouvelle le 15/01/2027, garde un irritant majeur au moment de décider. Logikis renouvelle le 19/01/2027 avec le même manque. Les managers continuent à staffer dans Excel.",
+        "workaround": "Les managers refont le staffing dans Excel en tenant compte des congés et temps partiels à la main.",
+        "rule": "Should : risque de churn sur un compte Business proche du renouvellement, mais un contournement manuel (Excel) existe."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 2,
+          "rationale": "Répond à un irritant d'Altimance (risque de départ, renouvellement le 15/01/2027) et de Logikis, deux comptes Business."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 1,
+          "rationale": "Néréis Ingénierie (Enterprise) en a besoin pour ses staffings, mais aucune extension ou signature n'en dépend selon les faits."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 0,
+          "rationale": "Aucun lien avec l'activation des nouveaux comptes à J30."
+        }
+      ],
+      "effort": {
+        "points": 13,
+        "anchors": [
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-127",
+            "points": 13,
+            "comparison": "similar"
+          },
+          {
+            "backlogId": "JAL-115",
+            "points": 5,
+            "comparison": "larger"
+          }
+        ],
+        "rationale": "Il faut un modèle de données nouveau (absences, temps contractuel), une saisie, un import de fichier et le recalcul de la capacité dans la vue Charge. La synchronisation SIRH n'est pas comptée : si elle entre dans le périmètre, c'est une épopée à découper."
+      },
+      "reasons": [
+        {
+          "text": "Chez Altimance, « les 12 managers refont le staffing dans Excel ». Le compte signale un risque de départ et renouvelle le 15/01/2027.",
+          "feedbackIds": ["FB-0049", "FB-0067", "FB-0016", "FB-0009"]
+        },
+        {
+          "text": "Le manque touche 4 comptes et 663 utilisateurs, dont Néréis Ingénierie (Enterprise, 500 sièges, 153 600 € d'ARR) qui prépare ses staffings du T1 dans la vue Charge.",
+          "feedbackIds": ["FB-0038", "FB-0074", "FB-0023"]
+        },
+        {
+          "text": "Les temps partiels faussent aussi la charge : chez Ellipse RH, des consultantes à 80 % sont comptées à 100 %.",
+          "feedbackIds": ["FB-0023"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Altimance lie explicitement son renouvellement du 15/01/2027 à cette fonction et refuse le contournement Excel : passage en Must.",
+        "Le périmètre attendu inclut la synchronisation SIRH : estimation à 20 points, à découper avant le cycle.",
+        "Néréis Ingénierie conditionne une extension Enterprise à cette fonction : alignement O2 plus fort."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:38.949Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0009", "FB-0016", "FB-0023", "FB-0038", "FB-0049", "FB-0067", "FB-0074"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-150",
+    "proposal": {
+      "impact": {
+        "value": 0.5,
+        "rationale": "Aucun client ne subit de gêne aujourd'hui : c'est de la dette technique. Le gain est indirect : réduire le risque d'une bibliothèque non maintenue depuis 2025 et permettre plus tard un rendu PDF propre des tableaux de bord.",
+        "feedbackIds": []
+      },
+      "moscow": {
+        "category": "could",
+        "ifNotDone": "Rien ne casse ce cycle : les tableaux de bord continuent de fonctionner. Le risque de sécurité ou de panne lié à une bibliothèque non maintenue grandit, et l'export PDF propre reste bloqué.",
+        "workaround": "Garder la bibliothèque actuelle en l'état et surveiller ses failles connues ; pas de PDF propre en attendant.",
+        "rule": "Could : dette technique sans client touché ni objectif du trimestre en jeu ; contournement : rester sur l'existant."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 1,
+          "rationale": "Des tableaux de bord fiables et maintenus limitent un risque de panne qui pourrait faire partir des PME, mais le lien reste indirect."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 1,
+          "rationale": "Un export PDF propre des tableaux de bord peut compter pour des clients Enterprise, mais aucun prospect ni aucune extension ne le demande."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 0,
+          "rationale": "Changer de bibliothèque de graphiques n'aide pas les nouveaux comptes à devenir actifs à J30."
+        }
+      ],
+      "effort": null,
+      "reasons": [
+        {
+          "text": "La bibliothèque n'est plus maintenue depuis 2025 : chaque mois d'attente augmente le risque de faille ou d'incompatibilité.",
+          "feedbackIds": []
+        },
+        {
+          "text": "Elle bloque un rendu PDF propre des tableaux de bord, une base utile pour des besoins de reporting futurs.",
+          "feedbackIds": []
+        },
+        {
+          "text": "Aucun compte client sur les 90 derniers jours et 0 € d'ARR concerné : rien ne justifie de la placer avant les items liés aux objectifs dans un cycle de 64 points.",
+          "feedbackIds": []
+        }
+      ],
+      "wouldChangeIf": [
+        "Une faille de sécurité connue ou une incompatibilité de navigateur touche la bibliothèque actuelle : l'item passerait en Should, voire en Must.",
+        "Des clients ou des prospects Enterprise demandent l'export PDF des tableaux de bord pour signer ou étendre leur contrat (lien avec O2).",
+        "Des retours montrent des pannes ou des lenteurs des graphiques chez des PME qui menacent de partir (lien avec O1)."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:39.476Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": []
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-151",
+    "proposal": {
+      "impact": {
+        "value": 2,
+        "rationale": "Régression depuis la version 3.4 : les techniciens Android doivent ressaisir leur mot de passe plusieurs fois par jour, parfois devant le client. Le travail n'est pas bloqué, mais la gêne est forte et se répète chaque jour.",
+        "feedbackIds": ["FB-0043", "FB-0034", "FB-0032", "FB-0036", "FB-0046"]
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Les utilisateurs Android continuent de se reconnecter plusieurs fois par jour pendant un cycle de plus. L'agacement grandit chez deux comptes Business en urgence haute, sans blocage du travail ni menace de départ déclarée.",
+        "workaround": "Se reconnecter en ressaisissant le mot de passe à chaque déconnexion. C'est pénible sur un chantier ou devant un client, mais le travail reste possible.",
+        "rule": "Should : régression gênante en urgence haute chez 2 comptes Business, mais un contournement manuel existe"
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 2,
+          "rationale": "Les 4 comptes touchés sont en Pro ou Business, et une régression quotidienne sur le mobile nourrit le risque de churn de ces PME."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 0,
+          "rationale": "Aucun compte Enterprise ni prospect n'est concerné."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 1,
+          "rationale": "Lien indirect : des déconnexions répétées peuvent freiner l'usage mobile des nouveaux comptes, sans qu'aucun retour ne le montre."
+        }
+      ],
+      "effort": null,
+      "reasons": [
+        {
+          "text": "Régression introduite par la version 3.4, qui touche 4 comptes et 145 utilisateurs, pour 30 720 € d'ARR.",
+          "feedbackIds": ["FB-0034", "FB-0043", "FB-0032", "FB-0046"]
+        },
+        {
+          "text": "Gêne forte et chiffrée : chez Domotiq Services, 18 techniciens équipés d'Android sont déconnectés 3 à 4 fois par jour, et chez Ferrovia Maintenance, parfois devant le client.",
+          "feedbackIds": ["FB-0043", "FB-0034"]
+        },
+        {
+          "text": "Deux comptes Business en urgence haute (Domotiq Services et Ferrovia Maintenance), pour un correctif déjà estimé à 3 points, peu coûteux sur les 64 points du cycle.",
+          "feedbackIds": ["FB-0043", "FB-0034"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Un compte se déclare bloqué ou menace de partir à cause des déconnexions : l'item passerait en Must.",
+        "La baisse des retours (aucun depuis 21 jours) s'explique par un correctif déjà déployé : l'item perdrait sa raison d'être.",
+        "L'analyse du rafraîchissement du jeton révèle un chantier bien plus gros que les 3 points estimés."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:39.952Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0032", "FB-0034", "FB-0036", "FB-0043", "FB-0046"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "JAL-153",
+    "proposal": {
+      "impact": {
+        "value": 0.5,
+        "rationale": "Le compteur faux trompe l'utilisateur, mais il voit les bonnes cartes à l'écran et peut les compter. Les deux retours sont signalés en urgence basse.",
+        "feedbackIds": ["FB-0050", "FB-0028"]
+      },
+      "moscow": {
+        "category": "could",
+        "ifNotDone": "Les utilisateurs qui filtrent le Kanban continuent de voir un nombre faux en tête de colonne. Rien n'est bloqué et aucun compte ne menace de partir.",
+        "workaround": "Compter à l'œil les cartes visibles dans la colonne filtrée, ou ignorer le compteur quand un filtre est actif.",
+        "rule": "Could : bug d'affichage mineur, urgence basse, contournement simple, aucun signal d'urgence"
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 1,
+          "rationale": "Deux comptes Pro gênés, dont Coopérative Terra Nova qui renouvelle le 12/02/2027 : un petit irritant en moins, sans lien direct avec le churn."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 0,
+          "rationale": "Aucun compte ni prospect Enterprise concerné."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 1,
+          "rationale": "Un Kanban fiable aide un peu la prise en main, mais les filtres sont rarement le premier usage d'un nouveau compte."
+        }
+      ],
+      "effort": null,
+      "reasons": [
+        {
+          "text": "Le bug est réel et reproduit par 2 comptes clients (29 utilisateurs) : le compteur affiche 27 au lieu de 4, ou 12 au lieu de 3.",
+          "feedbackIds": ["FB-0050", "FB-0028"]
+        },
+        {
+          "text": "Le correctif est déjà estimé à 1 point et l'item est prêt : on peut le glisser dans le cycle à peu de frais.",
+          "feedbackIds": []
+        },
+        {
+          "text": "Coopérative Terra Nova (2 400 € d'ARR) renouvelle le 12/02/2027 : corriger avant ce renouvellement enlève un irritant visible.",
+          "feedbackIds": ["FB-0028"]
+        }
+      ],
+      "wouldChangeIf": [
+        "De nouveaux retours qui font passer la tendance à émergent, ou un compte qui prend des décisions sur la foi du compteur faux.",
+        "Un compte Business ou Enterprise, ou un prospect, qui remonte le même bug.",
+        "Une ré-estimation nettement au-dessus de 1 point, par exemple si le calcul du compteur doit être revu côté serveur."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:40.006Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0028", "FB-0050"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "N-001",
+    "proposal": {
+      "impact": {
+        "value": 3,
+        "rationale": "Sur les gros plannings, le Gantt v2 ne s'ouvre plus, fige le navigateur ou le fait planter. Le travail de planification est bloqué. Chez Solvane Industries, le contrat est menacé.",
+        "feedbackIds": [
+          "FB-0066",
+          "FB-0072",
+          "FB-0085",
+          "FB-0077",
+          "FB-0080",
+          "FB-0084",
+          "FB-0086",
+          "FB-0078"
+        ]
+      },
+      "moscow": {
+        "category": "must",
+        "ifNotDone": "Deux comptes Enterprise restent bloqués sur leurs plannings principaux. Solvane Industries, qui menace de partir, arrive au renouvellement le 31/01/2027. Groupe Ardanel renouvelle le 28/02/2027. Plusieurs comptes Business et Pro perdent des heures chaque semaine.",
+        "workaround": null,
+        "rule": "Must : régression bloquante chez 2 comptes Enterprise, sans contournement connu (le correctif 2.0.1 n'y change rien, le retour à l'ancien Gantt n'est pas proposé)"
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 2,
+          "rationale": "Sept comptes Pro et Business sont touchés, dont quatre avec une urgence haute et des plaintes très vives."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 1,
+          "rationale": "Garder Groupe Ardanel et Solvane Industries protège la base Enterprise, mais ne crée pas de nouvel ARR signé."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 0,
+          "rationale": "Le problème touche les plannings de plus de 800 tâches, rares chez les comptes qui démarrent."
+        }
+      ],
+      "effort": {
+        "points": 13,
+        "anchors": [
+          {
+            "backlogId": "JAL-131",
+            "points": 8,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-127",
+            "points": 13,
+            "comparison": "similar"
+          }
+        ],
+        "rationale": "Il faut revoir l'affichage, la mémoire et le recalcul au glisser-déposer du Gantt v2 sur des plannings de plusieurs milliers de tâches. C'est plus lourd que la fonction de glisser-déposer elle-même et l'issue est incertaine. Il faudra peut-être découper : d'abord l'ouverture et les plantages, ensuite la fluidité."
+      },
+      "reasons": [
+        {
+          "text": "Groupe Ardanel et Solvane Industries sont bloqués sur leurs plannings (2 870 et 2 400 tâches). Solvane menace de partir et renouvelle le 31/01/2027.",
+          "feedbackIds": ["FB-0066", "FB-0072", "FB-0085", "FB-0077", "FB-0080", "FB-0084"]
+        },
+        {
+          "text": "La régression touche 9 comptes et 985 utilisateurs, pour 299 472 € d'ARR, dont quatre comptes Business et Pro en urgence haute.",
+          "feedbackIds": [
+            "FB-0070",
+            "FB-0087",
+            "FB-0076",
+            "FB-0086",
+            "FB-0078",
+            "FB-0089",
+            "FB-0083",
+            "FB-0081",
+            "FB-0065"
+          ]
+        },
+        {
+          "text": "Le signal est émergent : 11 retours sur les 7 derniers jours, et le correctif 2.0.1 du 24/11 n'a pas réglé les gros plannings.",
+          "feedbackIds": ["FB-0084", "FB-0087", "FB-0080"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Un retour rapide à l'ancien Gantt pour les gros plannings serait possible : il deviendrait un contournement, et le correctif de fond passerait en Should.",
+        "L'estimation réelle dépasserait 20 points : il faudrait découper et ne garder en Must que l'ouverture et les plantages.",
+        "Solvane Industries et Groupe Ardanel confirmeraient que leurs plannings s'ouvrent à nouveau correctement."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:40.010Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": [
+        "FB-0065",
+        "FB-0066",
+        "FB-0070",
+        "FB-0072",
+        "FB-0076",
+        "FB-0077",
+        "FB-0078",
+        "FB-0080",
+        "FB-0081",
+        "FB-0083",
+        "FB-0084",
+        "FB-0085",
+        "FB-0086",
+        "FB-0087",
+        "FB-0089"
+      ]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "N-005",
+    "proposal": {
+      "impact": {
+        "value": 2,
+        "rationale": "Pour Fontanel Ingénierie, ses donneurs d'ordre exigent les plannings en .mpp. Sans export, l'équipe doit ressaisir ses plannings dans MS Project, ce qui coûte cher et se répète à chaque revue de projet.",
+        "feedbackIds": ["FB-0013", "FB-0047", "FB-0082"]
+      },
+      "moscow": {
+        "category": "could",
+        "ifNotDone": "Fontanel Ingénierie reste mécontent et menace de partir, mais son renouvellement n'a lieu que le 11/05/2027. Le cycle garde son sens, et l'export peut être livré au cycle suivant sans perte immédiate.",
+        "workaround": "Ressaisir ou recopier le planning à la main dans MS Project avant de le remettre au donneur d'ordre.",
+        "rule": "Could : 1 seul compte Pro (840 € d'ARR), contournement manuel, renouvellement le 11/05/2027"
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 1,
+          "rationale": "Un seul compte Pro menace de partir, donc l'effet sur le churn des PME reste indirect."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 0,
+          "rationale": "Aucun prospect ni compte Enterprise ne demande cet export."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 0,
+          "rationale": "L'export ne joue pas sur l'activation des nouveaux comptes à J30."
+        }
+      ],
+      "effort": {
+        "points": 8,
+        "anchors": [
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "similar"
+          },
+          {
+            "backlogId": "JAL-115",
+            "points": 5,
+            "comparison": "larger"
+          }
+        ],
+        "rationale": "C'est le miroir de l'import XML : tâches, durées, dépendances et jalons à écrire au format MS Project XML, que le client accepte (« ou au moins .xml »). Un vrai .mpp, format fermé, serait bien plus gros et serait à découper à part."
+      },
+      "reasons": [
+        {
+          "text": "Fontanel Ingénierie (Pro, 840 € d'ARR, renouvellement le 11/05/2027) menace de partir faute d'export MS Project.",
+          "feedbackIds": ["FB-0082"]
+        },
+        {
+          "text": "Ses donneurs d'ordre, des équipementiers de rang 1, exigent les plannings au format MS Project, et une revue de projet était prévue le 20 novembre.",
+          "feedbackIds": ["FB-0013", "FB-0047"]
+        },
+        {
+          "text": "Ce sont 6 retours sur 4 canaux, mais d'un seul compte : la portée reste de 1 compte client.",
+          "feedbackIds": ["FB-0013", "FB-0027", "FB-0047", "FB-0060", "FB-0068", "FB-0082"]
+        }
+      ],
+      "wouldChangeIf": [
+        "D'autres comptes, surtout BTP ou industrie, ou des prospects Enterprise, demandent aussi l'export MS Project.",
+        "Fontanel Ingénierie annonce une résiliation avant l'échéance, ou son contrat de donneur d'ordre est perdu à cause du format.",
+        "Une analyse technique montre que l'export XML est bien plus petit ou plus gros que l'import JAL-121."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:40.016Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0013", "FB-0027", "FB-0047", "FB-0060", "FB-0068", "FB-0082"]
+    },
+    "overrides": []
+  },
+  {
+    "itemId": "N-015",
+    "proposal": {
+      "impact": {
+        "value": 2,
+        "rationale": "Pour un compte qui facture au temps passé, l'export actuel impose un retraitement manuel coûteux chaque mois : deux jours d'ADV chez Altimance, une demi-journée chez Ellipse RH. Le contournement par Excel existe mais coûte cher.",
+        "feedbackIds": ["FB-0057", "FB-0088", "FB-0067", "FB-0019"]
+      },
+      "moscow": {
+        "category": "should",
+        "ifNotDone": "Altimance continue à perdre deux jours d'ADV par mois. Elle aborde son renouvellement du 15/01/2027 avec un irritant non résolu et un risque de départ signalé. Ellipse RH garde sa demi-journée de retraitement, sans échéance proche.",
+        "workaround": "Retraiter l'export CSV de JAL-115 dans Excel : regrouper par client et par mission, appliquer les taux, calculer les jours facturables.",
+        "rule": "Should : risque de churn chez un compte Business au renouvellement proche, mais un contournement manuel existe."
+      },
+      "alignment": [
+        {
+          "objectiveId": "O1",
+          "score": 2,
+          "rationale": "Deux comptes Business sont concernés, dont Altimance qui menace de partir avant son renouvellement du 15/01/2027."
+        },
+        {
+          "objectiveId": "O2",
+          "score": 0,
+          "rationale": "Aucun compte ni prospect Enterprise ne porte ce besoin."
+        },
+        {
+          "objectiveId": "O3",
+          "score": 0,
+          "rationale": "Le besoin vient de comptes installés qui facturent déjà, pas de nouveaux comptes."
+        }
+      ],
+      "effort": {
+        "points": 8,
+        "anchors": [
+          {
+            "backlogId": "JAL-115",
+            "points": 5,
+            "comparison": "larger"
+          },
+          {
+            "backlogId": "JAL-121",
+            "points": 8,
+            "comparison": "similar"
+          },
+          {
+            "backlogId": "JAL-127",
+            "points": 13,
+            "comparison": "smaller"
+          }
+        ],
+        "rationale": "L'item reprend l'export de JAL-115. Il ajoute un regroupement par client et par mission, et surtout des taux journaliers par consultant, à saisir et à stocker. C'est une transformation de données comparable à l'import MS Project, sans intégration externe ni OAuth comme Slack."
+      },
+      "reasons": [
+        {
+          "text": "Altimance (22 800 € d'ARR, renouvellement le 15/01/2027) menace de partir et cite ce point.",
+          "feedbackIds": ["FB-0049", "FB-0067"]
+        },
+        {
+          "text": "Son ADV passe deux jours chaque fin de mois à retraiter l'export pour facturer.",
+          "feedbackIds": ["FB-0057", "FB-0088", "FB-0067"]
+        },
+        {
+          "text": "Le besoin est partagé : Ellipse RH perd une demi-journée à tout retraiter dans Excel avant de facturer, pour 30 000 € d'ARR concerné au total.",
+          "feedbackIds": ["FB-0019"]
+        }
+      ],
+      "wouldChangeIf": [
+        "Le CSM confirme que le renouvellement d'Altimance dépend explicitement de cet export : l'impact passerait à massif.",
+        "L'estimation montre que les taux par consultant exigent une refonte du modèle de données (13 points ou plus) : il faudrait découper, par exemple livrer d'abord le regroupement sans les taux.",
+        "D'autres comptes, notamment des ESN ou des agences Enterprise, expriment le même besoin : l'alignement avec O2 monterait."
+      ],
+      "model": "claude-opus-5-5",
+      "at": "2026-11-18T22:49:40.042Z",
+      "replayed": true,
+      "costUsd": 0,
+      "evidenceIds": ["FB-0019", "FB-0049", "FB-0057", "FB-0067", "FB-0088"]
+    },
+    "overrides": []
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "judge": "claude-sonnet-5-5",
+  "order": "BA",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "A",
+        "why": "A couvre les six retours, isole FB-0094 en hors périmètre et cite toutes les situations ; B les couvre aussi mais traite FB-0094 en dépendance Android."
+      },
+      {
+        "criterion": "G2",
+        "better": "B",
+        "why": "B cite JAL-151 réel et marque ses seuils (14 jours, 24 h, 60 s) à valider ; A invente 72 h, des horizons J-7/J+14 et un MVP de 21 points non fondés."
+      },
+      {
+        "criterion": "G3",
+        "better": "B",
+        "why": "B donne des seuils mesurables (60 s, 14 jours, 24 h) et un scénario d'erreur net ; A empile des « Et » et des « par exemple », avec des conditions floues."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "B reste une story de 13 points découpée en 3 tranches livrables ; A déclare une epic de 35-40 points, non petite ni estimable."
+      },
+      {
+        "criterion": "G5",
+        "better": "B",
+        "why": "B compare à JAL-127, JAL-131, JAL-121 et JAL-115, et explique l'écart 13/18 ; A donne 35-40 points sans comparaison aux ancres."
+      },
+      {
+        "criterion": "G6",
+        "better": "B",
+        "why": "B a un périmètre clair, des questions précises à trancher (conflit, cache, délai d'alerte) et des tranches estimées ; A demande un redécoupage lourd en epic."
+      }
+    ],
+    "overall": {
+      "better": "B",
+      "why": "B est plus fidèle aux sources, sans invention, avec des critères mesurables, une estimation ancrée sur JAL-127/131/121 et un découpage livrable. A est riche mais invente des valeurs et dépasse le format d'une story."
+    }
+  },
+  "meta": {
+    "callId": "2ff4248e-ca41-4a99-be8f-57f11e36efaf",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.025209,
+    "durationMs": 5693,
+    "tokens": {
+      "input": 9296,
+      "output": 597,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

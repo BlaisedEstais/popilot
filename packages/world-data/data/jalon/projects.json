@@ -1,0 +1,149 @@
+[
+  {
+    "id": "9101",
+    "name": "Résidence Les Hauts de Vèze - 48 logements",
+    "client": "Habitat Vèze (bailleur social)",
+    "status": "active",
+    "startDate": "2026-03-02",
+    "endDate": "2027-09-30",
+    "ownerId": "USR-003",
+    "memberIds": ["USR-003", "USR-004", "USR-005", "USR-006", "USR-002"],
+    "guestIds": ["USR-012"],
+    "taskCount": 1240,
+    "progressPct": 38,
+    "mainView": "gantt",
+    "description": "Deux bâtiments de 24 logements (R+4), gros œuvre à la réception. Planning détaillé par lot et par niveau.",
+    "kanban": {
+      "columns": ["À faire", "En cours", "En attente", "Fait"],
+      "swimlanes": ["Gros œuvre", "Clos et couvert", "Second œuvre", "Administratif"],
+      "wipLimits": "not_available"
+    },
+    "savedFilters": ["Mes tâches de la semaine", "Bâtiment A", "En retard"]
+  },
+  {
+    "id": "9102",
+    "name": "Extension du gymnase de Saint-Aubin-sur-Lys",
+    "client": "Commune de Saint-Aubin-sur-Lys",
+    "status": "active",
+    "startDate": "2026-09-07",
+    "endDate": "2027-06-30",
+    "ownerId": "USR-005",
+    "memberIds": ["USR-005", "USR-006", "USR-003"],
+    "guestIds": [],
+    "taskCount": 186,
+    "progressPct": 22,
+    "mainView": "gantt",
+    "description": "Marché public : extension de 600 m² et mise aux normes d’accessibilité. Planning à transmettre à la mairie chaque mois.",
+    "kanban": {
+      "columns": ["À faire", "En cours", "Fait"],
+      "swimlanes": [],
+      "wipLimits": "not_available"
+    },
+    "savedFilters": []
+  },
+  {
+    "id": "9103",
+    "name": "Bureaux Quai 12 - aménagement intérieur",
+    "client": "Quai 12",
+    "status": "active",
+    "startDate": "2026-10-05",
+    "endDate": "2027-02-26",
+    "ownerId": "USR-010",
+    "memberIds": ["USR-010", "USR-011", "USR-006"],
+    "guestIds": ["USR-013"],
+    "taskCount": 142,
+    "progressPct": 41,
+    "mainView": "kanban",
+    "description": "Agencement de 1 200 m² de bureaux sur deux niveaux : cloisons, menuiseries sur mesure, mobilier.",
+    "kanban": {
+      "columns": ["À faire", "En fabrication", "En pose", "À valider par le client", "Fait"],
+      "swimlanes": ["Niveau 1", "Niveau 2", "Mobilier"],
+      "wipLimits": "not_available"
+    },
+    "savedFilters": ["Atelier", "À valider par le client"]
+  },
+  {
+    "id": "9104",
+    "name": "Études - plateforme logistique Nord",
+    "client": "Logistique du Nord",
+    "status": "active",
+    "startDate": "2026-09-21",
+    "endDate": "2027-03-31",
+    "ownerId": "USR-008",
+    "memberIds": ["USR-008", "USR-009", "USR-002"],
+    "guestIds": [],
+    "taskCount": 96,
+    "progressPct": 35,
+    "mainView": "liste",
+    "description": "Plans d’exécution structure et fluides d’une plateforme de 18 000 m².",
+    "kanban": {
+      "columns": ["À faire", "En cours", "En revue", "Fait"],
+      "swimlanes": [],
+      "wipLimits": "not_available"
+    },
+    "savedFilters": ["Revue interne"]
+  },
+  {
+    "id": "9105",
+    "name": "SAV et levée des réserves 2026",
+    "client": null,
+    "status": "active",
+    "startDate": "2026-01-05",
+    "endDate": "2026-12-31",
+    "ownerId": "USR-007",
+    "memberIds": ["USR-007", "USR-003", "USR-011"],
+    "guestIds": [],
+    "taskCount": 214,
+    "progressPct": 77,
+    "mainView": "kanban",
+    "description": "Interventions de service après-vente et réserves des chantiers livrés, saisies surtout depuis l’appli mobile.",
+    "kanban": {
+      "columns": ["Signalée", "Planifiée", "En intervention", "Levée"],
+      "swimlanes": ["Urgent", "Normal"],
+      "wipLimits": "not_available"
+    },
+    "savedFilters": ["Urgent"]
+  },
+  {
+    "id": "9106",
+    "name": "Projet type - maison individuelle (à dupliquer)",
+    "client": null,
+    "status": "active",
+    "startDate": "2026-01-05",
+    "endDate": "2026-07-31",
+    "ownerId": "USR-003",
+    "memberIds": ["USR-003"],
+    "guestIds": [],
+    "taskCount": 64,
+    "progressPct": 0,
+    "mainView": "gantt",
+    "description": "Faute de modèles de projet, ce projet sert de trame : on le duplique, puis on recale les dates et on retire les personnes assignées.",
+    "kanban": {
+      "columns": ["À faire", "En cours", "Fait"],
+      "swimlanes": [],
+      "wipLimits": "not_available"
+    },
+    "savedFilters": []
+  },
+  {
+    "id": "9107",
+    "name": "Réhabilitation de l’école Pasteur",
+    "client": "Ville de Vèze",
+    "status": "archived",
+    "startDate": "2025-04-07",
+    "endDate": "2026-08-28",
+    "ownerId": "USR-005",
+    "memberIds": ["USR-005", "USR-004"],
+    "guestIds": [],
+    "taskCount": 402,
+    "progressPct": 100,
+    "mainView": "gantt",
+    "description": "Chantier livré en août 2026.",
+    "kanban": {
+      "columns": ["À faire", "En cours", "Fait"],
+      "swimlanes": [],
+      "wipLimits": "not_available"
+    },
+    "savedFilters": []
+  }
+]

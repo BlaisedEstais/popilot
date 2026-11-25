@@ -1,0 +1,10 @@
+[
+  {
+    "id": "note-12",
+    "date": "2026-11-27T10:20:00+01:00",
+    "author": "Julien Morel",
+    "author_role": "sales",
+    "prospect_id": "PRO-05",
+    "text": "CR 1er RDV d'hier, Navéo Logistique (DSI + directeur des opérations). 750 sièges sur 14 plateformes logistiques, ≈ 245 k€ ARR. Coup de cœur pour le Gantt et la vue charge. Condition non négociable : SSO SAML (Okta), politique groupe « no SSO, no app ». Sans SSO, pas d'invitation à l'appel d'offres de février. Demandent aussi les journaux de connexion pour leur RSSI."
+  }
+]

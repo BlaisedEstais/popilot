@@ -1,0 +1,348 @@
+{
+  "updatedAt": "2026-11-27T09:00:00+01:00",
+  "horizons": [
+    {
+      "id": "short",
+      "label": "Court terme",
+      "period": "Cycle hiver : 30/11/2026 → 08/01/2027 (3 sprints, congés déduits)",
+      "capacityPoints": 64,
+      "rules": "Must ≤ 60 % de la capacité (38,4 points), Must + Should ≤ 80 % (51,2 points), environ 20 % gardés en Could comme marge (DSDM)."
+    },
+    {
+      "id": "medium",
+      "label": "Moyen terme",
+      "period": "T1 2027 : 11/01 → 31/03/2027 (environ 5 sprints et demi)",
+      "capacityPoints": 143,
+      "rules": "Ordre indicatif, revu à chaque fin de cycle."
+    },
+    {
+      "id": "long",
+      "label": "Long terme",
+      "period": "À partir du T2 2027",
+      "capacityPoints": null,
+      "rules": "Options : rien n’est engagé ; revu chaque trimestre."
+    }
+  ],
+  "entries": [
+    {
+      "horizon": "short",
+      "rank": 1,
+      "ticketId": "JAL-157",
+      "version": "V1",
+      "points": 8,
+      "moscow": "must"
+    },
+    {
+      "horizon": "short",
+      "rank": 2,
+      "ticketId": "JAL-157",
+      "version": "V2",
+      "points": 5,
+      "moscow": "must"
+    },
+    {
+      "horizon": "short",
+      "rank": 3,
+      "ticketId": "JAL-134",
+      "version": "V1",
+      "points": 8,
+      "moscow": "must"
+    },
+    {
+      "horizon": "short",
+      "rank": 4,
+      "ticketId": "JAL-151",
+      "version": "V1",
+      "points": 3,
+      "moscow": "must"
+    },
+    {
+      "horizon": "short",
+      "rank": 5,
+      "ticketId": "JAL-152",
+      "version": "V1",
+      "points": 2,
+      "moscow": "must"
+    },
+    {
+      "horizon": "short",
+      "rank": 6,
+      "ticketId": "JAL-145",
+      "version": "V1",
+      "points": 5,
+      "moscow": "should"
+    },
+    {
+      "horizon": "short",
+      "rank": 7,
+      "ticketId": "JAL-164",
+      "version": "V1",
+      "points": 8,
+      "moscow": "should"
+    },
+    {
+      "horizon": "short",
+      "rank": 8,
+      "ticketId": "JAL-138",
+      "version": "V1",
+      "points": 5,
+      "moscow": "should"
+    },
+    {
+      "horizon": "short",
+      "rank": 9,
+      "ticketId": "JAL-147",
+      "version": "V1",
+      "points": 5,
+      "moscow": "should"
+    },
+    {
+      "horizon": "short",
+      "rank": 10,
+      "ticketId": "JAL-140",
+      "version": "V1",
+      "points": 5,
+      "moscow": "could"
+    },
+    {
+      "horizon": "short",
+      "rank": 11,
+      "ticketId": "JAL-153",
+      "version": "V1",
+      "points": 1,
+      "moscow": "could"
+    },
+    {
+      "horizon": "short",
+      "rank": 12,
+      "ticketId": "JAL-155",
+      "version": "V1",
+      "points": 3,
+      "moscow": "could"
+    },
+    {
+      "horizon": "medium",
+      "rank": 1,
+      "ticketId": "JAL-134",
+      "version": "V2",
+      "points": 5,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 2,
+      "ticketId": "JAL-135",
+      "version": "V1",
+      "points": 5,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 3,
+      "ticketId": "JAL-135",
+      "version": "V2",
+      "points": 8,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 4,
+      "ticketId": "JAL-154",
+      "version": "V1",
+      "points": 20,
+      "moscow": "must"
+    },
+    {
+      "horizon": "medium",
+      "rank": 5,
+      "ticketId": "JAL-145",
+      "version": "V2",
+      "points": 8,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 6,
+      "ticketId": "JAL-143",
+      "version": "V1",
+      "points": 5,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 7,
+      "ticketId": "JAL-161",
+      "version": "V1",
+      "points": 8,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 8,
+      "ticketId": "JAL-150",
+      "version": "V1",
+      "points": 8,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 9,
+      "ticketId": "JAL-164",
+      "version": "V2",
+      "points": 5,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 10,
+      "ticketId": "JAL-124",
+      "version": "V1",
+      "points": 13,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 11,
+      "ticketId": "JAL-147",
+      "version": "V2",
+      "points": 5,
+      "moscow": "could"
+    },
+    {
+      "horizon": "medium",
+      "rank": 12,
+      "ticketId": "JAL-144",
+      "version": "V1",
+      "points": 3,
+      "moscow": "should"
+    },
+    {
+      "horizon": "medium",
+      "rank": 13,
+      "ticketId": "JAL-146",
+      "version": "V1",
+      "points": 5,
+      "moscow": "could"
+    },
+    {
+      "horizon": "medium",
+      "rank": 14,
+      "ticketId": "JAL-160",
+      "version": "V1",
+      "points": 3,
+      "moscow": "could"
+    },
+    {
+      "horizon": "medium",
+      "rank": 15,
+      "ticketId": "JAL-141",
+      "version": "V1",
+      "points": 8,
+      "moscow": "could"
+    },
+    {
+      "horizon": "medium",
+      "rank": 16,
+      "ticketId": "JAL-149",
+      "version": "V1",
+      "points": 8,
+      "moscow": "could"
+    },
+    {
+      "horizon": "medium",
+      "rank": 17,
+      "ticketId": "JAL-159",
+      "version": "V1",
+      "points": 8,
+      "moscow": "could"
+    },
+    {
+      "horizon": "medium",
+      "rank": 18,
+      "ticketId": "JAL-156",
+      "version": "V1",
+      "points": 5,
+      "moscow": "could"
+    },
+    {
+      "horizon": "long",
+      "rank": 1,
+      "ticketId": "JAL-124",
+      "version": "V2",
+      "points": 20,
+      "moscow": "should"
+    },
+    {
+      "horizon": "long",
+      "rank": 2,
+      "ticketId": "JAL-164",
+      "version": "V3",
+      "points": 5,
+      "moscow": "could"
+    },
+    {
+      "horizon": "long",
+      "rank": 3,
+      "ticketId": "JAL-141",
+      "version": "V2",
+      "points": 13,
+      "moscow": "could"
+    },
+    {
+      "horizon": "long",
+      "rank": 4,
+      "ticketId": "JAL-159",
+      "version": "V2",
+      "points": 5,
+      "moscow": "could"
+    },
+    {
+      "horizon": "long",
+      "rank": 5,
+      "ticketId": "JAL-160",
+      "version": "V2",
+      "points": 8,
+      "moscow": "could"
+    },
+    {
+      "horizon": "long",
+      "rank": 6,
+      "ticketId": "JAL-163",
+      "version": "V1",
+      "points": 5,
+      "moscow": "could"
+    },
+    {
+      "horizon": "long",
+      "rank": 7,
+      "ticketId": "JAL-136",
+      "version": "V1",
+      "points": 13,
+      "moscow": "wont"
+    },
+    {
+      "horizon": "long",
+      "rank": 8,
+      "ticketId": "JAL-162",
+      "version": "V1",
+      "points": 3,
+      "moscow": "could"
+    },
+    {
+      "horizon": "long",
+      "rank": 9,
+      "ticketId": "JAL-158",
+      "version": "V1",
+      "points": 8,
+      "moscow": "wont"
+    },
+    {
+      "horizon": "long",
+      "rank": 10,
+      "ticketId": "JAL-148",
+      "version": "V1",
+      "points": 13,
+      "moscow": "wont"
+    }
+  ]
+}

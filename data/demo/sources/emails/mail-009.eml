@@ -1,0 +1,18 @@
+From: Julie Marchand <julie.marchand@ellipse-rh.example>
+To: Support Jalon <support@jalon.example>
+Subject: Export des temps pour la facturation
+Date: Thu, 08 Oct 2026 17:40:00 +0200
+Message-ID: <202610081740.6c71960be9cd@mail.ellipse-rh.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+Bonjour,
+
+Chaque fin de mois nous facturons nos clients au temps passé. L'export CSV des temps fonctionne, mais il sort une ligne par saisie, sans le client ni le taux de la mission : je passe une demi-journée à tout retraiter dans Excel avant de pouvoir facturer.
+
+Serait-il possible d'avoir un export regroupé par client et par mission, avec le taux journalier ?
+
+Merci,
+Julie Marchand
+Responsable administrative et financière - Ellipse RH

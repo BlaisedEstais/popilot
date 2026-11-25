@@ -1,0 +1,703 @@
+{
+  "story": {
+    "id": "US-001",
+    "itemId": "JAL-124",
+    "backlogId": "JAL-124",
+    "needIds": ["N-007"],
+    "area": "mobile",
+    "parentId": null,
+    "title": "Appli mobile : consulter et saisir sans réseau, synchroniser au retour",
+    "personaId": "conducteur-travaux",
+    "asA": "technicien qui intervient en sous-sol, tunnel ou zone blanche",
+    "iWant": "consulter mes tâches et le planning, cocher des tâches, saisir comptes rendus et temps sans réseau, puis les retrouver synchronisés",
+    "soThat": "ne plus perdre de saisie ni revenir au papier sur les sites sans couverture",
+    "situation": "j’arrive en chaufferie, en cave ou en tunnel et l’appli perd le réseau alors que je dois consulter ou renseigner mon intervention",
+    "context": "Le besoin revient dans 6 retours de 5 comptes clients (2 Business, 3 Pro), pour un ARR de 31 440 €. Ferrovia Maintenance (70 sièges) a perdu deux comptes rendus d’intervention à cause d’une coupure en cours de saisie et revient au papier [FB-0133] ; Domotiq Services pose le hors-ligne comme condition pour équiper ses 40 techniciens [FB-0072]. Sans réseau, rien ne s’affiche [FB-0139] et l’appli « ne sert à rien » [FB-0015], y compris pour cocher une tâche [FB-0093]. L’item JAL-124 ne cite pas les comptes rendus d’intervention, que les verbatims demandent : la story les inclut, sous forme de commentaire de tâche.",
+    "evidence": [
+      {
+        "feedbackId": "FB-0133",
+        "quote": "Je te transfère le mail de Ferrovia, c'est la troisième fois qu'ils en parlent cette année.",
+        "channel": "email",
+        "receivedAt": "2026-11-19T09:05:00+01:00",
+        "accountId": "ACC-011",
+        "prospectId": null,
+        "who": "Ferrovia Maintenance",
+        "plan": "business"
+      },
+      {
+        "feedbackId": "FB-0072",
+        "quote": "Nous réfléchissons à équiper nos 40 techniciens de l'appli Jalon (18 l'utilisent déjà en test) pour remplacer les fiches d'intervention papier.",
+        "channel": "email",
+        "receivedAt": "2026-10-23T16:27:00+02:00",
+        "accountId": "ACC-014",
+        "prospectId": null,
+        "who": "Domotiq Services",
+        "plan": "business"
+      },
+      {
+        "feedbackId": "FB-0139",
+        "quote": "appli inutilisable sur les chantiers en campagne, pas de réseau = rien ne s’affiche.",
+        "channel": "comment",
+        "receivedAt": "2026-11-21T08:20:00+01:00",
+        "accountId": "ACC-047",
+        "prospectId": null,
+        "who": "Bois Brut Charpente",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0093",
+        "quote": "Pouvoir cocher les tâches même sans 4G et que ça se synchronise après 🙏 dans les chaufferies ça capte jamais",
+        "channel": "comment",
+        "receivedAt": "2026-11-02T19:40:00+01:00",
+        "accountId": "ACC-041",
+        "prospectId": null,
+        "who": "Thermique Ouest Services",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0015",
+        "quote": "L'appli mobile sans réseau ne sert à rien.",
+        "channel": "nps",
+        "receivedAt": "2026-09-29T09:14:00+02:00",
+        "accountId": "ACC-028",
+        "prospectId": null,
+        "who": "Moreau Électricité",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0094",
+        "quote": "L'appli se déconnecte sans arrêt sur Android, et toujours rien sans réseau.",
+        "channel": "nps",
+        "receivedAt": "2026-11-03T07:22:00+01:00",
+        "accountId": "ACC-041",
+        "prospectId": null,
+        "who": "Thermique Ouest Services",
+        "plan": "pro"
+      }
+    ],
+    "acceptanceCriteria": [
+      {
+        "title": "Consulter tâches et planning sans réseau",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le technicien a ouvert l’appli avec du réseau dans les dernières 24 heures"
+          },
+          {
+            "keyword": "Et",
+            "text": "son téléphone n’a plus aucune connexion"
+          },
+          {
+            "keyword": "Quand",
+            "text": "il consulte ses tâches et le planning de ses projets"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il voit ses tâches assignées et le planning des 14 prochains jours"
+          },
+          {
+            "keyword": "Et",
+            "text": "il voit la date et l’heure de la dernière synchronisation"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0139", "FB-0015"]
+      },
+      {
+        "title": "Tâches cochées hors-ligne synchronisées au retour du réseau",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le technicien a coché 2 tâches sans réseau"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le réseau revient"
+          },
+          {
+            "keyword": "Alors",
+            "text": "les 2 tâches sont terminées sur le serveur en moins de 60 secondes"
+          },
+          {
+            "keyword": "Et",
+            "text": "ses collègues les voient terminées dans l’application web"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0093"]
+      },
+      {
+        "title": "Compte rendu et temps hors-ligne synchronisés au retour du réseau",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le technicien a saisi un compte rendu et 3 h de temps sans réseau"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le réseau revient"
+          },
+          {
+            "keyword": "Alors",
+            "text": "le compte rendu et les 3 h sont enregistrés sur le serveur en moins de 60 secondes"
+          },
+          {
+            "keyword": "Et",
+            "text": "ils portent l’heure de saisie d’origine"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0072", "FB-0133"]
+      },
+      {
+        "title": "Coupure du réseau pendant la saisie d’un compte rendu",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le technicien rédige un compte rendu d’intervention avec du réseau"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le réseau se coupe avant qu’il ait terminé"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il termine et enregistre son compte rendu sans perte de texte"
+          },
+          {
+            "keyword": "Et",
+            "text": "le compte rendu apparaît comme en attente de synchronisation"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0133"]
+      },
+      {
+        "title": "Tâche modifiée par un collègue pendant la saisie hors-ligne",
+        "kind": "error",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le technicien a modifié le statut d’une tâche sans réseau"
+          },
+          {
+            "keyword": "Et",
+            "text": "un collègue a modifié la même tâche entre-temps depuis le web"
+          },
+          {
+            "keyword": "Quand",
+            "text": "la synchronisation s’exécute au retour du réseau"
+          },
+          {
+            "keyword": "Alors",
+            "text": "le technicien est averti du conflit sur cette tâche"
+          },
+          {
+            "keyword": "Et",
+            "text": "la tâche garde côté serveur le statut saisi par le collègue"
+          },
+          {
+            "keyword": "Et",
+            "text": "la saisie du technicien reste consultable sur son téléphone"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0133", "FB-0072"]
+      }
+    ],
+    "rules": [
+      "Aucune saisie faite hors-ligne n’est supprimée du téléphone avant confirmation de son enregistrement par le serveur.",
+      "Les saisies hors-ligne sont envoyées dans l’ordre où elles ont été faites, avec leur heure de saisie d’origine.",
+      "Le technicien voit à tout moment s’il est hors-ligne et combien de saisies attendent la synchronisation.",
+      "Un conflit n’écrase jamais une modification faite sur le serveur entre-temps : l’utilisateur hors-ligne en est averti."
+    ],
+    "edgeCases": [
+      "Le téléphone reste plusieurs jours sans réseau avec de nombreuses saisies en attente.",
+      "L’appli est fermée ou le téléphone redémarre avant la synchronisation.",
+      "La session expire pendant la période hors-ligne, cas signalé sur Android [FB-0094].",
+      "Une saisie vise une tâche supprimée ou un projet retiré pendant la période hors-ligne : le serveur la refuse, elle reste sur le téléphone avec la raison."
+    ],
+    "outOfScope": [
+      "Créer des projets ou modifier le planning (dates, dépendances) hors-ligne.",
+      "Une fiche d’intervention dédiée, distincte du commentaire de tâche : story séparée si l’équipe la confirme.",
+      "Les photos et fichiers joints hors-ligne, ainsi que le hors-ligne de l’application web."
+    ],
+    "dependencies": [
+      "JAL-151 : déconnexions intempestives sur Android [FB-0094], à corriger pour que la session tienne pendant une période hors-ligne."
+    ],
+    "openQuestions": [
+      "L’équipe confirme-t-elle ces valeurs : planning des 14 prochains jours, ouverture avec réseau dans les 24 dernières heures, synchronisation en moins de 60 secondes ?",
+      "Le commentaire de tâche suffit-il comme compte rendu, ou faut-il une fiche d’intervention dédiée, traitée dans une story préalable ?",
+      "L’équipe valide-t-elle la règle de conflit proposée : la valeur du serveur est conservée, et la saisie hors-ligne reste consultable avec un avertissement ?",
+      "Quel périmètre garder en mémoire : seulement les tâches assignées au technicien, ou tous les projets dont il est membre ?",
+      "Combien de jours une saisie peut-elle rester en attente avant que le technicien soit alerté ?"
+    ],
+    "estimation": {
+      "points": 13,
+      "anchors": [
+        {
+          "backlogId": "JAL-127",
+          "points": 13,
+          "comparison": "similar",
+          "rationale": "Même ampleur : plusieurs parcours, une couche technique nouvelle (stockage local et file de synchronisation) et beaucoup de cas d’échec à tester."
+        },
+        {
+          "backlogId": "JAL-131",
+          "points": 8,
+          "comparison": "larger",
+          "rationale": "Plus gros : en plus d’un recalcul, il faut un cache local, une file d’envoi et la gestion des conflits sur iOS et Android."
+        },
+        {
+          "backlogId": "JAL-121",
+          "points": 8,
+          "comparison": "larger",
+          "rationale": "Plus de risques et d’inconnues qu’un import de fichier : réseau instable, conflits, sessions expirées, deux plateformes."
+        }
+      ],
+      "complexityFactors": [
+        "Stockage local sur iOS et Android",
+        "File de synchronisation fiable",
+        "Résolution des conflits",
+        "Session expirée hors-ligne",
+        "Tests de coupure réseau"
+      ],
+      "confidence": "low",
+      "rationale": "L’équipe n’a pas encore estimé l’item : 13 points, avec une confiance faible tant que la règle de conflit et le périmètre en mémoire ne sont pas tranchés. Les tranches totalisent 18 points, plus d’un quart au-dessus, car chacune doit être livrable seule et la tranche 2 porte toute la file de synchronisation.",
+      "origin": "model",
+      "proposedPoints": null
+    },
+    "split": {
+      "reason": "À 13 points, la story dépasse la moitié d’un sprint. La consultation seule répond déjà à une partie des retours et réduit le risque.",
+      "pattern": "paths",
+      "stories": [
+        {
+          "title": "Consulter tâches et planning sans réseau",
+          "asA": "technicien qui intervient en zone blanche",
+          "iWant": "retrouver mes tâches et le planning sans réseau, avec l’heure de dernière synchronisation",
+          "soThat": "savoir quoi faire sur le site même sans couverture",
+          "scope": "Mise en mémoire des tâches assignées et du planning, consultation hors-ligne et indicateur hors-ligne ; comparable à JAL-115.",
+          "points": 5
+        },
+        {
+          "title": "Cocher des tâches hors-ligne et synchroniser",
+          "asA": "technicien qui intervient en chaufferie ou en cave",
+          "iWant": "cocher mes tâches sans réseau et les voir synchronisées au retour du réseau",
+          "soThat": "tenir l’avancement à jour sans attendre d’avoir du réseau",
+          "scope": "File de synchronisation commune, envoi au retour du réseau et règle de conflit sur le statut ; comparable à JAL-121.",
+          "points": 8
+        },
+        {
+          "title": "Saisir comptes rendus et temps hors-ligne",
+          "asA": "technicien qui intervient en tunnel ou sous-station",
+          "iWant": "saisir mes comptes rendus et mes temps sans réseau sans rien perdre",
+          "soThat": "abandonner les fiches papier sur les sites sans couverture",
+          "scope": "Comptes rendus (commentaires de tâche) et temps saisis hors-ligne via la file, conservés en cas de coupure, refus serveur signalé ; comparable à JAL-115.",
+          "points": 5
+        }
+      ],
+      "createdStoryIds": []
+    },
+    "invest": [
+      {
+        "criterion": "independent",
+        "ok": false,
+        "comment": "La story dépend de JAL-151, et peut-être d’une fiche d’intervention dédiée : il faut corriger JAL-151 avant de la livrer.",
+        "source": "model"
+      },
+      {
+        "criterion": "negotiable",
+        "ok": true,
+        "comment": "Les seuils, la règle de conflit et le périmètre en mémoire restent des questions ouvertes.",
+        "source": "model"
+      },
+      {
+        "criterion": "valuable",
+        "ok": true,
+        "comment": "Elle supprime les pertes de saisie et le retour au papier signalés par 5 comptes clients.",
+        "source": "model"
+      },
+      {
+        "criterion": "estimable",
+        "ok": true,
+        "comment": "L’objet compte rendu est borné au commentaire de tâche et les tranches sont estimées ; la confiance reste faible tant que la règle de conflit n’est pas confirmée.",
+        "source": "model"
+      },
+      {
+        "criterion": "small",
+        "ok": false,
+        "comment": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins).",
+        "source": "code"
+      },
+      {
+        "criterion": "testable",
+        "ok": true,
+        "comment": "5 scénarios Gherkin complets, aux résultats mesurables.",
+        "source": "code"
+      }
+    ],
+    "definitionOfReady": [
+      {
+        "item": "Persona identifié",
+        "ok": true,
+        "note": "conducteur-travaux"
+      },
+      {
+        "item": "Valeur explicite (« afin de… »)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Fondée sur des retours clients",
+        "ok": true,
+        "note": "6 verbatims cités"
+      },
+      {
+        "item": "Critères d’acceptation testables",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Estimée par comparaison à deux stories de référence",
+        "ok": true,
+        "note": "JAL-127, JAL-131, JAL-121"
+      },
+      {
+        "item": "Assez petite pour un sprint, ou découpée",
+        "ok": false,
+        "note": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins)."
+      },
+      {
+        "item": "Dépendances identifiées",
+        "ok": true,
+        "note": "JAL-151 : déconnexions intempestives sur Android [FB-0094], à corriger pour que la session tienne pendant une période hors-ligne."
+      },
+      {
+        "item": "Questions ouvertes tranchées",
+        "ok": false,
+        "note": "5 questions à trancher avec l’équipe."
+      },
+      {
+        "item": "Contrôles automatiques réussis",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Relue et validée par le PO",
+        "ok": false,
+        "note": "Brouillon de Boussole : à relire et valider."
+      }
+    ],
+    "status": "draft",
+    "version": 1,
+    "generation": {
+      "steps": [
+        {
+          "step": "write",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "16c1d1a0-b73b-4871-8246-250a780a2a6e",
+          "costUsd": 0.145203,
+          "durationMs": 40282,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "critique",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "2556cd4c-fec5-41d5-8187-cac9617b5798",
+          "costUsd": 0.080976,
+          "durationMs": 12735,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "revise",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "770da425-7ecd-466d-b867-e4a4354917b1",
+          "costUsd": 0.186909,
+          "durationMs": 42137,
+          "replayed": false,
+          "fallback": false
+        }
+      ],
+      "review": {
+        "version": 1,
+        "verdict": "needs_revision",
+        "summary": "La story est fidèle aux verbatims et bien bornée, mais le découpage et son estimation sont incohérents avec le scénario de synchronisation global, et l’objet « compte rendu » reste indéfini.",
+        "findings": [
+          {
+            "id": "R1",
+            "section": "estimation",
+            "criterion": "consistency",
+            "severity": "major",
+            "problem": "La story entière est estimée à 13 points, mais le découpage totalise 13 points (5+5+3) alors que chaque tranche reprend une partie du socle (stockage local, file de synchronisation, conflits), et la tranche 3 à 3 points paraît sous-estimée : elle couvre comptes rendus, temps, coupure en cours de saisie et refus serveur, avec un objet « compte rendu » encore indéfini.",
+            "suggestion": "Réestimer chaque tranche en la comparant aux références (JAL-115, JAL-121). Expliciter que la tranche 2 porte la file de synchronisation. Réévaluer la tranche 3 au vu de la question ouverte sur l’objet compte rendu.",
+            "resolution": "fixed",
+            "resolutionNote": "Tranches réestimées : 5, 8 (la tranche 2 porte la file de synchronisation et les conflits) et 5. La tranche 3 est comparable à JAL-115. Le total de 18 dépasse 13 d’un quart ; la justification l’explique : chaque tranche doit pouvoir être livrée seule."
+          },
+          {
+            "id": "R2",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "major",
+            "problem": "Le scénario « Saisies hors-ligne synchronisées » mêle tâches cochées, compte rendu et temps. Cela couvre les tranches 2 et 3 du découpage, si bien qu’aucune tranche ne peut reprendre ce scénario tel quel.",
+            "suggestion": "Scinder le scénario par type de saisie (statut de tâche ; compte rendu et temps), pour que chaque tranche ait ses propres critères.",
+            "resolution": "fixed",
+            "resolutionNote": "Le scénario de synchronisation est scindé en deux : statut des tâches (tranche 2), puis compte rendu et temps (tranche 3). Pour rester à 5 scénarios, le refus serveur passe dans les cas limites."
+          },
+          {
+            "id": "R3",
+            "section": "questions",
+            "criterion": "estimable",
+            "severity": "major",
+            "problem": "La nature du « compte rendu d’intervention » (commentaire ou objet dédié) reste ouverte. S’il faut un objet dédié, c’est une fonctionnalité nouvelle, celle qui remplace la fiche papier (FB-0072), et donc une story cachée dans la tranche 3.",
+            "suggestion": "Trancher cette question avant l’affinage. Si l’objet est dédié, sortir sa création dans une story distincte, dont celle-ci dépend.",
+            "resolution": "fixed",
+            "resolutionNote": "La story traite le compte rendu comme un commentaire de tâche. Une fiche d’intervention dédiée passe hors périmètre et devient une story distincte. La question ouverte demande de confirmer ce choix."
+          },
+          {
+            "id": "R4",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "minor",
+            "problem": "Le scénario de conflit vérifie que l’utilisateur est « averti du conflit ». Comme la règle de résolution reste ouverte, le résultat observable (quelle valeur reste côté serveur) n’est pas défini.",
+            "suggestion": "Une fois la règle choisie, préciser dans le then l’état final de la tâche côté serveur.",
+            "resolution": "fixed",
+            "resolutionNote": "Le then précise l’état final : côté serveur, la tâche garde la valeur du collègue, et la saisie du technicien reste consultable. Une question ouverte demande de confirmer cette règle."
+          },
+          {
+            "id": "R5",
+            "section": "context",
+            "criterion": "evidence",
+            "severity": "minor",
+            "problem": "Le contexte s’appuie sur FB-0094 sans le relier à la dépendance JAL-151. Or ce verbatim parle de déconnexions Android et sert de preuve au cas limite « session expirée ».",
+            "suggestion": "Citer FB-0094 dans la dépendance JAL-151 ou dans le cas limite de session.",
+            "resolution": "fixed",
+            "resolutionNote": "FB-0094 est cité dans la dépendance JAL-151 et dans le cas limite de session expirée."
+          }
+        ],
+        "revised": true,
+        "draftChecks": {
+          "passed": 22,
+          "total": 22
+        }
+      },
+      "knownNumbers": [
+        "0",
+        "16",
+        "17",
+        "18",
+        "2",
+        "2026",
+        "3",
+        "31",
+        "31,4",
+        "31440",
+        "4",
+        "40",
+        "42",
+        "5",
+        "6",
+        "70"
+      ],
+      "editedByPo": false
+    },
+    "createdAt": "2026-11-27T09:00:00.000Z",
+    "updatedAt": "2026-11-27T09:00:00.000Z"
+  },
+  "checks": [
+    {
+      "id": "persona",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "sentence",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "scenario-count",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "scenario-structure",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "step-order",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "single-action",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "scenario-meaning",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "vague-words",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "declarative",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "edge-cases",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "points",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "anchors",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "anchor-coherence",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "split",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "split-sum",
+      "ok": false,
+      "severity": "warning",
+      "details": ["les tranches totalisent 18 points pour une estimation de 13"]
+    },
+    {
+      "id": "evidence-present",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "evidence-exact",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "references",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "backlog-refs",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "context-figures",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "proposed-thresholds",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "title",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    }
+  ],
+  "metas": [
+    {
+      "callId": "16c1d1a0-b73b-4871-8246-250a780a2a6e",
+      "task": "write_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.145203,
+      "durationMs": 40282,
+      "tokens": {
+        "input": 1977,
+        "output": 4088,
+        "cacheRead": 0,
+        "cacheWrite": 11107,
+        "reasoning": 804
+      }
+    },
+    {
+      "callId": "2556cd4c-fec5-41d5-8187-cac9617b5798",
+      "task": "critique_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.080976,
+      "durationMs": 12735,
+      "tokens": {
+        "input": 5054,
+        "output": 1283,
+        "cacheRead": 0,
+        "cacheWrite": 7020,
+        "reasoning": 0
+      }
+    },
+    {
+      "callId": "770da425-7ecd-466d-b867-e4a4354917b1",
+      "task": "write_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.186909,
+      "durationMs": 42137,
+      "tokens": {
+        "input": 6486,
+        "output": 5072,
+        "cacheRead": 0,
+        "cacheWrite": 11905,
+        "reasoning": 844
+      }
+    }
+  ],
+  "durationMs": 95184
+}

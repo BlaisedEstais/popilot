@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "fingerprint": "737d613f81da061f276e9312",
+  "task": "healthcheck",
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-11-18T20:48:03.538Z",
+  "servedBy": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "fallback": false
+  },
+  "costUsd": 0.000048,
+  "durationMs": 2279,
+  "request": {
+    "maxOutputTokens": 1000,
+    "prompt": [
+      {
+        "content": "Tu vérifies que le service répond. Réponds uniquement au format demandé.",
+        "providerOptions": {
+          "anthropic": {
+            "cacheControl": {
+              "type": "ephemeral"
+            }
+          }
+        },
+        "role": "system"
+      },
+      {
+        "content": [
+          {
+            "text": "Mets ok à true, donne le mot anglais pour « boussole », et ta confiance de 1 à 5.",
+            "type": "text"
+          }
+        ],
+        "role": "user"
+      }
+    ],
+    "providerOptions": {
+      "anthropic": {},
+      "openai": {
+        "store": false,
+        "strictJsonSchema": true
+      }
+    },
+    "reasoning": "low",
+    "responseFormat": {
+      "schema": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "additionalProperties": false,
+        "properties": {
+          "confidence": {
+            "maximum": 5,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "word": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ok",
+          "word",
+          "confidence"
+        ],
+        "type": "object"
+      },
+      "type": "json"
+    },
+    "toolChoice": {
+      "type": "auto"
+    }
+  },
+  "kind": "generate",
+  "result": {
+    "content": [
+      {
+        "text": "{\"ok\": true, \"word\": \"compass\", \"confidence\": 5}",
+        "type": "text"
+      }
+    ],
+    "finishReason": {
+      "raw": "end_turn",
+      "unified": "stop"
+    },
+    "providerMetadata": {
+      "anthropic": {
+        "container": null,
+        "contextManagement": null,
+        "iterations": null,
+        "stopSequence": null,
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 357,
+          "output_tokens": 24,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "standard",
+          "speed": "standard"
+        }
+      }
+    },
+    "response": {
+      "id": "msg_011ChB3t7GYYZtcD42Zpu42E",
+      "modelId": "claude-haiku-5-5"
+    },
+    "usage": {
+      "inputTokens": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "noCache": 357,
+        "total": 357
+      },
+      "outputTokens": {
+        "reasoning": 0,
+        "text": 24,
+        "total": 24
+      },
+      "raw": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 357,
+        "output_tokens": 24,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "warnings": []
+  }
+}

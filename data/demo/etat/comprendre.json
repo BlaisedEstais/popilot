@@ -1,0 +1,1027 @@
+{
+  "version": 1,
+  "requestNotes": [
+    {
+      "requestId": "FB-0001:r1",
+      "needId": "N-001",
+      "decision": "new",
+      "rationale": "Veut recevoir les notifications de projet dans Teams.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0003:r1",
+      "needId": "N-002",
+      "decision": "new",
+      "rationale": "Export PDF avec logo pour rendre compte de l’avancement aux clients.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0004:r1",
+      "needId": "N-003",
+      "decision": "new",
+      "rationale": "Veut être notifié d’un changement de statut par webhook pour alimenter un autre outil.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0006:r1",
+      "needId": "N-004",
+      "decision": "new",
+      "rationale": "La page blanche sans réseau traduit le besoin d’un usage mobile hors connexion.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0007:r1",
+      "needId": "N-005",
+      "decision": "new",
+      "rationale": "Veut repartir d’un projet type pour des sessions répétitives.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0008:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Question ponctuelle sur la limite de taille des pièces jointes du plan, résolue par le support.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0009:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Incident ponctuel de jeton d’API propre à un client, résolu.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0010:r1",
+      "needId": "N-006",
+      "decision": "new",
+      "rationale": "SSO SAML via Entra ID exigé pour l’achat.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0010:r2",
+      "needId": "N-007",
+      "decision": "new",
+      "rationale": "Journal d’audit exportable exigé pour la conformité DORA.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0011:r1",
+      "needId": "N-008",
+      "decision": "new",
+      "rationale": "Veut réduire le bruit des notifications par résumé ou réglage par projet.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0013:r1",
+      "needId": "N-009",
+      "decision": "new",
+      "rationale": "L’impression du Gantt coupe barres et libellés.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0013:r2",
+      "needId": "N-009",
+      "decision": "new",
+      "rationale": "Même but : imprimer ou exporter proprement le Gantt pour les réunions.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0014:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Problème de délivrabilité e-mail propre à deux adresses d’un client.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0015:r1",
+      "needId": "N-004",
+      "decision": "new",
+      "rationale": "Même but : utiliser l’appli mobile sans réseau sur le terrain.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0016:r1",
+      "needId": "N-010",
+      "decision": "new",
+      "rationale": "Veut distinguer les tâches par type, par exemple par couleur.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0017:r1",
+      "needId": "N-011",
+      "decision": "new",
+      "rationale": "Veut déduire les absences de la capacité dans la vue Charge.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0020:r1",
+      "needId": "N-012",
+      "decision": "new",
+      "rationale": "Demande des tâches récurrentes pour ne plus les recréer.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0021:r1",
+      "needId": "N-013",
+      "decision": "new",
+      "rationale": "Demande un lien début-début avec décalage, non disponible.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0022:r1",
+      "needId": "N-002",
+      "decision": "new",
+      "rationale": "Même but : rendre compte de l’avancement aux clients sans captures d’écran.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0023:r1",
+      "needId": "N-014",
+      "decision": "new",
+      "rationale": "La recherche ne couvre pas le contenu des commentaires.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0024:r1",
+      "needId": "N-006",
+      "decision": "new",
+      "rationale": "SSO SAML via Entra ID requis pour étendre Jalon aux filiales.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0024:r2",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Question de feuille de route ; le besoin SSO est déjà porté par FB-0024:r1.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0024:r3",
+      "needId": "N-007",
+      "decision": "new",
+      "rationale": "Veut exporter un journal des connexions, forme du journal d’audit.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0025:r1",
+      "needId": "N-015",
+      "decision": "new",
+      "rationale": "Veut déplacer une tâche avec ses commentaires vers un autre projet.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0026:r1",
+      "needId": "N-016",
+      "decision": "new",
+      "rationale": "Veut masquer temps passés et commentaires internes aux invités.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0027:r1",
+      "needId": "N-002",
+      "decision": "new",
+      "rationale": "Même but : montrer l’avancement au client, ici via un lien sans compte.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0031:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Bug isolé de tri Kanban signalé une fois et résolu par le support.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0033:r1",
+      "needId": "N-017",
+      "decision": "new",
+      "rationale": "Doit livrer les plannings au format MS Project, export non prévu.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0034:r1",
+      "needId": "N-005",
+      "decision": "new",
+      "rationale": "Même but : modèle de projet réutilisable avec dates relatives.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0035:r1",
+      "needId": "N-006",
+      "decision": "new",
+      "rationale": "Veut le SSO pour éviter un mot de passe de plus aux utilisateurs.",
+      "at": "2026-11-27T07:00:02.009Z"
+    },
+    {
+      "requestId": "FB-0036:r1",
+      "needId": "N-011",
+      "decision": "existing",
+      "rationale": "Congés et temps partiels doivent être déduits de la capacité dans la vue Charge.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0038:r1",
+      "needId": "N-008",
+      "decision": "existing",
+      "rationale": "Un mail récapitulatif par jour pour ne pas être noyé sous les notifications.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0039:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Erreur 500 ponctuelle sur la duplication d’un projet précis, résolue par le support.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0040:r1",
+      "needId": "N-018",
+      "decision": "new",
+      "rationale": "Limiter le nombre de cartes par colonne pour éviter l’engorgement, besoin absent des besoins connus.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0041:r1",
+      "needId": "N-007",
+      "decision": "existing",
+      "rationale": "La revue des accès (rôles, dernières connexions) relève du même but de prouver qui accède à Jalon pour la conformité.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0042:r1",
+      "needId": "N-006",
+      "decision": "existing",
+      "rationale": "SSO SAML Entra ID exigé pour étendre Jalon aux filiales.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0042:r2",
+      "needId": "N-007",
+      "decision": "existing",
+      "rationale": "Journal des connexions exportable pour la conformité.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0043:r1",
+      "needId": "N-019",
+      "decision": "new",
+      "rationale": "Export des temps orienté facturation (client, mission, taux journalier), non couvert par l’export CSV existant.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0045:r1",
+      "needId": "N-001",
+      "decision": "existing",
+      "rationale": "Recevoir les notifications projet dans Teams plutôt que Slack.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0046:r1",
+      "needId": "N-009",
+      "decision": "existing",
+      "rationale": "Export PDF propre du Gantt pour le transmettre au maître d’ouvrage, même but qu’une impression lisible du planning.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0047:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Conserver la saisie hors réseau et la synchroniser au retour du réseau.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0051:r1",
+      "needId": "N-011",
+      "decision": "existing",
+      "rationale": "Les temps partiels doivent être pris en compte dans la capacité de la vue Charge.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0054:r1",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Informer régulièrement des clients sans compte de l’avancement de leur projet.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0055:r1",
+      "needId": "N-012",
+      "decision": "existing",
+      "rationale": "Tâche qui revient chaque lundi : tâches récurrentes.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0056:r1",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Lien en lecture seule pour montrer l’avancement aux clients sans compte.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0058:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Mode hors-ligne pour saisir en zone blanche sans perte de données.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0059:r1",
+      "needId": "N-020",
+      "decision": "new",
+      "rationale": "Accélérer l’envoi des photos depuis le mobile, besoin non couvert.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0060:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Problème ponctuel de réception d’e-mail pour deux utilisatrices, résolu par le support.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0061:r1",
+      "needId": "N-013",
+      "decision": "existing",
+      "rationale": "Liens début-début et fin-fin avec décalage pour des enchaînements plus fins.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0061:r2",
+      "needId": "N-021",
+      "decision": "new",
+      "rationale": "Afficher le chemin critique est un but distinct des types de liens.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0062:r1",
+      "needId": "N-017",
+      "decision": "existing",
+      "rationale": "Export des plannings au format MS Project pour les clients industriels.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0063:r1",
+      "needId": "N-016",
+      "decision": "existing",
+      "rationale": "Masquer les commentaires internes aux invités.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0066:r1",
+      "needId": "N-022",
+      "decision": "new",
+      "rationale": "Bug du compteur de colonne qui ignore le filtre, déjà au backlog (JAL-153).",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0067:r1",
+      "needId": "N-008",
+      "decision": "existing",
+      "rationale": "Choisir les notifications projet par projet pour ne pas être dérangé.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0068:r1",
+      "needId": "N-006",
+      "decision": "existing",
+      "rationale": "Le SSO conditionne le lancement du pilote.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0070:r1",
+      "needId": "N-009",
+      "decision": "existing",
+      "rationale": "Imprimer proprement une partie du planning pour une réunion.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0071:r1",
+      "needId": "N-023",
+      "decision": "new",
+      "rationale": "Déconnexions Android quotidiennes depuis la mise à jour 3.4.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0072:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Mode hors connexion avec synchronisation pour des techniciens sans réseau.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0073:r1",
+      "needId": "N-023",
+      "decision": "new",
+      "rationale": "Même cause : déconnexions Android depuis la version 3.4.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0074:r1",
+      "needId": "N-001",
+      "decision": "existing",
+      "rationale": "Intégration Teams équivalente à Slack pour les notifications projet.",
+      "at": "2026-11-27T07:00:02.041Z"
+    },
+    {
+      "requestId": "FB-0074:r2",
+      "needId": "N-012",
+      "decision": "existing",
+      "rationale": "Rituels recréés à la main : besoin de tâches récurrentes.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0075:r1",
+      "needId": "N-023",
+      "decision": "existing",
+      "rationale": "Téléphone Android (Xiaomi) qui redemande le mot de passe depuis la mise à jour : même cause que les déconnexions 3.4.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0077:r1",
+      "needId": "N-007",
+      "decision": "existing",
+      "rationale": "Savoir qui a supprimé quoi et quand relève du journal d’audit des actions sensibles.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0077:r2",
+      "needId": "N-025",
+      "decision": "new",
+      "rationale": "Restaurer des tâches supprimées est un but distinct de la traçabilité.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0078:r1",
+      "needId": "N-011",
+      "decision": "existing",
+      "rationale": "Importer les absences pour qu’elles soient déduites de la capacité dans la vue Charge.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0079:r1",
+      "needId": "N-006",
+      "decision": "existing",
+      "rationale": "Le client veut configurer le SSO SAML Entra ID, qui n’existe pas encore.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0080:r1",
+      "needId": "N-018",
+      "decision": "existing",
+      "rationale": "Limite WIP par colonne pour maîtriser le flux Kanban.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0082:r1",
+      "needId": "N-024",
+      "decision": "new",
+      "rationale": "Inversion jour/mois des dates à l’import Excel.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0083:r1",
+      "needId": "N-008",
+      "decision": "existing",
+      "rationale": "Trop de notifications par e-mail, les importantes ne sont plus lues.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0084:r1",
+      "needId": "N-024",
+      "decision": "new",
+      "rationale": "Même bug d’inversion des dates à l’import Excel.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0085:r1",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Permettre aux clients de suivre l’avancement sans compte payant, par lien ou lecture seule.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0086:r1",
+      "needId": "N-014",
+      "decision": "existing",
+      "rationale": "Retrouver une information au-delà des titres, dans les commentaires et les pièces jointes.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0087:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Consulter le planning sans réseau sur les chantiers en sous-sol.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0087:r2",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Partager l’avancement à jour avec les maîtres d’ouvrage sans captures d’écran.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0089:r1",
+      "needId": "N-023",
+      "decision": "existing",
+      "rationale": "Déconnexions Android répétées depuis la version 3.4.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0091:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Problème d’ouverture du CSV dans Excel Mac signalé une fois et résolu par le support.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0092:r1",
+      "needId": "N-005",
+      "decision": "existing",
+      "rationale": "Créer des projets standardisés à partir de modèles.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0092:r2",
+      "needId": "N-005",
+      "decision": "existing",
+      "rationale": "Partir d’un projet type sans reprendre dates ni personnes assignées : besoin de modèles.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0093:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Cocher des tâches hors connexion en chaufferie et synchroniser ensuite.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0094:r1",
+      "needId": "N-023",
+      "decision": "existing",
+      "rationale": "Déconnexions répétées de l’appli Android.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0094:r2",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Appli inutilisable sans réseau.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0095:r1",
+      "needId": "N-017",
+      "decision": "existing",
+      "rationale": "Livrer les plannings au format MS Project .mpp.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0096:r1",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Informer ses clients de l’avancement du chantier via un accès simple en lecture seule.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0097:r1",
+      "needId": "N-016",
+      "decision": "existing",
+      "rationale": "Limiter ce que voient les invités, ici la liste des membres et leurs e-mails.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0098:r1",
+      "needId": "N-011",
+      "decision": "existing",
+      "rationale": "Vue Charge sans congés ni temps partiels.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0098:r2",
+      "needId": "N-019",
+      "decision": "existing",
+      "rationale": "Export des temps inexploitable pour facturer les clients.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0099:r1",
+      "needId": "N-022",
+      "decision": "existing",
+      "rationale": "Compteur de colonne Kanban qui ne suit pas le filtre.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0100:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Compliment NPS avec une remarque trop vague pour identifier un besoin précis.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0101:r1",
+      "needId": "N-006",
+      "decision": "existing",
+      "rationale": "Connexion via le SSO Entra ID exigée par la politique du groupe.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0102:r1",
+      "needId": "N-001",
+      "decision": "existing",
+      "rationale": "Recevoir les notifications projet dans les canaux Teams comme avec Slack.",
+      "at": "2026-11-27T07:00:02.068Z"
+    },
+    {
+      "requestId": "FB-0103:r1",
+      "needId": "N-009",
+      "decision": "existing",
+      "rationale": "Il demande un export PDF propre du planning à présenter à des interlocuteurs extérieurs, les mairies.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0104:r1",
+      "needId": "N-014",
+      "decision": "existing",
+      "rationale": "Il veut que la recherche porte au-delà des seuls titres de tâches.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0105:r1",
+      "needId": "N-008",
+      "decision": "existing",
+      "rationale": "Il veut éviter les notifications en double en les réglant projet par projet.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0106:r1",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Il veut partager l’avancement des plannings avec les maîtres d’ouvrage, en lecture seule.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0109:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Il veut consulter ses projets sur le chantier sans réseau.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0110:r1",
+      "needId": "N-016",
+      "decision": "existing",
+      "rationale": "Il veut masquer aux invités les temps, les coûts et les commentaires internes.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0111:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Question d’usage sur un transfert de propriété de compte, résolue par le support.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0112:r1",
+      "needId": "N-019",
+      "decision": "existing",
+      "rationale": "Il demande un export des temps par client et par mission, prêt pour la facturation.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0114:r1",
+      "needId": "N-008",
+      "decision": "existing",
+      "rationale": "Il demande un récapitulatif quotidien pour recevoir moins de mails de notification.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0116:r1",
+      "needId": "N-017",
+      "decision": "existing",
+      "rationale": "Il demande l’export des plannings au format MS Project.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0117:r1",
+      "needId": "N-007",
+      "decision": "existing",
+      "rationale": "Un journal d’audit est exigé par l’appel d’offres.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0117:r2",
+      "needId": "N-006",
+      "decision": "existing",
+      "rationale": "Il demande une connexion SSO SAML via l’annuaire de la ville.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0118:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Question de facturation de l’abonnement (dépôt sur Chorus Pro), sans besoin produit.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0119:r1",
+      "needId": "N-006",
+      "decision": "existing",
+      "rationale": "Le SSO conditionne l’extension de Jalon aux filiales.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0120:r1",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Il veut montrer l’avancement au client pendant les visios.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0122:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Lenteur passagère d’une matinée, ticket résolu par le support.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0123:r1",
+      "needId": "N-003",
+      "decision": "existing",
+      "rationale": "Il demande des webhooks pour ne plus interroger l’API en boucle.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0123:r2",
+      "needId": "N-027",
+      "decision": "new",
+      "rationale": "La limite de débit de l’API l’empêche de synchroniser un gros volume de tâches, un but distinct des webhooks.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0124:r1",
+      "needId": "N-007",
+      "decision": "existing",
+      "rationale": "Il demande un journal des connexions et des actions d’administration pour un audit.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0124:r2",
+      "needId": "N-007",
+      "decision": "existing",
+      "rationale": "Il veut exporter ce journal d’audit en libre-service.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0125:r1",
+      "needId": "N-012",
+      "decision": "existing",
+      "rationale": "Il demande des tâches récurrentes.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0127:r1",
+      "needId": "N-026",
+      "decision": "new",
+      "rationale": "Lenteur du Gantt v2 sur un planning de 600 tâches, apparue avec la bascule du 17 novembre.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0128:r1",
+      "needId": "N-026",
+      "decision": "new",
+      "rationale": "Le Gantt v2 ne s’ouvre plus sur un planning de plusieurs milliers de tâches, même cause.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0129:r1",
+      "needId": "N-013",
+      "decision": "existing",
+      "rationale": "Il demande des liens début-début dans le Gantt.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0131:r1",
+      "needId": "N-011",
+      "decision": "existing",
+      "rationale": "Il veut que la vue Charge tienne compte des congés et des temps partiels.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0131:r2",
+      "needId": "N-019",
+      "decision": "existing",
+      "rationale": "L’export des temps demande encore un retraitement manuel pour la facturation client.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0132:r1",
+      "needId": "N-017",
+      "decision": "existing",
+      "rationale": "Il demande un export des plannings vers MS Project.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0133:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Il veut saisir des comptes rendus dans l’appli sans réseau.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0134:r1",
+      "needId": "N-026",
+      "decision": "new",
+      "rationale": "Lenteur d’affichage et de déplacement des barres du Gantt v2 sur de grands plannings, toujours présente après le correctif.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0135:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Il veut utiliser l’appli hors ligne sur le terrain.",
+      "at": "2026-11-27T07:00:02.088Z"
+    },
+    {
+      "requestId": "FB-0136:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Lenteur d'ouverture et blocage au déplacement des barres sur gros plannings depuis le Gantt v2.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0136:r2",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Demande de retour à l'ancien Gantt pour continuer à travailler : même but, retrouver un Gantt utilisable sur les gros plannings.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0137:r1",
+      "needId": "N-001",
+      "decision": "existing",
+      "rationale": "Demande d'intégration Microsoft Teams.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0138:r1",
+      "needId": "N-011",
+      "decision": "existing",
+      "rationale": "Saisir les absences pour qu'elles soient déduites de la capacité.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0139:r1",
+      "needId": "N-004",
+      "decision": "existing",
+      "rationale": "Consulter le planning sans réseau sur le terrain.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0140:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Lenteur du nouveau Gantt sur les gros chantiers.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0141:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Blocage et plantage du Gantt v2 sur un planning de 2 400 tâches.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0142:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Lenteur du Gantt v2 sur un projet de 1 100 tâches.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0142:r2",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Déplacement de barre non enregistré sur un gros planning, symptôme vraisemblablement lié à la même cause du Gantt v2.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0144:r1",
+      "needId": "N-002",
+      "decision": "existing",
+      "rationale": "Rendre compte de l'avancement à des personnes sans compte via PDF ou lien.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0145:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Ouverture très lente d'un planning de 2 400 tâches.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0145:r2",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Plantage au zoom sur un gros planning, même cause Gantt v2.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0146:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Lenteur depuis le nouveau Gantt sur les gros chantiers.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0147:r1",
+      "needId": "N-017",
+      "decision": "existing",
+      "rationale": "Export des plannings au format MS Project.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0150:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Affichage lent et défilement saccadé sur un planning de 900 tâches.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0151:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Programme de 2 400 tâches bloqué depuis le Gantt v2, non corrigé par la 2.0.1.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0152:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Planning de 1 950 tâches figé dans le Gantt v2.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0152:r2",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Demande de contournement pour travailler malgré le blocage du gros planning, même but.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0153:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Gantt v2 inutilisable au-delà de 1 000 tâches.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0155:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Lenteur persistante malgré le correctif v2.0.1.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0156:r1",
+      "needId": null,
+      "decision": "ignore",
+      "rationale": "Incident de réception de mails propre à un compte, à traiter par le support.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0157:r1",
+      "needId": "N-019",
+      "decision": "existing",
+      "rationale": "Export des temps exploitable directement pour la facturation.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0159:r1",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Plantage du Gantt depuis la bascule v2 sur un planning de 650 tâches, au-delà du seuil du correctif.",
+      "at": "2026-11-27T07:00:02.119Z"
+    },
+    {
+      "requestId": "FB-0159:r2",
+      "needId": "N-026",
+      "decision": "existing",
+      "rationale": "Demande de contournement en attendant la correction du Gantt v2 sur gros planning.",
+      "at": "2026-11-27T07:00:02.119Z"
+    }
+  ],
+  "mergeProposals": [
+    {
+      "id": "M-001",
+      "targetNeedId": "N-002",
+      "sourceNeedIds": [
+        "N-009"
+      ],
+      "rationale": "Les deux demandes servent à présenter proprement l’avancement et le planning à des interlocuteurs extérieurs (clients, maîtres d’ouvrage, mairies) au moyen d’un document ou d’un export lisible, plutôt que de captures d’écran ou d’impressions tronquées.",
+      "status": "pending",
+      "createdAt": "2026-11-27T07:00:02.164Z",
+      "decidedAt": null
+    }
+  ],
+  "lastConsolidatedAt": "2026-11-27T07:00:02.119Z"
+}

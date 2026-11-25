@@ -1,0 +1,53 @@
+// The shell's Worker: the demo's only public address (docs/v2/architecture.md).
+// No account_id: wrangler uses the account of `wrangler login`. Deploy with `pnpm v2:deploy`
+// (every Worker, in order), never this one alone before the apps it binds to exist.
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "popilot",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_metrics": false,
+  // Our own logs and uncaught errors, kept 3 days by Cloudflare (Workers Logs); no per-request
+  // invocation log. The demo holds no personal data; nothing secret is ever logged.
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false }
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "WORLD", "class_name": "World" }]
+  },
+  // Each applied once, in order; a later class gets a new tag, never an edit of an earlier one.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["World"] }],
+  // New worlds, 20 a minute per address (namespace ids are per account: 1001 to 1004 are taken).
+  "ratelimits": [
+    { "name": "WORLD_LIMIT", "namespace_id": "2001", "simple": { "limit": 20, "period": 60 } },
+    // « Réinitialiser », 10 a minute per address (jury review of 24/11).
+    { "name": "RESET_LIMIT", "namespace_id": "2003", "simple": { "limit": 10, "period": 60 } }
+  ],
+  // The apps, reached only through these bindings (they have no public address).
+  "services": [
+    { "binding": "POPILOT", "service": "popilot-agent" },
+    { "binding": "JALON", "service": "popilot-jalon" },
+    { "binding": "SUPPORT", "service": "popilot-support" },
+    { "binding": "INBOX", "service": "popilot-inbox" },
+    { "binding": "FEEDBACK", "service": "popilot-feedback" },
+    { "binding": "BACKOFFICE", "service": "popilot-backoffice" },
+    { "binding": "ANALYTICS", "service": "popilot-analytics" }
+  ],
+  // The fake browser's front (`@popilot/shell`, Vite), built with the real apps in its tabs
+  // (VITE_POPILOT_FRAMES=gateway: each tab loads /<app>/ of this address) before each `wrangler dev`
+  // and `wrangler deploy`. The Worker runs first: it serves `/` with the visitor's world cookie and
+  // the security headers, and passes the built files to ASSETS.
+  "build": {
+    "command": "pnpm --filter @popilot/shell build:gateway",
+    "watch_dir": "../src"
+  },
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "single-page-application"
+  }
+}

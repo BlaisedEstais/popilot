@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "BA",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "egalite",
+        "why": "A et B reprennent les trois retours : 34 projets d’Horizon Syndic, doublons Slack de Pixelune, mail quotidien de Pollen RP, sans déformation notable."
+      },
+      {
+        "criterion": "G2",
+        "better": "B",
+        "why": "A fixe 8 h et les défauts comme règles avant de les questionner ; B soumet l’heure et les quatre types d’événements à l’équipe, en citant ARR et comptes exacts."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A a des scénarios précis (3+2 événements, options proposées) ; B laisse « toujours les notifications » vague et un résumé à 8 h non lié au fuseau."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "B découpe en trois tranches indépendantes livrables seules ; A propose deux tranches dont une estimée « 3 à 5 », moins nette."
+      },
+      {
+        "criterion": "G5",
+        "better": "B",
+        "why": "B compare à JAL-115, JAL-131 et JAL-127 avec facteurs explicites ; A ne liste que des facteurs, sans ancre de référence."
+      },
+      {
+        "criterion": "G6",
+        "better": "B",
+        "why": "B précise hors périmètre, dépendance JAL-127, cas limites et questions pertinentes ; A est clair mais tranche déjà certains choix et omet le Slack révoqué."
+      }
+    ],
+    "overall": {
+      "better": "B",
+      "why": "B est mieux estimée, découpée et cadrée pour l’affinage, avec des valeurs soumises à l’équipe. Ses critères gagneraient à être resserrés comme ceux de A."
+    }
+  },
+  "meta": {
+    "callId": "e6afd2cc-d870-403e-b254-2f102884ce0f",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.040371,
+    "durationMs": 5894,
+    "tokens": {
+      "input": 6959,
+      "output": 562,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

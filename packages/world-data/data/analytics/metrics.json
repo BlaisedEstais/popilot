@@ -1,0 +1,187 @@
+[
+  {
+    "key": "gantt.openP95.lt300",
+    "label": "Gantt : temps d’ouverture (95e centile), plannings de moins de 300 tâches",
+    "unit": "s",
+    "values": {
+      "2026-09-14": 1.1,
+      "2026-09-21": 1.2,
+      "2026-09-28": 1.1,
+      "2026-10-05": 1.2,
+      "2026-10-12": 1.1,
+      "2026-10-19": 1.2,
+      "2026-10-26": 1.1,
+      "2026-11-02": 1.2,
+      "2026-11-09": 1.2,
+      "2026-11-16": 2.3,
+      "2026-11-23": 1.4
+    }
+  },
+  {
+    "key": "gantt.openP95.300to1000",
+    "label": "Gantt : temps d’ouverture (95e centile), plannings de 300 à 1 000 tâches",
+    "unit": "s",
+    "values": {
+      "2026-09-14": 2.4,
+      "2026-09-21": 2.5,
+      "2026-09-28": 2.4,
+      "2026-10-05": 2.6,
+      "2026-10-12": 2.5,
+      "2026-10-19": 2.5,
+      "2026-10-26": 2.4,
+      "2026-11-02": 2.6,
+      "2026-11-09": 2.5,
+      "2026-11-16": 17.8,
+      "2026-11-23": 16.9
+    }
+  },
+  {
+    "key": "gantt.openP95.gt1000",
+    "label": "Gantt : temps d’ouverture (95e centile), plannings de plus de 1 000 tâches",
+    "unit": "s",
+    "values": {
+      "2026-09-14": 4.1,
+      "2026-09-21": 4.0,
+      "2026-09-28": 4.3,
+      "2026-10-05": 4.2,
+      "2026-10-12": 4.1,
+      "2026-10-19": 4.4,
+      "2026-10-26": 4.0,
+      "2026-11-02": 4.2,
+      "2026-11-09": 4.3,
+      "2026-11-16": 60.0,
+      "2026-11-23": 60.0
+    },
+    "note": "60 s est le délai au-delà duquel le rendu est interrompu : la valeur réelle est plus haute."
+  },
+  {
+    "key": "gantt.renderTimeouts",
+    "label": "Gantt : rendus interrompus après 60 s",
+    "unit": "nombre",
+    "values": {
+      "2026-09-14": 0,
+      "2026-09-21": 0,
+      "2026-09-28": 1,
+      "2026-10-05": 0,
+      "2026-10-12": 0,
+      "2026-10-19": 0,
+      "2026-10-26": 0,
+      "2026-11-02": 1,
+      "2026-11-09": 0,
+      "2026-11-16": 412,
+      "2026-11-23": 388
+    }
+  },
+  {
+    "key": "mobile.android.forcedReconnectsPerUser",
+    "label": "Appli Android : reconnexions forcées par utilisateur actif et par semaine",
+    "unit": "nombre",
+    "values": {
+      "2026-09-14": 0.2,
+      "2026-09-21": 0.2,
+      "2026-09-28": 0.2,
+      "2026-10-05": 0.2,
+      "2026-10-12": 0.2,
+      "2026-10-19": 2.6,
+      "2026-10-26": 3.1,
+      "2026-11-02": 2.8,
+      "2026-11-09": 0.9,
+      "2026-11-16": 0.8,
+      "2026-11-23": 0.8
+    },
+    "note": "Appli 3.4 le 20/10 ; jeton de session prolongé côté serveur le 05/11 (mesure d’attente, le correctif de l’appli reste à faire)."
+  },
+  {
+    "key": "notifications.emailsPerActiveUserPerDay",
+    "label": "Notifications : e-mails par utilisateur actif et par jour (moyenne)",
+    "unit": "nombre",
+    "values": {
+      "2026-09-14": 13.8,
+      "2026-09-21": 14.1,
+      "2026-09-28": 14.6,
+      "2026-10-05": 14.9,
+      "2026-10-12": 15.2,
+      "2026-10-19": 15.0,
+      "2026-10-26": 13.1,
+      "2026-11-02": 15.4,
+      "2026-11-09": 14.7,
+      "2026-11-16": 15.9,
+      "2026-11-23": 15.1
+    },
+    "note": "Les 5 % d’utilisateurs les plus sollicités en reçoivent plus de 60 par jour."
+  },
+  {
+    "key": "recherche.zeroResultRate",
+    "label": "Recherche : part des recherches sans résultat",
+    "unit": "%",
+    "values": {
+      "2026-09-14": 31,
+      "2026-09-21": 30,
+      "2026-09-28": 32,
+      "2026-10-05": 31,
+      "2026-10-12": 33,
+      "2026-10-19": 32,
+      "2026-10-26": 31,
+      "2026-11-02": 32,
+      "2026-11-09": 33,
+      "2026-11-16": 32,
+      "2026-11-23": 32
+    },
+    "note": "La recherche ne porte que sur les titres des tâches."
+  },
+  {
+    "key": "gantt.printClicks",
+    "label": "Gantt : impressions lancées depuis le navigateur",
+    "unit": "nombre",
+    "values": {
+      "2026-09-14": 288,
+      "2026-09-21": 301,
+      "2026-09-28": 296,
+      "2026-10-05": 312,
+      "2026-10-12": 305,
+      "2026-10-19": 318,
+      "2026-10-26": 251,
+      "2026-11-02": 322,
+      "2026-11-09": 309,
+      "2026-11-16": 214,
+      "2026-11-23": 176
+    }
+  },
+  {
+    "key": "api.rateLimited",
+    "label": "API : réponses 429 (limite de 100 requêtes par minute)",
+    "unit": "nombre",
+    "values": {
+      "2026-09-14": 1980,
+      "2026-09-21": 2150,
+      "2026-09-28": 2210,
+      "2026-10-05": 2040,
+      "2026-10-12": 2390,
+      "2026-10-19": 2310,
+      "2026-10-26": 1870,
+      "2026-11-02": 2480,
+      "2026-11-09": 2620,
+      "2026-11-16": 3110,
+      "2026-11-23": 2540
+    }
+  },
+  {
+    "key": "kanban.savedFilters",
+    "label": "Kanban : filtres enregistrés utilisés",
+    "unit": "nombre",
+    "values": {
+      "2026-09-14": 0,
+      "2026-09-21": 0,
+      "2026-09-28": 0,
+      "2026-10-05": 5200,
+      "2026-10-12": 9800,
+      "2026-10-19": 12400,
+      "2026-10-26": 11900,
+      "2026-11-02": 14100,
+      "2026-11-09": 14800,
+      "2026-11-16": 15300,
+      "2026-11-23": 12900
+    },
+    "note": "Fonction arrivée avec Kanban 2 (06/10)."
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "MAC-01",
+    "title": "Demande transmise à l’équipe produit",
+    "body": "Bonjour {{prenom}},\nMerci pour votre message. Votre demande a bien été transmise à notre équipe produit, qui étudie l’ensemble des demandes avant de les planifier. Nous ne sommes pas en mesure de vous communiquer de date pour le moment.\nL’équipe Support Jalon"
+  },
+  {
+    "id": "MAC-02",
+    "title": "Fonctionnalité pas encore disponible",
+    "body": "Bonjour {{prenom}},\nCette fonctionnalité n’est pas encore disponible dans Jalon. Nous avons ajouté votre demande à celles déjà remontées à l’équipe produit.\nL’équipe Support Jalon"
+  },
+  {
+    "id": "MAC-03",
+    "title": "Incident identifié",
+    "body": "Bonjour {{prenom}},\nLe problème que vous rencontrez est identifié, et l’équipe technique y travaille en priorité. Nous vous tiendrons informé ici.\nL’équipe Support Jalon"
+  },
+  {
+    "id": "MAC-04",
+    "title": "Demande de précisions",
+    "body": "Bonjour {{prenom}},\nPour avancer, pourriez-vous nous préciser le navigateur et l’appareil utilisés, le projet concerné et les étapes pour reproduire le problème ?\nL’équipe Support Jalon"
+  },
+  {
+    "id": "MAC-05",
+    "title": "Relance avant clôture",
+    "body": "Bonjour {{prenom}},\nAvez-vous pu avancer ? Sans nouvelle de votre part, nous clôturerons cette demande dans une semaine.\nL’équipe Support Jalon"
+  }
+]

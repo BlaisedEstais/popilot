@@ -1,0 +1,79 @@
+[
+  {
+    "id": "FRM-IDEE",
+    "name": "Proposer une idée",
+    "placement": "Appli web : menu Aide > Proposer une idée",
+    "createdAt": "2025-03-03T10:00:00+01:00",
+    "status": "open",
+    "fields": [
+      {
+        "key": "title",
+        "label": "Votre idée en une phrase",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "description",
+        "label": "Décrivez votre besoin",
+        "type": "long_text",
+        "required": true
+      },
+      {
+        "key": "importance",
+        "label": "Pour vous, c’est…",
+        "type": "select",
+        "required": false,
+        "options": ["pratique", "important", "indispensable"]
+      }
+    ]
+  },
+  {
+    "id": "FRM-RESILIATION",
+    "name": "Questionnaire de résiliation ou de changement de plan",
+    "placement": "Affiché quand un administrateur résilie ou passe à un plan inférieur",
+    "createdAt": "2025-09-15T10:00:00+02:00",
+    "status": "open",
+    "fields": [
+      {
+        "key": "reason",
+        "label": "Principale raison",
+        "type": "select",
+        "required": true,
+        "options": [
+          "prix",
+          "fonctionnalite_manquante",
+          "outil_concurrent",
+          "fin_de_projet",
+          "autre"
+        ]
+      },
+      {
+        "key": "comment",
+        "label": "Un mot pour nous aider à progresser ?",
+        "type": "long_text",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "FRM-GANTT-V2",
+    "name": "Votre avis sur le nouveau Gantt",
+    "placement": "Bandeau sur la page Gantt, une fois par utilisateur",
+    "createdAt": "2026-11-26T18:00:00+01:00",
+    "status": "open",
+    "fields": [
+      {
+        "key": "rating",
+        "label": "Votre note",
+        "type": "rating_1_5",
+        "required": true
+      },
+      {
+        "key": "comment",
+        "label": "Qu’est-ce qui marche, qu’est-ce qui manque ?",
+        "type": "long_text",
+        "required": false
+      }
+    ]
+  }
+]

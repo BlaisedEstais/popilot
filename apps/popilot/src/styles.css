@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "@popilot/ui/theme.css";
+
+/* POpilot's own sources. */
+@source "./";
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/*
+ * The list at 1/5 of « À valider » (an element open beside its group): a row's title holds on two
+ * lines (the rest of the row goes, `data-peek-compact="hide"` of @popilot/ui).
+ */
+@container pp-peek (min-width: 1000px) {
+  .pp-peek[data-depth="2"] .pp-peek-pane [data-peek-compact="clamp"] {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+}

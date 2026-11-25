@@ -1,0 +1,107 @@
+[
+  {
+    "id": "EMP-01",
+    "name": "Hélène Vidal",
+    "email": "helene.vidal@jalon.example",
+    "title": "Présidente-directrice générale",
+    "team": "direction"
+  },
+  {
+    "id": "EMP-02",
+    "name": "Camille Martin",
+    "email": "camille.martin@jalon.example",
+    "title": "Product Owner",
+    "team": "produit"
+  },
+  {
+    "id": "EMP-03",
+    "name": "Sarah Benali",
+    "email": "sarah.benali@jalon.example",
+    "title": "Account manager (AM), comptes Enterprise",
+    "team": "customer_success"
+  },
+  {
+    "id": "EMP-04",
+    "name": "Thomas Nguyen",
+    "email": "thomas.nguyen@jalon.example",
+    "title": "Account manager (AM), comptes Business",
+    "team": "customer_success"
+  },
+  {
+    "id": "EMP-05",
+    "name": "Julien Morel",
+    "email": "julien.morel@jalon.example",
+    "title": "Account Executive Enterprise",
+    "team": "ventes"
+  },
+  {
+    "id": "EMP-06",
+    "name": "Élodie Garnier",
+    "email": "elodie.garnier@jalon.example",
+    "title": "Account Executive PME",
+    "team": "ventes"
+  },
+  {
+    "id": "EMP-07",
+    "name": "Manon Delcourt",
+    "email": "manon.delcourt@jalon.example",
+    "title": "Responsable du support",
+    "team": "support"
+  },
+  {
+    "id": "EMP-08",
+    "name": "Yacine Bouzid",
+    "email": "yacine.bouzid@jalon.example",
+    "title": "Chargé de support (niveau 1)",
+    "team": "support"
+  },
+  {
+    "id": "EMP-09",
+    "name": "Gaël Kerjean",
+    "email": "gael.kerjean@jalon.example",
+    "title": "Ingénieur support (niveau 2)",
+    "team": "support"
+  },
+  {
+    "id": "EMP-10",
+    "name": "Sonia Perret",
+    "email": "sonia.perret@jalon.example",
+    "title": "Administration des ventes et facturation",
+    "team": "finance"
+  },
+  {
+    "id": "EMP-11",
+    "name": "Romain Deschamps",
+    "email": "romain.deschamps@jalon.example",
+    "title": "Directeur technique (CTO)",
+    "team": "tech"
+  },
+  {
+    "id": "EMP-12",
+    "name": "Aurélien Tessier",
+    "email": "aurelien.tessier@jalon.example",
+    "title": "Engineering manager",
+    "team": "tech"
+  },
+  {
+    "id": "EMP-13",
+    "name": "Nora Saïdi",
+    "email": "nora.saidi@jalon.example",
+    "title": "Product designer",
+    "team": "produit"
+  },
+  {
+    "id": "EMP-14",
+    "name": "Bérénice Caron",
+    "email": "berenice.caron@jalon.example",
+    "title": "Responsable marketing",
+    "team": "marketing"
+  },
+  {
+    "id": "EMP-15",
+    "name": "Fabien Rocher",
+    "email": "fabien.rocher@jalon.example",
+    "title": "Office manager et RH",
+    "team": "operations"
+  }
+]

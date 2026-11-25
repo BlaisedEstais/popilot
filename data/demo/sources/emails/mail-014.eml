@@ -1,0 +1,21 @@
+From: Franck Meunier <franck.meunier@inoxa.example>
+To: Support Jalon <support@jalon.example>
+Subject: Liens début-début et chemin critique dans le Gantt
+Date: Mon, 19 Oct 2026 14:36:00 +0200
+Message-ID: <202610191436.430d8e6de84c@mail.inoxa.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+Bonjour,
+
+Sur nos projets de fabrication (skids, cuves), beaucoup de tâches démarrent en parallèle avec un décalage : la soudure commence 2 jours après le début de la découpe, par exemple. Aujourd'hui le Gantt ne gère que les liens fin-début, donc on bricole avec des jalons fictifs.
+
+Avez-vous prévu les liens début-début / fin-fin avec décalage, et l'affichage du chemin critique ? Sous MS Project on l'avait, c'est le principal regret de nos chefs de projet.
+
+Cordialement,
+
+Franck Meunier
+Responsable méthodes
+Inoxa Process
+02 61 91 30 54

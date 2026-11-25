@@ -1,0 +1,21 @@
+[
+  {
+    "method": "POST",
+    "path": "/popilot/api/copilot",
+    "body": {
+      "messages": [
+        {
+          "id": "q1",
+          "role": "user",
+          "metadata": { "page": { "path": "/priorisation", "search": "" } },
+          "parts": [
+            {
+              "type": "text",
+              "text": "Pourquoi « Ouvrir et manipuler vite les grands plannings Gantt » est-il en tête ?"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

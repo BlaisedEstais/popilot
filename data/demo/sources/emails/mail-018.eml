@@ -1,0 +1,21 @@
+From: Maxime Girard <maxime@codalis.example>
+To: Support Jalon <support@jalon.example>
+Subject: Plusieurs points (Teams, récurrence, webhooks, facturation)
+Date: Mon, 26 Oct 2026 10:41:00 +0100
+Message-ID: <202610261041.6114990a0901@mail.codalis.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+Salut l'équipe Jalon,
+
+Je regroupe nos demandes, ce sera plus simple :
+
+1. On migre de Slack vers Teams en décembre (exigence d'un gros client). L'intégration Slack était top, il nous faudrait la même pour Teams.
+2. Tâches récurrentes : on a des rituels (revue sécu mensuelle, mise à jour des dépendances chaque lundi) qu'on recrée à la main à chaque fois.
+3. Webhooks : on voudrait déclencher notre CI quand une tâche passe en "Prêt pour recette". Vous avez quelque chose côté API ?
+4. Question facturation : si on passe en annuel, est-ce que la remise s'applique aussi aux sièges ajoutés en cours d'année ?
+
+Merci !
+Maxime
+CTO @ Codalis

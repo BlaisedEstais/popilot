@@ -1,0 +1,29 @@
+{
+  "name": "@popilot/worker-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Briques communes aux Workers des outils de la démo POpilot (V2) : MCP sans état, flux de changements, horloge de la démo, page de l'app servie avec son monde. Écrit par le chantier « outils maison » (Jalon, Back-office, Analytics) ; utilisable par les autres outils.",
+  "type": "module",
+  "exports": {
+    "./clock": "./src/clock.ts",
+    "./front": "./src/front.ts",
+    "./http": "./src/http.ts",
+    "./mcp": "./src/mcp.ts",
+    "./text": "./src/text.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@popilot/platform": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0"
+  }
+}

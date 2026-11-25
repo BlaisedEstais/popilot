@@ -1,0 +1,286 @@
+{
+  "promptHash": "9d3a8c39c03e5cb450fee7eb",
+  "recordedAt": "2026-11-25",
+  "recordings": [
+    {
+      "question": "Qu’a apporté le dernier test en direct, et que dois-je valider en premier ?",
+      "state": "avant",
+      "calls": [
+        {
+          "tool": "list_arrivals",
+          "input": {
+            "liveOnly": true,
+            "limit": 20
+          },
+          "output": "0d889fbb3346a47ca41c66de"
+        },
+        {
+          "tool": "list_review",
+          "input": {},
+          "output": "c038c19f6c66c1147d94ac49"
+        }
+      ],
+      "costUsd": 0.088194,
+      "checksOk": true
+    },
+    {
+      "question": "Quels comptes risquent de partir, et qu’est-ce qui les retient ?",
+      "state": "avant",
+      "calls": [
+        {
+          "tool": "list_accounts",
+          "input": {
+            "health": ["risk"],
+            "withRequests": true
+          },
+          "output": "23a2c41b239db4dd4ee03597"
+        },
+        {
+          "tool": "search_requests",
+          "input": {
+            "signals": ["churn_risk"],
+            "limit": 12
+          },
+          "output": "03fa1415a86b9212571250d0"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-01"
+          },
+          "output": "22550451e73e8c30ccd4b8d1"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-06"
+          },
+          "output": "355e6b0e8b5410f1163c0755"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-15"
+          },
+          "output": "9484cd59f0419968607028b5"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-05"
+          },
+          "output": "a8091573175900f2214204d1"
+        }
+      ],
+      "costUsd": 0.099515,
+      "checksOk": true
+    },
+    {
+      "question": "Qui attend le SSO, clients et prospects, et pour combien ?",
+      "state": "avant",
+      "calls": [
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "SSO"
+          },
+          "output": "953eeb841827a4de6625792f"
+        },
+        {
+          "tool": "search_requests",
+          "input": {
+            "text": "SSO",
+            "limit": 12
+          },
+          "output": "b908e95398ae45136a6449b5"
+        }
+      ],
+      "costUsd": 0.047807,
+      "checksOk": true
+    },
+    {
+      "question": "Pourquoi le Gantt v2 passe-t-il en tête du cycle, et qui l’attend ?",
+      "state": "avant",
+      "calls": [
+        {
+          "tool": "read_ticket",
+          "input": {
+            "id": "Gantt"
+          },
+          "output": "a55b557d109690564916dd0e"
+        },
+        {
+          "tool": "read_priorities",
+          "input": {
+            "horizon": "short"
+          },
+          "output": "63c988e3bf1df5f8215dcb69"
+        },
+        {
+          "tool": "read_ticket",
+          "input": {
+            "id": "JAL-157"
+          },
+          "output": "4da7fd3ca1572a842f37a79b"
+        }
+      ],
+      "costUsd": 0.044964,
+      "checksOk": true
+    },
+    {
+      "question": "Que coûte le cycle d’hiver en Claude, et tient-il dans sa capacité ?",
+      "state": "avant",
+      "calls": [
+        {
+          "tool": "read_priorities",
+          "input": {
+            "horizon": "short"
+          },
+          "output": "63c988e3bf1df5f8215dcb69"
+        }
+      ],
+      "costUsd": 0.021419,
+      "checksOk": true
+    },
+    {
+      "question": "Quels comptes risquent de partir, et qu’est-ce qui les retient ?",
+      "state": "S1",
+      "calls": [
+        {
+          "tool": "list_accounts",
+          "input": {
+            "health": ["risk"],
+            "withRequests": true
+          },
+          "output": "23a2c41b239db4dd4ee03597"
+        },
+        {
+          "tool": "search_requests",
+          "input": {
+            "signals": ["churn_risk"],
+            "limit": 12
+          },
+          "output": "03fa1415a86b9212571250d0"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-01"
+          },
+          "output": "f7d57b55b91c50ef6c5fe134"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-06"
+          },
+          "output": "b701c8fb64e4f5c6bd5591ff"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-15"
+          },
+          "output": "864434f9656d88b7d3b57e03"
+        },
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "G-05"
+          },
+          "output": "a8091573175900f2214204d1"
+        }
+      ],
+      "costUsd": 0.149816,
+      "checksOk": true
+    },
+    {
+      "question": "Qui attend le SSO, clients et prospects, et pour combien ?",
+      "state": "S1",
+      "calls": [
+        {
+          "tool": "read_group",
+          "input": {
+            "id": "SSO"
+          },
+          "output": "aab149b5616c70e64227f9e3"
+        },
+        {
+          "tool": "search_requests",
+          "input": {
+            "text": "SSO",
+            "limit": 12
+          },
+          "output": "009c90d7b62e4748a951b39b"
+        }
+      ],
+      "costUsd": 0.049768,
+      "checksOk": true
+    },
+    {
+      "question": "Pourquoi le Gantt v2 passe-t-il en tête du cycle, et qui l’attend ?",
+      "state": "S1",
+      "calls": [
+        {
+          "tool": "read_ticket",
+          "input": {
+            "id": "Gantt"
+          },
+          "output": "a55b557d109690564916dd0e"
+        },
+        {
+          "tool": "read_priorities",
+          "input": {
+            "horizon": "short"
+          },
+          "output": "802f2908aca549f6c976600f"
+        },
+        {
+          "tool": "read_ticket",
+          "input": {
+            "id": "JAL-157"
+          },
+          "output": "6f5d7290e43ba198b34b9057"
+        }
+      ],
+      "costUsd": 0.061994,
+      "checksOk": true
+    },
+    {
+      "question": "Que coûte le cycle d’hiver en Claude, et tient-il dans sa capacité ?",
+      "state": "S1",
+      "calls": [
+        {
+          "tool": "read_priorities",
+          "input": {
+            "horizon": "short"
+          },
+          "output": "802f2908aca549f6c976600f"
+        }
+      ],
+      "costUsd": 0.028763,
+      "checksOk": true
+    },
+    {
+      "question": "Qu’a apporté le dernier test en direct, et que dois-je valider en premier ?",
+      "state": "S1",
+      "calls": [
+        {
+          "tool": "list_arrivals",
+          "input": {
+            "liveOnly": true,
+            "limit": 20
+          },
+          "output": "d219cc3a849d4189ec0a3790"
+        },
+        {
+          "tool": "list_review",
+          "input": {},
+          "output": "474acbbbc2e45a31a80b0920"
+        }
+      ],
+      "costUsd": 0.081753,
+      "checksOk": true
+    }
+  ]
+}

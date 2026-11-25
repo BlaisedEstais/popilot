@@ -1,0 +1,1599 @@
+[
+  {
+    "id": "mail-001",
+    "messageId": "<202609180947.92c6151d6a9e@mail.hestia-retail.example>",
+    "threadId": "thr-mail-001",
+    "to": [
+      {
+        "name": "Sarah Benali",
+        "email": "sarah.benali@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Intégration Microsoft Teams ?",
+    "date": "2026-09-18T09:47:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Sarah,\n\nJ'ai vu passer dans votre newsletter l'arrivée prochaine de l'intégration Slack. Bonne nouvelle pour d'autres, mais chez nous le groupe a basculé sur Microsoft 365 cet été et Teams est désormais le seul outil de messagerie autorisé.\n\nNos 30 chefs de projet travaux aimeraient recevoir les notifications de leurs ouvertures de magasins dans les canaux Teams correspondants (un canal par ouverture). Une intégration Teams est-elle prévue ? Si oui, à quel horizon ?\n\nBonne journée,\n\nKarim Belkacem\nResponsable PMO Travaux\nHestia Retail\n04 65 71 23 18\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-111",
+    "from": {
+      "name": "Karim Belkacem",
+      "email": "k.belkacem@hestia-retail.example"
+    }
+  },
+  {
+    "id": "mail-111",
+    "messageId": "<202609181020.42a0bf22b0de@mail.jalon.example>",
+    "threadId": "thr-mail-111",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Intégration Microsoft Teams ?",
+    "date": "2026-09-18T10:20:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Salut Camille,\nHestia est passé sous Microsoft 365 cet été : ils demandent une intégration Teams pour leurs 30 chefs de projet travaux. Je ne leur ai rien promis. Tu as une idée de l'horizon ?\nSarah",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-001",
+        "name": "Intégration Microsoft Teams ?.eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Sarah Benali",
+      "email": "sarah.benali@jalon.example"
+    }
+  },
+  {
+    "id": "mail-002",
+    "messageId": "<202609211405.a7fb3347677c@mail.ateliernovembre.example>",
+    "threadId": "thr-mail-002",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Export PDF du tableau de bord ?",
+    "date": "2026-09-21T14:05:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nNous suivons tous nos projets clients dans Jalon et chaque vendredi j'envoie un point d'avancement à nos 12 clients actifs. Aujourd'hui je fais des captures d'écran du tableau de bord que je colle dans un PowerPoint... c'est long, et pas très pro quand le client reçoit ça.\n\nEst-il possible d'exporter un tableau de bord en PDF, idéalement avec notre logo ? Si ce n'est pas possible aujourd'hui, est-ce prévu ?\n\nMerci d'avance,\n\nMargaux Lefèvre\nDirectrice de clientèle - Atelier Novembre\n01 99 00 41 27\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Margaux Lefèvre",
+      "email": "margaux@ateliernovembre.example"
+    }
+  },
+  {
+    "id": "mail-003",
+    "messageId": "<202609251132.4566c526e718@mail.clinique-montclair.example>",
+    "threadId": "thr-mail-003",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Trop de mails de notification",
+    "date": "2026-09-25T11:32:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nNos cadres de santé reçoivent entre 60 et 80 mails de notification Jalon par jour : chaque commentaire, chaque changement de statut, chaque pièce jointe. Résultat, plus personne ne les lit et on passe à côté des vraies alertes (une date de livraison de matériel décalée la semaine dernière, par exemple).\n\nEst-il possible de recevoir un récapitulatif une fois par jour, ou au moins de choisir les notifications projet par projet ?\n\nCordialement,\n\nSophie Arnaud\nResponsable des services techniques\nClinique du Parc Montclair\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Sophie Arnaud",
+      "email": "s.arnaud@clinique-montclair.example"
+    }
+  },
+  {
+    "id": "mail-004",
+    "messageId": "<202609281931.18bc02748e83@mail.boisbrut.example>",
+    "threadId": "thr-mail-004",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Invitation qui n'arrive pas",
+    "date": "2026-09-28T19:31:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonsoir,\n\nJ'ai pris l'abonnement Pro en mars pour moi et mes 5 compagnons mais deux d'entre eux ne reçoivent jamais le mail d'invitation, même dans les spams (adresses en orange.fr). Vous pouvez regarder ?\n\nYann\nBois Brut Charpente\n06 39 98 07 45\n\nEnvoyé de mon iPhone\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Yann Le Goff",
+      "email": "yann@boisbrut.example"
+    }
+  },
+  {
+    "id": "mail-005",
+    "messageId": "<202609301648.aa917801f976@mail.imprimerie-vasseur.example>",
+    "threadId": "thr-mail-005",
+    "to": [
+      {
+        "name": "Facturation Jalon",
+        "email": "facturation@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Facture septembre - n° de TVA",
+    "date": "2026-09-30T16:48:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nPourriez-vous nous renvoyer la facture de septembre (F-2026-09-1187) en ajoutant notre numéro de TVA intracommunautaire FR41512345678 ? Notre expert-comptable la refuse sans.\n\nMerci par avance.\n\nLe service comptabilité\nImprimerie Vasseur\n",
+    "attachments": [],
+    "labels": ["INBOX", "facturation@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "facturation@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Comptabilité Imprimerie Vasseur",
+      "email": "compta@imprimerie-vasseur.example"
+    }
+  },
+  {
+    "id": "mail-006",
+    "messageId": "<202610011014.716df2ef162b@mail.keralis.example>",
+    "threadId": "thr-keralis-sso",
+    "to": [
+      {
+        "name": "Julien Morel",
+        "email": "julien.morel@jalon.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Sarah Benali",
+        "email": "sarah.benali@jalon.example"
+      }
+    ],
+    "subject": "Prérequis SSO avant extension aux filiales",
+    "date": "2026-10-01T10:14:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Julien,\n\nSuite à notre échange de la semaine dernière, je vous confirme la position de la DSI : nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID. C'est une exigence de notre politique de sécurité pour toute application qui héberge des données projet.\n\nPouvez-vous me dire si le SSO SAML est disponible, en préparation, ou inscrit sur une feuille de route datée ? J'aurais également besoin de savoir si un journal des connexions des utilisateurs peut être exporté.\n\nCordialement,\n\nLaurent Ferrand\nResponsable de la sécurité des systèmes d'information\nKeralis Assurances\n01 99 00 72 64\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-112",
+    "from": {
+      "name": "Laurent Ferrand",
+      "email": "laurent.ferrand@keralis.example"
+    }
+  },
+  {
+    "id": "mail-112",
+    "messageId": "<202610011102.02ee8a3e95a8@mail.jalon.example>",
+    "threadId": "thr-mail-112",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Prérequis SSO avant extension aux filiales",
+    "date": "2026-10-01T11:02:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Camille,\nLe RSSI de Keralis conditionne l'extension aux trois filiales (+250 sièges) au SSO SAML via Entra ID, et demande si le journal des connexions peut être exporté. Qu'est-ce que je peux lui répondre sur le calendrier ?\nJulien",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-006",
+        "name": "Prérequis SSO avant extension aux filiales.eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Julien Morel",
+      "email": "julien.morel@jalon.example"
+    }
+  },
+  {
+    "id": "mail-007",
+    "messageId": "<202610050803.d0087e979ba7@mail.nereis-ingenierie.example>",
+    "threadId": "thr-mail-007",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Réponse automatique : [Jalon] Votre demande n°48096 a été mise à jour",
+    "date": "2026-10-05T08:03:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": "auto-replied",
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nJe suis absente du bureau jusqu'au 12 octobre inclus, avec un accès limité à mes messages.\n\nPour toute urgence concernant les projets du pôle Énergie, merci de contacter Mathieu Roche (mathieu.roche@nereis-ingenierie.example).\n\nCordialement,\nPauline Garcia\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Pauline Garcia",
+      "email": "pauline.garcia@nereis-ingenierie.example"
+    }
+  },
+  {
+    "id": "mail-008",
+    "messageId": "<202610060921.46c60a68b7f2@mail.fontanel-ingenierie.example>",
+    "threadId": "thr-fontanel-msp",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Export au format MS Project",
+    "date": "2026-10-06T09:21:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nNous utilisons Jalon depuis le mois de mai pour nos plannings d'études et nous en sommes satisfaits.\n\nPetit souci : nos donneurs d'ordre (des équipementiers de rang 1) exigent que les plannings leur soient remis au format MS Project (.mpp). Je vois que vous savez importer un fichier MS Project, mais pas l'exporter. Est-ce prévu ?\n\nPour l'instant je ressaisis tout dans un MS Project que je garde uniquement pour ça.\n\nCordialement,\n\nRégis Fontanel\nGérant\nFontanel Ingénierie\n03 53 01 66 20\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    }
+  },
+  {
+    "id": "mail-009",
+    "messageId": "<202610081740.6c71960be9cd@mail.ellipse-rh.example>",
+    "threadId": "thr-mail-009",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Export des temps pour la facturation",
+    "date": "2026-10-08T17:40:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nChaque fin de mois nous facturons nos clients au temps passé. L'export CSV des temps fonctionne, mais il sort une ligne par saisie, sans le client ni le taux de la mission : je passe une demi-journée à tout retraiter dans Excel avant de pouvoir facturer.\n\nSerait-il possible d'avoir un export regroupé par client et par mission, avec le taux journalier ?\n\nMerci,\nJulie Marchand\nResponsable administrative et financière - Ellipse RH\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Julie Marchand",
+      "email": "julie.marchand@ellipse-rh.example"
+    }
+  },
+  {
+    "id": "mail-010",
+    "messageId": "<202610121055.a28d0a1f906a@mail.lorvennes-metropole.example>",
+    "threadId": "thr-mail-010",
+    "to": [
+      {
+        "name": "Facturation Jalon",
+        "email": "facturation@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Factures à déposer sur Chorus Pro",
+    "date": "2026-10-12T10:55:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Madame, Monsieur,\n\nNous accusons réception de votre facture F-2026-10-0412 transmise par courriel.\n\nNous vous rappelons que les factures adressées à la Métropole doivent être déposées sur le portail Chorus Pro, en indiquant le numéro d'engagement juridique (EJ 2026-004871) et le code service DSI-01. Les factures reçues par courriel ne peuvent pas être mises en paiement.\n\nPour vos prochaines échéances, merci de procéder directement au dépôt sur Chorus Pro.\n\nCordialement,\n\nService mandatement\nDirection des finances\nMétropole de Lorvennes\n",
+    "attachments": [],
+    "labels": ["INBOX", "facturation@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "facturation@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Service mandatement - Métropole de Lorvennes",
+      "email": "mandatement@lorvennes-metropole.example"
+    }
+  },
+  {
+    "id": "mail-011",
+    "messageId": "<202610131822.26ddddf5da17@mail.fondation-lumen.example>",
+    "threadId": "thr-mail-011",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Merci pour le nouveau Kanban",
+    "date": "2026-10-13T18:22:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour l'équipe,\n\nUn petit mot pour vous dire que le nouveau Kanban a changé la vie de nos coordinateurs : les couloirs par pays, c'est exactement ce qui nous manquait, et nos bénévoles s'y retrouvent enfin sans formation.\n\nBravo et merci !\n\nClaire Dumas\nCoordinatrice des programmes - Fondation Lumen\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Claire Dumas",
+      "email": "c.dumas@fondation-lumen.example"
+    }
+  },
+  {
+    "id": "mail-012",
+    "messageId": "<202610141108.0f31e49fd7bc@mail.sefora-events.example>",
+    "threadId": "thr-mail-012",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Récap hebdo pour nos clients",
+    "date": "2026-10-14T11:08:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Hello,\n\nNos clients (des directions de la communication de grands groupes) nous demandent un point chaque semaine sur l'organisation de leur événement. Aujourd'hui on l'écrit à la main à partir de Jalon.\n\nEst-ce qu'il serait possible d'envoyer automatiquement au client, chaque lundi matin, un récap : tâches terminées, prochaines échéances, points bloquants ? Sans qu'il ait besoin d'un compte, évidemment.\n\nOn gagnerait facilement 2 h par semaine et par chef de projet.\n\nMerci !\n\nAntoine Lacroix\nChef de projet - Sefora Événements\n06 39 98 12 77\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Antoine Lacroix",
+      "email": "antoine@sefora-events.example"
+    }
+  },
+  {
+    "id": "mail-013",
+    "messageId": "<202610160712.61b277c6d1d0@mail.growthpeak-seo.example>",
+    "threadId": "thr-mail-013",
+    "to": [
+      {
+        "name": null,
+        "email": "contact@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Doublez votre trafic organique en 90 jours 🚀",
+    "date": "2026-10-16T07:12:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nJ'ai analysé le site jalon.example : 37 pages présentent des erreurs SEO critiques et vos concurrents vous dépassent sur la requête « logiciel gestion de projet ».\n\nNous accompagnons déjà plus de 200 éditeurs SaaS B2B. Je vous propose un audit offert de 15 minutes cette semaine : il suffit de répondre à ce message avec vos disponibilités.\n\nLucas\nGrowth Manager - GrowthPeak\n\nPour ne plus recevoir nos messages, répondez STOP.\n",
+    "attachments": [],
+    "labels": ["INBOX", "contact@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "contact@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Lucas - GrowthPeak",
+      "email": "lucas@growthpeak-seo.example"
+    }
+  },
+  {
+    "id": "mail-106",
+    "messageId": "<202610161200.36ff8d6d73f7@mail.jalon.example>",
+    "threadId": "thr-mail-106",
+    "to": [
+      {
+        "name": "Toute l’équipe",
+        "email": "equipe@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Le replay du webinaire « Bien démarrer avec le Kanban 2 » est en ligne",
+    "date": "2026-10-16T12:00:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour à tous,\n\nLe replay du webinaire d'hier est en ligne sur le centre d'aide : 140 inscrits, 86 présents, et beaucoup de questions sur les couloirs et les filtres enregistrés.\n\nN'hésitez pas à le partager à vos clients !\nBérénice",
+    "attachments": [],
+    "labels": ["INBOX", "equipe@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "equipe@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Bérénice Caron",
+      "email": "berenice.caron@jalon.example"
+    }
+  },
+  {
+    "id": "mail-014",
+    "messageId": "<202610191436.430d8e6de84c@mail.inoxa.example>",
+    "threadId": "thr-mail-014",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Liens début-début et chemin critique dans le Gantt",
+    "date": "2026-10-19T14:36:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nSur nos projets de fabrication (skids, cuves), beaucoup de tâches démarrent en parallèle avec un décalage : la soudure commence 2 jours après le début de la découpe, par exemple. Aujourd'hui le Gantt ne gère que les liens fin-début, donc on bricole avec des jalons fictifs.\n\nAvez-vous prévu les liens début-début / fin-fin avec décalage, et l'affichage du chemin critique ? Sous MS Project on l'avait, c'est le principal regret de nos chefs de projet.\n\nCordialement,\n\nFranck Meunier\nResponsable méthodes\nInoxa Process\n02 61 91 30 54\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Franck Meunier",
+      "email": "franck.meunier@inoxa.example"
+    }
+  },
+  {
+    "id": "mail-015",
+    "messageId": "<202610201202.461f665e49d3@mail.archipel-archi.example>",
+    "threadId": "thr-mail-015",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Invités : cacher les commentaires internes",
+    "date": "2026-10-20T12:02:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nNous invitons nos maîtres d'ouvrage sur les projets pour qu'ils suivent l'avancement. Problème : ils voient tous les commentaires, y compris ceux échangés entre nous (\"le client va encore changer d'avis sur les menuiseries...\"). On a eu un petit incident la semaine dernière.\n\nPeut-on marquer un commentaire comme interne, ou limiter ce que voit un invité ?\n\nMerci,\nHugo Lambert\nArchitecte associé, Archipel Architectes\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Hugo Lambert",
+      "email": "h.lambert@archipel-archi.example"
+    }
+  },
+  {
+    "id": "mail-016",
+    "messageId": "<202610220915.ca1adbccdc9e@mail.thermae-be.example>",
+    "threadId": "thr-mail-016",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Re: [Jalon] Votre demande n°48137 a été mise à jour",
+    "date": "2026-10-22T09:15:00+02:00",
+    "inReplyTo": "<48137.3.reply@support.jalon.example>",
+    "references": ["<48137.3.reply@support.jalon.example>"],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Merci pour votre réponse rapide, l'astuce des jalons intermédiaires fonctionne bien en attendant.\n\nBonne journée !\nNadia\n\n> Bonjour Nadia,\n> Les liens début-début ne sont pas encore disponibles. En attendant, vous pouvez placer un jalon au début de la tâche A et lier la tâche B à ce jalon avec une durée de 2 jours.\n> L'équipe Support Jalon\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Nadia Benhamou",
+      "email": "n.benhamou@thermae-be.example"
+    }
+  },
+  {
+    "id": "mail-017",
+    "messageId": "<202610231627.7beb75088e57@mail.domotiq.example>",
+    "threadId": "thr-mail-017",
+    "to": [
+      {
+        "name": "Thomas Nguyen",
+        "email": "thomas.nguyen@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Mode hors connexion ?",
+    "date": "2026-10-23T16:27:00+02:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Thomas,\n\nNous réfléchissons à équiper nos 40 techniciens de l'appli Jalon (18 l'utilisent déjà en test) pour remplacer les fiches d'intervention papier. Le hic : une bonne partie des interventions se fait en sous-sol ou en local technique, sans réseau.\n\nEst-ce qu'un mode hors connexion est prévu, avec synchronisation quand le réseau revient ? C'est un peu la condition pour qu'on se lance.\n\nMerci,\nOlivier Perrin\nDirecteur technique - Domotiq Services\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-113",
+    "from": {
+      "name": "Olivier Perrin",
+      "email": "o.perrin@domotiq.example"
+    }
+  },
+  {
+    "id": "mail-113",
+    "messageId": "<202610260912.3a2cb142f6d3@mail.jalon.example>",
+    "threadId": "thr-mail-113",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Mode hors connexion ?",
+    "date": "2026-10-26T09:12:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Hello Camille,\nDomotiq veut équiper ses 40 techniciens de l'appli (18 l'utilisent en test aujourd'hui), mais le mode hors connexion est leur condition. Même demande que Ferrovia. Tu me dis ce que je peux leur dire ?\nThomas",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-017",
+        "name": "Mode hors connexion ?.eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Thomas Nguyen",
+      "email": "thomas.nguyen@jalon.example"
+    }
+  },
+  {
+    "id": "mail-018",
+    "messageId": "<202610261041.6114990a0901@mail.codalis.example>",
+    "threadId": "thr-mail-018",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Plusieurs points (Teams, récurrence, webhooks, facturation)",
+    "date": "2026-10-26T10:41:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Salut l'équipe Jalon,\n\nJe regroupe nos demandes, ce sera plus simple :\n\n1. On migre de Slack vers Teams en décembre (exigence d'un gros client). L'intégration Slack était top, il nous faudrait la même pour Teams.\n2. Tâches récurrentes : on a des rituels (revue sécu mensuelle, mise à jour des dépendances chaque lundi) qu'on recrée à la main à chaque fois.\n3. Webhooks : on voudrait déclencher notre CI quand une tâche passe en \"Prêt pour recette\". Vous avez quelque chose côté API ?\n4. Question facturation : si on passe en annuel, est-ce que la remise s'applique aussi aux sièges ajoutés en cours d'année ?\n\nMerci !\nMaxime\nCTO @ Codalis\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Maxime Girard",
+      "email": "maxime@codalis.example"
+    }
+  },
+  {
+    "id": "mail-019",
+    "messageId": "<202610271510.e50023ab9d6f@mail.nereis-ingenierie.example>",
+    "threadId": "thr-mail-019",
+    "to": [
+      {
+        "name": "Sarah Benali",
+        "email": "sarah.benali@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Vue Charge et absences (Lucca)",
+    "date": "2026-10-27T15:10:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Sarah,\n\nNos managers de pôle préparent les staffings du T1 dans la vue Charge, mais elle ne connaît pas les absences : congés, RTT, formations. Sur les 120 consultants du pôle Énergie, l'écart avec la réalité est énorme en décembre et en février.\n\nNous avons tout dans Lucca : un import des absences (même par fichier) ou une synchronisation serait idéal. Je crois savoir que c'est sur votre liste, avez-vous une échéance ?\n\nMerci,\n\nMathieu Roche\nDirecteur du pôle Énergie\nNéréis Ingénierie\n05 36 49 18 92\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-114",
+    "from": {
+      "name": "Mathieu Roche",
+      "email": "mathieu.roche@nereis-ingenierie.example"
+    }
+  },
+  {
+    "id": "mail-114",
+    "messageId": "<202610271630.183b49fb58ce@mail.jalon.example>",
+    "threadId": "thr-mail-114",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Vue Charge et absences (Lucca)",
+    "date": "2026-10-27T16:30:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Camille,\nNéréis aimerait importer les absences de Lucca dans la vue Charge (120 consultants au pôle Énergie). Mathieu Roche pense que c'est sur notre liste : c'est le cas ?\nSarah",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-019",
+        "name": "Vue Charge et absences (Lucca).eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Sarah Benali",
+      "email": "sarah.benali@jalon.example"
+    }
+  },
+  {
+    "id": "mail-020",
+    "messageId": "<202610290952.59f63a1dd254@mail.kiosque-conseil.example>",
+    "threadId": "thr-mail-020",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Accès spectateur pour nos clients",
+    "date": "2026-10-29T09:52:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nNos clients aimeraient suivre l'avancement de leur mission sans avoir à nous appeler. Les inviter comme membres nous coûte un siège chacun et leur donne accès à beaucoup trop de choses.\n\nUn accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire.\n\nCordialement,\n\nBertrand Kessler\nAssocié - Kiosque Conseil\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Bertrand Kessler",
+      "email": "bertrand.kessler@kiosque-conseil.example"
+    }
+  },
+  {
+    "id": "mail-021",
+    "messageId": "<202610301120.b49b5e369dcd@mail.terranova-coop.example>",
+    "threadId": "thr-mail-021",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Formation pour nos nouveaux arrivants",
+    "date": "2026-10-30T11:20:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nNous accueillons 6 nouveaux salariés en novembre. Proposez-vous une session de prise en main en visio, ou des tutoriels vidéo ? Et si c'est payant, à quel tarif ?\n\nMerci,\nIsabelle Rouxel\nCoopérative Terra Nova\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Isabelle Rouxel",
+      "email": "i.rouxel@terranova-coop.example"
+    }
+  },
+  {
+    "id": "mail-022",
+    "messageId": "<202611021444.c6a6890d0e91@mail.lorvennes-metropole.example>",
+    "threadId": "thr-mail-022",
+    "to": [
+      {
+        "name": "Sarah Benali",
+        "email": "sarah.benali@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Modèles de projet communs à toutes les directions",
+    "date": "2026-11-02T14:44:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Sarah,\n\nLes 14 directions qui utilisent Jalon montent leurs projets chacune à leur manière. Nous voudrions imposer une trame commune (phases, jalons de validation, comité de pilotage) : est-il possible de créer des modèles de projet gérés par l'administrateur et proposés à la création d'un projet ?\n\nAujourd'hui on duplique un projet \"type\", mais les dates et les personnes assignées suivent, c'est source d'erreurs.\n\nBien cordialement,\n\nCéline Fabre\nCheffe de projet PMO - Direction des systèmes d'information\nMétropole de Lorvennes\n02 61 91 77 08\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-115",
+    "from": {
+      "name": "Céline Fabre",
+      "email": "celine.fabre@lorvennes-metropole.example"
+    }
+  },
+  {
+    "id": "mail-115",
+    "messageId": "<202611021530.a7c597a9ea1b@mail.jalon.example>",
+    "threadId": "thr-mail-115",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Modèles de projet communs à toutes les directions",
+    "date": "2026-11-02T15:30:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Pour toi : la Métropole voudrait des modèles de projet gérés par l'administrateur pour ses 14 directions. C'est le compte qui a perdu 41 tâches supprimées fin octobre.\nSarah",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-022",
+        "name": "Modèles de projet communs à toutes les directions.eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Sarah Benali",
+      "email": "sarah.benali@jalon.example"
+    }
+  },
+  {
+    "id": "mail-023",
+    "messageId": "<202611030836.4769cf2942c9@mail.fontanel-ingenierie.example>",
+    "threadId": "thr-fontanel-msp",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Re: Export au format MS Project",
+    "date": "2026-11-03T08:36:00+01:00",
+    "inReplyTo": "<202610060921.46c60a68b7f2@mail.fontanel-ingenierie.example>",
+    "references": ["<202610060921.46c60a68b7f2@mail.fontanel-ingenierie.example>"],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nJe reviens vers vous car je n'ai eu qu'un accusé de réception et un ticket \"en attente\".\n\nNotre principal donneur d'ordre vient de nous rappeler que les plannings doivent être livrés en .mpp pour la revue de projet du 20 novembre. Je ne peux pas continuer à tout ressaisir à la main.\n\nPouvez-vous me donner une date ?\n\nRégis Fontanel\n\n> Le 6 oct. 2026 à 09:21, Régis Fontanel <r.fontanel@fontanel-ingenierie.example> a écrit :\n> Bonjour,\n> Nous utilisons Jalon depuis le mois de mai pour nos plannings d'études et nous en sommes satisfaits.\n> Petit souci : nos donneurs d'ordre (des équipementiers de rang 1) exigent que les plannings leur soient remis au format MS Project (.mpp). [...]\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    }
+  },
+  {
+    "id": "mail-024",
+    "messageId": "<202611051003.93cb774137ca@mail.hestia-retail.example>",
+    "threadId": "thr-mail-024",
+    "to": [
+      {
+        "name": "Sarah Benali",
+        "email": "sarah.benali@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Politique groupe : SSO obligatoire au 30/06/2027",
+    "date": "2026-11-05T10:03:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nPour information, le comité sécurité du groupe a validé une nouvelle règle : à partir du 30 juin 2027, toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC). Les applications non conformes seront retirées du catalogue groupe.\n\nJalon est concerné (220 utilisateurs). Pouvez-vous me confirmer votre calendrier sur ce sujet ?\n\nCordialement,\n\nStéphane Morin\nDSI adjoint - Hestia Retail\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-116",
+    "from": {
+      "name": "Stéphane Morin",
+      "email": "stephane.morin@hestia-retail.example"
+    }
+  },
+  {
+    "id": "mail-116",
+    "messageId": "<202611051040.2e78a316b136@mail.jalon.example>",
+    "threadId": "thr-mail-116",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Politique groupe : SSO obligatoire au 30/06/2027",
+    "date": "2026-11-05T10:40:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Camille,\nNouvelle règle chez Hestia : sans SSO au 30 juin 2027, Jalon sort de leur catalogue (220 utilisateurs, 76 k€ d'ARR). Je dois leur répondre sur le calendrier. On en parle ?\nSarah",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-024",
+        "name": "Politique groupe : SSO obligatoire au 30/06/2027.eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Sarah Benali",
+      "email": "sarah.benali@jalon.example"
+    }
+  },
+  {
+    "id": "mail-025",
+    "messageId": "<202611090658.d0220892d611@mail.mediaspro-partenaires.example>",
+    "threadId": "thr-mail-025",
+    "to": [
+      {
+        "name": null,
+        "email": "contact@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Publication sponsorisée - Guide 2027 des logiciels de gestion de projet",
+    "date": "2026-11-09T06:58:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nNous préparons notre « Guide 2027 des logiciels de gestion de projet », diffusé à 45 000 décideurs. Bonne nouvelle : Jalon a été présélectionné !\n\nPour figurer dans le classement final avec une fiche détaillée, une participation de 1 490 € HT est demandée. Offre valable jusqu'au 15 novembre.\n\nBien à vous,\nLa rédaction\n",
+    "attachments": [],
+    "labels": ["INBOX", "contact@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "contact@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Médias Pro Partenaires",
+      "email": "redaction@mediaspro-partenaires.example"
+    }
+  },
+  {
+    "id": "mail-103",
+    "messageId": "<202611100830.6408ff947972@mail.rencontres-produit-nantes.example>",
+    "threadId": "thr-mail-103",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Rencontres Produit Nantes : les inscriptions sont ouvertes",
+    "date": "2026-11-10T08:30:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": true,
+    "body": "Bonjour,\n\nLa prochaine édition des Rencontres Produit aura lieu le jeudi 21 janvier 2027 à Nantes. Au programme : discovery continue, roadmaps orientées résultats et retours d'expérience de PO.\n\nLes inscriptions sont ouvertes jusqu'au 15 janvier.\n\nÀ bientôt,\nL'équipe des Rencontres Produit\n\nSe désinscrire : répondez STOP.",
+    "attachments": [],
+    "labels": ["INBOX"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Rencontres Produit Nantes",
+      "email": "bonjour@rencontres-produit-nantes.example"
+    }
+  },
+  {
+    "id": "mail-026",
+    "messageId": "<202611111330.8f993b804373@mail.fondation-lumen.example>",
+    "threadId": "thr-mail-026",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Notifications : un résumé par jour ?",
+    "date": "2026-11-11T13:30:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nAvec 40 personnes sur les projets, je reçois un mail à chaque commentaire. Aujourd'hui, 11 novembre, jour férié, j'en ai déjà reçu 23...\n\nSerait-il possible de recevoir un seul mail récapitulatif par jour ?\n\nMerci,\nPaul Ngata\nResponsable logistique - Fondation Lumen\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Paul Ngata",
+      "email": "p.ngata@fondation-lumen.example"
+    }
+  },
+  {
+    "id": "mail-027",
+    "messageId": "<202611131140.1d83d1b550df@mail.keralis.example>",
+    "threadId": "thr-keralis-sso",
+    "to": [
+      {
+        "name": "Julien Morel",
+        "email": "julien.morel@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Re: Prérequis SSO avant extension aux filiales",
+    "date": "2026-11-13T11:40:00+01:00",
+    "inReplyTo": "<20261002180500.7c1e2a9b04d3@mail.jalon.example>",
+    "references": [
+      "<202610011014.716df2ef162b@mail.keralis.example>",
+      "<20261002180500.7c1e2a9b04d3@mail.jalon.example>"
+    ],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Julien,\n\nMerci pour votre réponse. \"Courant 2027\" ne me permet pas de planifier : notre comité d'architecture du 14 janvier doit statuer sur les outils retenus pour les filiales, et sans engagement daté sur le SSO, Jalon ne sera pas retenu.\n\nPouvez-vous obtenir une date de votre équipe produit avant fin novembre ?\n\nCordialement,\nLaurent Ferrand\n\n> Le 2 oct. 2026 à 18:05, Julien Morel <julien.morel@jalon.example> a écrit :\n> Bonjour Laurent,\n> Le SSO SAML est bien dans notre feuille de route, courant 2027. Je reviens vers vous dès que j'ai une date précise.\n> Le journal des connexions n'est pas exportable aujourd'hui.\n> Bien à vous,\n> Julien\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-117",
+    "from": {
+      "name": "Laurent Ferrand",
+      "email": "laurent.ferrand@keralis.example"
+    }
+  },
+  {
+    "id": "mail-117",
+    "messageId": "<202611131205.6c12099e21d2@mail.jalon.example>",
+    "threadId": "thr-mail-117",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Re: Prérequis SSO avant extension aux filiales",
+    "date": "2026-11-13T12:05:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Camille,\n« Courant 2027 » ne suffit pas à Keralis : sans date ferme pour le SSO, ils ne nous retiendront pas pour les filiales au comité du 14 janvier. Il me faut une date produit avant fin novembre.\nJulien",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-027",
+        "name": "Re: Prérequis SSO avant extension aux filiales.eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Julien Morel",
+      "email": "julien.morel@jalon.example"
+    }
+  },
+  {
+    "id": "mail-107",
+    "messageId": "<202611161805.d096c04c8d7a@mail.jalon.example>",
+    "threadId": "thr-mail-107",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      },
+      {
+        "name": "Romain Deschamps",
+        "email": "romain.deschamps@jalon.example"
+      },
+      {
+        "name": "Sarah Benali",
+        "email": "sarah.benali@jalon.example"
+      },
+      {
+        "name": "Julien Morel",
+        "email": "julien.morel@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Invitation : Comité produit mensuel - jeu. 3 déc. 2026 10:00 - 11:30",
+    "date": "2026-11-16T18:05:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Invitation : Comité produit mensuel\nJeudi 3 décembre 2026, de 10 h à 11 h 30, salle Loire\n\nOrdre du jour : bilan du cycle d'automne, roadmap du T1 2027, arbitrages du cycle hiver.\n\nAccepter · Peut-être · Refuser",
+    "attachments": [
+      {
+        "kind": "file",
+        "name": "invite.ics",
+        "mimeType": "text/calendar",
+        "sizeKB": 2
+      }
+    ],
+    "labels": ["INBOX"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Hélène Vidal",
+      "email": "helene.vidal@jalon.example"
+    }
+  },
+  {
+    "id": "mail-028",
+    "messageId": "<202611171112.bd67f5129da5@mail.ateliers-berthelot.example>",
+    "threadId": "thr-mail-028",
+    "to": [
+      {
+        "name": "Facturation Jalon",
+        "email": "facturation@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Changement de banque pour le prélèvement",
+    "date": "2026-11-17T11:12:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nSuite à notre changement de banque, merci de mettre à jour le mandat de prélèvement de notre abonnement.\n\nNouvelles coordonnées :\nTitulaire : SARL Ateliers Berthelot\nIBAN : FR76 1234 5678 9012 3456 7890 104\n\nMerci de me confirmer la prise en compte avant la prochaine échéance du 1er décembre.\n\nSandrine Berthelot\nGérante - Ateliers Berthelot\n02 61 91 45 03\n",
+    "attachments": [],
+    "labels": ["INBOX", "facturation@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "facturation@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Sandrine Berthelot",
+      "email": "compta@ateliers-berthelot.example"
+    }
+  },
+  {
+    "id": "mail-029",
+    "messageId": "<202611181755.c453c5788b2d@mail.altimance.example>",
+    "threadId": "thr-mail-029",
+    "to": [
+      {
+        "name": "Thomas Nguyen",
+        "email": "thomas.nguyen@jalon.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Marc Delaunay",
+        "email": "marc.delaunay@altimance.example"
+      }
+    ],
+    "subject": "Renouvellement de janvier",
+    "date": "2026-11-18T17:55:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Thomas,\n\nMerci pour notre point du 4 novembre. Pour être transparent avec vous : nous comparons Jalon avec Monday et Furious en vue du renouvellement du 15 janvier.\n\nLe Kanban et la saisie des temps nous conviennent, mais deux sujets pèsent lourd :\n\n1) La vue Charge ne tient compte ni des congés ni des temps partiels. Nos 12 managers refont les staffings dans Excel chaque semaine : l'outil ne sert pas à ce pour quoi nous l'avons acheté.\n2) L'export des temps pour la facturation client demande deux jours de retraitement par mois à notre ADV.\n\nSi vous avez une date crédible pour la prise en compte des absences dans la vue Charge, je suis prêt à défendre le renouvellement auprès de notre DAF (en copie). Sans visibilité d'ici mi-décembre, nous devrons trancher.\n\nCordialement,\n\nVincent Carrel\nDirecteur delivery - Altimance\n01 99 00 58 31\n",
+    "attachments": [],
+    "labels": [],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "attached",
+    "listAddress": null,
+    "embeddedIn": "mail-118",
+    "from": {
+      "name": "Vincent Carrel",
+      "email": "vincent.carrel@altimance.example"
+    }
+  },
+  {
+    "id": "mail-118",
+    "messageId": "<202611190840.0a36c1f6c92a@mail.jalon.example>",
+    "threadId": "thr-mail-118",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Renouvellement de janvier",
+    "date": "2026-11-19T08:40:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Camille,\nAltimance compare avec Monday et Furious pour le renouvellement du 15/01 (22,8 k€). Le directeur delivery est prêt à défendre le renouvellement si on lui donne une date crédible pour les absences dans la vue Charge, d'ici mi-décembre. On peut se caler un point cette semaine ?\nThomas",
+    "attachments": [
+      {
+        "kind": "message",
+        "messageRef": "mail-029",
+        "name": "Renouvellement de janvier.eml"
+      }
+    ],
+    "labels": ["INBOX", "transferts"],
+    "read": false,
+    "starred": true,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Thomas Nguyen",
+      "email": "thomas.nguyen@jalon.example"
+    }
+  },
+  {
+    "id": "mail-030",
+    "messageId": "<202611190905.504c5b8b4358@mail.jalon.example>",
+    "threadId": "thr-mail-030",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Fwd: Saisie hors connexion",
+    "date": "2026-11-19T09:05:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Salut Camille,\n\nJe te transfère le mail de Ferrovia, c'est la troisième fois qu'ils en parlent cette année. Pas de menace de départ, mais ils sont à 70 sièges et ça bloque l'usage terrain. Tu me dis si je peux leur donner une perspective ?\n\nThomas\n\n---------- Message transféré ---------\nDe : Didier Masson <d.masson@ferrovia-maintenance.example>\nDate : mar. 17 nov. 2026 à 16:42\nObjet : Saisie hors connexion\nÀ : Thomas Nguyen <thomas.nguyen@jalon.example>\n\nBonjour Thomas,\n\nNos techniciens interviennent en tunnel, en sous-station, en zone rurale. Hier encore, deux comptes rendus d'intervention ont été perdus parce que l'appli a perdu le réseau en cours de saisie. On revient au papier pour ces sites-là.\n\nLe mode hors connexion est-il enfin au programme ?\n\nDidier Masson\nResponsable maintenance\nFerrovia Maintenance\n",
+    "attachments": [],
+    "labels": ["INBOX"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Thomas Nguyen",
+      "email": "thomas.nguyen@jalon.example"
+    }
+  },
+  {
+    "id": "mail-102",
+    "messageId": "<202611200700.22ffef07504c@mail.lettre-produit.example>",
+    "threadId": "thr-mail-102",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "La Lettre Produit n° 112 : prioriser sans se fâcher avec les ventes",
+    "date": "2026-11-20T07:00:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": true,
+    "body": "Au sommaire cette semaine\n\n1. Prioriser sans se fâcher avec les ventes : trois rituels qui marchent, testés dans cinq éditeurs SaaS.\n2. RICE, MoSCoW ou score pondéré ? Ce que disent les équipes qui ont essayé les trois.\n3. Agenda : les rencontres produit de décembre à Paris, Lyon et Nantes.\n\nBonne lecture !\n\nVous recevez cette lettre car vous vous y êtes abonnée. Se désinscrire : répondez STOP.",
+    "attachments": [],
+    "labels": ["INBOX"],
+    "read": false,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "La Lettre Produit",
+      "email": "lettre@lettre-produit.example"
+    }
+  },
+  {
+    "id": "mail-031",
+    "messageId": "<202611200812.5122a19f6c81@mail.ardanel.example>",
+    "threadId": "thr-mail-031",
+    "to": [
+      {
+        "name": "Sarah Benali",
+        "email": "sarah.benali@jalon.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "subject": "Planning Gantt inutilisable depuis mardi",
+    "date": "2026-11-20T08:12:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Sarah,\n\nDepuis la mise à jour de mardi, le planning est devenu inutilisable sur nos chantiers : les plannings de plus de 1 500 tâches mettent plus d'une minute à s'ouvrir, quand ils s'ouvrent, et le navigateur se fige dès qu'on déplace une barre.\n\nNos 38 conducteurs de travaux ont ressorti les plannings Excel, c'est-à-dire exactement ce que nous voulions arrêter en vous choisissant. Un ticket a été ouvert dès mercredi par un de nos conducteurs de travaux.\n\nJ'ai besoin de savoir aujourd'hui : est-ce un bug identifié, quel est le délai de correction, et peut-on revenir à l'ancienne version en attendant ?\n\nNathalie Brun\nDirectrice des opérations\nGroupe Ardanel\n04 65 71 90 12\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": false,
+    "starred": true,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Nathalie Brun",
+      "email": "nathalie.brun@ardanel.example"
+    }
+  },
+  {
+    "id": "mail-104",
+    "messageId": "<202611230915.3a3529e4b804@mail.jalon.example>",
+    "threadId": "thr-mail-104",
+    "to": [
+      {
+        "name": "Toute l’équipe",
+        "email": "equipe@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Congés de fin d’année : vos dates avant le 1er décembre",
+    "date": "2026-11-23T09:15:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour à toutes et à tous,\n\nPensez à poser vos congés de fin d'année dans l'outil RH avant le 1er décembre, pour que chaque équipe puisse organiser ses permanences.\n\nPour rappel, les bureaux seront fermés le 24 décembre après-midi et le 31 décembre après-midi.\n\nMerci !\nFabien",
+    "attachments": [],
+    "labels": ["INBOX", "equipe@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "equipe@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Fabien Rocher",
+      "email": "fabien.rocher@jalon.example"
+    }
+  },
+  {
+    "id": "mail-105",
+    "messageId": "<202611231740.6a57b9ff7c7e@mail.jalon.example>",
+    "threadId": "thr-mail-105",
+    "to": [
+      {
+        "name": "Produit et tech",
+        "email": "produit-tech@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Revue de sprint jeudi 26/11 à 14 h",
+    "date": "2026-11-23T17:40:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Salut l'équipe,\n\nLa revue du sprint se tiendra jeudi 26/11 à 14 h, salle Erdre (et en visio pour ceux qui sont à distance). Au menu : le correctif du Gantt 2.0.1, l'import Excel et l'avancement des tâches récurrentes.\n\nAurélien",
+    "attachments": [],
+    "labels": ["INBOX", "produit-tech@"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "produit-tech@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Aurélien Tessier",
+      "email": "aurelien.tessier@jalon.example"
+    }
+  },
+  {
+    "id": "mail-101",
+    "messageId": "<202611240612.80070e1f364c@mail.maquettes-co.example>",
+    "threadId": "thr-mail-101",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Votre facture de novembre 2026",
+    "date": "2026-11-24T06:12:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Camille,\n\nVotre facture n° MC-2026-11-0457, d'un montant de 54,00 € TTC pour l'offre Équipe (3 éditeurs), est disponible dans votre espace client. Le prélèvement aura lieu le 1er décembre.\n\nMerci de votre confiance,\nL'équipe Maquettes & Co",
+    "attachments": [
+      {
+        "kind": "file",
+        "name": "facture-MC-2026-11-0457.pdf",
+        "mimeType": "application/pdf",
+        "sizeKB": 88
+      }
+    ],
+    "labels": ["INBOX"],
+    "read": true,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Maquettes & Co",
+      "email": "factures@maquettes-co.example"
+    }
+  },
+  {
+    "id": "mail-032",
+    "messageId": "<202611241026.4abcfe4a9bf3@mail.cc-troisvallons.example>",
+    "threadId": "thr-mail-032",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "État d’avancement mensuel pour les élus",
+    "date": "2026-11-24T10:26:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nLes élus du bureau communautaire souhaitent recevoir chaque mois un état d'avancement des 22 projets du mandat (travaux, voirie, numérique). Ils n'ont pas de compte Jalon et n'en veulent pas.\n\nExiste-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ? Aujourd'hui nous le faisons sous Word, à partir de copies d'écran.\n\nCordialement,\n\nÉlise Chauvin\nDirectrice générale adjointe des services\nCommunauté de communes des Trois Vallons\n05 36 49 61 20\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": false,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Élise Chauvin",
+      "email": "e.chauvin@cc-troisvallons.example"
+    }
+  },
+  {
+    "id": "mail-033",
+    "messageId": "<202611242247.f9ba9d509471@mail.fontanel-ingenierie.example>",
+    "threadId": "thr-mail-033",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Hélène Vidal",
+        "email": "helene.vidal@jalon.example"
+      }
+    ],
+    "subject": "Dernière relance avant résiliation - export MS Project",
+    "date": "2026-11-24T22:47:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Madame Vidal,\n\nJe me permets de vous écrire directement car votre support ne me répond plus que par des messages types.\n\nCela fait sept semaines que je demande l'export au format MS Project, par mail, par ticket et dans l'application. Nous avons dû payer un consultant pour ressaisir nos plannings avant la revue du 20 novembre.\n\nSi aucune date ne m'est donnée d'ici la fin de l'année, je résilierai notre abonnement et je ferai part de mon expérience autour de moi.\n\nRégis Fontanel\nGérant - Fontanel Ingénierie\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": false,
+    "starred": true,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    }
+  },
+  {
+    "id": "mail-034",
+    "messageId": "<202611251418.6dd97647ca45@mail.archipel-archi.example>",
+    "threadId": "thr-mail-034",
+    "to": [
+      {
+        "name": "Support Jalon",
+        "email": "support@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Gantt très lent sur le projet Médiathèque",
+    "date": "2026-11-25T14:18:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour,\n\nDepuis la nouvelle version, notre planning \"Médiathèque Jules-Verne\" (environ 900 tâches) met une vingtaine de secondes à s'afficher et le défilement est saccadé. Même après la mise à jour d'hier. Les petits projets vont bien.\n\nC'est un problème connu ?\n\nMerci,\nHugo Lambert\nArchipel Architectes\n",
+    "attachments": [],
+    "labels": ["INBOX", "support@"],
+    "read": false,
+    "starred": false,
+    "deliveredVia": "list",
+    "listAddress": "support@jalon.example",
+    "embeddedIn": null,
+    "from": {
+      "name": "Hugo Lambert",
+      "email": "h.lambert@archipel-archi.example"
+    }
+  },
+  {
+    "id": "mail-035",
+    "messageId": "<202611260934.6a43ce07c543@mail.logikis.example>",
+    "threadId": "thr-mail-035",
+    "to": [
+      {
+        "name": "Camille Martin",
+        "email": "camille.martin@jalon.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Merci pour l'atelier d'hier",
+    "date": "2026-11-26T09:34:00+01:00",
+    "inReplyTo": null,
+    "references": [],
+    "autoSubmitted": null,
+    "listUnsubscribe": false,
+    "body": "Bonjour Camille,\n\nMerci pour le temps passé hier avec notre équipe, c'était très utile de vous montrer nos usages au quotidien.\n\nComme promis, voici les participants pour le prochain atelier : Nina, Paul et Ahmed.\n\nBonne journée !\nNina Rousseau\nHead of Operations - Logikis\n",
+    "attachments": [],
+    "labels": ["INBOX"],
+    "read": false,
+    "starred": false,
+    "deliveredVia": "direct",
+    "listAddress": null,
+    "embeddedIn": null,
+    "from": {
+      "name": "Nina Rousseau",
+      "email": "nina.rousseau@logikis.example"
+    }
+  }
+]

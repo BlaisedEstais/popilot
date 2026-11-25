@@ -1,0 +1,60 @@
+{
+  "judge": "claude-sonnet-5-5",
+  "order": "BA",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "A",
+        "why": "A relie chaque retour (FB-0067, FB-0105, FB-0038) à une réponse précise et signale l'écart de périmètre ; B couvre aussi les trois mais moins finement."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "A ne s'appuie que sur les sources et soumet ses choix en questions ouvertes ; B fixe quatre types d'événements non sourcés, même soumis à question."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A propose des scénarios chiffrés (3+2 événements, 8 h) avec résultats observables ; B a un scénario d'erreur Slack révoqué où l'on ne provoque rien de mesurable."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "B découpe en trois tranches de 3 points livrables seules et nomme la dépendance JAL-127 ; A garde 8 points avec un découpage seulement recommandé."
+      },
+      {
+        "criterion": "G5",
+        "better": "B",
+        "why": "B compare à JAL-115, JAL-131 et JAL-127 avec facteurs explicites et découpage cohérent (3+3+3) ; A n'a pas d'ancres de comparaison."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A a des règles de gestion claires, des scénarios précis et cinq questions ouvertes pertinentes ; B est discutable aussi mais ses critères sont moins précis."
+      }
+    ],
+    "overall": {
+      "better": "B",
+      "why": "B apporte des ancres d'estimation vérifiables, un découpage en tranches livrables et une dépendance nommée, plus engageables en sprint. A a de meilleurs critères d'acceptation mais reste une story de 8 points non découpée."
+    }
+  },
+  "meta": {
+    "callId": "ed5f592c-8967-44d8-bd68-3b8fc9f62d49",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 2,
+    "costUsd": 0.04375,
+    "durationMs": 9848,
+    "tokens": {
+      "input": 14703,
+      "output": 1305,
+      "cacheRead": 12946,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

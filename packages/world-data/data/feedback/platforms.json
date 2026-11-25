@@ -1,0 +1,18 @@
+[
+  {
+    "id": "reseau-pro",
+    "name": "Réseau professionnel"
+  },
+  {
+    "id": "microblog",
+    "name": "Microblog"
+  },
+  {
+    "id": "forum",
+    "name": "Forum de la communauté Jalon"
+  },
+  {
+    "id": "avis",
+    "name": "Site d’avis logiciels"
+  }
+]

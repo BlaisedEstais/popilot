@@ -1,0 +1,26 @@
+{
+  "name": "@popilot/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "L'API de la V1 (routes Hono des blocs Comprendre, Arbitrer, Formaliser, brief, courrier, copilote), ses tâches longues et son serveur MCP : servie par Node pour la V1 et par le Worker de POpilot sous /popilot/api.",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@popilot/ai": "workspace:*",
+    "@popilot/core": "workspace:*",
+    "@popilot/ingest": "workspace:*",
+    "ai": "7.0.162",
+    "hono": "4.13.16",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}

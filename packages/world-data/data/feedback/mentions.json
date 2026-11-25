@@ -1,0 +1,97 @@
+[
+  {
+    "id": "men-001",
+    "platform": "reseau-pro",
+    "publishedAt": "2026-10-09T18:30:00+02:00",
+    "author": {
+      "name": "Margaux Lefèvre",
+      "handle": null,
+      "headline": "Directrice de clientèle chez Atelier Novembre"
+    },
+    "url": "https://reseau-pro.example/posts/margaux-lefevre-7731",
+    "title": null,
+    "rating": null,
+    "text": "Trois jours avec le nouveau Kanban de Jalon et toute l’agence a déjà ses couloirs par client. Le genre de mise à jour qui se voit tout de suite au quotidien. Bravo à l’équipe ! #gestiondeprojet",
+    "engagement": {
+      "reactions": 48,
+      "replies": 6,
+      "shares": 2
+    }
+  },
+  {
+    "id": "men-002",
+    "platform": "avis",
+    "publishedAt": "2026-10-21T11:00:00+02:00",
+    "author": {
+      "name": "Gwenaël L.",
+      "handle": null,
+      "headline": "Gérant · Paysagisme · 1 à 10 salariés"
+    },
+    "url": "https://avis-logiciels.example/jalon/avis/20431",
+    "title": "Simple et efficace",
+    "rating": 5,
+    "text": "Prise en main rapide, même pour les équipes sur le terrain. On suit nos chantiers d’entretien sans papier depuis un an.",
+    "engagement": {
+      "reactions": 3,
+      "replies": 0,
+      "shares": 0
+    }
+  },
+  {
+    "id": "men-003",
+    "platform": "microblog",
+    "publishedAt": "2026-10-29T07:52:00+01:00",
+    "author": {
+      "name": "Kevin Moreau",
+      "handle": "@kmoreau_elec",
+      "headline": "Électricien à Tours"
+    },
+    "url": "https://microblog.example/kmoreau_elec/status/88120",
+    "title": null,
+    "rating": null,
+    "text": "Troisième fois cette semaine que l’appli Jalon me déconnecte sur Android depuis la mise à jour 🙄 obligé de retaper mon mot de passe sur le chantier",
+    "engagement": {
+      "reactions": 4,
+      "replies": 1,
+      "shares": 0
+    }
+  },
+  {
+    "id": "men-005",
+    "platform": "microblog",
+    "publishedAt": "2026-11-05T13:40:00+01:00",
+    "author": {
+      "name": "Chantiers & Co",
+      "handle": "@chantiers_et_co",
+      "headline": "Entreprise générale du bâtiment"
+    },
+    "url": "https://microblog.example/chantiers_et_co/status/90412",
+    "title": null,
+    "rating": null,
+    "text": "On cherche un outil de planning pour nos chantiers (15 personnes). Quelqu’un utilise Jalon ? Retours bienvenus 🙏",
+    "engagement": {
+      "reactions": 1,
+      "replies": 3,
+      "shares": 0
+    }
+  },
+  {
+    "id": "men-004",
+    "platform": "forum",
+    "publishedAt": "2026-11-12T20:15:00+01:00",
+    "author": {
+      "name": "isa.rouxel",
+      "handle": "isa.rouxel",
+      "headline": null
+    },
+    "url": "https://communaute.jalon.example/t/import-excel-dates-inversees/1842",
+    "title": "Import Excel : les dates s’inversent",
+    "rating": null,
+    "text": "Bonjour à tous, quand j’importe notre plan de culture depuis Excel, les dates du début de mois sont inversées (le 03/11 devient le 11/03). Quelqu’un a une astuce en attendant le correctif ?",
+    "engagement": {
+      "reactions": 2,
+      "replies": 2,
+      "shares": 0
+    }
+  }
+]

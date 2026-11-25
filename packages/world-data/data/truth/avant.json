@@ -1,0 +1,916 @@
+{
+  "version": 1,
+  "note": "Correspondances de l’état « avant » avec la vérité terrain de data/demo/verite-terrain.json. Réservé aux tests et aux évals : jamais chargé par l’appli ni envoyé au modèle.",
+  "groupNeeds": [
+    {
+      "groupId": "G-01",
+      "needId": "GT-01"
+    },
+    {
+      "groupId": "G-02",
+      "needId": "GT-02"
+    },
+    {
+      "groupId": "G-03",
+      "needId": "GT-03"
+    },
+    {
+      "groupId": "G-04",
+      "needId": "GT-04"
+    },
+    {
+      "groupId": "G-05",
+      "needId": "GT-05"
+    },
+    {
+      "groupId": "G-06",
+      "needId": "GT-06"
+    },
+    {
+      "groupId": "G-07",
+      "needId": "GT-07"
+    },
+    {
+      "groupId": "G-08",
+      "needId": "GT-08"
+    },
+    {
+      "groupId": "G-09",
+      "needId": "GT-09"
+    },
+    {
+      "groupId": "G-10",
+      "needId": "GT-10"
+    },
+    {
+      "groupId": "G-11",
+      "needId": "GT-11"
+    },
+    {
+      "groupId": "G-12",
+      "needId": "GT-12"
+    },
+    {
+      "groupId": "G-13",
+      "needId": "GT-13"
+    },
+    {
+      "groupId": "G-14",
+      "needId": "GT-14"
+    },
+    {
+      "groupId": "G-15",
+      "needId": "GT-15"
+    },
+    {
+      "groupId": "G-16",
+      "needId": "GT-16"
+    },
+    {
+      "groupId": "G-17",
+      "needId": "GT-17"
+    },
+    {
+      "groupId": "G-18",
+      "needId": "GT-18"
+    },
+    {
+      "groupId": "G-19",
+      "needId": "GT-19"
+    },
+    {
+      "groupId": "G-21",
+      "needId": "GT-21"
+    },
+    {
+      "groupId": "G-22",
+      "needId": "GT-22"
+    }
+  ],
+  "requests": [
+    {
+      "requestId": "D-0001",
+      "sourceId": "mail-001.eml",
+      "needId": "GT-11"
+    },
+    {
+      "requestId": "D-0002",
+      "sourceId": "mail-002.eml",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0003",
+      "sourceId": "48107",
+      "needId": "GT-18"
+    },
+    {
+      "requestId": "D-0004",
+      "sourceId": "c-1001",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0005",
+      "sourceId": "c-1004",
+      "needId": "GT-12"
+    },
+    {
+      "requestId": "D-0006",
+      "sourceId": "note-01",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0007",
+      "sourceId": "note-01",
+      "needId": "GT-03"
+    },
+    {
+      "requestId": "D-0008",
+      "sourceId": "mail-003.eml",
+      "needId": "GT-08"
+    },
+    {
+      "requestId": "D-0009",
+      "sourceId": "rep-004",
+      "needId": "GT-08"
+    },
+    {
+      "requestId": "D-0010",
+      "sourceId": "48126",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0011",
+      "sourceId": "nps-0201",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0012",
+      "sourceId": "48133",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0013",
+      "sourceId": "c-1009",
+      "needId": "GT-09"
+    },
+    {
+      "requestId": "D-0014",
+      "sourceId": "48137",
+      "needId": "GT-10"
+    },
+    {
+      "requestId": "D-0015",
+      "sourceId": "nps-0203",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0016",
+      "sourceId": "c-1011",
+      "needId": "GT-13"
+    },
+    {
+      "requestId": "D-0017",
+      "sourceId": "mail-006.eml",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0018",
+      "sourceId": "mail-006.eml",
+      "needId": "GT-03"
+    },
+    {
+      "requestId": "D-0019",
+      "sourceId": "48142",
+      "needId": "GT-14"
+    },
+    {
+      "requestId": "D-0020",
+      "sourceId": "c-1013",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0021",
+      "sourceId": "mail-008.eml",
+      "needId": "GT-05"
+    },
+    {
+      "requestId": "D-0022",
+      "sourceId": "48150",
+      "needId": "GT-12"
+    },
+    {
+      "requestId": "D-0023",
+      "sourceId": "nps-0206",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0024",
+      "sourceId": "nps-0207",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0025",
+      "sourceId": "c-1019",
+      "needId": "GT-08"
+    },
+    {
+      "requestId": "D-0026",
+      "sourceId": "c-1021",
+      "needId": "GT-16"
+    },
+    {
+      "requestId": "D-0027",
+      "sourceId": "note-02",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0028",
+      "sourceId": "note-02",
+      "needId": "GT-03"
+    },
+    {
+      "requestId": "D-0029",
+      "sourceId": "mail-009.eml",
+      "needId": "GT-15"
+    },
+    {
+      "requestId": "D-0030",
+      "sourceId": "c-1024",
+      "needId": "GT-11"
+    },
+    {
+      "requestId": "D-0031",
+      "sourceId": "48161",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0032",
+      "sourceId": "48166",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0033",
+      "sourceId": "mail-010.eml",
+      "needId": "GT-17"
+    },
+    {
+      "requestId": "D-0034",
+      "sourceId": "c-1030",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0035",
+      "sourceId": "mail-012.eml",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0036",
+      "sourceId": "rep-001",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0037",
+      "sourceId": "48174",
+      "needId": "GT-09"
+    },
+    {
+      "requestId": "D-0038",
+      "sourceId": "note-03",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0039",
+      "sourceId": "note-04",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0040",
+      "sourceId": "mail-014.eml",
+      "needId": "GT-10"
+    },
+    {
+      "requestId": "D-0041",
+      "sourceId": "48185",
+      "needId": "GT-05"
+    },
+    {
+      "requestId": "D-0042",
+      "sourceId": "mail-015.eml",
+      "needId": "GT-14"
+    },
+    {
+      "requestId": "D-0043",
+      "sourceId": "c-1036",
+      "needId": "GT-21"
+    },
+    {
+      "requestId": "D-0044",
+      "sourceId": "48189",
+      "needId": "GT-08"
+    },
+    {
+      "requestId": "D-0045",
+      "sourceId": "note-05",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0046",
+      "sourceId": "c-1038",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0047",
+      "sourceId": "c-1041",
+      "needId": "GT-19"
+    },
+    {
+      "requestId": "D-0048",
+      "sourceId": "mail-017.eml",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0049",
+      "sourceId": "48193",
+      "needId": "GT-19"
+    },
+    {
+      "requestId": "D-0050",
+      "sourceId": "mail-018.eml",
+      "needId": "GT-09"
+    },
+    {
+      "requestId": "D-0051",
+      "sourceId": "mail-018.eml",
+      "needId": "GT-11"
+    },
+    {
+      "requestId": "D-0052",
+      "sourceId": "mail-018.eml",
+      "needId": "GT-18"
+    },
+    {
+      "requestId": "D-0053",
+      "sourceId": "48196",
+      "needId": "GT-19"
+    },
+    {
+      "requestId": "D-0054",
+      "sourceId": "48197",
+      "needId": "GT-03"
+    },
+    {
+      "requestId": "D-0055",
+      "sourceId": "mail-019.eml",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0056",
+      "sourceId": "48200",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0057",
+      "sourceId": "c-1045",
+      "needId": "GT-16"
+    },
+    {
+      "requestId": "D-0058",
+      "sourceId": "48204",
+      "needId": "GT-22"
+    },
+    {
+      "requestId": "D-0059",
+      "sourceId": "men-003",
+      "needId": "GT-19"
+    },
+    {
+      "requestId": "D-0060",
+      "sourceId": "nps-0211",
+      "needId": "GT-08"
+    },
+    {
+      "requestId": "D-0061",
+      "sourceId": "48207",
+      "needId": "GT-22"
+    },
+    {
+      "requestId": "D-0062",
+      "sourceId": "mail-020.eml",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0063",
+      "sourceId": "48209",
+      "needId": "GT-13"
+    },
+    {
+      "requestId": "D-0064",
+      "sourceId": "note-06",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0065",
+      "sourceId": "note-06",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0066",
+      "sourceId": "48215",
+      "needId": "GT-19"
+    },
+    {
+      "requestId": "D-0067",
+      "sourceId": "mail-022.eml",
+      "needId": "GT-12"
+    },
+    {
+      "requestId": "D-0068",
+      "sourceId": "c-1047",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0069",
+      "sourceId": "nps-0213",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0070",
+      "sourceId": "nps-0213",
+      "needId": "GT-19"
+    },
+    {
+      "requestId": "D-0071",
+      "sourceId": "mail-023.eml",
+      "needId": "GT-05"
+    },
+    {
+      "requestId": "D-0072",
+      "sourceId": "48219",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0073",
+      "sourceId": "rep-002",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0074",
+      "sourceId": "c-1050",
+      "needId": "GT-14"
+    },
+    {
+      "requestId": "D-0075",
+      "sourceId": "note-07",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0076",
+      "sourceId": "note-07",
+      "needId": "GT-15"
+    },
+    {
+      "requestId": "D-0077",
+      "sourceId": "48223",
+      "needId": "GT-21"
+    },
+    {
+      "requestId": "D-0078",
+      "sourceId": "mail-024.eml",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0079",
+      "sourceId": "48228",
+      "needId": "GT-11"
+    },
+    {
+      "requestId": "D-0080",
+      "sourceId": "nps-0215",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0081",
+      "sourceId": "nps-0216",
+      "needId": "GT-13"
+    },
+    {
+      "requestId": "D-0082",
+      "sourceId": "c-1052",
+      "needId": "GT-08"
+    },
+    {
+      "requestId": "D-0083",
+      "sourceId": "note-08",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0084",
+      "sourceId": "48231",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0085",
+      "sourceId": "note-09",
+      "needId": "GT-14"
+    },
+    {
+      "requestId": "D-0086",
+      "sourceId": "48236",
+      "needId": "GT-15"
+    },
+    {
+      "requestId": "D-0087",
+      "sourceId": "c-1058",
+      "needId": "GT-12"
+    },
+    {
+      "requestId": "D-0088",
+      "sourceId": "mail-026.eml",
+      "needId": "GT-08"
+    },
+    {
+      "requestId": "D-0089",
+      "sourceId": "c-1061",
+      "needId": "GT-05"
+    },
+    {
+      "requestId": "D-0090",
+      "sourceId": "note-10",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0091",
+      "sourceId": "note-10",
+      "needId": "GT-03"
+    },
+    {
+      "requestId": "D-0092",
+      "sourceId": "men-004",
+      "needId": "GT-22"
+    },
+    {
+      "requestId": "D-0093",
+      "sourceId": "48244",
+      "needId": "GT-17"
+    },
+    {
+      "requestId": "D-0094",
+      "sourceId": "mail-027.eml",
+      "needId": "GT-02"
+    },
+    {
+      "requestId": "D-0095",
+      "sourceId": "c-1063",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0096",
+      "sourceId": "c-1067",
+      "needId": "GT-18"
+    },
+    {
+      "requestId": "D-0097",
+      "sourceId": "48249",
+      "needId": "GT-03"
+    },
+    {
+      "requestId": "D-0098",
+      "sourceId": "nps-0217",
+      "needId": "GT-09"
+    },
+    {
+      "requestId": "D-0099",
+      "sourceId": "c-1070",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0100",
+      "sourceId": "48253",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0101",
+      "sourceId": "c-1072",
+      "needId": "GT-10"
+    },
+    {
+      "requestId": "D-0102",
+      "sourceId": "mail-029.eml",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0103",
+      "sourceId": "mail-029.eml",
+      "needId": "GT-15"
+    },
+    {
+      "requestId": "D-0104",
+      "sourceId": "nps-0219",
+      "needId": "GT-05"
+    },
+    {
+      "requestId": "D-0105",
+      "sourceId": "mail-030.eml",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0106",
+      "sourceId": "rep-003",
+      "needId": "GT-09"
+    },
+    {
+      "requestId": "D-0107",
+      "sourceId": "48258",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0108",
+      "sourceId": "nps-0220",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0109",
+      "sourceId": "mail-031.eml",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0110",
+      "sourceId": "nps-0221",
+      "needId": "GT-11"
+    },
+    {
+      "requestId": "D-0111",
+      "sourceId": "c-1075",
+      "needId": "GT-06"
+    },
+    {
+      "requestId": "D-0112",
+      "sourceId": "c-1077",
+      "needId": "GT-07"
+    },
+    {
+      "requestId": "D-0113",
+      "sourceId": "c-1079",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0114",
+      "sourceId": "48262",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0115",
+      "sourceId": "48263",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0116",
+      "sourceId": "mail-032.eml",
+      "needId": "GT-04"
+    },
+    {
+      "requestId": "D-0117",
+      "sourceId": "48268",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0118",
+      "sourceId": "nps-0222",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0119",
+      "sourceId": "mail-033.eml",
+      "needId": "GT-05"
+    },
+    {
+      "requestId": "D-0120",
+      "sourceId": "mail-034.eml",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0121",
+      "sourceId": "note-11",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0122",
+      "sourceId": "48272",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0123",
+      "sourceId": "nps-0224",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0124",
+      "sourceId": "c-1082",
+      "needId": "GT-01"
+    },
+    {
+      "requestId": "D-0125",
+      "sourceId": "c-1084",
+      "needId": "GT-15"
+    },
+    {
+      "requestId": "D-0126",
+      "sourceId": "48276",
+      "needId": "GT-01"
+    }
+  ],
+  "additions": [
+    {
+      "sourceId": "rep-001",
+      "channel": "form",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["rapports"],
+      "needIds": ["GT-04"],
+      "accountId": "ACC-023",
+      "note": null
+    },
+    {
+      "sourceId": "rep-002",
+      "channel": "form",
+      "type": "improvement",
+      "signals": ["quantified"],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["charge"],
+      "needIds": ["GT-06"],
+      "accountId": "ACC-018",
+      "note": null
+    },
+    {
+      "sourceId": "rep-003",
+      "channel": "form",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["projets-taches"],
+      "needIds": ["GT-09"],
+      "accountId": "ACC-032",
+      "note": null
+    },
+    {
+      "sourceId": "rep-004",
+      "channel": "form",
+      "type": "improvement",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["notifications"],
+      "needIds": ["GT-08"],
+      "accountId": "ACC-013",
+      "note": null
+    },
+    {
+      "sourceId": "men-001",
+      "channel": "social",
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": ["kanban"],
+      "needIds": [],
+      "accountId": "ACC-008",
+      "note": "Éloge public du Kanban 2, reconnaissable par le nom et l’entreprise de l’autrice."
+    },
+    {
+      "sourceId": "men-002",
+      "channel": "social",
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": ["projets-taches"],
+      "needIds": [],
+      "accountId": "ACC-027",
+      "note": "Avis 5/5 ; compte retrouvé par le prénom, l’initiale et le métier (probable, pas certain)."
+    },
+    {
+      "sourceId": "men-003",
+      "channel": "social",
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": ["mobile"],
+      "needIds": ["GT-19"],
+      "accountId": "ACC-028",
+      "note": "Même personne que c-1041 et nps-0201 (Kevin Moreau, Moreau Électricité), pendant le pic de fin octobre."
+    },
+    {
+      "sourceId": "men-004",
+      "channel": "social",
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "low",
+      "areas": ["integrations"],
+      "needIds": ["GT-22"],
+      "accountId": "ACC-039",
+      "note": "Même personne que 48204 (Isabelle Rouxel, Coopérative Terra Nova), sur le forum de la communauté."
+    },
+    {
+      "sourceId": "men-005",
+      "channel": "social",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Question d’une entreprise qui n’est pas cliente : piste commerciale, pas un retour produit."
+    },
+    {
+      "sourceId": "mail-101",
+      "channel": "email",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Facture d’un fournisseur de Camille."
+    },
+    {
+      "sourceId": "mail-102",
+      "channel": "email",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Lettre d’information (en-tête de désinscription)."
+    },
+    {
+      "sourceId": "mail-103",
+      "channel": "email",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Lettre d’information d’un événement."
+    },
+    {
+      "sourceId": "mail-104",
+      "channel": "email",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Message interne sans demande (congés)."
+    },
+    {
+      "sourceId": "mail-105",
+      "channel": "email",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Message interne sans demande (revue de sprint)."
+    },
+    {
+      "sourceId": "mail-106",
+      "channel": "email",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Message interne sans demande (replay d’un webinaire)."
+    },
+    {
+      "sourceId": "mail-107",
+      "channel": "email",
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "needIds": [],
+      "accountId": null,
+      "note": "Invitation à une réunion interne."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "AGT-01",
+    "employeeId": "EMP-07",
+    "name": "Manon Delcourt",
+    "email": "manon.delcourt@jalon.example",
+    "role": "lead",
+    "groupIds": ["GRP-N1", "GRP-N2"]
+  },
+  {
+    "id": "AGT-02",
+    "employeeId": "EMP-08",
+    "name": "Yacine Bouzid",
+    "email": "yacine.bouzid@jalon.example",
+    "role": "agent",
+    "groupIds": ["GRP-N1"]
+  },
+  {
+    "id": "AGT-03",
+    "employeeId": "EMP-09",
+    "name": "Gaël Kerjean",
+    "email": "gael.kerjean@jalon.example",
+    "role": "agent",
+    "groupIds": ["GRP-N2"]
+  },
+  {
+    "id": "AGT-04",
+    "employeeId": "EMP-10",
+    "name": "Sonia Perret",
+    "email": "sonia.perret@jalon.example",
+    "role": "agent",
+    "groupIds": ["GRP-FAC"]
+  }
+]

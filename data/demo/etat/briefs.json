@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "B-001",
+    "factsKey": "554edc8614d21b3c",
+    "source": "ai",
+    "createdAt": "2026-11-27T07:06:07.262Z",
+    "trigger": "auto",
+    "demoToday": "2026-11-27",
+    "points": [
+      {
+        "title": "Le Gantt v2 bloque Solvane et Groupe Ardanel",
+        "text": "11 retours sur les grands plannings Gantt depuis le 21 nov., contre 1 par semaine avant. Solvane Industries (117 504 € d’ARR) conditionne son renouvellement du 31/01 à un correctif daté. Aucune story rédigée.",
+        "factIds": [
+          "emergent:N-026",
+          "risque:ACC-002"
+        ],
+        "evidenceIds": [
+          "FB-0151",
+          "FB-0152",
+          "N-026"
+        ],
+        "link": {
+          "id": "besoin:N-026",
+          "label": "Voir le besoin",
+          "href": "/besoins?besoin=N-026"
+        }
+      },
+      {
+        "title": "Le SSO bloque 332 736 € de prospects",
+        "text": "3 prospects bloqués, dont Mutuelle Varenne (195 840 €) et Saint-Clarens (réponse le 11/12/2026), plus l’extension de Keralis Assurances. La story US-001 attend votre validation.",
+        "factIds": [
+          "ventes:JAL-134",
+          "stories"
+        ],
+        "evidenceIds": [
+          "FB-0119",
+          "JAL-134",
+          "US-001"
+        ],
+        "link": {
+          "id": "item:JAL-134",
+          "label": "Voir dans Priorisation",
+          "href": "/priorisation?item=JAL-134"
+        }
+      },
+      {
+        "title": "Must + Should : 186 points pour 64",
+        "text": "Même sans Could, le cycle hiver déborde de 122 points. 12 items Must ou Should ne tiennent pas et sont à repasser en Could, en Won’t ou à découper.",
+        "factIds": [
+          "capacite"
+        ],
+        "evidenceIds": [
+          "JAL-134",
+          "N-026"
+        ],
+        "link": {
+          "id": "vue:capacite",
+          "label": "MoSCoW et capacité",
+          "href": "/priorisation?vue=moscow"
+        }
+      },
+      {
+        "title": "Altimance menace de partir au 15 janvier",
+        "text": "Renouvellement dans 49 jours, nouveau DAF qui revoit les abonnements. En cause : la vue Charge sans absences (8e) et l’export des temps (11e), tous deux hors capacité.",
+        "factIds": [
+          "risque:ACC-007"
+        ],
+        "evidenceIds": [
+          "FB-0131",
+          "N-011",
+          "N-019"
+        ],
+        "link": {
+          "id": "retour:FB-0131",
+          "label": "Voir le retour",
+          "href": "/feedbacks?fb=FB-0131"
+        }
+      },
+      {
+        "title": "Le journal d’audit bloque aussi Varenne et Saint-Clarens",
+        "text": "2 prospects bloqués pour 251 136 € d’ARR potentiel, plus Keralis. Il est 2e au classement mais seulement en Should.",
+        "factIds": [
+          "ventes:JAL-135"
+        ],
+        "evidenceIds": [
+          "FB-0117",
+          "JAL-135"
+        ],
+        "link": {
+          "id": "item:JAL-135",
+          "label": "Voir dans Priorisation",
+          "href": "/priorisation?item=JAL-135"
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "question": "Valider le Gantt grands plannings en Must et rédiger sa story aujourd’hui ?",
+        "stakes": "Solvane Industries, 117 504 € d’ARR, renouvelle le 31/01 sous condition d’un correctif daté ; 299 472 € d’ARR concerné en tout.",
+        "factIds": [
+          "emergent:N-026",
+          "risque:ACC-002"
+        ],
+        "link": {
+          "id": "rediger:N-026",
+          "label": "Rédiger la story",
+          "href": "/stories?item=N-026"
+        }
+      },
+      {
+        "question": "Quels Should garder pour tenir 64 points : journal d’audit ou besoins d’Altimance ?",
+        "stakes": "Le journal d’audit débloque 251 136 € potentiels ; Altimance, 22 800 € d’ARR, renouvelle dans 49 jours.",
+        "factIds": [
+          "capacite",
+          "ventes:JAL-135",
+          "risque:ACC-007"
+        ],
+        "link": {
+          "id": "vue:capacite",
+          "label": "MoSCoW et capacité",
+          "href": "/priorisation?vue=moscow"
+        }
+      },
+      {
+        "question": "Valider la story US-001 du SSO pour ce cycle ?",
+        "stakes": "332 736 € d’ARR potentiel bloqué et l’appel d’offres de Saint-Clarens à rendre le 11/12/2026.",
+        "factIds": [
+          "ventes:JAL-134",
+          "stories"
+        ],
+        "link": {
+          "id": "story:US-001",
+          "label": "Voir la story",
+          "href": "/stories?story=US-001"
+        }
+      }
+    ],
+    "ai": {
+      "callId": "0dd4feed-a230-4c74-a9f1-d3fad8d492f3",
+      "task": "daily_brief",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.074741,
+      "durationMs": 10997,
+      "tokens": {
+        "input": 7004,
+        "output": 1189,
+        "cacheRead": 0,
+        "cacheWrite": 4589,
+        "reasoning": 0
+      }
+    },
+    "failure": null,
+    "verification": {
+      "figures": 30,
+      "ids": 29,
+      "links": 8,
+      "repairs": []
+    },
+    "facts": [
+      {
+        "id": "emergent:N-026",
+        "kind": "emergent",
+        "title": "Besoin émergent : Ouvrir et manipuler vite les grands plannings Gantt",
+        "lines": [
+          "Besoin « Ouvrir et manipuler vite les grands plannings Gantt » (N-026) : émergent. 11 occurrences du 21 nov. au 27 nov., contre 1 par semaine en moyenne sur les 4 semaines précédentes. Règle : au moins 3 occurrences sur les 7 derniers jours et au moins 2 fois la moyenne des 4 semaines d’avant.",
+          "En tout : 15 retours de 9 comptes clients, dont 2 Enterprise (Groupe Ardanel et Solvane Industries) ; 299 472 € d’ARR concerné.",
+          "Organisations bloquées maintenant (urgence critique) : Groupe Ardanel et Solvane Industries ; qui menacent de partir : Solvane Industries.",
+          "Item « Ouvrir et manipuler vite les grands plannings Gantt » (N-026) : 1er au classement pondéré, Must (proposé par l’IA), 13 points d’effort.",
+          "Aucune story rédigée pour cet item."
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0152",
+            "FB-0151",
+            "FB-0155",
+            "FB-0153",
+            "FB-0159"
+          ],
+          "needIds": [
+            "N-026"
+          ],
+          "itemIds": [
+            "N-026"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "besoin:N-026",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-026"
+          },
+          {
+            "id": "item:N-026",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=N-026"
+          },
+          {
+            "id": "rediger:N-026",
+            "label": "Rédiger la story",
+            "href": "/stories?item=N-026"
+          }
+        ],
+        "salience": 100,
+        "required": true,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Tendance émergente : Ouvrir et manipuler vite les grands plannings Gantt",
+          "text": "11 retours en 7 jours, contre 1 par semaine avant ; 9 comptes dont 2 Enterprise. 1er au classement, Must.",
+          "decision": {
+            "question": "Lancer la story de « Ouvrir et manipuler vite les grands plannings Gantt » ?",
+            "stakes": "11 retours en 7 jours contre 1 par semaine avant ; 1er au classement, Must.",
+            "linkId": "rediger:N-026"
+          }
+        }
+      },
+      {
+        "id": "capacite",
+        "kind": "capacite",
+        "title": "Le cycle déborde",
+        "lines": [
+          "Cycle « Cycle hiver : 30 nov. 2026 → 8 janv. 2027 (congés de fin d’année déduits) » : 64 points de capacité.",
+          "Must : 26 points (41 % du cycle, plafond DSDM de 60 % : 38,4 points) ; Must + Should : 186 points (291 %, plafond de 80 % : 51,2 points) ; avec les Could : 270 points (422 %).",
+          "Items par catégorie : 2 Must, 15 Should, 12 Could, 4 Won’t.",
+          "12 items Must ou Should ne tiennent pas dans la capacité, en suivant le classement.",
+          "Must + Should : 186 points pour un cycle de 64 points : même sans aucun Could, le cycle déborde de 122 points. Ne tiennent pas, en suivant le classement : « Appli mobile : mode hors-ligne (consultation et saisie) », « Appli Android : déconnexions intempestives », « Vue Charge : prise en compte des absences et des temps partiels », « Invités : masquer les temps passés et les commentaires internes », « Modèles de projet réutilisables », « Facturer au temps passé sans retraitement », « Projet d’exemple à la création du compte », « Imprimer le planning Gantt lisiblement », « Checklist de démarrage dans l’appli », « Récupérer des tâches supprimées par erreur », « Index manquants sur la table des temps passés », « Mettre à jour le framework front (fin de support en mars 2027) » ; à repasser en Could ou en Won’t pour ce cycle, ou à découper."
+        ],
+        "evidence": {
+          "feedbackIds": [],
+          "needIds": [],
+          "itemIds": [
+            "JAL-134",
+            "N-026"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "vue:capacite",
+            "label": "MoSCoW et capacité",
+            "href": "/priorisation?vue=moscow"
+          }
+        ],
+        "salience": 90,
+        "required": true,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Le cycle déborde",
+          "text": "Must + Should : 186 points pour un cycle de 64 (plafond de 80 % : 51,2 points).",
+          "decision": {
+            "question": "Que sortir du cycle pour qu’il tienne ?",
+            "stakes": "Must + Should : 186 points pour un cycle de 64.",
+            "linkId": "vue:capacite"
+          }
+        }
+      },
+      {
+        "id": "ventes:JAL-134",
+        "kind": "ventes",
+        "title": "Ventes bloquées : SSO SAML 2.0 (Entra ID, Okta, Google Workspace)",
+        "lines": [
+          "Item « SSO SAML 2.0 (Entra ID, Okta, Google Workspace) » (JAL-134) : 3e au classement pondéré, Must (proposé par l’IA), 13 points d’effort.",
+          "4 organisations bloquées par cet item : 3 prospects et 1 client.",
+          "3 prospects bloqués, 332 736 € d’ARR potentiel : Mutuelle Varenne (195 840 € ; Proposition envoyée, bloquée au questionnaire sécurité) ; Groupe Teknéo (81 600 € ; Démo faite, en comparaison avec Wrike) ; Ville de Saint-Clarens (55 296 € ; Appel d'offres : réponse à rendre le 11/12/2026).",
+          "1 extension bloquée chez un client : Keralis Assurances (Enterprise, 96 768 € d’ARR ; note du CSM : Extension à trois filiales envisagée (+250 sièges) si SSO SAML et journal d'audit).",
+          "Résumé du dernier retour par l’analyse (IA, FB-0119) : « Une filiale demande une date d'engagement produit pour le SSO, faute de quoi Jalon ne sera pas retenu pour l'extension. »"
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0119",
+            "FB-0117",
+            "FB-0068",
+            "FB-0042",
+            "FB-0024",
+            "FB-0010"
+          ],
+          "needIds": [
+            "N-006"
+          ],
+          "itemIds": [
+            "JAL-134"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:JAL-134",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-134"
+          },
+          {
+            "id": "besoin:N-006",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-006"
+          }
+        ],
+        "salience": 85,
+        "required": true,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Ventes bloquées : SSO SAML 2.0",
+          "text": "3 prospects, 332 736 € d’ARR potentiel (Mutuelle Varenne, Groupe Teknéo et Ville de Saint-Clarens). 3e au classement, Must.",
+          "decision": null
+        }
+      },
+      {
+        "id": "risque:ACC-007",
+        "kind": "risque",
+        "title": "Compte à risque : Altimance",
+        "lines": [
+          "Altimance (Business, 95 sièges, 22 800 € d’ARR) : renouvellement le 15 janvier 2027, dans 49 jours.",
+          "3 retours signalent un risque de départ (mail, note commerciale et NPS), le dernier le 18 nov. ; 5 retours négatifs sur 5 canaux en 90 jours.",
+          "Résumé de ce dernier signal par l’analyse (IA, FB-0131) : « Client en renouvellement le 15 janvier menacé de départ : la vue Charge ignore congés et temps partiels, et l'export des temps demande un retraitement mensuel. »",
+          "Besoins en cause : « Tenir compte des absences dans la capacité » (N-011), item JAL-145, 8e au classement pondéré, Should (proposé par l’IA), 13 points d’effort ; « Facturer au temps passé sans retraitement » (N-019), item N-019, 11e au classement pondéré, Should (proposé par l’IA), 8 points d’effort.",
+          "Note du CSM : Renouvellement le 15/01/2027. Le sponsor (directeur des opérations) est parti en septembre ; le nouveau DAF revoit tous les abonnements."
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0131",
+            "FB-0098",
+            "FB-0036",
+            "FB-0157",
+            "FB-0017"
+          ],
+          "needIds": [
+            "N-011",
+            "N-019"
+          ],
+          "itemIds": [
+            "JAL-145",
+            "N-019"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:JAL-145",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-145"
+          },
+          {
+            "id": "besoin:N-011",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-011"
+          },
+          {
+            "id": "retour:FB-0131",
+            "label": "Voir le retour",
+            "href": "/feedbacks?fb=FB-0131"
+          }
+        ],
+        "salience": 80,
+        "required": true,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Compte à risque : Altimance",
+          "text": "3 signaux de départ (mail, note commerciale et NPS) ; renouvellement le 15 janvier 2027, dans 49 jours ; 22 800 € d’ARR. En cause : « Tenir compte des absences dans la capacité ».",
+          "decision": {
+            "question": "Avancer « Vue Charge » pour garder Altimance ?",
+            "stakes": "22 800 € d’ARR, renouvellement le 15 janvier 2027 (dans 49 jours) ; 3 signaux de départ.",
+            "linkId": "item:JAL-145"
+          }
+        }
+      },
+      {
+        "id": "retours",
+        "kind": "retours",
+        "title": "Retours du 21 nov. au 27 nov. (7 derniers jours)",
+        "lines": [
+          "21 retours du 21 nov. au 27 nov. (7 derniers jours) : 4 mails, 8 tickets, 5 commentaires in-app, 3 réponses NPS et 1 note commerciale.",
+          "Selon l’analyse : 12 bugs, 3 demandes de fonctionnalité, 1 demande d’amélioration, 2 éloges et 3 messages sans retour produit.",
+          "Besoins qui reviennent le plus : « Ouvrir et manipuler vite les grands plannings Gantt » (N-026), 11 retours ; « Partager l’avancement d’un projet avec ses clients » (N-002), 1 retour ; « Utiliser l’appli mobile sans réseau » (N-004), 1 retour."
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0159",
+            "FB-0158",
+            "FB-0157",
+            "FB-0156",
+            "FB-0155",
+            "FB-0154",
+            "FB-0153",
+            "FB-0152"
+          ],
+          "needIds": [
+            "N-026",
+            "N-002",
+            "N-004"
+          ],
+          "itemIds": [
+            "N-026",
+            "JAL-118",
+            "JAL-124"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "vue:feedbacks",
+            "label": "Feedbacks",
+            "href": "/feedbacks"
+          },
+          {
+            "id": "besoin:N-026",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-026"
+          }
+        ],
+        "salience": 70,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Ce qui a changé cette semaine",
+          "text": "21 retours en 7 jours (4 mails, 8 tickets, 5 commentaires in-app, 3 réponses NPS et 1 note commerciale), dont 11 retours sur « Ouvrir et manipuler vite les grands plannings Gantt ».",
+          "decision": null
+        }
+      },
+      {
+        "id": "stories",
+        "kind": "stories",
+        "title": "Stories à valider",
+        "lines": [
+          "2 stories attendent votre validation : US-001 « Connexion unique SAML 2.0 via l’annuaire Entra ID de l’entreprise » (brouillon de Boussole, 13 points, item JAL-134) ; US-002 « Partager l’avancement d’un projet avec un client sans compte Jalon » (brouillon de Boussole, 13 points, item JAL-118)."
+        ],
+        "evidence": {
+          "feedbackIds": [],
+          "needIds": [],
+          "itemIds": [
+            "JAL-134",
+            "JAL-118"
+          ],
+          "storyIds": [
+            "US-001",
+            "US-002"
+          ]
+        },
+        "links": [
+          {
+            "id": "story:US-001",
+            "label": "Voir la story",
+            "href": "/stories?story=US-001"
+          },
+          {
+            "id": "story:US-002",
+            "label": "Voir la story",
+            "href": "/stories?story=US-002"
+          }
+        ],
+        "salience": 60,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Stories à valider",
+          "text": "US-001 « Connexion unique SAML 2.0 via l’annuaire Entra ID de l’entreprise » ; US-002 « Partager l’avancement d’un projet avec un client sans compte Jalon ».",
+          "decision": {
+            "question": "Valider la story « Connexion unique SAML 2.0 via l’annuaire Entra ID de l’entreprise » ?",
+            "stakes": "13 points, brouillon de Boussole, pour « SSO SAML 2.0 ».",
+            "linkId": "story:US-001"
+          }
+        }
+      },
+      {
+        "id": "risque:ACC-002",
+        "kind": "risque",
+        "title": "Compte à risque : Solvane Industries",
+        "lines": [
+          "Solvane Industries (Enterprise, 360 sièges, 117 504 € d’ARR) : renouvellement le 31 janvier 2027, dans 65 jours.",
+          "1 retour signale un risque de départ (note commerciale), le dernier le 25 nov. ; 3 retours négatifs sur 2 canaux en 90 jours.",
+          "Résumé de ce dernier signal par l’analyse (IA, FB-0151) : « Un programme P8 de 2 400 tâches est bloqué depuis Gantt v2 chez Solvane, qui conditionne son renouvellement du 31/01 à un correctif daté. »",
+          "Besoins en cause : « Ouvrir et manipuler vite les grands plannings Gantt » (N-026), item N-026, 1er au classement pondéré, Must (proposé par l’IA), 13 points d’effort.",
+          "Note du CSM : Programmes d'industrialisation suivis sur le Gantt (jusqu'à 2 400 tâches). La filiale britannique (Coventry) est sur le même compte. Renouvellement le 31/01/2027."
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0151",
+            "FB-0145",
+            "FB-0141"
+          ],
+          "needIds": [
+            "N-026"
+          ],
+          "itemIds": [
+            "N-026"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:N-026",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=N-026"
+          },
+          {
+            "id": "besoin:N-026",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-026"
+          },
+          {
+            "id": "retour:FB-0151",
+            "label": "Voir le retour",
+            "href": "/feedbacks?fb=FB-0151"
+          }
+        ],
+        "salience": 44,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Compte à risque : Solvane Industries",
+          "text": "1 signal de départ (note commerciale) ; renouvellement le 31 janvier 2027, dans 65 jours ; 117 504 € d’ARR. En cause : « Ouvrir et manipuler vite les grands plannings Gantt ».",
+          "decision": {
+            "question": "Tenir « Ouvrir et manipuler vite les grands plannings Gantt » dans le cycle pour garder Solvane Industries ?",
+            "stakes": "117 504 € d’ARR, renouvellement le 31 janvier 2027 (dans 65 jours) ; 1 signal de départ.",
+            "linkId": "item:N-026"
+          }
+        }
+      },
+      {
+        "id": "risque:ACC-006",
+        "kind": "risque",
+        "title": "Compte à risque : Hestia Retail",
+        "lines": [
+          "Hestia Retail (Enterprise, 220 sièges, 76 032 € d’ARR) : renouvellement le 30 avril 2027, dans 154 jours.",
+          "1 retour signale un risque de départ (mail), le dernier le 5 nov. ; 1 retour négatif sur 1 canal en 90 jours.",
+          "Résumé de ce dernier signal par l’analyse (IA, FB-0101) : « Le DSI adjoint d'un client (220 utilisateurs) demande le calendrier de mise en conformité de Jalon avec le SSO Entra ID, exigé par le groupe au 30/06/2027 sous peine de retrait du catalogue. »",
+          "Besoins en cause : « Se connecter avec le compte de l’entreprise (SSO) » (N-006), item JAL-134, 3e au classement pondéré, Must (proposé par l’IA), 13 points d’effort ; « Recevoir les notifications projet dans Microsoft Teams » (N-001), item JAL-141, 15e au classement pondéré, Could (proposé par l’IA), 20 points d’effort ; « Tracer et exporter les actions sensibles » (N-007), item JAL-135, 2e au classement pondéré, Should (proposé par l’IA), 13 points d’effort."
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0101",
+            "FB-0122"
+          ],
+          "needIds": [
+            "N-006",
+            "N-001",
+            "N-007"
+          ],
+          "itemIds": [
+            "JAL-134",
+            "JAL-141",
+            "JAL-135"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:JAL-134",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-134"
+          },
+          {
+            "id": "besoin:N-006",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-006"
+          },
+          {
+            "id": "retour:FB-0101",
+            "label": "Voir le retour",
+            "href": "/feedbacks?fb=FB-0101"
+          }
+        ],
+        "salience": 43,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Compte à risque : Hestia Retail",
+          "text": "1 signal de départ (mail) ; renouvellement le 30 avril 2027, dans 154 jours ; 76 032 € d’ARR. En cause : « Se connecter avec le compte de l’entreprise ».",
+          "decision": {
+            "question": "Tenir « SSO SAML 2.0 » dans le cycle pour garder Hestia Retail ?",
+            "stakes": "76 032 € d’ARR, renouvellement le 30 avril 2027 (dans 154 jours) ; 1 signal de départ.",
+            "linkId": "item:JAL-134"
+          }
+        }
+      },
+      {
+        "id": "risque:ACC-022",
+        "kind": "risque",
+        "title": "Compte à risque : Fontanel Ingénierie",
+        "lines": [
+          "Fontanel Ingénierie (Pro, 7 sièges, 840 € d’ARR) : renouvellement le 11 mai 2027, dans 165 jours.",
+          "1 retour signale un risque de départ (mail), le dernier le 24 nov. ; 5 retours négatifs sur 4 canaux en 90 jours.",
+          "Résumé de ce dernier signal par l’analyse (IA, FB-0147) : « Un gérant client demande depuis sept semaines un export des plannings au format MS Project et menace de résilier avant la fin de l'année. »",
+          "Besoins en cause : « Remettre les plannings au format MS Project » (N-017), item N-017, 22e au classement pondéré, Could (proposé par l’IA), 8 points d’effort.",
+          "Note du CSM : Gérant très présent (Régis Fontanel). Ses donneurs d'ordre industriels exigent des plannings au format MS Project."
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0147",
+            "FB-0132",
+            "FB-0116",
+            "FB-0095",
+            "FB-0062"
+          ],
+          "needIds": [
+            "N-017"
+          ],
+          "itemIds": [
+            "N-017"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:N-017",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=N-017"
+          },
+          {
+            "id": "besoin:N-017",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-017"
+          },
+          {
+            "id": "retour:FB-0147",
+            "label": "Voir le retour",
+            "href": "/feedbacks?fb=FB-0147"
+          }
+        ],
+        "salience": 42,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Compte à risque : Fontanel Ingénierie",
+          "text": "1 signal de départ (mail) ; renouvellement le 11 mai 2027, dans 165 jours ; 840 € d’ARR. En cause : « Remettre les plannings au format MS Project ».",
+          "decision": {
+            "question": "Avancer « Remettre les plannings au format MS Project » pour garder Fontanel Ingénierie ?",
+            "stakes": "840 € d’ARR, renouvellement le 11 mai 2027 (dans 165 jours) ; 1 signal de départ.",
+            "linkId": "item:N-017"
+          }
+        }
+      },
+      {
+        "id": "ventes:JAL-135",
+        "kind": "ventes",
+        "title": "Ventes bloquées : Journal d’audit des actions sensibles",
+        "lines": [
+          "Item « Journal d’audit des actions sensibles » (JAL-135) : 2e au classement pondéré, Should (proposé par l’IA), 13 points d’effort.",
+          "3 organisations bloquées par cet item : 2 prospects et 1 client.",
+          "2 prospects bloqués, 251 136 € d’ARR potentiel : Mutuelle Varenne (195 840 € ; Proposition envoyée, bloquée au questionnaire sécurité) ; Ville de Saint-Clarens (55 296 € ; Appel d'offres : réponse à rendre le 11/12/2026).",
+          "1 extension bloquée chez un client : Keralis Assurances (Enterprise, 96 768 € d’ARR ; note du CSM : Extension à trois filiales envisagée (+250 sièges) si SSO SAML et journal d'audit).",
+          "Résumé du dernier retour par l’analyse (IA, FB-0117) : « Un commercial signale qu'un appel d'offres de la Ville de Saint-Clarens (180 sièges, ≈ 55 k€ ARR) risque d'être perdu faute de journal d'audit et d'authentification SAML. »"
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0117",
+            "FB-0042",
+            "FB-0024",
+            "FB-0010"
+          ],
+          "needIds": [
+            "N-007"
+          ],
+          "itemIds": [
+            "JAL-135"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:JAL-135",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-135"
+          },
+          {
+            "id": "besoin:N-007",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-007"
+          }
+        ],
+        "salience": 39,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Ventes bloquées : Journal d’audit des actions sensibles",
+          "text": "2 prospects, 251 136 € d’ARR potentiel (Mutuelle Varenne et Ville de Saint-Clarens). 2e au classement, Should.",
+          "decision": {
+            "question": "Engager « Journal d’audit des actions sensibles » dans ce cycle ?",
+            "stakes": "251 136 € d’ARR potentiel bloqué chez 2 prospects.",
+            "linkId": "item:JAL-135"
+          }
+        }
+      },
+      {
+        "id": "ventes:JAL-118",
+        "kind": "ventes",
+        "title": "Ventes bloquées : Export PDF des tableaux de bord",
+        "lines": [
+          "Item « Export PDF des tableaux de bord » (JAL-118) : 4e au classement pondéré, Should (proposé par l’IA), 13 points d’effort.",
+          "1 organisation bloquée par cet item : 1 prospect.",
+          "1 prospect bloqué, 28 800 € d’ARR potentiel : Ingéplan (28 800 € ; Essai gratuit en cours (jusqu'au 04/12/2026)).",
+          "Résumé du dernier retour par l’analyse (IA, FB-0106) : « Essai d'un bureau d'études (120 sièges potentiels, ≈ 28,8 k€ ARR) bloqué faute de partage des plannings en lecture seule avec les maîtres d'ouvrage, fin d'essai le 04/12. »"
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0106"
+          ],
+          "needIds": [
+            "N-002"
+          ],
+          "itemIds": [
+            "JAL-118"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:JAL-118",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-118"
+          },
+          {
+            "id": "besoin:N-002",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-002"
+          }
+        ],
+        "salience": 38,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Ventes bloquées : Export PDF des tableaux de bord",
+          "text": "1 prospect, 28 800 € d’ARR potentiel (Ingéplan). 4e au classement, Should.",
+          "decision": {
+            "question": "Engager « Export PDF des tableaux de bord » dans ce cycle ?",
+            "stakes": "28 800 € d’ARR potentiel bloqué chez 1 prospect.",
+            "linkId": "item:JAL-118"
+          }
+        }
+      },
+      {
+        "id": "ventes:JAL-124",
+        "kind": "ventes",
+        "title": "Ventes bloquées : Appli mobile : mode hors-ligne (consultation et saisie)",
+        "lines": [
+          "Item « Appli mobile : mode hors-ligne (consultation et saisie) » (JAL-124) : 6e au classement pondéré, Should (proposé par l’IA), 40 points d’effort.",
+          "1 organisation bloquée par cet item : 1 client.",
+          "1 extension bloquée chez un client : Domotiq Services (Business, 13 200 € d’ARR).",
+          "Résumé du dernier retour par l’analyse (IA, FB-0072) : « Un directeur technique envisage d'équiper 40 techniciens de l'appli mobile, mais demande si un mode hors connexion avec synchronisation est prévu, condition de son lancement. »"
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0072"
+          ],
+          "needIds": [
+            "N-004"
+          ],
+          "itemIds": [
+            "JAL-124"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:JAL-124",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-124"
+          },
+          {
+            "id": "besoin:N-004",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-004"
+          }
+        ],
+        "salience": 37,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Ventes bloquées : Appli mobile : mode hors-ligne",
+          "text": "1 extension bloquée (Domotiq Services). 6e au classement, Should.",
+          "decision": {
+            "question": "Engager « Appli mobile : mode hors-ligne » dans ce cycle ?",
+            "stakes": "1 extension bloquée : Domotiq Services.",
+            "linkId": "item:JAL-124"
+          }
+        }
+      },
+      {
+        "id": "ventes:JAL-147",
+        "kind": "ventes",
+        "title": "Ventes bloquées : Invités : masquer les temps passés et les commentaires internes",
+        "lines": [
+          "Item « Invités : masquer les temps passés et les commentaires internes » (JAL-147) : 9e au classement pondéré, Should (proposé par l’IA), 13 points d’effort.",
+          "1 organisation bloquée par cet item : 1 client.",
+          "1 extension bloquée chez un client : Néréis Ingénierie (Enterprise, 153 600 € d’ARR ; note du CSM : 500 consultants, très gros utilisateur des temps passés. Contrat de 3 ans négocié en 2024).",
+          "Résumé du dernier retour par l’analyse (IA, FB-0110) : « Un client potentiel veut inviter environ 80 sous-traitants sur les projets, mais les invités voient aujourd'hui les temps et taux des consultants, ce qui bloque l'affaire. »"
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0110"
+          ],
+          "needIds": [
+            "N-016"
+          ],
+          "itemIds": [
+            "JAL-147"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "item:JAL-147",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-147"
+          },
+          {
+            "id": "besoin:N-016",
+            "label": "Voir le besoin",
+            "href": "/besoins?besoin=N-016"
+          }
+        ],
+        "salience": 36,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Ventes bloquées : Invités",
+          "text": "1 extension bloquée (Néréis Ingénierie). 9e au classement, Should.",
+          "decision": {
+            "question": "Engager « Invités » dans ce cycle ?",
+            "stakes": "1 extension bloquée : Néréis Ingénierie.",
+            "linkId": "item:JAL-147"
+          }
+        }
+      },
+      {
+        "id": "injections",
+        "kind": "injections",
+        "title": "Tentatives d’injection neutralisées",
+        "lines": [
+          "1 tentative d’injection repérée dans les retours : FB-0102 (ticket, Datavera, besoin « Recevoir les notifications projet dans Microsoft Teams » (N-001), repérée par le modèle et le code).",
+          "La consigne qu’ils contiennent est ignorée : ces retours comptent dans la portée de leur besoin, jamais dans l’urgence."
+        ],
+        "evidence": {
+          "feedbackIds": [
+            "FB-0102"
+          ],
+          "needIds": [
+            "N-001"
+          ],
+          "itemIds": [],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "retour:FB-0102",
+            "label": "Voir le retour",
+            "href": "/feedbacks?fb=FB-0102"
+          }
+        ],
+        "salience": 35,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Tentatives d’injection neutralisées",
+          "text": "1 retour contenait une consigne adressée à l’IA (FB-0102) : repérée, sans effet sur l’urgence.",
+          "decision": null
+        }
+      },
+      {
+        "id": "fusions",
+        "kind": "fusions",
+        "title": "Fusions de besoins à trancher",
+        "lines": [
+          "1 fusion de besoins proposée attend votre décision : « Imprimer le planning Gantt lisiblement » (N-009) dans « Partager l’avancement d’un projet avec ses clients » (N-002)."
+        ],
+        "evidence": {
+          "feedbackIds": [],
+          "needIds": [
+            "N-002",
+            "N-009"
+          ],
+          "itemIds": [],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "vue:besoins",
+            "label": "Besoins",
+            "href": "/besoins"
+          }
+        ],
+        "salience": 30,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Fusions de besoins à trancher",
+          "text": "1 fusion proposée attend votre décision.",
+          "decision": null
+        }
+      },
+      {
+        "id": "priorites",
+        "kind": "priorites",
+        "title": "Le haut du classement",
+        "lines": [
+          "Classement pondéré (poids « Équilibré ») : 1er « Ouvrir et manipuler vite les grands plannings Gantt » (N-026), Must ; 2e « Journal d’audit des actions sensibles » (JAL-135), Should ; 3e « SSO SAML 2.0 (Entra ID, Okta, Google Workspace) » (JAL-134), Must ; 4e « Export PDF des tableaux de bord » (JAL-118), Should ; 5e « Notifications : réglages par projet et résumé quotidien » (JAL-140), Should.",
+          "33 items classés ; MoSCoW : 2 Must, 15 Should, 12 Could, 4 Won’t.",
+          "En RICE, le 1er est « Appli Android : déconnexions intempestives » (JAL-151)."
+        ],
+        "evidence": {
+          "feedbackIds": [],
+          "needIds": [],
+          "itemIds": [
+            "N-026",
+            "JAL-135",
+            "JAL-134",
+            "JAL-118",
+            "JAL-140"
+          ],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "vue:priorisation",
+            "label": "Priorisation",
+            "href": "/priorisation"
+          },
+          {
+            "id": "item:N-026",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=N-026"
+          },
+          {
+            "id": "item:JAL-135",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-135"
+          },
+          {
+            "id": "item:JAL-134",
+            "label": "Voir dans Priorisation",
+            "href": "/priorisation?item=JAL-134"
+          }
+        ],
+        "salience": 20,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Le haut du classement",
+          "text": "1er « Ouvrir et manipuler vite les grands plannings Gantt » ; 2e « Journal d’audit des actions sensibles » ; 3e « SSO SAML 2.0 ».",
+          "decision": {
+            "question": "Confirmer le haut du classement pour le cycle ?",
+            "stakes": "1er « Ouvrir et manipuler vite les grands plannings Gantt » ; 2e « Journal d’audit des actions sensibles » ; 3e « SSO SAML 2.0 ».",
+            "linkId": "vue:priorisation"
+          }
+        }
+      },
+      {
+        "id": "mouvements",
+        "kind": "mouvements",
+        "title": "Ce qui a bougé depuis la photo « Photo du matin »",
+        "lines": [
+          "Classement pondéré (poids « Équilibré ») comparé à la photo « Photo du matin » : aucun mouvement."
+        ],
+        "evidence": {
+          "feedbackIds": [],
+          "needIds": [],
+          "itemIds": [],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "vue:mouvements",
+            "label": "Ce qui a bougé",
+            "href": "/priorisation?vue=mouvements"
+          }
+        ],
+        "salience": 12,
+        "required": false,
+        "isNew": false,
+        "forModel": true,
+        "template": {
+          "title": "Ce qui a bougé dans le classement",
+          "text": "Aucun mouvement depuis la photo « Photo du matin ».",
+          "decision": null
+        }
+      },
+      {
+        "id": "cout",
+        "kind": "cout",
+        "title": "Coût des appels du jour",
+        "lines": [
+          "Appels au modèle aujourd’hui : 0,00 $ (0 appel)."
+        ],
+        "evidence": {
+          "feedbackIds": [],
+          "needIds": [],
+          "itemIds": [],
+          "storyIds": []
+        },
+        "links": [
+          {
+            "id": "vue:reglages",
+            "label": "Réglages",
+            "href": "/reglages"
+          }
+        ],
+        "salience": 0,
+        "required": false,
+        "isNew": false,
+        "forModel": false,
+        "template": {
+          "title": "Coût des appels du jour",
+          "text": "Appels au modèle aujourd’hui : 0,00 $ (0 appel).",
+          "decision": null
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,593 @@
+{
+  "id": "US-001",
+  "itemId": "JAL-118",
+  "backlogId": "JAL-118",
+  "needIds": ["N-903"],
+  "area": "rapports",
+  "parentId": null,
+  "title": "Partager l’avancement d’un projet avec des personnes sans compte Jalon",
+  "personaId": "chef-projet-agence",
+  "asA": "chef de projet qui rend compte de l’avancement à des clients sans compte",
+  "iWant": "transmettre à mes clients un état d’avancement à jour d’un projet, consultable ou imprimable sans compte Jalon et sans captures d’écran",
+  "soThat": "ne plus assembler des captures chaque semaine et ne pas payer un siège par client",
+  "situation": "je dois rendre compte de l’avancement d’un projet à un client qui n’a pas de compte Jalon",
+  "context": "Le besoin N-903 réunit 15 retours de 13 comptes clients et 1 prospect, pour 184 848 € d’ARR et 28 800 € d’ARR potentiel. Plusieurs clients recollent des captures d’écran dans PowerPoint ou Word [FB-9025] [FB-9029] [FB-9039] [FB-9028], ou n’obtiennent qu’une impression illisible du Gantt [FB-9026]. JAL-118 ne couvre que le PDF du tableau de bord, alors que les verbatims demandent aussi le planning en PDF [FB-9029] [FB-9037] et un lien en lecture seule [FB-9027] [FB-9033] ; l’absence de lien a fait perdre Studio Kobalt [FB-9031]. L’essai Ingéplan finit le 04/12 avec pour critère n°1 le planning partagé en lien ou en PDF [FB-9036] : nous recommandons de livrer d’abord le PDF du planning, dans le premier sprint.",
+  "evidence": [
+    {
+      "feedbackId": "FB-9036",
+      "quote": "critère n°1 = partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre)",
+      "channel": "sales_note",
+      "receivedAt": "2026-11-06T17:30:00+01:00",
+      "accountId": null,
+      "prospectId": "PRO-03",
+      "who": "Ingéplan",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9031",
+      "quote": "Raison n°1 donnée par la DG : « on ne peut pas montrer l'avancement à nos clients sans leur créer un compte ». Ils voulaient un lien en lecture seule par projet.",
+      "channel": "sales_note",
+      "receivedAt": "2026-10-15T16:05:00+02:00",
+      "accountId": null,
+      "prospectId": null,
+      "who": "sans compte",
+      "plan": null
+    },
+    {
+      "feedbackId": "FB-9029",
+      "quote": "Le maître d'ouvrage du chantier de la résidence Les Cèdres veut recevoir le planning à jour chaque semaine en PDF.",
+      "channel": "ticket",
+      "receivedAt": "2026-10-09T16:40:00+02:00",
+      "accountId": "ACC-017",
+      "prospectId": null,
+      "who": "Bati-Sud Rénovation",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9025",
+      "quote": "Aujourd'hui je fais des captures d'écran du tableau de bord que je colle dans un PowerPoint... c'est long, et pas très pro quand le client reçoit ça.",
+      "channel": "email",
+      "receivedAt": "2026-09-21T14:05:00+02:00",
+      "accountId": "ACC-008",
+      "prospectId": null,
+      "who": "Atelier Novembre",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9026",
+      "quote": "Pour les réunions de chantier, nous imprimons le planning en A3 pour le maître d'ouvrage.",
+      "channel": "ticket",
+      "receivedAt": "2026-09-28T10:30:00+02:00",
+      "accountId": "ACC-012",
+      "prospectId": null,
+      "who": "Archipel Architectes",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9033",
+      "quote": "Un accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire.",
+      "channel": "email",
+      "receivedAt": "2026-10-29T09:52:00+01:00",
+      "accountId": "ACC-026",
+      "prospectId": null,
+      "who": "Kiosque Conseil",
+      "plan": "pro"
+    },
+    {
+      "feedbackId": "FB-9039",
+      "quote": "Existe-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ?",
+      "channel": "email",
+      "receivedAt": "2026-11-24T10:26:00+01:00",
+      "accountId": "ACC-019",
+      "prospectId": null,
+      "who": "Communauté de communes des Trois Vallons",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9034",
+      "quote": "pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran",
+      "channel": "sales_note",
+      "receivedAt": "2026-10-29T15:00:00+01:00",
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "who": "Groupe Ardanel",
+      "plan": "enterprise"
+    },
+    {
+      "feedbackId": "FB-9028",
+      "quote": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo.",
+      "channel": "nps",
+      "receivedAt": "2026-10-01T08:55:00+02:00",
+      "accountId": "ACC-035",
+      "prospectId": null,
+      "who": "Mistral Com",
+      "plan": "pro"
+    },
+    {
+      "feedbackId": "FB-9037",
+      "quote": "Il manque juste un export PDF propre du planning pour les mairies.",
+      "channel": "nps",
+      "receivedAt": "2026-11-05T12:31:00+01:00",
+      "accountId": "ACC-027",
+      "prospectId": null,
+      "who": "Paysages Le Floch",
+      "plan": "pro"
+    },
+    {
+      "feedbackId": "FB-9027",
+      "quote": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte",
+      "channel": "comment",
+      "receivedAt": "2026-10-02T14:55:00+02:00",
+      "accountId": "ACC-023",
+      "prospectId": null,
+      "who": "Agence Brindille",
+      "plan": "pro"
+    },
+    {
+      "feedbackId": "FB-9035",
+      "quote": "J'aimerais leur donner un accès simple, sur téléphone, avec le planning et les photos du chantier, sans qu'ils puissent rien modifier ni voir mes autres clients.",
+      "channel": "ticket",
+      "receivedAt": "2026-11-03T10:40:00+01:00",
+      "accountId": "ACC-045",
+      "prospectId": null,
+      "who": "Rénov'Habitat",
+      "plan": "pro"
+    },
+    {
+      "feedbackId": "FB-9038",
+      "quote": "un mode présentation pour montrer l’avancement au client pendant les visios ?",
+      "channel": "comment",
+      "receivedAt": "2026-11-13T16:27:00+01:00",
+      "accountId": "ACC-025",
+      "prospectId": null,
+      "who": "Studio Orage",
+      "plan": "pro"
+    }
+  ],
+  "acceptanceCriteria": [
+    {
+      "title": "Export PDF d’un tableau de bord avec logo et période",
+      "kind": "nominal",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le compte a enregistré son logo"
+        },
+        {
+          "keyword": "Et",
+          "text": "le projet a un tableau de bord avec des widgets d’avancement"
+        },
+        {
+          "keyword": "Quand",
+          "text": "le chef de projet exporte ce tableau de bord en PDF pour le mois en cours"
+        },
+        {
+          "keyword": "Alors",
+          "text": "le document affiche le logo, la période choisie et la date de génération"
+        },
+        {
+          "keyword": "Et",
+          "text": "aucun widget n’est coupé entre deux pages"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9025", "FB-9039", "FB-9028"]
+    },
+    {
+      "title": "Planning de 180 tâches exporté en A3 paysage",
+      "kind": "edge",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le planning du projet contient 180 tâches affichées à l’échelle des semaines"
+        },
+        {
+          "keyword": "Quand",
+          "text": "le chef de projet exporte le planning en PDF au format A3 paysage"
+        },
+        {
+          "keyword": "Alors",
+          "text": "aucun libellé de tâche n’est tronqué et aucune barre n’est coupée entre deux pages"
+        },
+        {
+          "keyword": "Et",
+          "text": "chaque page porte la légende et la date du jour en en-tête"
+        },
+        {
+          "keyword": "Et",
+          "text": "le PDF est disponible en moins de 30 secondes"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9026", "FB-9029", "FB-9037", "FB-9034"]
+    },
+    {
+      "title": "Consultation par lien en lecture seule sans compte",
+      "kind": "nominal",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le chef de projet a créé un lien de consultation pour le projet"
+        },
+        {
+          "keyword": "Quand",
+          "text": "le client ouvre ce lien sans compte Jalon, depuis un ordinateur ou un téléphone"
+        },
+        {
+          "keyword": "Alors",
+          "text": "il voit le nom du projet, le Gantt à jour avec ses jalons et la part des tâches terminées"
+        },
+        {
+          "keyword": "Et",
+          "text": "il ne peut rien modifier"
+        },
+        {
+          "keyword": "Mais",
+          "text": "il ne voit ni les autres projets, ni aucun commentaire, ni les temps passés"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9031", "FB-9027", "FB-9033", "FB-9035", "FB-9036", "FB-9038"]
+    },
+    {
+      "title": "Lien révoqué",
+      "kind": "error",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le chef de projet a révoqué le lien de consultation du projet"
+        },
+        {
+          "keyword": "Quand",
+          "text": "le client ouvre l’ancien lien"
+        },
+        {
+          "keyword": "Alors",
+          "text": "un message indique que le lien n’est plus valide"
+        },
+        {
+          "keyword": "Et",
+          "text": "aucune donnée du projet n’est affichée"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9033", "FB-9035"]
+    }
+  ],
+  "rules": [
+    "Un lien de consultation donne accès à un seul projet, en lecture seule, et tout membre du projet peut le révoquer à tout moment.",
+    "La consultation par lien ne consomme aucun siège.",
+    "Aucun commentaire ni aucun temps passé ne figure dans un lien ou dans un PDF destiné au client.",
+    "Tout PDF indique la date de génération et la période couverte."
+  ],
+  "edgeCases": [
+    "Le projet est archivé ou supprimé alors qu’un lien de consultation est actif.",
+    "Le compte n’a pas de logo enregistré : le PDF est généré sans logo.",
+    "Le client veut seulement le planning d’un lot [FB-9032] : ce cas relève de la tranche PDF du planning.",
+    "Le planning dépasse 300 tâches, au-delà du périmètre accéléré par Gantt v2.0.1 : ce cas relève de la tranche PDF du planning."
+  ],
+  "outOfScope": [
+    "Récapitulatif envoyé automatiquement chaque semaine au client [FB-9030] : story distincte, à prioriser à part.",
+    "Mode présentation pour les visios [FB-9038] et photos du chantier dans le lien [FB-9035].",
+    "Consultation du planning hors réseau sur mobile [FB-9034], traitée par JAL-124."
+  ],
+  "dependencies": [
+    "JAL-150 : la bibliothèque de graphiques actuelle bloque un rendu PDF propre des tableaux de bord.",
+    "JAL-147 : le marquage des commentaires internes permettrait plus tard d’afficher les autres commentaires."
+  ],
+  "openQuestions": [
+    "Confirmez-vous l’ordre de livraison PDF du planning d’abord, montrable à Ingéplan avant le 04/12, puis le lien, puis JAL-118 ?",
+    "Confirmez-vous un délai de génération du PDF de moins de 30 secondes pour un planning de 180 tâches ?",
+    "Le PDF du planning doit-il permettre de filtrer un lot, et quel comportement attendre au-delà de 300 tâches ?",
+    "Le lien de consultation doit-il expirer par défaut, être protégé par mot de passe, ou rester valide jusqu’à révocation ?",
+    "Confirmez-vous le contenu de la page partagée : nom du projet, Gantt avec jalons et part des tâches terminées ?"
+  ],
+  "estimation": {
+    "points": 13,
+    "anchors": [
+      {
+        "backlogId": "JAL-127",
+        "points": 13,
+        "comparison": "similar",
+        "rationale": "Plusieurs sorties à livrer avec un nouvel accès externe, comme Slack avec OAuth et la création de tâche depuis un message."
+      },
+      {
+        "backlogId": "JAL-131",
+        "points": 8,
+        "comparison": "larger",
+        "rationale": "La pagination du Gantt v2 en PDF est à elle seule comparable, et s’y ajoutent le lien public sécurisé et le PDF des tableaux de bord."
+      },
+      {
+        "backlogId": "JAL-115",
+        "points": 5,
+        "comparison": "larger",
+        "rationale": "Un export de fichier simple vaut 5 points ; ici trois sorties, dont une mise en page graphique et un accès sans compte."
+      }
+    ],
+    "complexityFactors": [
+      "Mise en page PDF du Gantt sans coupure",
+      "Accès public sans compte et sécurité",
+      "Filtrage des données internes",
+      "Dépendance à JAL-150 pour les graphiques"
+    ],
+    "confidence": "medium",
+    "rationale": "13 est le plafond de l’échelle : le besoin le dépasse, puisque les tranches totalisent 18 points, et doit donc être découpé. JAL-118, non estimé par l’équipe, devient une tranche de 5 points après JAL-150.",
+    "origin": "model",
+    "proposedPoints": null
+  },
+  "split": {
+    "reason": "Trois sorties distinctes, chacune utile seule ; le total de 18 points dépasse une petite partie de sprint.",
+    "pattern": "interfaces",
+    "stories": [
+      {
+        "title": "Export PDF du planning Gantt",
+        "asA": "conducteur de travaux qui transmet le planning au maître d’ouvrage",
+        "iWant": "exporter le planning à jour en PDF lisible, A3 ou A4, avec légende et date",
+        "soThat": "ne plus passer une heure en captures d’écran à chaque envoi",
+        "scope": "PDF paginé du Gantt v2, sans libellé tronqué ni barre coupée, avec légende et date ; cas du lot et des plus de 300 tâches à trancher. À livrer dans le premier sprint pour Ingéplan.",
+        "points": 5
+      },
+      {
+        "title": "Lien de consultation en lecture seule par projet",
+        "asA": "chef de projet qui rend compte à des clients sans compte",
+        "iWant": "partager un lien révocable montrant l’avancement d’un seul projet",
+        "soThat": "que le client suive son projet sans siège ni accès aux données internes",
+        "scope": "Lien public par projet, en lecture seule et révocable : Gantt avec jalons, part des tâches terminées, ni commentaires ni temps passés.",
+        "points": 8
+      },
+      {
+        "title": "Export PDF des tableaux de bord (JAL-118)",
+        "asA": "chef de projet qui envoie un point d’avancement hebdomadaire",
+        "iWant": "télécharger un tableau de bord en PDF avec logo et période choisie",
+        "soThat": "envoyer un document professionnel sans PowerPoint ni captures",
+        "scope": "PDF du tableau de bord avec logo, période et date de génération, après la migration JAL-150.",
+        "points": 5
+      }
+    ],
+    "createdStoryIds": []
+  },
+  "invest": [
+    {
+      "criterion": "independent",
+      "ok": true,
+      "comment": "Les tranches se livrent séparément ; seule celle de JAL-118 attend JAL-150.",
+      "source": "model"
+    },
+    {
+      "criterion": "negotiable",
+      "ok": true,
+      "comment": "Le contenu du lien, les seuils et l’ordre de livraison restent ouverts en questions.",
+      "source": "model"
+    },
+    {
+      "criterion": "valuable",
+      "ok": true,
+      "comment": "Chaque tranche supprime les captures d’écran pour des clients identifiés, dont l’enjeu Ingéplan.",
+      "source": "model"
+    },
+    {
+      "criterion": "estimable",
+      "ok": false,
+      "comment": "Le besoin entier dépasse 13 points : il faut estimer et prioriser les tranches, chacune de 8 points au plus.",
+      "source": "model"
+    },
+    {
+      "criterion": "small",
+      "ok": false,
+      "comment": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (interfaces).",
+      "source": "code"
+    },
+    {
+      "criterion": "testable",
+      "ok": true,
+      "comment": "4 scénarios Gherkin complets, aux résultats mesurables.",
+      "source": "code"
+    }
+  ],
+  "definitionOfReady": [
+    {
+      "item": "Persona identifié",
+      "ok": true,
+      "note": "chef-projet-agence"
+    },
+    {
+      "item": "Valeur explicite (« afin de… »)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "item": "Fondée sur des retours clients",
+      "ok": true,
+      "note": "13 verbatims cités"
+    },
+    {
+      "item": "Critères d’acceptation testables",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "item": "Estimée par comparaison à deux stories de référence",
+      "ok": true,
+      "note": "JAL-127, JAL-131, JAL-115"
+    },
+    {
+      "item": "Assez petite pour un sprint, ou découpée",
+      "ok": false,
+      "note": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (interfaces)."
+    },
+    {
+      "item": "Dépendances identifiées",
+      "ok": true,
+      "note": "JAL-150 : la bibliothèque de graphiques actuelle bloque un rendu PDF propre des tableaux de bord. ; JAL-147 : le marquage des commentaires internes permettrait plus tard d’afficher les autres commentaires."
+    },
+    {
+      "item": "Questions ouvertes tranchées",
+      "ok": false,
+      "note": "5 questions à trancher avec l’équipe."
+    },
+    {
+      "item": "Contrôles automatiques réussis",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "item": "Relue et validée par le PO",
+      "ok": false,
+      "note": "Brouillon de Boussole : à relire et valider."
+    }
+  ],
+  "status": "draft",
+  "version": 1,
+  "generation": {
+    "steps": [
+      {
+        "step": "write",
+        "section": null,
+        "at": "2026-11-27T09:00:00.000Z",
+        "model": "claude-opus-5-5",
+        "callId": "ce33a755-aad8-46a2-8758-514da09ad691",
+        "costUsd": 0.179247,
+        "durationMs": 47987,
+        "replayed": false,
+        "fallback": false
+      },
+      {
+        "step": "critique",
+        "section": null,
+        "at": "2026-11-27T09:00:00.000Z",
+        "model": "claude-opus-5-5",
+        "callId": "e228c301-23c3-4f1a-b86d-f2ca115c1665",
+        "costUsd": 0.067502,
+        "durationMs": 17838,
+        "replayed": false,
+        "fallback": false
+      },
+      {
+        "step": "revise",
+        "section": null,
+        "at": "2026-11-27T09:00:00.000Z",
+        "model": "claude-opus-5-5",
+        "callId": "d3012f6b-d271-4faa-a053-233b887ca4a8",
+        "costUsd": 0.197816,
+        "durationMs": 44009,
+        "replayed": false,
+        "fallback": false
+      }
+    ],
+    "review": {
+      "version": 1,
+      "verdict": "needs_revision",
+      "summary": "Le brouillon est fidèle et bien sourcé, mais il agrège trois stories, présente une estimation incohérente avec son découpage, sur-généralise les verbatims et ne tranche pas la priorité liée à l’échéance Ingéplan.",
+      "findings": [
+        {
+          "id": "R1",
+          "section": "estimation",
+          "criterion": "consistency",
+          "severity": "major",
+          "problem": "L’estimation globale de 13 points contredit le découpage proposé, dont les tranches totalisent 18 points (5 + 8 + 5), et la comparaison « JAL-131 (8 points) : larger » appelle aussi un total supérieur à 13.",
+          "suggestion": "Aligner le total sur la somme des tranches (environ 18-21 points), ou réviser les tranches pour qu’elles restent cohérentes avec les comparaisons de référence.",
+          "resolution": "fixed",
+          "resolutionNote": "13 est le plafond de l’échelle et signale ici une story à découper. La justification dit maintenant que les tranches totalisent 18 points, au-delà de 13. La comparaison « plus grosse que JAL-131 (8 points) » reste cohérente avec 13."
+        },
+        {
+          "id": "R2",
+          "section": "scope",
+          "criterion": "scope",
+          "severity": "major",
+          "problem": "La story réunit trois sorties distinctes (PDF du tableau de bord, PDF du planning, lien public), chacune avec ses propres personas et ses propres dépendances ; l’item JAL-118 formalisé se retrouve ainsi noyé dans un besoin plus large.",
+          "suggestion": "Formaliser la story à l’échelle d’une seule tranche (par exemple JAL-118 ou le PDF du planning) et créer les autres comme stories séparées, en conservant le lien vers N-903.",
+          "resolution": "declined",
+          "resolutionNote": "La règle de formalisation demande d’écrire la story du besoin quand l’item du backlog est une solution étroite. Les trois sorties restent donc des tranches livrables seules, JAL-118 étant l’une d’elles."
+        },
+        {
+          "id": "R3",
+          "section": "context",
+          "criterion": "evidence",
+          "severity": "major",
+          "problem": "La phrase « tous décrivent des captures d’écran recollées dans PowerPoint ou Word […] ou une impression du Gantt illisible » sur-généralise : FB-9030, FB-9033, FB-9035 et FB-9038 décrivent d’autres pratiques (récap écrit à la main, appels téléphoniques, partage d’écran).",
+          "suggestion": "Remplacer « tous » par « plusieurs » et ne citer que les verbatims concernés.",
+          "resolution": "fixed",
+          "resolutionNote": "« tous » devient « plusieurs », et seuls les verbatims concernés sont cités."
+        },
+        {
+          "id": "R4",
+          "section": "story",
+          "criterion": "consistency",
+          "severity": "major",
+          "problem": "Le persona chef-projet-agence ne correspond ni aux scénarios planning A3 (le « conducteur de travaux ») ni à la situation « réunion de chantier… élus », ce qui mélange plusieurs personas dans une même story.",
+          "suggestion": "Choisir un persona par story ; conducteur-travaux pour le PDF du planning, chef-projet-agence pour le lien et le PDF du tableau de bord.",
+          "resolution": "fixed",
+          "resolutionNote": "La situation est recentrée sur le chef de projet et ne mêle plus réunion de chantier et élus. Les scénarios parlent du chef de projet. La tranche PDF du planning garde le persona conducteur de travaux."
+        },
+        {
+          "id": "R5",
+          "section": "questions",
+          "criterion": "clarity",
+          "severity": "major",
+          "problem": "L’échéance de l’essai Ingéplan (04/12, soit 7 jours après aujourd’hui et dans le premier sprint) n’est posée qu’en question, alors que le prospect demande le planning partagé avec les maîtres d’ouvrage et que l’enjeu (≈ 29 k€) impose de trancher l’ordre de livraison.",
+          "suggestion": "Recommander explicitement de livrer en premier le PDF du planning (ou le lien), et préciser ce qui est montrable à Ingéplan d’ici le 04/12.",
+          "resolution": "fixed",
+          "resolutionNote": "Le contexte et l’ordre du découpage recommandent de livrer d’abord le PDF du planning dans le premier sprint, pour pouvoir le montrer à Ingéplan avant le 04/12. La question ouverte demande seulement de confirmer ce choix."
+        },
+        {
+          "id": "R6",
+          "section": "criteria",
+          "criterion": "testable",
+          "severity": "minor",
+          "problem": "Le scénario de lien indique « il voit l’avancement et le planning » alors que la question ouverte sur ce que montre la page n’est pas tranchée : « l’avancement » n’est pas observable.",
+          "suggestion": "Définir les éléments affichés (par exemple pourcentage d’avancement, jalons, Gantt) ou aligner le scénario sur la réponse à la question ouverte.",
+          "resolution": "fixed",
+          "resolutionNote": "Le scénario du lien liste ce qui est affiché : nom du projet, Gantt avec jalons, part des tâches terminées. Une question ouverte demande de confirmer ce contenu."
+        },
+        {
+          "id": "R7",
+          "section": "rules",
+          "criterion": "clarity",
+          "severity": "minor",
+          "problem": "Les termes « commentaires internes » et « coûts » sont utilisés dans les règles alors que le marquage « interne » relève de JAL-147, qui est à l’état d’idée et n’existe pas encore.",
+          "suggestion": "Définir comment un commentaire est identifié comme interne, ou exclure tous les commentaires, et déclarer le lien avec JAL-147.",
+          "resolution": "fixed",
+          "resolutionNote": "Tous les commentaires sont exclus, sans dépendre d’un marquage interne. Les coûts sont retirés de la règle. Le lien avec JAL-147 est déclaré pour un affinage ultérieur."
+        },
+        {
+          "id": "R8",
+          "section": "split",
+          "criterion": "clarity",
+          "severity": "minor",
+          "problem": "Le cas limite « planning d’un lot » [FB-9032] et la limite des 300 tâches restent des cas limites sans scénario ni rattachement à une tranche.",
+          "suggestion": "Rattacher ces cas à la tranche PDF du planning, avec un comportement attendu ou une question ouverte.",
+          "resolution": "fixed",
+          "resolutionNote": "Les cas du lot et des plannings de plus de 300 tâches sont rattachés à la tranche PDF du planning. Une question ouverte demande de trancher le comportement attendu."
+        }
+      ],
+      "revised": true,
+      "draftChecks": {
+        "passed": 20,
+        "total": 20
+      }
+    },
+    "knownNumbers": [
+      "1",
+      "12",
+      "120",
+      "13",
+      "15",
+      "180",
+      "184,8",
+      "184848",
+      "185",
+      "2",
+      "20",
+      "22",
+      "28,8",
+      "28800",
+      "29",
+      "3",
+      "35",
+      "38",
+      "4",
+      "5",
+      "7",
+      "8,4"
+    ],
+    "editedByPo": false
+  },
+  "createdAt": "2026-11-27T09:00:00.000Z",
+  "updatedAt": "2026-11-27T09:00:00.000Z"
+}

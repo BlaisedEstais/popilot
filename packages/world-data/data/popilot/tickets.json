@@ -1,0 +1,2833 @@
+[
+  {
+    "id": "JAL-104",
+    "title": "Raccourci clavier « N » pour créer une tâche",
+    "summary": "Depuis n'importe quelle vue d'un projet, la touche N ouvre le formulaire de création de tâche.",
+    "description": "",
+    "type": "improvement",
+    "area": "projets-taches",
+    "status": "done",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 1,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": 1.9,
+    "isReference": true,
+    "labels": ["ergonomie"],
+    "createdAt": "2025-11-04",
+    "updatedAt": "2025-11-21",
+    "deliveredAt": "2025-11-21",
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-109",
+    "title": "Afficher la date de dernière mise à jour sur les cartes Kanban",
+    "summary": "Mention discrète « modifiée il y a 3 j » sur chaque carte, au survol la date exacte et l’auteur.",
+    "description": "",
+    "type": "improvement",
+    "area": "kanban",
+    "status": "done",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 2,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": 4.3,
+    "isReference": true,
+    "labels": ["kanban"],
+    "createdAt": "2026-01-12",
+    "updatedAt": "2026-01-30",
+    "deliveredAt": "2026-01-30",
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-112",
+    "title": "Filtrer le Kanban par étiquette et par personne assignée",
+    "summary": "Filtres combinables, conservés dans l’URL pour pouvoir partager la vue filtrée.",
+    "description": "",
+    "type": "feature",
+    "area": "kanban",
+    "status": "done",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 3,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": 6.8,
+    "isReference": true,
+    "labels": ["kanban"],
+    "createdAt": "2026-02-02",
+    "updatedAt": "2026-02-27",
+    "deliveredAt": "2026-02-27",
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-115",
+    "title": "Export CSV des temps passés par projet et par personne",
+    "summary": "Export CSV (séparateur point-virgule, compatible Excel) des temps saisis, filtrable par période, projet et personne.",
+    "description": "",
+    "type": "feature",
+    "area": "temps",
+    "status": "done",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 5,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": 13.2,
+    "isReference": true,
+    "labels": ["export", "temps"],
+    "createdAt": "2026-02-23",
+    "updatedAt": "2026-03-09",
+    "deliveredAt": "2026-03-09",
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-118",
+    "title": "Export PDF des tableaux de bord",
+    "summary": "Télécharger un tableau de bord en PDF, avec le logo du compte et la période choisie.",
+    "description": "Fusionné le 20/11/2026 dans JAL-164, dont il devient la V2 : le besoin est plus large qu’un export PDF (un lien en lecture seule d’abord).",
+    "type": "feature",
+    "area": "rapports",
+    "status": "merged",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": "JAL-164",
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": null,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["export"],
+    "createdAt": "2026-03-16",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-121",
+    "title": "Import des plannings MS Project (format XML)",
+    "summary": "Import d’un fichier MS Project enregistré en XML : tâches, durées, dépendances fin-début, jalons. Pas d’import des ressources.",
+    "description": "",
+    "type": "feature",
+    "area": "integrations",
+    "status": "done",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 8,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": 27.9,
+    "isReference": true,
+    "labels": ["import", "gantt"],
+    "createdAt": "2026-03-30",
+    "updatedAt": "2026-05-18",
+    "deliveredAt": "2026-05-18",
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-124",
+    "title": "Appli mobile : mode hors-ligne (consultation et saisie)",
+    "summary": "Consulter ses projets et tâches sans réseau, cocher des tâches et saisir des temps hors connexion, avec synchronisation au retour du réseau.",
+    "description": "",
+    "type": "feature",
+    "area": "mobile",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "should",
+    "horizon": "medium",
+    "justification": "Demande diffuse et constante de huit comptes terrain (sous-sols, tunnels, zones blanches), condition d’une extension chez Domotiq ; mais effort élevé (33 points) et contournement possible (notes du téléphone). Should, pas Must : la consultation au T1, la saisie ensuite.",
+    "groupIds": ["G-07"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1"],
+    "storyPoints": 33,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Consulter ses projets et tâches hors connexion",
+        "scope": "Planning, tâches et réserves en lecture, mis en cache.",
+        "points": 13,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 55
+      },
+      {
+        "label": "V2",
+        "title": "Saisie hors connexion et synchronisation",
+        "scope": "Tâches cochées, temps et comptes rendus gardés sur le téléphone, envoyés au retour du réseau, conflits gérés.",
+        "points": 20,
+        "horizon": "long",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 90
+      }
+    ],
+    "rice": {
+      "reach": 8,
+      "impact": 3,
+      "confidence": 0.8,
+      "effortPoints": 33,
+      "effortWeeks": 2.54,
+      "score": 7.6
+    },
+    "costEstimateUSD": 145,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["mobile", "terrain"],
+    "createdAt": "2025-12-01",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-127",
+    "title": "Intégration Slack : notifications d’un projet dans un canal",
+    "summary": "Relier un projet à un canal Slack (OAuth), choisir les événements notifiés, créer une tâche depuis un message.",
+    "description": "",
+    "type": "feature",
+    "area": "integrations",
+    "status": "done",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 13,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": 54.1,
+    "isReference": true,
+    "labels": ["integration"],
+    "createdAt": "2026-05-04",
+    "updatedAt": "2026-09-29",
+    "deliveredAt": "2026-09-29",
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-131",
+    "title": "Gantt v2 : glisser-déposer des barres avec recalcul des dépendances",
+    "summary": "Déplacer ou étirer une barre dans le nouveau Gantt et recalculer en cascade les tâches dépendantes (liens fin-début).",
+    "description": "",
+    "type": "feature",
+    "area": "gantt",
+    "status": "done",
+    "priority": null,
+    "moscow": null,
+    "horizon": null,
+    "justification": null,
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 8,
+    "versions": [],
+    "rice": null,
+    "costEstimateUSD": null,
+    "costActualUSD": 31.5,
+    "isReference": true,
+    "labels": ["gantt-v2"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-11-17",
+    "deliveredAt": "2026-11-17",
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-134",
+    "title": "SSO SAML 2.0 (Entra ID, Okta, Google Workspace)",
+    "summary": "Connexion unique SAML 2.0 configurable par l’administrateur du compte, et possibilité d’imposer ce mode de connexion.",
+    "description": "**Origine** : questionnaires de sécurité des grands comptes et des prospects Enterprise, depuis septembre. Tous les retours citent Entra ID ; aucun ne cite Okta ni Google Workspace.",
+    "type": "feature",
+    "area": "admin-securite",
+    "status": "ready",
+    "priority": 4,
+    "moscow": "must",
+    "horizon": "short",
+    "justification": "Bloque 332 736 € d’ARR potentiel chez trois prospects (Mutuelle Varenne, Teknéo, Saint-Clarens) et l’extension de Keralis aux filiales (+250 sièges, comité du 14/01) ; Hestia retirera Jalon de son catalogue au 30/06/2027 sans SSO. Le reach est faible en comptes (2) : la priorité vient de l’objectif O2, pas du RICE.",
+    "groupIds": ["G-02"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O2"],
+    "storyPoints": 13,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Connexion SAML via Entra ID, mot de passe toujours possible",
+        "scope": "Métadonnées et identifiant d’entité exposés, connexion SAML Entra ID, rattachement par e-mail, rejet des assertions invalides.",
+        "points": 8,
+        "horizon": "short",
+        "moscow": "must",
+        "status": "todo",
+        "costEstimateUSD": 30
+      },
+      {
+        "label": "V2",
+        "title": "Imposer le SSO avec un accès de secours",
+        "scope": "Réglage d’imposition, mot de passe refusé aux membres, conservé pour les invités, accès de secours de l’administrateur.",
+        "points": 5,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 2,
+      "impact": 3,
+      "confidence": 1.0,
+      "effortPoints": 13,
+      "effortWeeks": 1.0,
+      "score": 6.0
+    },
+    "costEstimateUSD": 43.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["enterprise", "securite"],
+    "createdAt": "2026-06-29",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": {
+      "personaId": "pmo-grand-compte",
+      "asA": "DSI d’un grand compte qui déploie Jalon à des centaines d’utilisateurs",
+      "iWant": "que mes utilisateurs se connectent à Jalon via notre annuaire Entra ID en SAML 2.0, et pouvoir imposer ce mode de connexion",
+      "soThat": "respecter notre politique de sécurité, passer le questionnaire d’achat et épargner un mot de passe de plus à nos utilisateurs",
+      "context": "Le besoin compte 9 retours de 2 comptes clients (2 Enterprise) et 3 prospects, pour 172 800 € d’ARR concerné et 332 736 € d’ARR potentiel. Le SSO SAML via Entra ID y est une condition d’achat ou d’extension [D-0006] [D-0017] [D-0045], et les 220 utilisateurs d’Hestia gèrent aujourd’hui un mot de passe de plus [D-0023]. Les échéances sont proches : réponse à l’appel d’offres de Saint-Clarens le 11/12, où audit et SSO coûtent environ 12 points [D-0090] ; décision Teknéo mi-décembre [D-0045] ; comité Keralis le 14/01 [D-0094] ; règle SSO chez Hestia au 30 juin 2027 [D-0078]. Tous les retours citent Entra ID ou l’annuaire du client, aucun ne cite Okta ou Google Workspace, pourtant nommés dans JAL-134 ; le journal d’audit relève de JAL-135.",
+      "evidence": [
+        {
+          "requestId": "D-0017",
+          "quote": "nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID"
+        },
+        {
+          "requestId": "D-0094",
+          "quote": "sans engagement daté sur le SSO, Jalon ne sera pas retenu"
+        },
+        {
+          "requestId": "D-0006",
+          "quote": "SSO SAML via Entra ID"
+        },
+        {
+          "requestId": "D-0045",
+          "quote": "sans SSO on ne peut même pas lancer le pilote"
+        },
+        {
+          "requestId": "D-0078",
+          "quote": "toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC)"
+        },
+        {
+          "requestId": "D-0090",
+          "quote": "authentification via l'annuaire de la ville (SAML)"
+        },
+        {
+          "requestId": "D-0056",
+          "quote": "Où se trouvent l'URL des métadonnées SAML et l'identifiant d'entité de Jalon ?"
+        },
+        {
+          "requestId": "D-0023",
+          "quote": "Mais pas de SSO : nos 220 utilisateurs gèrent un mot de passe de plus"
+        }
+      ],
+      "acceptanceCriteria": [
+        {
+          "title": "L’administrateur obtient les informations SAML de Jalon",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "l’administrateur du compte prépare la configuration de Jalon dans Entra ID"
+            },
+            {
+              "keyword": "Quand",
+              "text": "il consulte les réglages de connexion unique de son compte"
+            },
+            {
+              "keyword": "Alors",
+              "text": "il obtient l’URL des métadonnées SAML et l’identifiant d’entité de Jalon"
+            },
+            {
+              "keyword": "Et",
+              "text": "il obtient l’URL de retour des assertions à déclarer dans son fournisseur d’identité"
+            }
+          ],
+          "requestIds": ["D-0017", "D-0056"]
+        },
+        {
+          "title": "Un utilisateur se connecte via l’annuaire de l’entreprise",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "l’administrateur a configuré la connexion SAML avec Entra ID"
+            },
+            {
+              "keyword": "Et",
+              "text": "l’utilisateur possède un compte Jalon avec la même adresse e-mail que dans Entra ID"
+            },
+            {
+              "keyword": "Quand",
+              "text": "l’utilisateur se connecte à Jalon avec son compte d’entreprise"
+            },
+            {
+              "keyword": "Alors",
+              "text": "il accède à ses projets sans saisir de mot de passe Jalon"
+            }
+          ],
+          "requestIds": ["D-0006", "D-0017", "D-0023", "D-0045"]
+        },
+        {
+          "title": "La connexion par mot de passe est refusée quand le SSO est imposé",
+          "kind": "edge",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "l’administrateur a imposé la connexion SAML pour les membres du compte"
+            },
+            {
+              "keyword": "Quand",
+              "text": "un membre tente de se connecter avec son mot de passe Jalon"
+            },
+            {
+              "keyword": "Alors",
+              "text": "la connexion par mot de passe est refusée"
+            },
+            {
+              "keyword": "Et",
+              "text": "un message lui indique de se connecter avec son compte d’entreprise"
+            }
+          ],
+          "requestIds": ["D-0023", "D-0078"]
+        },
+        {
+          "title": "L’administrateur garde un accès de secours si l’annuaire est indisponible",
+          "kind": "edge",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "l’administrateur a imposé la connexion SAML pour les membres du compte"
+            },
+            {
+              "keyword": "Et",
+              "text": "Entra ID est indisponible"
+            },
+            {
+              "keyword": "Quand",
+              "text": "l’administrateur utilise l’accès de secours du compte"
+            },
+            {
+              "keyword": "Alors",
+              "text": "il accède aux réglages de connexion unique"
+            },
+            {
+              "keyword": "Et",
+              "text": "il peut lever l’imposition du SSO pour rétablir la connexion par mot de passe"
+            }
+          ],
+          "requestIds": ["D-0017", "D-0078"]
+        },
+        {
+          "title": "Une assertion SAML invalide est rejetée",
+          "kind": "error",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le certificat de signature déclaré dans Jalon ne correspond plus à celui d’Entra ID"
+            },
+            {
+              "keyword": "Quand",
+              "text": "un utilisateur se connecte avec son compte d’entreprise"
+            },
+            {
+              "keyword": "Alors",
+              "text": "aucune session Jalon n’est ouverte"
+            },
+            {
+              "keyword": "Et",
+              "text": "l’utilisateur voit un message indiquant l’échec de la connexion d’entreprise et l’invitant à contacter son administrateur"
+            }
+          ],
+          "requestIds": ["D-0006", "D-0017"]
+        }
+      ],
+      "rules": [
+        "Seul l’administrateur du compte configure, active, impose ou désactive la connexion SAML.",
+        "Un utilisateur authentifié par l’annuaire est rattaché au membre Jalon de même adresse e-mail.",
+        "Jalon n’accepte que des assertions SAML 2.0 signées par le certificat déclaré pour le compte.",
+        "Tant que le SSO n’est pas imposé, la connexion par mot de passe reste possible pour tous les membres.",
+        "Règle provisoire, à confirmer : quand le SSO est imposé, les invités externes gardent la connexion par mot de passe."
+      ],
+      "edgeCases": [
+        "Le certificat du fournisseur d’identité arrive à expiration ou est renouvelé.",
+        "L’annuaire authentifie un utilisateur sans compte Jalon correspondant.",
+        "Un utilisateur change d’adresse e-mail dans l’annuaire.",
+        "Un invité externe est aussi présent dans l’annuaire du client."
+      ],
+      "outOfScope": [
+        "Journal d’audit et export des connexions, traités dans JAL-135.",
+        "Création et désactivation automatiques des comptes depuis l’annuaire (SCIM), traitées dans JAL-136.",
+        "Validation avec Okta, Google Workspace et OIDC, demandée par aucun retour hormis l’OIDC accepté par Hestia."
+      ],
+      "dependencies": [],
+      "openQuestions": [
+        "Faut-il créer automatiquement le compte Jalon à la première connexion SSO, ou refuser l’accès ?",
+        "Quel mécanisme d’accès de secours pour l’administrateur : codes de secours, mot de passe conservé, ou intervention du support ?",
+        "Confirmez-vous que les invités externes gardent le mot de passe quand le SSO est imposé ?",
+        "Faut-il valider Okta et Google Workspace sans demande client avérée, ou attendre un retour qui le demande ?",
+        "Quelle date de livraison communique-t-on à Keralis avant fin novembre, compte tenu du comité du 14/01 ?"
+      ],
+      "estimation": {
+        "points": 13,
+        "confidence": "medium",
+        "anchors": [
+          {
+            "ticketId": "JAL-127",
+            "points": 13,
+            "comparison": "similar",
+            "rationale": "Même ampleur : protocole d’authentification tiers, configuration admin, plusieurs parcours et tests avec un fournisseur externe."
+          },
+          {
+            "ticketId": "JAL-121",
+            "points": 8,
+            "comparison": "larger",
+            "rationale": "La tranche Entra ID seule équivaut à cet import d’un format standard ; l’imposition, l’accès de secours et les invités s’y ajoutent."
+          },
+          {
+            "ticketId": "JAL-131",
+            "points": 8,
+            "comparison": "larger",
+            "rationale": "La connexion SAML seule pèse autant ; le risque de verrouillage du compte et le sort des invités ajoutent travail et inconnues."
+          }
+        ],
+        "rationale": "13 points, en accord avec le backlog malgré le retrait d’Okta et Google, car l’accès de secours et les invités ajoutent du travail ; découpage en deux tranches de 8 et 5 points."
+      },
+      "invest": [
+        {
+          "criterion": "independent",
+          "ok": true,
+          "comment": "Aucune dépendance bloquante ; l’audit et le SCIM sont des items séparés."
+        },
+        {
+          "criterion": "negotiable",
+          "ok": true,
+          "comment": "Création automatique des comptes, accès de secours, invités et autres fournisseurs restent en questions ouvertes."
+        },
+        {
+          "criterion": "valuable",
+          "ok": true,
+          "comment": "Chaque tranche répond à une exigence citée par des comptes Enterprise et des prospects, avec des échéances datées."
+        },
+        {
+          "criterion": "estimable",
+          "ok": true,
+          "comment": "L’estimation est triangulée sur trois ancres ; la confiance reste moyenne tant que le mécanisme de secours n’est pas tranché."
+        },
+        {
+          "criterion": "small",
+          "ok": false,
+          "comment": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins)."
+        },
+        {
+          "criterion": "testable",
+          "ok": true,
+          "comment": "5 scénarios Gherkin complets, aux résultats mesurables."
+        }
+      ],
+      "definitionOfReady": [
+        {
+          "item": "Persona identifié",
+          "ok": true,
+          "note": "pmo-grand-compte"
+        },
+        {
+          "item": "Valeur explicite (« afin de… »)",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Fondée sur des retours clients",
+          "ok": true,
+          "note": "8 verbatims cités"
+        },
+        {
+          "item": "Critères d’acceptation testables",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Estimée par comparaison à deux stories de référence",
+          "ok": true,
+          "note": "JAL-127, JAL-121, JAL-131"
+        },
+        {
+          "item": "Assez petite pour un sprint, ou découpée",
+          "ok": false,
+          "note": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins)."
+        },
+        {
+          "item": "Dépendances identifiées",
+          "ok": true,
+          "note": "Aucune dépendance signalée : à confirmer en affinage."
+        },
+        {
+          "item": "Questions ouvertes tranchées",
+          "ok": false,
+          "note": "5 questions à trancher avec l’équipe."
+        },
+        {
+          "item": "Contrôles automatiques réussis",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Relue et validée par le PO",
+          "ok": false,
+          "note": "Brouillon de Boussole : à relire et valider."
+        }
+      ]
+    }
+  },
+  {
+    "id": "JAL-135",
+    "title": "Journal d’audit des actions sensibles",
+    "summary": "Historique consultable et exportable des connexions, suppressions, changements de droits et exports.",
+    "description": "**Origine** : prospects et comptes Enterprise, plus l’incident des 41 tâches supprimées à la Métropole de Lorvennes (restaurées par le support le 27/10).",
+    "type": "feature",
+    "area": "admin-securite",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "should",
+    "horizon": "medium",
+    "justification": "Exigé par les audits (ISO 27001 chez Néréis fin janvier, DORA chez Mutuelle Varenne, appel d’offres de Saint-Clarens) et utile au quotidien (« qui a supprimé ces tâches ? » à la Métropole). Pas bloquant sur ce cycle : le support extrait les connexions à la demande. À livrer au T1 avec la V2 du SSO.",
+    "groupIds": ["G-03"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O2"],
+    "storyPoints": 13,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Journal des connexions et des changements de droits, exportable",
+        "scope": "Connexions réussies et refusées, changements de rôle ; consultation par l’administrateur et export CSV sur 12 mois.",
+        "points": 5,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      },
+      {
+        "label": "V2",
+        "title": "Suppressions et exports, et restauration",
+        "scope": "Suppressions (avec restauration en un clic pendant 30 jours) et exports de données ajoutés au journal.",
+        "points": 8,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 30
+      }
+    ],
+    "rice": {
+      "reach": 3,
+      "impact": 3,
+      "confidence": 0.8,
+      "effortPoints": 13,
+      "effortWeeks": 1.0,
+      "score": 7.2
+    },
+    "costEstimateUSD": 43.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["enterprise", "conformite"],
+    "createdAt": "2026-07-06",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-136",
+    "title": "Provisionnement des utilisateurs (SCIM)",
+    "summary": "Création et désactivation automatiques des comptes depuis l’annuaire de l’entreprise (SCIM 2.0).",
+    "description": "",
+    "type": "feature",
+    "area": "admin-securite",
+    "status": "idea",
+    "priority": 1,
+    "moscow": "wont",
+    "horizon": "long",
+    "justification": "Cité une fois par Teknéo (Wrike l’a), jamais demandé seul : après le SSO.",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O2"],
+    "storyPoints": 13,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "SCIM 2.0",
+        "scope": null,
+        "points": 13,
+        "horizon": "long",
+        "moscow": "wont",
+        "status": "todo",
+        "costEstimateUSD": 55
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effortPoints": 13,
+      "effortWeeks": 1.0,
+      "score": 0.0
+    },
+    "costEstimateUSD": 55,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["enterprise"],
+    "createdAt": "2026-07-06",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-138",
+    "title": "Tâches récurrentes",
+    "summary": "Créer une tâche qui se répète (quotidienne, hebdomadaire, mensuelle, personnalisée).",
+    "description": "",
+    "type": "feature",
+    "area": "projets-taches",
+    "status": "in_progress",
+    "priority": 2,
+    "moscow": "should",
+    "horizon": "short",
+    "justification": "Déjà en cours ; demandée par quatre comptes, dont des syndics et une maison de santé qui recréent des dizaines de tâches chaque mois.",
+    "groupIds": ["G-09"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1", "O3"],
+    "storyPoints": 5,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Récurrence quotidienne, hebdomadaire et mensuelle",
+        "scope": null,
+        "points": 5,
+        "horizon": "short",
+        "moscow": "should",
+        "status": "in_progress",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 4,
+      "impact": 1,
+      "confidence": 1.0,
+      "effortPoints": 5,
+      "effortWeeks": 0.38,
+      "score": 10.4
+    },
+    "costEstimateUSD": 13.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["taches"],
+    "createdAt": "2026-07-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-140",
+    "title": "Notifications : réglages par projet et résumé quotidien",
+    "summary": "Choisir projet par projet les notifications reçues, et un résumé quotidien par e-mail au lieu d’un e-mail par événement.",
+    "description": "",
+    "type": "improvement",
+    "area": "notifications",
+    "status": "ready",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "short",
+    "justification": "Six comptes saturés de notifications (jusqu’à 80 e-mails par jour), donc des alertes importantes manquées ; prêt et estimé. Could : on peut couper des types d’événements en attendant.",
+    "groupIds": ["G-08"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1"],
+    "storyPoints": 5,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Réglages par projet et résumé quotidien",
+        "scope": "Y compris le choix entre Slack et e-mail par projet, pour éviter les doublons.",
+        "points": 5,
+        "horizon": "short",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 6,
+      "impact": 1,
+      "confidence": 1.0,
+      "effortPoints": 5,
+      "effortWeeks": 0.38,
+      "score": 15.6
+    },
+    "costEstimateUSD": 13.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["notifications"],
+    "createdAt": "2026-08-03",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-141",
+    "title": "Intégration Microsoft Teams",
+    "summary": "Notifications d’un projet dans un canal Teams, puis un onglet Jalon dans Teams.",
+    "description": "",
+    "type": "feature",
+    "area": "integrations",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "medium",
+    "justification": "Cinq comptes passés ou passant sous Microsoft 365 ; utile, pas bloquant (les notifications par e-mail restent possibles).",
+    "groupIds": ["G-11"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1", "O2"],
+    "storyPoints": 21,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Notifications d’un projet dans un canal Teams",
+        "scope": "Sur le modèle de l’intégration Slack (JAL-127).",
+        "points": 8,
+        "horizon": "medium",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 30
+      },
+      {
+        "label": "V2",
+        "title": "Onglet Jalon dans Teams",
+        "scope": null,
+        "points": 13,
+        "horizon": "long",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 55
+      }
+    ],
+    "rice": {
+      "reach": 5,
+      "impact": 1,
+      "confidence": 0.8,
+      "effortPoints": 21,
+      "effortWeeks": 1.62,
+      "score": 2.5
+    },
+    "costEstimateUSD": 85,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["integration"],
+    "createdAt": "2026-08-10",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-143",
+    "title": "Modèles de projet réutilisables",
+    "summary": "Enregistrer un projet comme modèle (tâches, durées relatives, dépendances, rôles) et créer un projet à partir d’un modèle.",
+    "description": "",
+    "type": "feature",
+    "area": "projets-taches",
+    "status": "ready",
+    "priority": 2,
+    "moscow": "should",
+    "horizon": "medium",
+    "justification": "Quatre comptes demandent des modèles ; trois dupliquent un « projet type » et recalent les dates à la main. Aligné sur l’activation (O3). Prêt, mais le cycle est plein : premier candidat du T1.",
+    "groupIds": ["G-12"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O3"],
+    "storyPoints": 5,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Modèles gérés par l’administrateur, dates relatives",
+        "scope": null,
+        "points": 5,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 4,
+      "impact": 1,
+      "confidence": 1.0,
+      "effortPoints": 5,
+      "effortWeeks": 0.38,
+      "score": 10.4
+    },
+    "costEstimateUSD": 13.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["activation"],
+    "createdAt": "2026-08-24",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-144",
+    "title": "Projet d’exemple à la création du compte",
+    "summary": "Un projet de démonstration pré-rempli, supprimable en un clic, pour comprendre l’outil dès la première connexion.",
+    "description": "",
+    "type": "improvement",
+    "area": "projets-taches",
+    "status": "ready",
+    "priority": 2,
+    "moscow": "should",
+    "horizon": "medium",
+    "justification": "Sans demande client, mais aligné sur O3 (38 % de comptes actifs à J30, objectif 50 %).",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O3"],
+    "storyPoints": 3,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Projet d’exemple",
+        "scope": null,
+        "points": 3,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 7
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 1,
+      "confidence": 0.5,
+      "effortPoints": 3,
+      "effortWeeks": 0.23,
+      "score": 0.0
+    },
+    "costEstimateUSD": 7,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["activation", "onboarding"],
+    "createdAt": "2026-08-31",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-145",
+    "title": "Vue Charge : prise en compte des absences et des temps partiels",
+    "summary": "Saisir ou importer les absences et le temps de travail de chaque personne, et les déduire de la capacité de la vue Charge.",
+    "description": "**Origine** : ESN et cabinets de conseil, depuis la fin septembre ; c’est la raison principale pour laquelle Altimance a choisi Jalon.",
+    "type": "improvement",
+    "area": "charge",
+    "status": "ready",
+    "priority": 3,
+    "moscow": "should",
+    "horizon": "short",
+    "justification": "Le compte à risque Altimance (22 800 €, renouvellement le 15/01/2027, compare avec Monday et Furious) attend une date crédible avant mi-décembre ; ses 12 managers refont le staffing dans Excel. Néréis (500 consultants) veut importer Lucca. Contournement possible (Excel), d’où Should, mais la V1 doit sortir dans le cycle.",
+    "groupIds": ["G-06"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1"],
+    "storyPoints": 13,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Saisir les absences et le temps partiel de chaque personne",
+        "scope": "Absences (journée ou demi-journée) et temps de travail contractuel déduits de la capacité ; alerte de surcharge.",
+        "points": 5,
+        "horizon": "short",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      },
+      {
+        "label": "V2",
+        "title": "Importer les absences d’un fichier ou d’un SIRH",
+        "scope": "Import CSV, puis connecteur Lucca.",
+        "points": 8,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 30
+      }
+    ],
+    "rice": {
+      "reach": 4,
+      "impact": 2,
+      "confidence": 0.8,
+      "effortPoints": 13,
+      "effortWeeks": 1.0,
+      "score": 6.4
+    },
+    "costEstimateUSD": 43.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["charge"],
+    "createdAt": "2026-09-07",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": {
+      "personaId": "manager-ressources",
+      "asA": "responsable du staffing dans une ESN ou un cabinet de conseil",
+      "iWant": "que la vue Charge déduise de la capacité les absences et le temps partiel de chaque personne",
+      "soThat": "staffer les bonnes personnes sans refaire le planning dans Excel chaque semaine",
+      "context": "La vue Charge compte chacun à 35 h par semaine, congés et temps partiels compris [D-0012] [D-0034]. Chez Altimance, compte Business à risque (22 800 € d’ARR, renouvellement le 15/01/2027), 12 managers refont le staffing dans Excel et le directeur delivery attend une date crédible avant mi-décembre pour défendre le renouvellement [D-0102] [D-0075]. Néréis (500 consultants) voudrait importer les absences de Lucca [D-0055] ; Ellipse RH et Logikis ont les mêmes besoins [D-0073] [D-0111].",
+      "evidence": [
+        {
+          "requestId": "D-0012",
+          "quote": null
+        },
+        {
+          "requestId": "D-0034",
+          "quote": null
+        },
+        {
+          "requestId": "D-0102",
+          "quote": null
+        },
+        {
+          "requestId": "D-0075",
+          "quote": null
+        },
+        {
+          "requestId": "D-0055",
+          "quote": null
+        },
+        {
+          "requestId": "D-0073",
+          "quote": null
+        },
+        {
+          "requestId": "D-0111",
+          "quote": null
+        }
+      ],
+      "acceptanceCriteria": [
+        {
+          "title": "Une absence réduit la capacité de la semaine",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "Ahmed est absent du lundi 21 au vendredi 25 décembre"
+            },
+            {
+              "keyword": "Quand",
+              "text": "la responsable du staffing ouvre la vue Charge de son équipe"
+            },
+            {
+              "keyword": "Alors",
+              "text": "la capacité d’Ahmed cette semaine-là est de 0 heure"
+            },
+            {
+              "keyword": "Et",
+              "text": "toute affectation sur cette semaine apparaît en surcharge"
+            }
+          ],
+          "requestIds": ["D-0012", "D-0111"]
+        },
+        {
+          "title": "Un temps partiel à 80 % donne une capacité de 28 heures",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le temps de travail d’une consultante est réglé à 80 %, sans le mercredi"
+            },
+            {
+              "keyword": "Quand",
+              "text": "la responsable ouvre la vue Charge"
+            },
+            {
+              "keyword": "Alors",
+              "text": "la capacité hebdomadaire de la consultante est de 28 heures"
+            },
+            {
+              "keyword": "Et",
+              "text": "elle n’apparaît pas disponible le mercredi"
+            }
+          ],
+          "requestIds": ["D-0034", "D-0073"]
+        },
+        {
+          "title": "Une demi-journée d’absence compte pour 3,5 heures",
+          "kind": "edge",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "une absence d’une demi-journée est saisie le jeudi"
+            },
+            {
+              "keyword": "Quand",
+              "text": "la vue Charge affiche la semaine"
+            },
+            {
+              "keyword": "Alors",
+              "text": "la capacité de la semaine baisse de 3,5 heures"
+            }
+          ],
+          "requestIds": []
+        },
+        {
+          "title": "Une absence saisie après une affectation signale la surcharge",
+          "kind": "error",
+          "steps": [
+            {
+              "keyword": "Étant donné qu'",
+              "text": "une personne est affectée à 35 heures sur une semaine"
+            },
+            {
+              "keyword": "Quand",
+              "text": "une absence de deux jours est saisie cette semaine-là"
+            },
+            {
+              "keyword": "Alors",
+              "text": "la vue Charge signale une surcharge de 14 heures"
+            },
+            {
+              "keyword": "Et",
+              "text": "le manager de la personne est prévenu"
+            }
+          ],
+          "requestIds": ["D-0102"]
+        }
+      ],
+      "rules": [
+        "La capacité d’une semaine vaut le temps de travail contractuel moins les absences de la semaine.",
+        "Les autres membres voient « indisponible », jamais le motif d’une absence.",
+        "Seuls l’intéressé, son manager et les administrateurs saisissent ou modifient une absence."
+      ],
+      "edgeCases": [
+        "Absence à cheval sur deux semaines.",
+        "Personne affectée à plusieurs projets la même semaine."
+      ],
+      "outOfScope": [
+        "Import des absences depuis un fichier ou Lucca (V2).",
+        "Jours fériés et fermetures de l’entreprise dans le planning."
+      ],
+      "dependencies": [],
+      "openQuestions": [
+        "Qui saisit les absences : chacun, son manager, ou un administrateur ?",
+        "Pour la V2, commence-t-on par un import CSV avant un connecteur Lucca ?",
+        "Quelle date annonce Thomas Nguyen à Altimance avant mi-décembre ?"
+      ],
+      "estimation": {
+        "points": 13,
+        "confidence": "medium",
+        "anchors": [
+          {
+            "ticketId": "JAL-115",
+            "points": 5,
+            "comparison": "similar",
+            "rationale": "La V1 (saisie et calcul de capacité) est comparable à l’export CSV des temps."
+          },
+          {
+            "ticketId": "JAL-121",
+            "points": 8,
+            "comparison": "similar",
+            "rationale": "La V2 (import d’un fichier externe et correspondance des personnes) ressemble à l’import MS Project."
+          }
+        ],
+        "rationale": "5 points pour la saisie et le calcul, 8 pour l’import ; la V1 suffit à répondre à Altimance."
+      },
+      "invest": [
+        {
+          "criterion": "independent",
+          "ok": true,
+          "comment": ""
+        },
+        {
+          "criterion": "negotiable",
+          "ok": true,
+          "comment": "Qui saisit reste ouvert."
+        },
+        {
+          "criterion": "valuable",
+          "ok": true,
+          "comment": "Répond au premier irritant du compte à risque."
+        },
+        {
+          "criterion": "estimable",
+          "ok": true,
+          "comment": ""
+        },
+        {
+          "criterion": "small",
+          "ok": false,
+          "comment": "13 points : découpé en V1 (5) et V2 (8)."
+        },
+        {
+          "criterion": "testable",
+          "ok": true,
+          "comment": ""
+        }
+      ],
+      "definitionOfReady": [
+        {
+          "item": "Persona identifié",
+          "ok": true,
+          "note": "manager-ressources"
+        },
+        {
+          "item": "Critères d’acceptation testables",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Estimée par comparaison à deux références",
+          "ok": true,
+          "note": "JAL-115, JAL-121"
+        },
+        {
+          "item": "Assez petite pour un sprint, ou découpée",
+          "ok": true,
+          "note": "V1 (5) et V2 (8)"
+        },
+        {
+          "item": "Questions ouvertes tranchées",
+          "ok": false,
+          "note": "3 questions"
+        },
+        {
+          "item": "Relue et validée par le PO",
+          "ok": true,
+          "note": "Validée le 20/11"
+        }
+      ]
+    }
+  },
+  {
+    "id": "JAL-146",
+    "title": "Checklist de démarrage dans l’appli",
+    "summary": "Une liste de 5 étapes (inviter, créer un projet, planifier…) affichée aux nouveaux comptes.",
+    "description": "",
+    "type": "improvement",
+    "area": "projets-taches",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "medium",
+    "justification": "Aligné sur O3 ; à mesurer avec l’entonnoir d’activation.",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O3"],
+    "storyPoints": 5,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Checklist de démarrage",
+        "scope": null,
+        "points": 5,
+        "horizon": "medium",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 1,
+      "confidence": 0.5,
+      "effortPoints": 5,
+      "effortWeeks": 0.38,
+      "score": 0.0
+    },
+    "costEstimateUSD": 13.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["activation", "onboarding"],
+    "createdAt": "2026-09-07",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-147",
+    "title": "Invités : masquer les temps passés et les commentaires internes",
+    "summary": "Régler par projet ce que voient les invités : temps passés, coûts, commentaires internes, liste des membres.",
+    "description": "",
+    "type": "improvement",
+    "area": "admin-securite",
+    "status": "idea",
+    "priority": 3,
+    "moscow": "should",
+    "horizon": "short",
+    "justification": "Un client d’agence a contesté un devis après avoir vu les temps passés (Atelier Novembre a retiré tous ses invités) ; Néréis ne peut pas inviter ses 80 sous-traitants. Contournement : un projet de suivi distinct, sans temps saisis.",
+    "groupIds": ["G-14"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1", "O2"],
+    "storyPoints": 10,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Masquer les temps passés et les coûts aux invités",
+        "scope": "Réglage par projet, appliqué partout où l’invité voit des temps (tâches, Gantt, exports).",
+        "points": 5,
+        "horizon": "short",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      },
+      {
+        "label": "V2",
+        "title": "Commentaires internes et liste des membres",
+        "scope": "Commentaire marqué « interne », liste des membres et e-mails masqués aux invités.",
+        "points": 5,
+        "horizon": "medium",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 4,
+      "impact": 3,
+      "confidence": 0.8,
+      "effortPoints": 10,
+      "effortWeeks": 0.77,
+      "score": 12.5
+    },
+    "costEstimateUSD": 27.0,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["invites"],
+    "createdAt": "2026-09-14",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-148",
+    "title": "Champs personnalisés sur les tâches",
+    "summary": "Ajouter des champs (liste, nombre, date, texte) aux tâches d’un projet.",
+    "description": "",
+    "type": "feature",
+    "area": "projets-taches",
+    "status": "idea",
+    "priority": 1,
+    "moscow": "wont",
+    "horizon": "long",
+    "justification": "Aucune demande client sur la période.",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 13,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Champs personnalisés",
+        "scope": null,
+        "points": 13,
+        "horizon": "long",
+        "moscow": "wont",
+        "status": "todo",
+        "costEstimateUSD": 55
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effortPoints": 13,
+      "effortWeeks": 1.0,
+      "score": 0.0
+    },
+    "costEstimateUSD": 55,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["taches"],
+    "createdAt": "2026-09-14",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-149",
+    "title": "Webhooks sortants (tâche créée, statut modifié)",
+    "summary": "Appeler une URL configurable à chaque événement choisi, avec signature et nouvelles tentatives.",
+    "description": "",
+    "type": "feature",
+    "area": "api",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "medium",
+    "justification": "Trois comptes techniques interrogent l’API en boucle et se prennent des erreurs 429 ; le paramètre updated_since sert de contournement.",
+    "groupIds": ["G-18"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 8,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Webhooks signés avec nouvelles tentatives",
+        "scope": "Réduit aussi les appels qui butent sur la limite de 100 requêtes par minute.",
+        "points": 8,
+        "horizon": "medium",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 30
+      }
+    ],
+    "rice": {
+      "reach": 3,
+      "impact": 1,
+      "confidence": 0.5,
+      "effortPoints": 8,
+      "effortWeeks": 0.62,
+      "score": 2.4
+    },
+    "costEstimateUSD": 30,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["api"],
+    "createdAt": "2026-09-21",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-150",
+    "title": "Migrer la bibliothèque de graphiques des tableaux de bord",
+    "summary": "La bibliothèque actuelle n’est plus maintenue depuis 2025 et bloque un rendu PDF propre des tableaux de bord.",
+    "description": "",
+    "type": "tech_debt",
+    "area": "rapports",
+    "status": "ready",
+    "priority": 2,
+    "moscow": "should",
+    "horizon": "medium",
+    "justification": "Prérequis de l’export PDF (JAL-118, V2 de JAL-164).",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 8,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Migration des graphiques",
+        "scope": null,
+        "points": 8,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 30
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effortPoints": 8,
+      "effortWeeks": 0.62,
+      "score": 0.0
+    },
+    "costEstimateUSD": 30,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["dette-technique"],
+    "createdAt": "2026-10-05",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-151",
+    "title": "Appli Android : déconnexions intempestives",
+    "summary": "Depuis la version 3.4, le jeton de session Android n’est pas rafraîchi et force des reconnexions.",
+    "description": "**Origine** : quatre comptes de techniciens terrain fin octobre. Tendance en baisse depuis le 05/11.",
+    "type": "bug",
+    "area": "mobile",
+    "status": "ready",
+    "priority": 3,
+    "moscow": "must",
+    "horizon": "short",
+    "justification": "Régression de l’appli 3.4 qui fait ressaisir leur mot de passe aux techniciens, parfois devant le client. La mesure côté serveur a réduit les déconnexions de 70 % : les plaintes ont cessé, mais le correctif de l’appli reste nécessaire.",
+    "groupIds": ["G-19"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1"],
+    "storyPoints": 3,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Rafraîchir le jeton de session sur Android",
+        "scope": "Correctif de l’appli 3.4.1 ; la mesure côté serveur du 05/11 reste en place jusqu’à sa diffusion.",
+        "points": 3,
+        "horizon": "short",
+        "moscow": "must",
+        "status": "todo",
+        "costEstimateUSD": 7
+      }
+    ],
+    "rice": {
+      "reach": 4,
+      "impact": 2,
+      "confidence": 1.0,
+      "effortPoints": 3,
+      "effortWeeks": 0.23,
+      "score": 34.7
+    },
+    "costEstimateUSD": 7,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["android"],
+    "createdAt": "2026-10-26",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-152",
+    "title": "Import Excel : jours et mois inversés dans certaines dates",
+    "summary": "Les dates JJ/MM/AAAA dont le jour est inférieur ou égal à 12 sont lues comme MM/JJ.",
+    "description": "Contournement donné par le support : enregistrer les dates au format AAAA-MM-JJ avant l’import.",
+    "type": "bug",
+    "area": "integrations",
+    "status": "in_progress",
+    "priority": 3,
+    "moscow": "must",
+    "horizon": "short",
+    "justification": "Bug confirmé, petit et déjà en cours ; il touche l’import, porte d’entrée des nouveaux comptes (O3).",
+    "groupIds": ["G-22"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O3"],
+    "storyPoints": 2,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Lire les dates JJ/MM/AAAA",
+        "scope": "Format détecté depuis la cellule Excel ; contournement AAAA-MM-JJ documenté en attendant.",
+        "points": 2,
+        "horizon": "short",
+        "moscow": "must",
+        "status": "in_progress",
+        "costEstimateUSD": 4.5
+      }
+    ],
+    "rice": {
+      "reach": 2,
+      "impact": 1,
+      "confidence": 1.0,
+      "effortPoints": 2,
+      "effortWeeks": 0.15,
+      "score": 13.0
+    },
+    "costEstimateUSD": 4.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["import"],
+    "createdAt": "2026-10-28",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-153",
+    "title": "Kanban : le compteur de cartes ne se met pas à jour après un filtre",
+    "summary": "Le nombre affiché en tête de colonne reste celui de la colonne non filtrée.",
+    "description": "",
+    "type": "bug",
+    "area": "kanban",
+    "status": "ready",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "short",
+    "justification": "Gêne légère, deux comptes, un point : à glisser dans le cycle s’il reste de la place.",
+    "groupIds": ["G-21"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 1,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Compteur calculé sur les cartes filtrées",
+        "scope": null,
+        "points": 1,
+        "horizon": "short",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 2
+      }
+    ],
+    "rice": {
+      "reach": 2,
+      "impact": 0.5,
+      "confidence": 0.8,
+      "effortPoints": 1,
+      "effortWeeks": 0.08,
+      "score": 10.4
+    },
+    "costEstimateUSD": 2,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["kanban"],
+    "createdAt": "2026-10-14",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-154",
+    "title": "Mettre à jour le framework front (fin de support en mars 2027)",
+    "summary": "Montée de version majeure du framework de l’appli web avant la fin du support de sécurité.",
+    "description": "",
+    "type": "tech_debt",
+    "area": "plateforme",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "must",
+    "horizon": "medium",
+    "justification": "Échéance de sécurité fixe (mars 2027) : à faire au T1, pas plus tard.",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 20,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Montée de version et tests de non-régression",
+        "scope": null,
+        "points": 20,
+        "horizon": "medium",
+        "moscow": "must",
+        "status": "todo",
+        "costEstimateUSD": 90
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 2,
+      "confidence": 0.5,
+      "effortPoints": 20,
+      "effortWeeks": 1.54,
+      "score": 0.0
+    },
+    "costEstimateUSD": 90,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["dette-technique"],
+    "createdAt": "2026-11-02",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-155",
+    "title": "Index manquants sur la table des temps passés",
+    "summary": "Les requêtes de la vue Temps dépassent 2 s sur les gros comptes ; ajouter les index manquants.",
+    "description": "",
+    "type": "tech_debt",
+    "area": "temps",
+    "status": "ready",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "short",
+    "justification": "Petit, sans risque, et utile aux gros utilisateurs des temps (Néréis, 500 consultants).",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O2"],
+    "storyPoints": 3,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Ajouter les index",
+        "scope": null,
+        "points": 3,
+        "horizon": "short",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 7
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 1,
+      "confidence": 0.5,
+      "effortPoints": 3,
+      "effortWeeks": 0.23,
+      "score": 0.0
+    },
+    "costEstimateUSD": 7,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["dette-technique", "performance"],
+    "createdAt": "2026-11-09",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-156",
+    "title": "Retirer le code de l’ancien Gantt (v1)",
+    "summary": "Le code du Gantt v1 reste dans l’application depuis la bascule du 17/11 ; à supprimer une fois le v2 stabilisé.",
+    "description": "",
+    "type": "tech_debt",
+    "area": "gantt",
+    "status": "idea",
+    "priority": 1,
+    "moscow": "could",
+    "horizon": "medium",
+    "justification": "Après JAL-157 ; pas de retour à l’ancien Gantt prévu.",
+    "groupIds": [],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 5,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Retrait du code",
+        "scope": null,
+        "points": 5,
+        "horizon": "medium",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 0,
+      "impact": 0.25,
+      "confidence": 0.5,
+      "effortPoints": 5,
+      "effortWeeks": 0.38,
+      "score": 0.0
+    },
+    "costEstimateUSD": 13.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": ["dette-technique", "gantt-v2"],
+    "createdAt": "2026-11-18",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "backlog",
+    "story": null
+  },
+  {
+    "id": "JAL-157",
+    "title": "Gantt v2 : rendre les gros plannings utilisables",
+    "summary": "Ouvrir, faire défiler, zoomer et modifier un planning de 3 000 tâches aussi vite qu’avec l’ancien Gantt.",
+    "description": "**Origine** : la sortie du Gantt v2 le mardi 17/11 et le correctif 2.0.1 du 24/11, qui ne règle que les plannings de moins de 300 tâches.\n\nLes journaux montrent des rendus interrompus au bout de 60 s sur les plannings de plus de 1 000 tâches (800 ouvertures interrompues depuis le 17/11) et un temps d’ouverture au 95e centile passé de 4 s à plus de 60 s.\n\n**La suite** : JAL-156 retire le code de l’ancien Gantt une fois le v2 stabilisé.",
+    "type": "bug",
+    "area": "gantt",
+    "status": "in_progress",
+    "priority": 4,
+    "moscow": "must",
+    "horizon": "short",
+    "justification": "Régression introduite le 17/11, sans contournement (l’ancien Gantt n’est plus accessible) : 15 retours de 9 comptes en dix jours, dont les deux comptes Enterprise Ardanel et Solvane (254 592 € d’ARR). Solvane conditionne son renouvellement du 31/01 à un correctif daté et les conducteurs d’Ardanel sont revenus à Excel. C’est le seul besoin émergent : 11 retours sur les 7 derniers jours contre 1 par semaine avant.",
+    "groupIds": ["G-01"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1", "O2"],
+    "storyPoints": 13,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Ouvrir et faire défiler vite les gros plannings",
+        "scope": "Rendu progressif et virtualisé des barres ; objectif : moins de 5 s pour 3 000 tâches.",
+        "points": 8,
+        "horizon": "short",
+        "moscow": "must",
+        "status": "in_progress",
+        "costEstimateUSD": 30
+      },
+      {
+        "label": "V2",
+        "title": "Glisser-déposer et zoom sans gel ni crash mémoire",
+        "scope": "Recalcul des dépendances sans bloquer l’affichage, zoom « Trimestres » sous la limite mémoire du navigateur, Firefox compris.",
+        "points": 5,
+        "horizon": "short",
+        "moscow": "must",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 9,
+      "impact": 3,
+      "confidence": 0.8,
+      "effortPoints": 13,
+      "effortWeeks": 1.0,
+      "score": 21.6
+    },
+    "costEstimateUSD": 43.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": {
+      "personaId": "pmo-grand-compte",
+      "asA": "conducteur de travaux ou responsable PMO qui pilote un planning de 1 000 à 3 000 tâches",
+      "iWant": "ouvrir, faire défiler, zoomer et modifier mon planning dans le Gantt v2 aussi vite qu’avec l’ancien Gantt",
+      "soThat": "préparer mes réunions de chantier et mes comités sur Jalon, sans revenir aux plannings Excel",
+      "context": "Depuis la bascule du 17/11, 15 retours de 9 comptes décrivent des plannings de plus de 600 à 1 000 tâches qui s’ouvrent en 15 s à plus d’une minute, figent le navigateur ou le font planter [D-0100] [D-0114] [D-0109]. Les deux comptes Enterprise touchés pèsent 254 592 € d’ARR : Solvane conditionne son renouvellement du 31/01 à un correctif daté [D-0121], et un conducteur d’Ardanel s’est retrouvé sans planning le matin d’une réunion de chantier avec 14 entreprises [D-0122]. Le correctif 2.0.1 du 24/11 ne règle que les plannings de moins de 300 tâches [D-0117] [D-0124]. Les journaux montrent 800 ouvertures interrompues au bout de 60 s depuis le 17/11. L’ancien Gantt n’est plus accessible : il n’y a pas de contournement.",
+      "evidence": [
+        {
+          "requestId": "D-0100",
+          "quote": null
+        },
+        {
+          "requestId": "D-0114",
+          "quote": null
+        },
+        {
+          "requestId": "D-0109",
+          "quote": null
+        },
+        {
+          "requestId": "D-0121",
+          "quote": null
+        },
+        {
+          "requestId": "D-0122",
+          "quote": null
+        },
+        {
+          "requestId": "D-0117",
+          "quote": null
+        },
+        {
+          "requestId": "D-0124",
+          "quote": null
+        }
+      ],
+      "acceptanceCriteria": [
+        {
+          "title": "Un planning de 2 870 tâches s’ouvre en moins de 5 secondes",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le projet « Lyon Part-Dieu - Tour B » compte 2 870 tâches"
+            },
+            {
+              "keyword": "Quand",
+              "text": "le conducteur de travaux ouvre l’onglet Gantt sur un ordinateur de bureau courant"
+            },
+            {
+              "keyword": "Alors",
+              "text": "toutes les barres visibles s’affichent en moins de 5 secondes"
+            },
+            {
+              "keyword": "Et",
+              "text": "le défilement reste fluide"
+            }
+          ],
+          "requestIds": ["D-0100", "D-0109"]
+        },
+        {
+          "title": "Une barre déplacée est enregistrée et les dépendances recalculées",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "un planning de 1 100 tâches est ouvert"
+            },
+            {
+              "keyword": "Quand",
+              "text": "l’ingénieure déplace une barre de trois jours"
+            },
+            {
+              "keyword": "Alors",
+              "text": "le déplacement est enregistré en moins de 2 secondes"
+            },
+            {
+              "keyword": "Et",
+              "text": "les tâches dépendantes sont décalées d’autant"
+            },
+            {
+              "keyword": "Et",
+              "text": "la barre ne revient pas à sa position de départ"
+            }
+          ],
+          "requestIds": ["D-0107", "D-0115"]
+        },
+        {
+          "title": "Le zoom « Trimestres » affiche toute la chronologie d’un programme de 2 400 tâches",
+          "kind": "edge",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le programme « Plateforme P8 - industrialisation » compte 2 400 tâches"
+            },
+            {
+              "keyword": "Quand",
+              "text": "le responsable PMO choisit le zoom « Trimestres »"
+            },
+            {
+              "keyword": "Alors",
+              "text": "toute la chronologie s’affiche"
+            },
+            {
+              "keyword": "Et",
+              "text": "l’onglet du navigateur ne s’arrête pas faute de mémoire"
+            }
+          ],
+          "requestIds": ["D-0114", "D-0117"]
+        },
+        {
+          "title": "Le Gantt s’affiche sous Firefox",
+          "kind": "edge",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "un planning de production de 650 tâches est ouvert dans Firefox"
+            },
+            {
+              "keyword": "Quand",
+              "text": "l’utilisateur ouvre l’onglet Gantt"
+            },
+            {
+              "keyword": "Alors",
+              "text": "le planning s’affiche sans que l’onglet s’arrête"
+            }
+          ],
+          "requestIds": ["D-0126"]
+        },
+        {
+          "title": "Un planning hors normes propose un affichage partiel",
+          "kind": "error",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "un planning dépasse 5 000 tâches"
+            },
+            {
+              "keyword": "Quand",
+              "text": "l’utilisateur ouvre l’onglet Gantt"
+            },
+            {
+              "keyword": "Alors",
+              "text": "Jalon lui propose d’afficher un lot ou une période"
+            },
+            {
+              "keyword": "Et",
+              "text": "aucune page ne reste figée"
+            }
+          ],
+          "requestIds": []
+        }
+      ],
+      "rules": [
+        "Le temps d’ouverture se mesure du clic sur l’onglet Gantt à l’affichage de toutes les barres visibles.",
+        "Les objectifs valent pour les versions à jour de Chrome, Edge, Firefox et Safari.",
+        "Pas de retour à l’ancien Gantt : son code sera retiré par JAL-156 une fois le v2 stabilisé."
+      ],
+      "edgeCases": [
+        "Planning ouvert sur un ordinateur portable ancien (4 Go de mémoire).",
+        "Deux personnes déplacent des barres du même planning en même temps."
+      ],
+      "outOfScope": [
+        "Liens début-début, fin-fin et chemin critique (JAL-159).",
+        "Export PDF et impression du planning (JAL-164)."
+      ],
+      "dependencies": [],
+      "openQuestions": [
+        "Faut-il un affichage par lot ou par période pour les plannings de plus de 5 000 tâches, ou un message suffit-il ?",
+        "Quelle date écrite donne-t-on à Solvane et à Ardanel, qui attendent un engagement ?",
+        "Mesure-t-on le temps d’ouverture chez les clients (95e centile) pour piloter le correctif et prévenir les comptes touchés ?"
+      ],
+      "estimation": {
+        "points": 13,
+        "confidence": "medium",
+        "anchors": [
+          {
+            "ticketId": "JAL-131",
+            "points": 8,
+            "comparison": "larger",
+            "rationale": "Le glisser-déposer avec recalcul valait déjà 8 points ; il faut ici revoir aussi le rendu et la mémoire."
+          },
+          {
+            "ticketId": "JAL-127",
+            "points": 13,
+            "comparison": "similar",
+            "rationale": "Volume comparable : plusieurs couches touchées (rendu, enregistrement, navigateurs)."
+          }
+        ],
+        "rationale": "13 points : 8 pour un rendu progressif et virtualisé qui tient 3 000 tâches, 5 pour un glisser-déposer et un zoom qui ne bloquent plus. La confiance reste moyenne tant que la cause de la saturation mémoire n’est pas isolée."
+      },
+      "invest": [
+        {
+          "criterion": "independent",
+          "ok": true,
+          "comment": "Ne dépend d’aucun autre ticket."
+        },
+        {
+          "criterion": "negotiable",
+          "ok": true,
+          "comment": "Le traitement des plannings hors normes reste à trancher."
+        },
+        {
+          "criterion": "valuable",
+          "ok": true,
+          "comment": "Débloque neuf comptes, dont deux Enterprise, et le renouvellement de Solvane."
+        },
+        {
+          "criterion": "estimable",
+          "ok": true,
+          "comment": "Deux références proches ; confiance moyenne."
+        },
+        {
+          "criterion": "small",
+          "ok": false,
+          "comment": "13 points : découpé en deux versions (8 + 5)."
+        },
+        {
+          "criterion": "testable",
+          "ok": true,
+          "comment": "Seuils mesurables : 5 s à l’ouverture, 2 s à l’enregistrement."
+        }
+      ],
+      "definitionOfReady": [
+        {
+          "item": "Persona identifié",
+          "ok": true,
+          "note": "pmo-grand-compte"
+        },
+        {
+          "item": "Critères d’acceptation testables",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Estimée par comparaison à deux références",
+          "ok": true,
+          "note": "JAL-131, JAL-127"
+        },
+        {
+          "item": "Assez petite pour un sprint, ou découpée",
+          "ok": true,
+          "note": "V1 (8) et V2 (5)"
+        },
+        {
+          "item": "Questions ouvertes tranchées",
+          "ok": false,
+          "note": "3 questions à trancher"
+        },
+        {
+          "item": "Relue et validée par le PO",
+          "ok": true,
+          "note": "Validée le 20/11"
+        }
+      ]
+    }
+  },
+  {
+    "id": "JAL-158",
+    "title": "Exporter un planning au format MS Project",
+    "summary": "Exporter un planning en .xml MS Project (tâches, durées, dépendances, jalons) pour un donneur d’ordre qui l’exige.",
+    "description": "**Origine** : Fontanel Ingénierie, par mail, ticket, commentaire et NPS, du 06/10 au 24/11 (avec la PDG en copie le 24/11).",
+    "type": "feature",
+    "area": "integrations",
+    "status": "idea",
+    "priority": 1,
+    "moscow": "wont",
+    "horizon": "long",
+    "justification": "Six messages de plus en plus pressants, mais d’un seul compte Pro (7 sièges, 840 € d’ARR) ; aucun autre client ne l’a demandé. Réponse personnelle au client, sans date ; à revoir si d’autres comptes le demandent.",
+    "groupIds": ["G-05"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 8,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Export XML MS Project",
+        "scope": "Symétrique de l’import (JAL-121).",
+        "points": 8,
+        "horizon": "long",
+        "moscow": "wont",
+        "status": "todo",
+        "costEstimateUSD": 30
+      }
+    ],
+    "rice": {
+      "reach": 1,
+      "impact": 2,
+      "confidence": 0.5,
+      "effortPoints": 8,
+      "effortWeeks": 0.62,
+      "score": 1.6
+    },
+    "costEstimateUSD": 30,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": null
+  },
+  {
+    "id": "JAL-159",
+    "title": "Gantt : liens début-début et fin-fin, décalages, chemin critique",
+    "summary": "Des dépendances début-début et fin-fin avec décalage en jours, puis l’affichage du chemin critique.",
+    "description": "",
+    "type": "feature",
+    "area": "gantt",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "medium",
+    "justification": "Trois comptes (bureau d’études, industrie, architecture) ; contournement par des jalons intermédiaires. À reprendre après la stabilisation du Gantt v2.",
+    "groupIds": ["G-10"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 13,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Liens début-début et fin-fin avec décalage",
+        "scope": null,
+        "points": 8,
+        "horizon": "medium",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 30
+      },
+      {
+        "label": "V2",
+        "title": "Chemin critique",
+        "scope": null,
+        "points": 5,
+        "horizon": "long",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 3,
+      "impact": 1,
+      "confidence": 0.8,
+      "effortPoints": 13,
+      "effortWeeks": 1.0,
+      "score": 2.4
+    },
+    "costEstimateUSD": 43.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": null
+  },
+  {
+    "id": "JAL-160",
+    "title": "Recherche dans les commentaires et les pièces jointes",
+    "summary": "Étendre la recherche, aujourd’hui limitée aux titres des tâches, aux commentaires puis au contenu des pièces jointes.",
+    "description": "",
+    "type": "improvement",
+    "area": "projets-taches",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "could",
+    "horizon": "medium",
+    "justification": "Trois comptes ; 32 % des recherches ne trouvent rien. La V1 est petite.",
+    "groupIds": ["G-13"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 11,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Recherche dans les commentaires",
+        "scope": null,
+        "points": 3,
+        "horizon": "medium",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 7
+      },
+      {
+        "label": "V2",
+        "title": "Recherche dans le contenu des pièces jointes (PDF)",
+        "scope": null,
+        "points": 8,
+        "horizon": "long",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 30
+      }
+    ],
+    "rice": {
+      "reach": 3,
+      "impact": 1,
+      "confidence": 0.8,
+      "effortPoints": 11,
+      "effortWeeks": 0.85,
+      "score": 2.8
+    },
+    "costEstimateUSD": 37,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": null
+  },
+  {
+    "id": "JAL-161",
+    "title": "Export des temps prêt pour la facturation client",
+    "summary": "Un export des temps regroupé par client et par mission, avec les taux journaliers et les montants, directement facturable.",
+    "description": "**Origine** : JAL-115 (export CSV des temps, livré) sort une ligne par saisie ; c’est la suite que demandent les ESN.",
+    "type": "improvement",
+    "area": "temps",
+    "status": "idea",
+    "priority": 2,
+    "moscow": "should",
+    "horizon": "medium",
+    "justification": "Altimance (compte à risque) et Ellipse RH retraitent l’export dans Excel, jusqu’à deux jours par mois. Au T1, après la V1 de la vue Charge, qui pèse plus dans la décision d’Altimance.",
+    "groupIds": ["G-15"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": ["O1"],
+    "storyPoints": 8,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Export regroupé par client et par mission, avec taux et montants",
+        "scope": "Taux par personne et par mission ; jours facturables calculés.",
+        "points": 8,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 30
+      }
+    ],
+    "rice": {
+      "reach": 2,
+      "impact": 2,
+      "confidence": 0.5,
+      "effortPoints": 8,
+      "effortWeeks": 0.62,
+      "score": 3.3
+    },
+    "costEstimateUSD": 30,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": null
+  },
+  {
+    "id": "JAL-162",
+    "title": "Kanban : limites de cartes par colonne (WIP)",
+    "summary": "Fixer une limite de cartes par colonne et la signaler quand elle est dépassée.",
+    "description": "",
+    "type": "feature",
+    "area": "kanban",
+    "status": "idea",
+    "priority": 1,
+    "moscow": "could",
+    "horizon": "long",
+    "justification": "Deux petites agences, demande glissée dans un éloge du Kanban 2 : pour plus tard.",
+    "groupIds": ["G-16"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 3,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Limite par colonne et alerte",
+        "scope": null,
+        "points": 3,
+        "horizon": "long",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 7
+      }
+    ],
+    "rice": {
+      "reach": 2,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effortPoints": 3,
+      "effortWeeks": 0.23,
+      "score": 2.2
+    },
+    "costEstimateUSD": 7,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": null
+  },
+  {
+    "id": "JAL-163",
+    "title": "Déposer les factures des clients publics sur Chorus Pro",
+    "summary": "Déposer automatiquement les factures des collectivités sur Chorus Pro, avec leur numéro d’engagement juridique.",
+    "description": "",
+    "type": "feature",
+    "area": "facturation",
+    "status": "idea",
+    "priority": 1,
+    "moscow": "could",
+    "horizon": "long",
+    "justification": "Deux collectivités ; l’ADV dépose les factures à la main depuis octobre. À arbitrer avec la finance : process d’abord, produit ensuite si le nombre de clients publics grandit.",
+    "groupIds": ["G-17"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": [],
+    "objectiveIds": [],
+    "storyPoints": 5,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Dépôt automatique sur Chorus Pro",
+        "scope": null,
+        "points": 5,
+        "horizon": "long",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 2,
+      "impact": 1,
+      "confidence": 0.5,
+      "effortPoints": 5,
+      "effortWeeks": 0.38,
+      "score": 2.6
+    },
+    "costEstimateUSD": 13.5,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": null
+  },
+  {
+    "id": "JAL-164",
+    "title": "Partager l’avancement d’un projet avec un client sans compte",
+    "summary": "Un lien en lecture seule par projet, puis un PDF propre, pour rendre compte à des clients, maîtres d’ouvrage ou élus sans compte Jalon.",
+    "description": "**Origine** : regroupe le besoin que le backlog ne connaissait que sous la forme étroite de JAL-118 (export PDF), fusionné ici comme V2.",
+    "type": "feature",
+    "area": "rapports",
+    "status": "ready",
+    "priority": 3,
+    "moscow": "should",
+    "horizon": "short",
+    "justification": "Le même besoin dit de seize façons par 13 comptes, surtout des PME, sur six canaux, plus le critère n°1 de l’essai Ingéplan (fin le 04/12) et une affaire perdue face à Monday. Un contournement existe (captures d’écran, impression du navigateur), d’où Should ; le lien d’abord, car il répond à la majorité des demandes.",
+    "groupIds": ["G-04"],
+    "parentId": null,
+    "mergedInto": null,
+    "dependsOn": ["JAL-150"],
+    "objectiveIds": ["O1"],
+    "storyPoints": 18,
+    "versions": [
+      {
+        "label": "V1",
+        "title": "Lien de consultation en lecture seule par projet",
+        "scope": "Création, consultation sur ordinateur et mobile, révocation ; liste blanche des données (planning, jalons, statuts, avancement).",
+        "points": 8,
+        "horizon": "short",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 30
+      },
+      {
+        "label": "V2",
+        "title": "Export PDF des tableaux de bord avec logo (ex-JAL-118)",
+        "scope": "PDF paginé d’un tableau de bord, logo et période ; après la migration de la bibliothèque de graphiques (JAL-150).",
+        "points": 5,
+        "horizon": "medium",
+        "moscow": "should",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      },
+      {
+        "label": "V3",
+        "title": "Récapitulatif envoyé automatiquement au client",
+        "scope": "Chaque semaine : tâches terminées, prochaines échéances, points bloquants.",
+        "points": 5,
+        "horizon": "long",
+        "moscow": "could",
+        "status": "todo",
+        "costEstimateUSD": 13.5
+      }
+    ],
+    "rice": {
+      "reach": 13,
+      "impact": 2,
+      "confidence": 0.8,
+      "effortPoints": 18,
+      "effortWeeks": 1.38,
+      "score": 15.0
+    },
+    "costEstimateUSD": 57.0,
+    "costActualUSD": null,
+    "isReference": false,
+    "labels": [],
+    "createdAt": "2026-11-20",
+    "updatedAt": "2026-11-26",
+    "deliveredAt": null,
+    "origin": "popilot",
+    "story": {
+      "personaId": "chef-projet-agence",
+      "asA": "chef de projet en agence qui rend compte chaque semaine à ses clients",
+      "iWant": "transmettre à un client sans compte Jalon un état d’avancement à jour de son projet, sans nos informations internes",
+      "soThat": "ne plus fabriquer de comptes rendus à partir de captures d’écran et paraître professionnel auprès du client",
+      "context": "16 demandes de 13 comptes clients, d’un prospect et d’une affaire perdue décrivent le même problème : rendre compte de l’avancement à des clients, des élus ou des maîtres d’ouvrage sans compte, aujourd’hui par captures d’écran collées dans PowerPoint ou Word [D-0002] [D-0116] [D-0015] [D-0064]. JAL-118 ne prévoit qu’un export PDF, alors que plusieurs comptes demandent d’abord un lien en lecture seule par projet [D-0038] [D-0020] [D-0062] : la story couvre le besoin et fait de JAL-118 une tranche. Un deal a été perdu sur ce point [D-0038], et l’essai Ingéplan (≈ 28,8 k€ ARR) se termine le 04/12 avec, comme critère n°1, le partage des plannings en lecture seule [D-0083]. Les comptes concernés pèsent 184 848 € d’ARR.",
+      "evidence": [
+        {
+          "requestId": "D-0083",
+          "quote": "partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre)"
+        },
+        {
+          "requestId": "D-0038",
+          "quote": "Ils voulaient un lien en lecture seule par projet."
+        },
+        {
+          "requestId": "D-0002",
+          "quote": "Est-il possible d'exporter un tableau de bord en PDF, idéalement avec notre logo ?"
+        },
+        {
+          "requestId": "D-0116",
+          "quote": "Existe-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ?"
+        },
+        {
+          "requestId": "D-0062",
+          "quote": "Un accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire."
+        },
+        {
+          "requestId": "D-0064",
+          "quote": "pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran"
+        },
+        {
+          "requestId": "D-0072",
+          "quote": "J'aimerais leur donner un accès simple, sur téléphone, avec le planning et les photos du chantier, sans qu'ils puissent rien modifier ni voir mes autres clients."
+        },
+        {
+          "requestId": "D-0020",
+          "quote": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte"
+        },
+        {
+          "requestId": "D-0015",
+          "quote": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo."
+        }
+      ],
+      "acceptanceCriteria": [
+        {
+          "title": "Le maître d’ouvrage consulte le planning par un lien en lecture seule",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le chef de projet a créé un lien de consultation pour le projet « Résidence Les Aulnes »"
+            },
+            {
+              "keyword": "Et",
+              "text": "le maître d’ouvrage n’a pas de compte Jalon"
+            },
+            {
+              "keyword": "Quand",
+              "text": "le maître d’ouvrage ouvre le lien"
+            },
+            {
+              "keyword": "Alors",
+              "text": "il voit le planning Gantt du projet avec ses jalons, le statut de chaque tâche et le pourcentage de tâches terminées"
+            },
+            {
+              "keyword": "Et",
+              "text": "il ne peut modifier aucune tâche"
+            },
+            {
+              "keyword": "Et",
+              "text": "les commentaires, les temps passés, les membres et les autres projets ne sont pas visibles"
+            }
+          ],
+          "requestIds": ["D-0020", "D-0038", "D-0062", "D-0064", "D-0083"]
+        },
+        {
+          "title": "Export PDF d’un tableau de bord avec logo et période",
+          "kind": "nominal",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le compte de l’agence a enregistré son logo"
+            },
+            {
+              "keyword": "Quand",
+              "text": "le chef de projet exporte le tableau de bord du client en PDF pour la période du 01/11 au 30/11"
+            },
+            {
+              "keyword": "Alors",
+              "text": "le PDF affiche le logo de l’agence et la période choisie"
+            },
+            {
+              "keyword": "Et",
+              "text": "tous les widgets du tableau de bord y figurent, avec les mêmes valeurs qu’à l’écran"
+            }
+          ],
+          "requestIds": ["D-0002", "D-0015", "D-0116"]
+        },
+        {
+          "title": "Export PDF d’un tableau de bord couvrant 22 projets",
+          "kind": "edge",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le tableau de bord de la collectivité agrège 22 projets"
+            },
+            {
+              "keyword": "Quand",
+              "text": "la directrice exporte ce tableau de bord en PDF"
+            },
+            {
+              "keyword": "Alors",
+              "text": "le PDF est disponible en moins de 30 secondes"
+            },
+            {
+              "keyword": "Et",
+              "text": "les 22 projets y figurent et aucun widget n’est coupé entre deux pages"
+            }
+          ],
+          "requestIds": ["D-0116"]
+        },
+        {
+          "title": "Lien ouvert sur smartphone sans application",
+          "kind": "edge",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le client a reçu le lien de consultation de son chantier"
+            },
+            {
+              "keyword": "Et",
+              "text": "l’application Jalon n’est pas installée sur son smartphone"
+            },
+            {
+              "keyword": "Quand",
+              "text": "le client ouvre le lien dans le navigateur de son smartphone"
+            },
+            {
+              "keyword": "Alors",
+              "text": "il voit le planning et l’avancement de son seul chantier, sans devoir installer d’application ni se connecter"
+            },
+            {
+              "keyword": "Et",
+              "text": "aucune modification ne lui est proposée"
+            }
+          ],
+          "requestIds": ["D-0072"]
+        },
+        {
+          "title": "Lien révoqué : plus aucune donnée accessible",
+          "kind": "error",
+          "steps": [
+            {
+              "keyword": "Étant donné que",
+              "text": "le chef de projet a révoqué le lien de consultation du projet"
+            },
+            {
+              "keyword": "Quand",
+              "text": "le client ouvre l’ancien lien"
+            },
+            {
+              "keyword": "Alors",
+              "text": "il voit un message indiquant que le lien n’est plus valide"
+            },
+            {
+              "keyword": "Et",
+              "text": "aucune donnée du projet ne lui est affichée"
+            }
+          ],
+          "requestIds": ["D-0062", "D-0072"]
+        }
+      ],
+      "rules": [
+        "Un lien de consultation donne accès à un seul projet, en lecture seule, sans compte et sans siège consommé.",
+        "Le lien n’affiche qu’une liste blanche de données : planning Gantt, jalons, statut des tâches et pourcentage de tâches terminées.",
+        "Les commentaires, temps passés, coûts, membres et autres projets ne sont jamais visibles par le lien ni dans le PDF.",
+        "Seuls les membres du projet peuvent créer ou révoquer un lien de consultation.",
+        "Les données du lien sont à jour à l’ouverture ; le PDF reflète l’état au moment de l’export."
+      ],
+      "edgeCases": [
+        "Projet archivé ou supprimé alors qu’un lien est actif.",
+        "Compte sans logo enregistré au moment de l’export PDF.",
+        "Période choisie sans aucune donnée dans les widgets.",
+        "Planning de plusieurs centaines de tâches consulté par lien."
+      ],
+      "outOfScope": [
+        "Envoi automatique d’un récapitulatif hebdomadaire par e-mail [D-0035] : à traiter après le lien et le PDF.",
+        "Mode présentation en visio [D-0095] et photos de chantier sur le lien [D-0072].",
+        "Consultation hors réseau sur les chantiers [D-0064], couverte par JAL-124."
+      ],
+      "dependencies": [
+        "JAL-150 : migration de la bibliothèque de graphiques, prérequis de la tranche PDF, non comptée dans les 13 points."
+      ],
+      "openQuestions": [
+        "Le seuil de 30 secondes pour exporter un tableau de bord de 22 projets vous convient-il ?",
+        "Le contenu minimal du lien (Gantt, jalons, statuts, pourcentage terminé) suffit-il, ou faut-il aussi le tableau de bord ?",
+        "Le lien doit-il expirer ou être protégé par mot de passe, et le plan Free y a-t-il droit ?",
+        "Peut-on livrer la tranche lien avant le 04/12 pour l’essai Ingéplan, ou faut-il une démo sur maquette ?",
+        "Le PDF attend-il JAL-150, ou accepte-t-on un premier rendu avec la bibliothèque actuelle ?"
+      ],
+      "estimation": {
+        "points": 13,
+        "confidence": "low",
+        "anchors": [
+          {
+            "ticketId": "JAL-127",
+            "points": 13,
+            "comparison": "similar",
+            "rationale": "Deux canaux de partage externes, avec accès sans compte et règles de visibilité : un volume comparable à l’intégration Slack."
+          },
+          {
+            "ticketId": "JAL-121",
+            "points": 8,
+            "comparison": "larger",
+            "rationale": "La tranche lien (accès public, révocation, liste blanche, rendu Gantt) est comparable à l’import MS Project, et le PDF s’y ajoute."
+          },
+          {
+            "ticketId": "JAL-115",
+            "points": 5,
+            "comparison": "larger",
+            "rationale": "L’export PDF paginé, avec logo, vaut à lui seul un export CSV, et le lien s’y ajoute."
+          }
+        ],
+        "rationale": "13 points pour le besoin complet : le lien, comparable à JAL-121, vaut 8 points, et le PDF 5 points. JAL-150 (8 points) reste un prérequis séparé, non inclus dans ce total."
+      },
+      "invest": [
+        {
+          "criterion": "independent",
+          "ok": true,
+          "comment": "La tranche lien ne dépend plus de JAL-147 ; seule la tranche PDF attend JAL-150, et c’est explicite."
+        },
+        {
+          "criterion": "negotiable",
+          "ok": true,
+          "comment": "Le contenu du lien, l’expiration et le recours à JAL-150 restent des questions ouvertes à trancher en affinage."
+        },
+        {
+          "criterion": "valuable",
+          "ok": true,
+          "comment": "Chaque tranche supprime les captures d’écran pour des comptes cités, et le lien répond au critère n°1 d’Ingéplan."
+        },
+        {
+          "criterion": "estimable",
+          "ok": true,
+          "comment": "Le total est triangulé sur trois références, avec un contenu de lien borné et JAL-150 sorti du compte, malgré une confiance faible."
+        },
+        {
+          "criterion": "small",
+          "ok": false,
+          "comment": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (interfaces)."
+        },
+        {
+          "criterion": "testable",
+          "ok": true,
+          "comment": "5 scénarios Gherkin complets, aux résultats mesurables."
+        }
+      ],
+      "definitionOfReady": [
+        {
+          "item": "Persona identifié",
+          "ok": true,
+          "note": "chef-projet-agence"
+        },
+        {
+          "item": "Valeur explicite (« afin de… »)",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Fondée sur des retours clients",
+          "ok": true,
+          "note": "9 verbatims cités"
+        },
+        {
+          "item": "Critères d’acceptation testables",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Estimée par comparaison à deux stories de référence",
+          "ok": true,
+          "note": "JAL-127, JAL-121, JAL-115"
+        },
+        {
+          "item": "Assez petite pour un sprint, ou découpée",
+          "ok": false,
+          "note": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (interfaces)."
+        },
+        {
+          "item": "Dépendances identifiées",
+          "ok": true,
+          "note": "JAL-150 : migration de la bibliothèque de graphiques, prérequis de la tranche PDF, non comptée dans les 13 points."
+        },
+        {
+          "item": "Questions ouvertes tranchées",
+          "ok": false,
+          "note": "5 questions à trancher avec l’équipe."
+        },
+        {
+          "item": "Contrôles automatiques réussis",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Relue et validée par le PO",
+          "ok": false,
+          "note": "Brouillon de Boussole : à relire et valider."
+        }
+      ]
+    }
+  }
+]

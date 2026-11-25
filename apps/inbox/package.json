@@ -1,0 +1,29 @@
+{
+  "name": "@popilot/inbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "La boîte mail du PO (fils, transferts, boîtes partagées) : le front de l'outil (V2), servi par son Worker sous /inbox/.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/tool-kit": "workspace:*",
+    "@popilot/ui": "workspace:*",
+    "lucide-react": "1.68.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@popilot/world-data": "workspace:*",
+    "@tailwindcss/vite": "4.3.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "tailwindcss": "4.3.4",
+    "typescript": "7.0.2",
+    "vite": "8.3.5"
+  }
+}

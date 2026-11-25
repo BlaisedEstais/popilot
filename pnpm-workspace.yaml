@@ -1,0 +1,16 @@
+# pnpm settings (pnpm 11 reads its settings here, not in package.json).
+# Workspace packages besides the root (V2, 23/11/2026): the design system and the apps.
+# The root package stays the V1 (Boussole), untouched; docs/v2/architecture.md § « Le dépôt ».
+packages:
+  - packages/*
+  - apps/*
+  - apps/*/worker
+# Only resolve versions published at least 14 days ago (in minutes), as AGENTS.md asks.
+minimumReleaseAge: 20160
+# Packages allowed to run install scripts (pnpm 11 fails on unlisted ones: strictDepBuilds).
+# wrangler's own: esbuild and workerd fetch their native binary; sharp (images in local dev,
+# brought by miniflare) is not needed here, so its script stays off.
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: false

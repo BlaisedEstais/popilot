@@ -1,0 +1,1813 @@
+{
+  "note": "Jeu factice du bloc Formaliser, tiré de data/demo par tests/fixtures/formaliser/generer.ts (textes copiés tels quels). Ce n’est pas l’état de démo.",
+  "feedbacks": [
+    {
+      "id": "FB-9001",
+      "sourceId": "c-1070",
+      "receivedAt": "2026-11-17T18:40:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Paul Berthelot",
+        "email": "paul@ateliers-berthelot.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-036",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)... avant c'était instantané",
+      "maskedText": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)... avant c'était instantané",
+      "channel": "comment",
+      "meta": {
+        "page": "/projets/4402/gantt",
+        "rating": 2
+      }
+    },
+    {
+      "id": "FB-9002",
+      "sourceId": "48253",
+      "receivedAt": "2026-11-18T08:34:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Jérôme Paris",
+        "email": "jerome.paris@ardanel.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nDepuis hier, le planning du chantier \"Lyon Part-Dieu - Tour B\" (2 870 tâches) ne s'ouvre plus : la page reste blanche pendant plus d'une minute, puis Chrome affiche \"Cette page ne répond pas\". Les petits projets s'ouvrent normalement.\nÉtapes :\n1. Projets > Lyon Part-Dieu - Tour B\n2. Onglet Gantt\n3. Attendre : page figée, puis message de Chrome\nNavigateur : Chrome à jour, Windows 11, PC portable 16 Go de RAM.\nOn a une réunion de synthèse jeudi, c'est urgent.\nJérôme Paris",
+      "maskedText": "Bonjour,\nDepuis hier, le planning du chantier \"Lyon Part-Dieu - Tour B\" (2 870 tâches) ne s'ouvre plus : la page reste blanche pendant plus d'une minute, puis Chrome affiche \"Cette page ne répond pas\". Les petits projets s'ouvrent normalement.\nÉtapes :\n1. Projets > Lyon Part-Dieu - Tour B\n2. Onglet Gantt\n3. Attendre : page figée, puis message de Chrome\nNavigateur : Chrome à jour, Windows 11, PC portable 16 Go de RAM.\nOn a une réunion de synthèse jeudi, c'est urgent.\n[PERSONNE_1]",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Planning chantier impossible à ouvrir depuis la mise à jour",
+        "priority": "high",
+        "status": "open",
+        "tags": ["gantt", "gantt_v2", "performance", "bug"],
+        "via": "web",
+        "organization": "Groupe Ardanel"
+      }
+    },
+    {
+      "id": "FB-9003",
+      "sourceId": "48258",
+      "receivedAt": "2026-11-19T14:30:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Franck Meunier",
+        "email": "franck.meunier@inoxa.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-020",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nDepuis le nouveau Gantt, nos plannings d'affaires (800 à 1 200 tâches) mettent 30 à 40 secondes à s'afficher et chaque déplacement de barre prend plusieurs secondes. Avant c'était instantané.\nTesté sur Edge et Chrome, même résultat. Nos chefs de projet perdent un temps fou.\nFranck Meunier - Inoxa Process",
+      "maskedText": "Bonjour,\nDepuis le nouveau Gantt, nos plannings d'affaires (800 à 1 200 tâches) mettent 30 à 40 secondes à s'afficher et chaque déplacement de barre prend plusieurs secondes. Avant c'était instantané.\nTesté sur Edge et Chrome, même résultat. Nos chefs de projet perdent un temps fou.\n[PERSONNE_1] - Inoxa Process",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Gantt extrêmement lent depuis la nouvelle version",
+        "priority": "high",
+        "status": "open",
+        "tags": ["gantt", "gantt_v2", "performance"],
+        "via": "web",
+        "organization": "Inoxa Process"
+      }
+    },
+    {
+      "id": "FB-9004",
+      "sourceId": "mail-031.eml",
+      "receivedAt": "2026-11-20T08:12:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Nathalie Brun",
+        "email": "nathalie.brun@ardanel.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour Sarah,\n\nDepuis la mise à jour de mardi, le planning est devenu inutilisable sur nos chantiers : les plannings de plus de 1 500 tâches mettent plus d'une minute à s'ouvrir, quand ils s'ouvrent, et le navigateur se fige dès qu'on déplace une barre.\n\nNos 38 conducteurs de travaux ont ressorti les plannings Excel, c'est-à-dire exactement ce que nous voulions arrêter en vous choisissant. Un ticket a été ouvert dès mercredi par un de nos conducteurs de travaux.\n\nJ'ai besoin de savoir aujourd'hui : est-ce un bug identifié, quel est le délai de correction, et peut-on revenir à l'ancienne version en attendant ?\n\nNathalie Brun\nDirectrice des opérations\nGroupe Ardanel\n04 65 71 90 12",
+      "maskedText": "Bonjour Sarah,\n\nDepuis la mise à jour de mardi, le planning est devenu inutilisable sur nos chantiers : les plannings de plus de 1 500 tâches mettent plus d'une minute à s'ouvrir, quand ils s'ouvrent, et le navigateur se fige dès qu'on déplace une barre.\n\nNos 38 conducteurs de travaux ont ressorti les plannings Excel, c'est-à-dire exactement ce que nous voulions arrêter en vous choisissant. Un ticket a été ouvert dès mercredi par un de nos conducteurs de travaux.\n\nJ'ai besoin de savoir aujourd'hui : est-ce un bug identifié, quel est le délai de correction, et peut-on revenir à l'ancienne version en attendant ?\n\n[PERSONNE_1]\nDirectrice des opérations\nGroupe Ardanel\n[TEL_1]",
+      "channel": "email",
+      "meta": {
+        "from": "Nathalie Brun <nathalie.brun@ardanel.example>",
+        "to": "Sarah Benali <sarah.benali@jalon.example>",
+        "subject": "Planning Gantt inutilisable depuis mardi",
+        "messageId": "<202611200812.5122a19f6c81@mail.ardanel.example>"
+      }
+    },
+    {
+      "id": "FB-9005",
+      "sourceId": "48262",
+      "receivedAt": "2026-11-23T09:05:00+01:00",
+      "live": false,
+      "author": {
+        "name": "James Whitfield",
+        "email": "james.whitfield@solvane.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Hello,\nSince the update last week, our programme plans (around 2,400 tasks) take over a minute to load in the Gantt view and Chrome regularly crashes with an \"Out of Memory\" error when we zoom out to the full timeline.\nSteps to reproduce:\n1. Open the \"EV Battery Line - Coventry\" project\n2. Switch to Gantt view\n3. Zoom out to \"Quarters\"\nExpected: the timeline displays as before. Actual: the tab freezes, then crashes.\nThis is blocking our weekly programme review with the customer. Could you please treat this as a priority?\nBest regards,\nJames Whitfield\nProgramme Manager, Solvane Industries UK (Coventry)",
+      "maskedText": "Hello,\nSince the update last week, our programme plans (around 2,400 tasks) take over a minute to load in the Gantt view and Chrome regularly crashes with an \"Out of Memory\" error when we zoom out to the full timeline.\nSteps to reproduce:\n1. Open the \"EV Battery Line - Coventry\" project\n2. Switch to Gantt view\n3. Zoom out to \"Quarters\"\nExpected: the timeline displays as before. Actual: the tab freezes, then crashes.\nThis is blocking our weekly programme review with the customer. Could you please treat this as a priority?\nBest regards,\n[PERSONNE_1]\nProgramme Manager, Solvane Industries UK (Coventry)",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Gantt chart freezing on large programmes since last update",
+        "priority": "urgent",
+        "status": "open",
+        "tags": ["gantt", "gantt_v2", "performance", "crash"],
+        "via": "email",
+        "organization": "Solvane Industries"
+      }
+    },
+    {
+      "id": "FB-9006",
+      "sourceId": "48263",
+      "receivedAt": "2026-11-23T09:41:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Nadia Benhamou",
+        "email": "n.benhamou@thermae-be.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-009",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nSur le projet \"Clinique des Aubépines - lot CVC\" (1 100 tâches), le Gantt v2 est très lent et quand je fais glisser une barre, elle revient à sa place au bout de quelques secondes sans enregistrer le changement. Sur un petit projet de test ça marche.\nFirefox, Windows 10.\nNadia Benhamou",
+      "maskedText": "Bonjour,\nSur le projet \"Clinique des Aubépines - lot CVC\" (1 100 tâches), le Gantt v2 est très lent et quand je fais glisser une barre, elle revient à sa place au bout de quelques secondes sans enregistrer le changement. Sur un petit projet de test ça marche.\nFirefox, Windows 10.\n[PERSONNE_1]",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Gantt lent + impossible de déplacer une barre",
+        "priority": "high",
+        "status": "open",
+        "tags": ["gantt", "gantt_v2", "bug"],
+        "via": "web",
+        "organization": "Thermaé Bureau d'études"
+      }
+    },
+    {
+      "id": "FB-9007",
+      "sourceId": "c-1079",
+      "receivedAt": "2026-11-23T07:35:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Karim Haddadi",
+        "email": "k.haddadi@batisud-renovation.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-017",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Franchement le nouveau planning c'est une catastrophe, ça rame à mort sur nos gros chantiers 😡 remettez l'ancien !!",
+      "maskedText": "Franchement le nouveau planning c'est une catastrophe, ça rame à mort sur nos gros chantiers 😡 remettez l'ancien !!",
+      "channel": "comment",
+      "meta": {
+        "page": "/projets/3377/gantt",
+        "rating": 1
+      }
+    },
+    {
+      "id": "FB-9008",
+      "sourceId": "48268",
+      "receivedAt": "2026-11-24T15:12:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Élodie Marchetti",
+        "email": "elodie.marchetti@solvane.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nVous nous avez annoncé un correctif du Gantt ce matin (2.0.1). Nous l'avons testé : rien n'a changé sur nos programmes. Le planning \"Plateforme P8 - industrialisation\" (2 400 tâches) met toujours plus d'une minute à s'ouvrir, et le navigateur plante dès qu'on zoome.\nNotre filiale anglaise a déjà ouvert le ticket 48262. Merci de nous dire où vous en êtes réellement ; notre comité de programme de lundi se fera sur des exports Excel.\nÉlodie Marchetti\nPMO Programmes - Solvane Industries",
+      "maskedText": "Bonjour,\nVous nous avez annoncé un correctif du Gantt ce matin (2.0.1). Nous l'avons testé : rien n'a changé sur nos programmes. Le planning \"Plateforme P8 - industrialisation\" (2 400 tâches) met toujours plus d'une minute à s'ouvrir, et le navigateur plante dès qu'on zoome.\nNotre filiale anglaise a déjà ouvert le ticket 48262. Merci de nous dire où vous en êtes réellement ; notre comité de programme de lundi se fera sur des exports Excel.\n[PERSONNE_1]\nPMO Programmes - Solvane Industries",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Toujours aussi lent après la mise à jour de ce matin",
+        "priority": "urgent",
+        "status": "open",
+        "tags": ["gantt", "gantt_v2", "performance", "escalade"],
+        "via": "web",
+        "organization": "Solvane Industries"
+      }
+    },
+    {
+      "id": "FB-9009",
+      "sourceId": "nps-0222",
+      "receivedAt": "2026-11-24T19:12:00+01:00",
+      "live": false,
+      "author": {
+        "name": null,
+        "email": "stephanie@renovhabitat.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-045",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Depuis le nouveau Gantt tout est lent sur nos gros chantiers, sinon l'outil est très bien.",
+      "maskedText": "Depuis le nouveau Gantt tout est lent sur nos gros chantiers, sinon l'outil est très bien.",
+      "channel": "nps",
+      "meta": {
+        "score": 5
+      }
+    },
+    {
+      "id": "FB-9010",
+      "sourceId": "mail-034.eml",
+      "receivedAt": "2026-11-25T14:18:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Hugo Lambert",
+        "email": "h.lambert@archipel-archi.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-012",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\n\nDepuis la nouvelle version, notre planning \"Médiathèque Jules-Verne\" (environ 900 tâches) met une vingtaine de secondes à s'afficher et le défilement est saccadé. Même après la mise à jour d'hier. Les petits projets vont bien.\n\nC'est un problème connu ?\n\nMerci,\nHugo Lambert\nArchipel Architectes",
+      "maskedText": "Bonjour,\n\nDepuis la nouvelle version, notre planning \"Médiathèque Jules-Verne\" (environ 900 tâches) met une vingtaine de secondes à s'afficher et le défilement est saccadé. Même après la mise à jour d'hier. Les petits projets vont bien.\n\nC'est un problème connu ?\n\nMerci,\n[PERSONNE_1]\nArchipel Architectes",
+      "channel": "email",
+      "meta": {
+        "from": "Hugo Lambert <h.lambert@archipel-archi.example>",
+        "to": "Support Jalon <support@jalon.example>",
+        "subject": "Gantt très lent sur le projet Médiathèque",
+        "messageId": "<202611251418.6dd97647ca45@mail.archipel-archi.example>"
+      }
+    },
+    {
+      "id": "FB-9011",
+      "sourceId": "note-11",
+      "receivedAt": "2026-11-25T18:20:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Sarah Benali",
+        "email": null,
+        "role": "csm"
+      },
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Call PMO Solvane (É. Marchetti) + filiale UK. Programme P8 (2 400 tâches) bloqué depuis le Gantt v2, la 2.0.1 n'a rien changé. Contournement : exports Excel pour le comité programme. Renouvellement le 31/01 : ils veulent un correctif daté avant de signer. Escaladé au CTO. 2e compte Enterprise touché après Ardanel.",
+      "maskedText": "Call PMO Solvane (É. Marchetti) + filiale UK. Programme P8 (2 400 tâches) bloqué depuis le Gantt v2, la 2.0.1 n'a rien changé. Contournement : exports Excel pour le comité programme. Renouvellement le 31/01 : ils veulent un correctif daté avant de signer. Escaladé au CTO. 2e compte Enterprise touché après Ardanel.",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "csm"
+      }
+    },
+    {
+      "id": "FB-9012",
+      "sourceId": "48272",
+      "receivedAt": "2026-11-26T07:55:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Lucas Ferreira",
+        "email": "lucas.ferreira@ardanel.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Planning \"Écoquartier Confluence - îlot C\" (1 950 tâches) bloqué depuis hier soir, page figée. J'ai la réunion de chantier à 9 h avec le maître d'ouvrage et 14 entreprises. Je fais comment ??\nEnvoyé depuis mobile\nLucas Ferreira - Groupe Ardanel",
+      "maskedText": "Planning \"Écoquartier Confluence - îlot C\" (1 950 tâches) bloqué depuis hier soir, page figée. J'ai la réunion de chantier à 9 h avec le maître d'ouvrage et 14 entreprises. Je fais comment ??\nEnvoyé depuis mobile\n[PERSONNE_1] - Groupe Ardanel",
+      "channel": "ticket",
+      "meta": {
+        "subject": "URGENT - planning bloqué, réunion de chantier ce matin",
+        "priority": "urgent",
+        "status": "new",
+        "tags": ["gantt", "gantt_v2", "performance", "urgent"],
+        "via": "email",
+        "organization": "Groupe Ardanel"
+      }
+    },
+    {
+      "id": "FB-9013",
+      "sourceId": "c-1082",
+      "receivedAt": "2026-11-26T10:12:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Franck Meunier",
+        "email": "franck.meunier@inoxa.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-020",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "toujours très lent même après votre correctif, on a perdu 2h ce matin en revue de planning",
+      "maskedText": "toujours très lent même après votre correctif, on a perdu 2h ce matin en revue de planning",
+      "channel": "comment",
+      "meta": {
+        "page": "/projets/2840/gantt",
+        "rating": 1
+      }
+    },
+    {
+      "id": "FB-9014",
+      "sourceId": "nps-0224",
+      "receivedAt": "2026-11-26T08:30:00+01:00",
+      "live": false,
+      "author": {
+        "name": null,
+        "email": "k.haddadi@batisud-renovation.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-017",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Le nouveau Gantt est inutilisable sur nos plannings de plus de 1 000 tâches.",
+      "maskedText": "Le nouveau Gantt est inutilisable sur nos plannings de plus de 1 000 tâches.",
+      "channel": "nps",
+      "meta": {
+        "score": 4
+      }
+    },
+    {
+      "id": "FB-9015",
+      "sourceId": "48276",
+      "receivedAt": "2026-11-27T08:47:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Julien Vasseur",
+        "email": "julien@imprimerie-vasseur.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-033",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour, depuis la semaine dernière l'onglet Gantt fait planter Firefox sur notre planning de production de fin d'année (environ 650 tâches). Sur Chrome il finit par s'afficher au bout de 20 secondes. On fait comment en attendant ?\nJulien Vasseur",
+      "maskedText": "Bonjour, depuis la semaine dernière l'onglet Gantt fait planter Firefox sur notre planning de production de fin d'année (environ 650 tâches). Sur Chrome il finit par s'afficher au bout de 20 secondes. On fait comment en attendant ?\n[PERSONNE_1]",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Le Gantt plante sous Firefox",
+        "priority": "high",
+        "status": "new",
+        "tags": ["gantt", "gantt_v2", "firefox", "bug"],
+        "via": "web",
+        "organization": "Imprimerie Vasseur"
+      }
+    },
+    {
+      "id": "FB-9016",
+      "sourceId": "note-01",
+      "receivedAt": "2026-09-24T17:45:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Julien Morel",
+        "email": null,
+        "role": "sales"
+      },
+      "accountId": null,
+      "prospectId": "PRO-01",
+      "accountMatch": "explicit",
+      "text": "RDV DSI + RSSI Mutuelle Varenne (siège Nantes). 600 sièges, budget validé pour T1 2027. Ils adorent le Gantt et la charge. MAIS 2 prérequis bloquants dans leur questionnaire sécurité : SSO SAML via Entra ID + journal d'audit exportable (exigence DORA, ils sont régis par l'ACPR). Sans les deux, pas de passage en comité d'achat. Potentiel ≈ 196 k€ ARR. Proposition envoyée quand même, en attente de notre réponse au questionnaire. Next step : date produit pour SSO + audit.",
+      "maskedText": "RDV DSI + RSSI Mutuelle Varenne (siège Nantes). 600 sièges, budget validé pour T1 2027. Ils adorent le Gantt et la charge. MAIS 2 prérequis bloquants dans leur questionnaire sécurité : SSO SAML via Entra ID + journal d'audit exportable (exigence DORA, ils sont régis par l'ACPR). Sans les deux, pas de passage en comité d'achat. Potentiel ≈ 196 k€ ARR. Proposition envoyée quand même, en attente de notre réponse au questionnaire. Next step : date produit pour SSO + audit.",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "sales"
+      }
+    },
+    {
+      "id": "FB-9017",
+      "sourceId": "mail-006.eml",
+      "receivedAt": "2026-10-01T10:14:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Laurent Ferrand",
+        "email": "laurent.ferrand@keralis.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-003",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour Julien,\n\nSuite à notre échange de la semaine dernière, je vous confirme la position de la DSI : nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID. C'est une exigence de notre politique de sécurité pour toute application qui héberge des données projet.\n\nPouvez-vous me dire si le SSO SAML est disponible, en préparation, ou inscrit sur une feuille de route datée ? J'aurais également besoin de savoir si un journal des connexions des utilisateurs peut être exporté.\n\nCordialement,\n\nLaurent Ferrand\nResponsable de la sécurité des systèmes d'information\nKeralis Assurances\n01 99 00 72 64",
+      "maskedText": "Bonjour Julien,\n\nSuite à notre échange de la semaine dernière, je vous confirme la position de la DSI : nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID. C'est une exigence de notre politique de sécurité pour toute application qui héberge des données projet.\n\nPouvez-vous me dire si le SSO SAML est disponible, en préparation, ou inscrit sur une feuille de route datée ? J'aurais également besoin de savoir si un journal des connexions des utilisateurs peut être exporté.\n\nCordialement,\n\n[PERSONNE_1]\nResponsable de la sécurité des systèmes d'information\nKeralis Assurances\n[TEL_1]",
+      "channel": "email",
+      "meta": {
+        "from": "Laurent Ferrand <laurent.ferrand@keralis.example>",
+        "to": "Julien Morel <julien.morel@jalon.example>",
+        "subject": "Prérequis SSO avant extension aux filiales",
+        "messageId": "<202610011014.716df2ef162b@mail.keralis.example>"
+      }
+    },
+    {
+      "id": "FB-9018",
+      "sourceId": "note-02",
+      "receivedAt": "2026-10-08T11:20:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Julien Morel",
+        "email": null,
+        "role": "sales"
+      },
+      "accountId": "ACC-003",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Call Keralis (L. Ferrand RSSI + sponsor métier). Extension aux 3 filiales = +250 sièges, ≈ 86 k€ ARR en plus. Conditionnée au SSO SAML (Entra ID) + journal des connexions exportable. Décision au comité d'architecture du 14/01. Je leur ai dit « courant 2027 » pour le SSO, ça ne suffira pas. Risque : ils prennent un concurrent pour les filiales et on reste coincés à 280 sièges.",
+      "maskedText": "Call Keralis (L. Ferrand RSSI + sponsor métier). Extension aux 3 filiales = +250 sièges, ≈ 86 k€ ARR en plus. Conditionnée au SSO SAML (Entra ID) + journal des connexions exportable. Décision au comité d'architecture du 14/01. Je leur ai dit « courant 2027 » pour le SSO, ça ne suffira pas. Risque : ils prennent un concurrent pour les filiales et on reste coincés à 280 sièges.",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "sales"
+      }
+    },
+    {
+      "id": "FB-9019",
+      "sourceId": "nps-0206",
+      "receivedAt": "2026-10-06T14:47:00+02:00",
+      "live": false,
+      "author": {
+        "name": null,
+        "email": "k.belkacem@hestia-retail.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-006",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bien dans l'ensemble. Mais pas de SSO : nos 220 utilisateurs gèrent un mot de passe de plus, et la DSI tique.",
+      "maskedText": "Bien dans l'ensemble. Mais pas de SSO : nos 220 utilisateurs gèrent un mot de passe de plus, et la DSI tique.",
+      "channel": "nps",
+      "meta": {
+        "score": 7
+      }
+    },
+    {
+      "id": "FB-9020",
+      "sourceId": "note-05",
+      "receivedAt": "2026-10-21T18:10:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Julien Morel",
+        "email": null,
+        "role": "sales"
+      },
+      "accountId": null,
+      "prospectId": "PRO-02",
+      "accountMatch": "explicit",
+      "text": "Démo Groupe Teknéo (PMO groupe + IT). Très bon accueil du Gantt et de la vue charge. En comparaison finale avec Wrike. Point dur : Wrike a SSO + SCIM, nous non. Le DSI : « sans SSO on ne peut même pas lancer le pilote ». 250 sièges, ≈ 82 k€ ARR. Décision annoncée mi-décembre.",
+      "maskedText": "Démo Groupe Teknéo (PMO groupe + IT). Très bon accueil du Gantt et de la vue charge. En comparaison finale avec Wrike. Point dur : Wrike a SSO + SCIM, nous non. Le DSI : « sans SSO on ne peut même pas lancer le pilote ». 250 sièges, ≈ 82 k€ ARR. Décision annoncée mi-décembre.",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "sales"
+      }
+    },
+    {
+      "id": "FB-9021",
+      "sourceId": "48200",
+      "receivedAt": "2026-10-28T10:05:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Équipe IAM Keralis",
+        "email": "iam@keralis.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-003",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nJe dois paramétrer Jalon dans notre Entra ID. Où se trouvent l'URL des métadonnées SAML et l'identifiant d'entité de Jalon ? Je ne trouve rien dans l'administration.\nMerci,\nÉquipe IAM - Keralis",
+      "maskedText": "Bonjour,\nJe dois paramétrer Jalon dans notre Entra ID. Où se trouvent l'URL des métadonnées SAML et l'identifiant d'entité de Jalon ? Je ne trouve rien dans l'administration.\nMerci,\n[PERSONNE_1] IAM - [PERSONNE_1]",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Où trouver les métadonnées SAML ?",
+        "priority": "normal",
+        "status": "solved",
+        "tags": ["sso", "saml", "admin"],
+        "via": "web",
+        "organization": "Keralis Assurances"
+      }
+    },
+    {
+      "id": "FB-9022",
+      "sourceId": "mail-024.eml",
+      "receivedAt": "2026-11-05T10:03:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Stéphane Morin",
+        "email": "stephane.morin@hestia-retail.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-006",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\n\nPour information, le comité sécurité du groupe a validé une nouvelle règle : à partir du 30 juin 2027, toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC). Les applications non conformes seront retirées du catalogue groupe.\n\nJalon est concerné (220 utilisateurs). Pouvez-vous me confirmer votre calendrier sur ce sujet ?\n\nCordialement,\n\nStéphane Morin\nDSI adjoint - Hestia Retail",
+      "maskedText": "Bonjour,\n\nPour information, le comité sécurité du groupe a validé une nouvelle règle : à partir du 30 juin 2027, toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC). Les applications non conformes seront retirées du catalogue groupe.\n\nJalon est concerné (220 utilisateurs). Pouvez-vous me confirmer votre calendrier sur ce sujet ?\n\nCordialement,\n\n[PERSONNE_1]\nDSI adjoint - Hestia Retail",
+      "channel": "email",
+      "meta": {
+        "from": "Stéphane Morin <stephane.morin@hestia-retail.example>",
+        "to": "Sarah Benali <sarah.benali@jalon.example>",
+        "subject": "Politique groupe : SSO obligatoire au 30/06/2027",
+        "messageId": "<202611051003.93cb774137ca@mail.hestia-retail.example>"
+      }
+    },
+    {
+      "id": "FB-9023",
+      "sourceId": "note-10",
+      "receivedAt": "2026-11-12T09:40:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Julien Morel",
+        "email": null,
+        "role": "sales"
+      },
+      "accountId": null,
+      "prospectId": "PRO-04",
+      "accountMatch": "explicit",
+      "text": "AO Ville de Saint-Clarens (180 sièges, ≈ 55 k€ ARR), réponse le 11/12. Critères techniques notés sur 40 : traçabilité des actions (journal d'audit exigé), authentification via l'annuaire de la ville (SAML), hébergement en France, accessibilité RGAA. On est conformes sur l'hébergement. Audit + SSO = environ 12 points perdus, probablement éliminatoire.",
+      "maskedText": "AO Ville de Saint-Clarens (180 sièges, ≈ 55 k€ ARR), réponse le 11/12. Critères techniques notés sur 40 : traçabilité des actions (journal d'audit exigé), authentification via l'annuaire de la ville (SAML), hébergement en France, accessibilité RGAA. On est conformes sur l'hébergement. Audit + SSO = environ 12 points perdus, probablement éliminatoire.",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "sales"
+      }
+    },
+    {
+      "id": "FB-9024",
+      "sourceId": "mail-027.eml",
+      "receivedAt": "2026-11-13T11:40:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Laurent Ferrand",
+        "email": "laurent.ferrand@keralis.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-003",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour Julien,\n\nMerci pour votre réponse. \"Courant 2027\" ne me permet pas de planifier : notre comité d'architecture du 14 janvier doit statuer sur les outils retenus pour les filiales, et sans engagement daté sur le SSO, Jalon ne sera pas retenu.\n\nPouvez-vous obtenir une date de votre équipe produit avant fin novembre ?\n\nCordialement,\nLaurent Ferrand",
+      "maskedText": "Bonjour Julien,\n\nMerci pour votre réponse. \"Courant 2027\" ne me permet pas de planifier : notre comité d'architecture du 14 janvier doit statuer sur les outils retenus pour les filiales, et sans engagement daté sur le SSO, Jalon ne sera pas retenu.\n\nPouvez-vous obtenir une date de votre équipe produit avant fin novembre ?\n\nCordialement,\n[PERSONNE_1]",
+      "channel": "email",
+      "meta": {
+        "from": "Laurent Ferrand <laurent.ferrand@keralis.example>",
+        "to": "Julien Morel <julien.morel@jalon.example>",
+        "subject": "Re: Prérequis SSO avant extension aux filiales",
+        "messageId": "<202611131140.1d83d1b550df@mail.keralis.example>"
+      }
+    },
+    {
+      "id": "FB-9025",
+      "sourceId": "mail-002.eml",
+      "receivedAt": "2026-09-21T14:05:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Margaux Lefèvre",
+        "email": "margaux@ateliernovembre.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-008",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\n\nNous suivons tous nos projets clients dans Jalon et chaque vendredi j'envoie un point d'avancement à nos 12 clients actifs. Aujourd'hui je fais des captures d'écran du tableau de bord que je colle dans un PowerPoint... c'est long, et pas très pro quand le client reçoit ça.\n\nEst-il possible d'exporter un tableau de bord en PDF, idéalement avec notre logo ? Si ce n'est pas possible aujourd'hui, est-ce prévu ?\n\nMerci d'avance,\n\nMargaux Lefèvre\nDirectrice de clientèle - Atelier Novembre\n01 99 00 41 27",
+      "maskedText": "Bonjour,\n\nNous suivons tous nos projets clients dans Jalon et chaque vendredi j'envoie un point d'avancement à nos 12 clients actifs. Aujourd'hui je fais des captures d'écran du tableau de bord que je colle dans un PowerPoint... c'est long, et pas très pro quand le client reçoit ça.\n\nEst-il possible d'exporter un tableau de bord en PDF, idéalement avec notre logo ? Si ce n'est pas possible aujourd'hui, est-ce prévu ?\n\nMerci d'avance,\n\n[PERSONNE_1]\nDirectrice de clientèle - Atelier Novembre\n[TEL_1]",
+      "channel": "email",
+      "meta": {
+        "from": "Margaux Lefèvre <margaux@ateliernovembre.example>",
+        "to": "Support Jalon <support@jalon.example>",
+        "subject": "Export PDF du tableau de bord ?",
+        "messageId": "<202609211405.a7fb3347677c@mail.ateliernovembre.example>"
+      }
+    },
+    {
+      "id": "FB-9026",
+      "sourceId": "48126",
+      "receivedAt": "2026-09-28T10:30:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Hugo Lambert",
+        "email": "h.lambert@archipel-archi.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-012",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nPour les réunions de chantier, nous imprimons le planning en A3 pour le maître d'ouvrage. Depuis la page Gantt, l'impression du navigateur coupe les barres sur deux pages et les libellés des tâches sont tronqués.\nÉtapes :\n1. Ouvrir le projet \"Groupe scolaire Les Tilleuls\" (environ 180 tâches)\n2. Vue Gantt, zoom \"Semaines\"\n3. Fichier > Imprimer, format A3 paysage\nRésultat : 4 pages, barres coupées, impossible à lire.\nY a-t-il une façon propre d'imprimer ou d'exporter le planning ?\nHugo Lambert",
+      "maskedText": "Bonjour,\nPour les réunions de chantier, nous imprimons le planning en A3 pour le maître d'ouvrage. Depuis la page Gantt, l'impression du navigateur coupe les barres sur deux pages et les libellés des tâches sont tronqués.\nÉtapes :\n1. Ouvrir le projet \"Groupe scolaire Les Tilleuls\" (environ 180 tâches)\n2. Vue Gantt, zoom \"Semaines\"\n3. Fichier > Imprimer, format A3 paysage\nRésultat : 4 pages, barres coupées, impossible à lire.\nY a-t-il une façon propre d'imprimer ou d'exporter le planning ?\n[PERSONNE_1]",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Impression du planning en A3 illisible",
+        "priority": "normal",
+        "status": "solved",
+        "tags": ["gantt", "impression", "export"],
+        "via": "web",
+        "organization": "Archipel Architectes"
+      }
+    },
+    {
+      "id": "FB-9027",
+      "sourceId": "c-1013",
+      "receivedAt": "2026-10-02T14:55:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Jade Lemoine",
+        "email": "jade@brindille.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-023",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte",
+      "maskedText": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte",
+      "channel": "comment",
+      "meta": {
+        "page": "/projets/3051/kanban",
+        "rating": null
+      }
+    },
+    {
+      "id": "FB-9028",
+      "sourceId": "nps-0203",
+      "receivedAt": "2026-10-01T08:55:00+02:00",
+      "live": false,
+      "author": {
+        "name": null,
+        "email": "camille.robert@mistral-com.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-035",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo.",
+      "maskedText": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo.",
+      "channel": "nps",
+      "meta": {
+        "score": 7
+      }
+    },
+    {
+      "id": "FB-9029",
+      "sourceId": "48161",
+      "receivedAt": "2026-10-09T16:40:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Karim Haddadi",
+        "email": "k.haddadi@batisud-renovation.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-017",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nLe maître d'ouvrage du chantier de la résidence Les Cèdres veut recevoir le planning à jour chaque semaine en PDF. Aujourd'hui je fais des captures d'écran que je recolle dans un document, ça me prend une heure à chaque fois.\nUn export PDF du Gantt est-il prévu ? Avec la légende et la date du jour en en-tête, ce serait parfait.\nKarim Haddadi, conducteur de travaux",
+      "maskedText": "Bonjour,\nLe maître d'ouvrage du chantier de la résidence Les Cèdres veut recevoir le planning à jour chaque semaine en PDF. Aujourd'hui je fais des captures d'écran que je recolle dans un document, ça me prend une heure à chaque fois.\nUn export PDF du Gantt est-il prévu ? Avec la légende et la date du jour en en-tête, ce serait parfait.\n[PERSONNE_1], conducteur de travaux",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Export PDF du Gantt pour le maître d'ouvrage",
+        "priority": "normal",
+        "status": "solved",
+        "tags": ["gantt", "export", "pdf", "demande_fonctionnalite"],
+        "via": "web",
+        "organization": "Bati-Sud Rénovation"
+      }
+    },
+    {
+      "id": "FB-9030",
+      "sourceId": "mail-012.eml",
+      "receivedAt": "2026-10-14T11:08:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Antoine Lacroix",
+        "email": "antoine@sefora-events.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-010",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Hello,\n\nNos clients (des directions de la communication de grands groupes) nous demandent un point chaque semaine sur l'organisation de leur événement. Aujourd'hui on l'écrit à la main à partir de Jalon.\n\nEst-ce qu'il serait possible d'envoyer automatiquement au client, chaque lundi matin, un récap : tâches terminées, prochaines échéances, points bloquants ? Sans qu'il ait besoin d'un compte, évidemment.\n\nOn gagnerait facilement 2 h par semaine et par chef de projet.\n\nMerci !\n\nAntoine Lacroix\nChef de projet - Sefora Événements\n06 39 98 12 77",
+      "maskedText": "Hello,\n\nNos clients (des directions de la communication de grands groupes) nous demandent un point chaque semaine sur l'organisation de leur événement. Aujourd'hui on l'écrit à la main à partir de Jalon.\n\nEst-ce qu'il serait possible d'envoyer automatiquement au client, chaque lundi matin, un récap : tâches terminées, prochaines échéances, points bloquants ? Sans qu'il ait besoin d'un compte, évidemment.\n\nOn gagnerait facilement 2 h par semaine et par chef de projet.\n\nMerci !\n\n[PERSONNE_1]\nChef de projet - Sefora Événements\n[TEL_1]",
+      "channel": "email",
+      "meta": {
+        "from": "Antoine Lacroix <antoine@sefora-events.example>",
+        "to": "Support Jalon <support@jalon.example>",
+        "subject": "Récap hebdo pour nos clients",
+        "messageId": "<202610141108.0f31e49fd7bc@mail.sefora-events.example>"
+      }
+    },
+    {
+      "id": "FB-9031",
+      "sourceId": "note-03",
+      "receivedAt": "2026-10-15T16:05:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Élodie Garnier",
+        "email": null,
+        "role": "sales"
+      },
+      "accountId": null,
+      "prospectId": null,
+      "accountMatch": "none",
+      "text": "Deal perdu : agence Studio Kobalt (35 sièges Business, ≈ 8,4 k€ ARR). Partis chez Monday. Raison n°1 donnée par la DG : « on ne peut pas montrer l'avancement à nos clients sans leur créer un compte ». Ils voulaient un lien en lecture seule par projet. Raison n°2 : prix (Monday leur a fait -20 %).",
+      "maskedText": "Deal perdu : agence Studio Kobalt (35 sièges Business, ≈ 8,4 k€ ARR). Partis chez Monday. Raison n°1 donnée par la DG : « on ne peut pas montrer l'avancement à nos clients sans leur créer un compte ». Ils voulaient un lien en lecture seule par projet. Raison n°2 : prix (Monday leur a fait -20 %).",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "sales"
+      }
+    },
+    {
+      "id": "FB-9032",
+      "sourceId": "c-1038",
+      "receivedAt": "2026-10-22T14:02:00+02:00",
+      "live": false,
+      "author": {
+        "name": "Léonie Barret",
+        "email": "leonie@atelier-gaia.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-031",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Comment on imprime juste le planning d'un lot ? Mon client veut le papier pour sa réunion avec la banque.",
+      "maskedText": "Comment on imprime juste le planning d'un lot ? Mon client veut le papier pour sa réunion avec la banque.",
+      "channel": "comment",
+      "meta": {
+        "page": "/projets/688/gantt",
+        "rating": null
+      }
+    },
+    {
+      "id": "FB-9033",
+      "sourceId": "mail-020.eml",
+      "receivedAt": "2026-10-29T09:52:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Bertrand Kessler",
+        "email": "bertrand.kessler@kiosque-conseil.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-026",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\n\nNos clients aimeraient suivre l'avancement de leur mission sans avoir à nous appeler. Les inviter comme membres nous coûte un siège chacun et leur donne accès à beaucoup trop de choses.\n\nUn accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire.\n\nCordialement,\n\nBertrand Kessler\nAssocié - Kiosque Conseil",
+      "maskedText": "Bonjour,\n\nNos clients aimeraient suivre l'avancement de leur mission sans avoir à nous appeler. Les inviter comme membres nous coûte un siège chacun et leur donne accès à beaucoup trop de choses.\n\nUn accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire.\n\nCordialement,\n\n[PERSONNE_1]\nAssocié - Kiosque Conseil",
+      "channel": "email",
+      "meta": {
+        "from": "Bertrand Kessler <bertrand.kessler@kiosque-conseil.example>",
+        "to": "Support Jalon <support@jalon.example>",
+        "subject": "Accès spectateur pour nos clients",
+        "messageId": "<202610290952.59f63a1dd254@mail.kiosque-conseil.example>"
+      }
+    },
+    {
+      "id": "FB-9034",
+      "sourceId": "note-06",
+      "receivedAt": "2026-10-29T15:00:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Sarah Benali",
+        "email": null,
+        "role": "csm"
+      },
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "QBR Ardanel (N. Brun + 3 conducteurs de travaux). Très positif : Kanban adopté par toutes les équipes travaux, 38 conducteurs sur le Gantt. Extension de 120 sièges prévue en janvier (filiale génie climatique + agence d'Annecy). Demandes : 1) consulter le planning hors réseau sur les chantiers en sous-sol, 2) pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran.",
+      "maskedText": "QBR Ardanel (N. Brun + 3 conducteurs de travaux). Très positif : Kanban adopté par toutes les équipes travaux, 38 conducteurs sur le Gantt. Extension de 120 sièges prévue en janvier (filiale génie climatique + agence d'Annecy). Demandes : 1) consulter le planning hors réseau sur les chantiers en sous-sol, 2) pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran.",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "csm"
+      }
+    },
+    {
+      "id": "FB-9035",
+      "sourceId": "48219",
+      "receivedAt": "2026-11-03T10:40:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Stéphanie Royer",
+        "email": "stephanie@renovhabitat.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-045",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\nMes clients sont des particuliers qui font rénover leur maison (en ce moment le chantier de Mme Leroy, 12 rue des Lilas). Ils m'appellent sans arrêt pour savoir où on en est. J'aimerais leur donner un accès simple, sur téléphone, avec le planning et les photos du chantier, sans qu'ils puissent rien modifier ni voir mes autres clients.\nC'est possible ?\nStéphanie Royer, Rénov'Habitat",
+      "maskedText": "Bonjour,\nMes clients sont des particuliers qui font rénover leur maison (en ce moment le chantier de [PERSONNE_2], [ADRESSE_1]). Ils m'appellent sans arrêt pour savoir où on en est. J'aimerais leur donner un accès simple, sur téléphone, avec le planning et les photos du chantier, sans qu'ils puissent rien modifier ni voir mes autres clients.\nC'est possible ?\n[PERSONNE_1], Rénov'Habitat",
+      "channel": "ticket",
+      "meta": {
+        "subject": "Partager l'avancement du chantier avec mes clients particuliers",
+        "priority": "normal",
+        "status": "pending",
+        "tags": ["partage", "clients", "demande_fonctionnalite"],
+        "via": "web",
+        "organization": "Rénov'Habitat"
+      }
+    },
+    {
+      "id": "FB-9036",
+      "sourceId": "note-08",
+      "receivedAt": "2026-11-06T17:30:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Élodie Garnier",
+        "email": null,
+        "role": "sales"
+      },
+      "accountId": null,
+      "prospectId": "PRO-03",
+      "accountMatch": "explicit",
+      "text": "Essai Ingéplan (bureau d'études, 120 sièges potentiels, ≈ 28,8 k€ ARR), fin d'essai le 04/12. Le directeur technique a été clair : critère n°1 = partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre). Aujourd'hui ils font MS Project + PDF. Si on n'a rien à montrer d'ici la fin de l'essai, ils restent sur MS Project.",
+      "maskedText": "Essai Ingéplan (bureau d'études, 120 sièges potentiels, ≈ 28,8 k€ ARR), fin d'essai le 04/12. Le directeur technique a été clair : critère n°1 = partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre). Aujourd'hui ils font MS Project + PDF. Si on n'a rien à montrer d'ici la fin de l'essai, ils restent sur MS Project.",
+      "channel": "sales_note",
+      "meta": {
+        "authorRole": "sales"
+      }
+    },
+    {
+      "id": "FB-9037",
+      "sourceId": "nps-0215",
+      "receivedAt": "2026-11-05T12:31:00+01:00",
+      "live": false,
+      "author": {
+        "name": null,
+        "email": "gwenael@paysages-lefloch.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-027",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Super outil. Il manque juste un export PDF propre du planning pour les mairies.",
+      "maskedText": "Super outil. Il manque juste un export PDF propre du planning pour les mairies.",
+      "channel": "nps",
+      "meta": {
+        "score": 8
+      }
+    },
+    {
+      "id": "FB-9038",
+      "sourceId": "c-1063",
+      "receivedAt": "2026-11-13T16:27:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Julien Mercier",
+        "email": "julien@studio-orage.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-025",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "un mode présentation pour montrer l’avancement au client pendant les visios ? là je partage mon écran avec tous nos commentaires visibles 😬",
+      "maskedText": "un mode présentation pour montrer l’avancement au client pendant les visios ? là je partage mon écran avec tous nos commentaires visibles 😬",
+      "channel": "comment",
+      "meta": {
+        "page": "/projets/2398/kanban",
+        "rating": null
+      }
+    },
+    {
+      "id": "FB-9039",
+      "sourceId": "mail-032.eml",
+      "receivedAt": "2026-11-24T10:26:00+01:00",
+      "live": false,
+      "author": {
+        "name": "Élise Chauvin",
+        "email": "e.chauvin@cc-troisvallons.example",
+        "role": "customer"
+      },
+      "accountId": "ACC-019",
+      "prospectId": null,
+      "accountMatch": "explicit",
+      "text": "Bonjour,\n\nLes élus du bureau communautaire souhaitent recevoir chaque mois un état d'avancement des 22 projets du mandat (travaux, voirie, numérique). Ils n'ont pas de compte Jalon et n'en veulent pas.\n\nExiste-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ? Aujourd'hui nous le faisons sous Word, à partir de copies d'écran.\n\nCordialement,\n\nÉlise Chauvin\nDirectrice générale adjointe des services\nCommunauté de communes des Trois Vallons\n05 36 49 61 20",
+      "maskedText": "Bonjour,\n\nLes élus du bureau communautaire souhaitent recevoir chaque mois un état d'avancement des 22 projets du mandat (travaux, voirie, numérique). Ils n'ont pas de compte Jalon et n'en veulent pas.\n\nExiste-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ? Aujourd'hui nous le faisons sous Word, à partir de copies d'écran.\n\nCordialement,\n\n[PERSONNE_1]\nDirectrice générale adjointe des services\nCommunauté de communes des Trois Vallons\n[TEL_1]",
+      "channel": "email",
+      "meta": {
+        "from": "Élise Chauvin <e.chauvin@cc-troisvallons.example>",
+        "to": "Support Jalon <support@jalon.example>",
+        "subject": "État d’avancement mensuel pour les élus",
+        "messageId": "<202611241026.4abcfe4a9bf3@mail.cc-troisvallons.example>"
+      }
+    }
+  ],
+  "analyses": [
+    {
+      "feedbackId": "FB-9001",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9001:r1",
+          "statement": "Afficher le Gantt v2 aussi vite qu’avant sur un planning de 600 tâches",
+          "quote": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)"
+        }
+      ],
+      "summary": "Afficher le Gantt v2 aussi vite qu’avant sur un planning de 600 tâches",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9002",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9002:r1",
+          "statement": "Ouvrir un planning de 2 870 tâches dans le Gantt v2",
+          "quote": "le planning du chantier \"Lyon Part-Dieu - Tour B\" (2 870 tâches) ne s'ouvre plus : la page reste blanche pendant plus d'une minute, puis Chrome affiche \"Cette page ne répond pas\""
+        }
+      ],
+      "summary": "Ouvrir un planning de 2 870 tâches dans le Gantt v2",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9003",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9003:r1",
+          "statement": "Afficher et manipuler les plannings de 800 à 1 200 tâches sans attente",
+          "quote": "nos plannings d'affaires (800 à 1 200 tâches) mettent 30 à 40 secondes à s'afficher et chaque déplacement de barre prend plusieurs secondes"
+        }
+      ],
+      "summary": "Afficher et manipuler les plannings de 800 à 1 200 tâches sans attente",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9004",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -2,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9004:r1",
+          "statement": "Rendre le Gantt v2 utilisable sur les plannings de plus de 1 500 tâches, ou revenir à l’ancienne version en attendant",
+          "quote": "les plannings de plus de 1 500 tâches mettent plus d'une minute à s'ouvrir, quand ils s'ouvrent, et le navigateur se fige dès qu'on déplace une barre"
+        }
+      ],
+      "summary": "Rendre le Gantt v2 utilisable sur les plannings de plus de 1 500 tâches, ou revenir à l’ancienne version en attendant",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9005",
+      "language": "en",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9005:r1",
+          "statement": "Charger un planning de 2 400 tâches et zoomer sur toute la période sans plantage",
+          "quote": "our programme plans (around 2,400 tasks) take over a minute to load in the Gantt view and Chrome regularly crashes with an \"Out of Memory\" error when we zoom out to the full timeline"
+        }
+      ],
+      "summary": "Charger un planning de 2 400 tâches et zoomer sur toute la période sans plantage",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9006",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9006:r1",
+          "statement": "Enregistrer le déplacement d’une barre sur un planning de 1 100 tâches",
+          "quote": "le Gantt v2 est très lent et quand je fais glisser une barre, elle revient à sa place au bout de quelques secondes sans enregistrer le changement"
+        }
+      ],
+      "summary": "Enregistrer le déplacement d’une barre sur un planning de 1 100 tâches",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9007",
+      "language": "fr",
+      "type": "complaint",
+      "signals": [],
+      "sentiment": -2,
+      "urgency": "high",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9007:r1",
+          "statement": "Retrouver des performances correctes sur les gros chantiers, ou l’ancien Gantt",
+          "quote": "ça rame à mort sur nos gros chantiers 😡 remettez l'ancien !!"
+        }
+      ],
+      "summary": "Retrouver des performances correctes sur les gros chantiers, ou l’ancien Gantt",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9008",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -2,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9008:r1",
+          "statement": "Corriger la lenteur des gros plannings, que le correctif 2.0.1 n’a pas réglée",
+          "quote": "Le planning \"Plateforme P8 - industrialisation\" (2 400 tâches) met toujours plus d'une minute à s'ouvrir, et le navigateur plante dès qu'on zoome."
+        }
+      ],
+      "summary": "Corriger la lenteur des gros plannings, que le correctif 2.0.1 n’a pas réglée",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9009",
+      "language": "fr",
+      "type": "complaint",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9009:r1",
+          "statement": "Retrouver un Gantt utilisable sur les gros chantiers",
+          "quote": "Depuis le nouveau Gantt tout est lent sur nos gros chantiers"
+        }
+      ],
+      "summary": "Retrouver un Gantt utilisable sur les gros chantiers",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9010",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9010:r1",
+          "statement": "Afficher un planning de 900 tâches sans attente ni saccades",
+          "quote": "notre planning \"Médiathèque Jules-Verne\" (environ 900 tâches) met une vingtaine de secondes à s'afficher et le défilement est saccadé. Même après la mise à jour d'hier."
+        }
+      ],
+      "summary": "Afficher un planning de 900 tâches sans attente ni saccades",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9011",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["churn_risk", "quantified"],
+      "sentiment": -2,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9011:r1",
+          "statement": "Débloquer le programme P8 de Solvane, condition du renouvellement",
+          "quote": "Programme P8 (2 400 tâches) bloqué depuis le Gantt v2, la 2.0.1 n'a rien changé."
+        }
+      ],
+      "summary": "Débloquer le programme P8 de Solvane, condition du renouvellement",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9012",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -2,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9012:r1",
+          "statement": "Ouvrir un planning de 1 950 tâches avant la réunion de chantier",
+          "quote": "Planning \"Écoquartier Confluence - îlot C\" (1 950 tâches) bloqué depuis hier soir, page figée."
+        }
+      ],
+      "summary": "Ouvrir un planning de 1 950 tâches avant la réunion de chantier",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9013",
+      "language": "fr",
+      "type": "complaint",
+      "signals": ["quantified"],
+      "sentiment": -2,
+      "urgency": "high",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9013:r1",
+          "statement": "Corriger la lenteur qui persiste après le correctif",
+          "quote": "toujours très lent même après votre correctif, on a perdu 2h ce matin en revue de planning"
+        }
+      ],
+      "summary": "Corriger la lenteur qui persiste après le correctif",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9014",
+      "language": "fr",
+      "type": "complaint",
+      "signals": ["quantified"],
+      "sentiment": -2,
+      "urgency": "high",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9014:r1",
+          "statement": "Rendre le Gantt utilisable au-delà de 1 000 tâches",
+          "quote": "Le nouveau Gantt est inutilisable sur nos plannings de plus de 1 000 tâches."
+        }
+      ],
+      "summary": "Rendre le Gantt utilisable au-delà de 1 000 tâches",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9015",
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": ["gantt"],
+      "requests": [
+        {
+          "id": "FB-9015:r1",
+          "statement": "Ne plus faire planter Firefox sur un planning de 650 tâches",
+          "quote": "l'onglet Gantt fait planter Firefox sur notre planning de production de fin d'année (environ 650 tâches). Sur Chrome il finit par s'afficher au bout de 20 secondes."
+        }
+      ],
+      "summary": "Ne plus faire planter Firefox sur un planning de 650 tâches",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9016",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker", "quantified"],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9016:r1",
+          "statement": "SSO SAML via Entra ID, prérequis de sécurité de Mutuelle Varenne",
+          "quote": "2 prérequis bloquants dans leur questionnaire sécurité : SSO SAML via Entra ID + journal d'audit exportable (exigence DORA, ils sont régis par l'ACPR)"
+        }
+      ],
+      "summary": "SSO SAML via Entra ID, prérequis de sécurité de Mutuelle Varenne",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9017",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker"],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9017:r1",
+          "statement": "Authentification SAML 2.0 via Entra ID avant l’extension aux filiales",
+          "quote": "nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID"
+        }
+      ],
+      "summary": "Authentification SAML 2.0 via Entra ID avant l’extension aux filiales",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9018",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker", "quantified"],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9018:r1",
+          "statement": "SSO SAML (Entra ID), condition de l’extension de Keralis",
+          "quote": "Extension aux 3 filiales = +250 sièges, ≈ 86 k€ ARR en plus. Conditionnée au SSO SAML (Entra ID) + journal des connexions exportable."
+        }
+      ],
+      "summary": "SSO SAML (Entra ID), condition de l’extension de Keralis",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9019",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["quantified"],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9019:r1",
+          "statement": "Se connecter avec le SSO de l’entreprise",
+          "quote": "pas de SSO : nos 220 utilisateurs gèrent un mot de passe de plus, et la DSI tique."
+        }
+      ],
+      "summary": "Se connecter avec le SSO de l’entreprise",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9020",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker", "quantified"],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9020:r1",
+          "statement": "SSO pour lancer le pilote de Teknéo",
+          "quote": "Point dur : Wrike a SSO + SCIM, nous non. Le DSI : « sans SSO on ne peut même pas lancer le pilote »."
+        }
+      ],
+      "summary": "SSO pour lancer le pilote de Teknéo",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9021",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9021:r1",
+          "statement": "Paramétrer Jalon dans Entra ID en SAML",
+          "quote": "Où se trouvent l'URL des métadonnées SAML et l'identifiant d'entité de Jalon ?"
+        }
+      ],
+      "summary": "Paramétrer Jalon dans Entra ID en SAML",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9022",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["churn_risk", "quantified"],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9022:r1",
+          "statement": "SSO Entra ID (SAML ou OIDC) avant le 30 juin 2027",
+          "quote": "à partir du 30 juin 2027, toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC). Les applications non conformes seront retirées du catalogue groupe."
+        }
+      ],
+      "summary": "SSO Entra ID (SAML ou OIDC) avant le 30 juin 2027",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9023",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker", "quantified"],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9023:r1",
+          "statement": "Authentification SAML par l’annuaire de la ville (appel d’offres)",
+          "quote": "authentification via l'annuaire de la ville (SAML)"
+        }
+      ],
+      "summary": "Authentification SAML par l’annuaire de la ville (appel d’offres)",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9024",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker"],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": ["admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9024:r1",
+          "statement": "Un engagement daté sur le SSO avant le comité d’architecture",
+          "quote": "sans engagement daté sur le SSO, Jalon ne sera pas retenu."
+        }
+      ],
+      "summary": "Un engagement daté sur le SSO avant le comité d’architecture",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9025",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["quantified"],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["rapports"],
+      "requests": [
+        {
+          "id": "FB-9025:r1",
+          "statement": "Exporter un tableau de bord en PDF, avec le logo, pour le point d’avancement client",
+          "quote": "Aujourd'hui je fais des captures d'écran du tableau de bord que je colle dans un PowerPoint... c'est long, et pas très pro quand le client reçoit ça."
+        }
+      ],
+      "summary": "Exporter un tableau de bord en PDF, avec le logo, pour le point d’avancement client",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9026",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": ["gantt", "rapports"],
+      "requests": [
+        {
+          "id": "FB-9026:r1",
+          "statement": "Imprimer ou exporter proprement le planning pour le maître d’ouvrage",
+          "quote": "Pour les réunions de chantier, nous imprimons le planning en A3 pour le maître d'ouvrage."
+        }
+      ],
+      "summary": "Imprimer ou exporter proprement le planning pour le maître d’ouvrage",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9027",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["rapports"],
+      "requests": [
+        {
+          "id": "FB-9027:r1",
+          "statement": "Envoyer au client un lien pour suivre l’avancement, sans compte",
+          "quote": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte"
+        }
+      ],
+      "summary": "Envoyer au client un lien pour suivre l’avancement, sans compte",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9028",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["rapports"],
+      "requests": [
+        {
+          "id": "FB-9028:r1",
+          "statement": "Un reporting client à la place des captures d’écran",
+          "quote": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo."
+        }
+      ],
+      "summary": "Un reporting client à la place des captures d’écran",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9029",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["quantified"],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["gantt", "rapports"],
+      "requests": [
+        {
+          "id": "FB-9029:r1",
+          "statement": "Envoyer chaque semaine le planning en PDF au maître d’ouvrage",
+          "quote": "Le maître d'ouvrage du chantier de la résidence Les Cèdres veut recevoir le planning à jour chaque semaine en PDF."
+        }
+      ],
+      "summary": "Envoyer chaque semaine le planning en PDF au maître d’ouvrage",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9030",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["quantified"],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["rapports", "notifications"],
+      "requests": [
+        {
+          "id": "FB-9030:r1",
+          "statement": "Envoyer automatiquement un récapitulatif hebdomadaire au client, sans compte",
+          "quote": "Est-ce qu'il serait possible d'envoyer automatiquement au client, chaque lundi matin, un récap : tâches terminées, prochaines échéances, points bloquants ? Sans qu'il ait besoin d'un compte, évidemment."
+        }
+      ],
+      "summary": "Envoyer automatiquement un récapitulatif hebdomadaire au client, sans compte",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9031",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker", "quantified"],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": ["rapports"],
+      "requests": [
+        {
+          "id": "FB-9031:r1",
+          "statement": "Un lien en lecture seule par projet pour les clients",
+          "quote": "Raison n°1 donnée par la DG : « on ne peut pas montrer l'avancement à nos clients sans leur créer un compte ». Ils voulaient un lien en lecture seule par projet."
+        }
+      ],
+      "summary": "Un lien en lecture seule par projet pour les clients",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9032",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["gantt", "rapports"],
+      "requests": [
+        {
+          "id": "FB-9032:r1",
+          "statement": "Imprimer le planning d’un seul lot pour le client",
+          "quote": "Comment on imprime juste le planning d'un lot ? Mon client veut le papier pour sa réunion avec la banque."
+        }
+      ],
+      "summary": "Imprimer le planning d’un seul lot pour le client",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9033",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["rapports", "admin-securite"],
+      "requests": [
+        {
+          "id": "FB-9033:r1",
+          "statement": "Un accès spectateur gratuit en lecture seule, ou une page de suivi partageable",
+          "quote": "Un accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire."
+        }
+      ],
+      "summary": "Un accès spectateur gratuit en lecture seule, ou une page de suivi partageable",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9034",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["quantified"],
+      "sentiment": 1,
+      "urgency": "low",
+      "areas": ["mobile", "rapports", "kanban"],
+      "requests": [
+        {
+          "id": "FB-9034:r1",
+          "statement": "Transmettre le planning à jour aux maîtres d’ouvrage",
+          "quote": "pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran"
+        }
+      ],
+      "summary": "Transmettre le planning à jour aux maîtres d’ouvrage",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9035",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["rapports", "mobile"],
+      "requests": [
+        {
+          "id": "FB-9035:r1",
+          "statement": "Donner aux clients particuliers un accès en lecture seule au planning et aux photos",
+          "quote": "J'aimerais leur donner un accès simple, sur téléphone, avec le planning et les photos du chantier, sans qu'ils puissent rien modifier ni voir mes autres clients."
+        }
+      ],
+      "summary": "Donner aux clients particuliers un accès en lecture seule au planning et aux photos",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9036",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker", "quantified"],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": ["rapports", "gantt"],
+      "requests": [
+        {
+          "id": "FB-9036:r1",
+          "statement": "Partager les plannings en lecture seule (lien ou PDF) avec les maîtres d’ouvrage",
+          "quote": "critère n°1 = partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre)"
+        }
+      ],
+      "summary": "Partager les plannings en lecture seule (lien ou PDF) avec les maîtres d’ouvrage",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9037",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 1,
+      "urgency": "low",
+      "areas": ["gantt", "rapports"],
+      "requests": [
+        {
+          "id": "FB-9037:r1",
+          "statement": "Un export PDF du planning pour les mairies",
+          "quote": "Il manque juste un export PDF propre du planning pour les mairies."
+        }
+      ],
+      "summary": "Un export PDF du planning pour les mairies",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9038",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["rapports", "kanban"],
+      "requests": [
+        {
+          "id": "FB-9038:r1",
+          "statement": "Un mode présentation pour montrer l’avancement au client en visio",
+          "quote": "un mode présentation pour montrer l’avancement au client pendant les visios ?"
+        }
+      ],
+      "summary": "Un mode présentation pour montrer l’avancement au client en visio",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    },
+    {
+      "feedbackId": "FB-9039",
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["quantified"],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["rapports"],
+      "requests": [
+        {
+          "id": "FB-9039:r1",
+          "statement": "Générer un PDF ou un lien de consultation pour les élus",
+          "quote": "Existe-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ?"
+        }
+      ],
+      "summary": "Générer un PDF ou un lien de consultation pour les élus",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00+01:00",
+      "model": "jeu-factice",
+      "replayed": false
+    }
+  ],
+  "needs": [
+    {
+      "id": "N-901",
+      "label": "Gantt v2 : lenteurs, gels et plantages sur les gros plannings",
+      "description": "Depuis la sortie du Gantt v2, les plannings de plusieurs centaines à plusieurs milliers de tâches mettent de longues secondes à s’ouvrir, figent le navigateur au glisser-déposer ou le font planter ; le correctif 2.0.1 ne règle pas les gros plannings.",
+      "area": "gantt",
+      "requestIds": [
+        "FB-9001:r1",
+        "FB-9002:r1",
+        "FB-9003:r1",
+        "FB-9004:r1",
+        "FB-9005:r1",
+        "FB-9006:r1",
+        "FB-9007:r1",
+        "FB-9008:r1",
+        "FB-9009:r1",
+        "FB-9010:r1",
+        "FB-9011:r1",
+        "FB-9012:r1",
+        "FB-9013:r1",
+        "FB-9014:r1",
+        "FB-9015:r1"
+      ],
+      "backlogId": null,
+      "status": "accepted",
+      "mergedInto": null,
+      "createdAt": "2026-11-27T07:00:00+01:00",
+      "updatedAt": "2026-11-27T07:00:00+01:00"
+    },
+    {
+      "id": "N-902",
+      "label": "Connexion unique SSO (SAML)",
+      "description": "Se connecter à Jalon avec l’annuaire de l’entreprise (Entra ID, Okta, Google Workspace) en SAML 2.0, et pouvoir interdire la connexion par mot de passe : un prérequis de sécurité des grands comptes et des prospects Enterprise.",
+      "area": "admin-securite",
+      "requestIds": [
+        "FB-9016:r1",
+        "FB-9017:r1",
+        "FB-9018:r1",
+        "FB-9019:r1",
+        "FB-9020:r1",
+        "FB-9021:r1",
+        "FB-9022:r1",
+        "FB-9023:r1",
+        "FB-9024:r1"
+      ],
+      "backlogId": "JAL-134",
+      "status": "accepted",
+      "mergedInto": null,
+      "createdAt": "2026-11-27T07:00:00+01:00",
+      "updatedAt": "2026-11-27T07:00:00+01:00"
+    },
+    {
+      "id": "N-903",
+      "label": "Partager l’avancement d’un projet avec ses clients",
+      "description": "Montrer l’avancement à des personnes sans compte Jalon (client, maître d’ouvrage, élus) : export PDF propre d’un tableau de bord ou du planning, impression lisible, récapitulatif envoyé automatiquement, lien ou page en lecture seule.",
+      "area": "rapports",
+      "requestIds": [
+        "FB-9025:r1",
+        "FB-9026:r1",
+        "FB-9027:r1",
+        "FB-9028:r1",
+        "FB-9029:r1",
+        "FB-9030:r1",
+        "FB-9031:r1",
+        "FB-9032:r1",
+        "FB-9033:r1",
+        "FB-9034:r1",
+        "FB-9035:r1",
+        "FB-9036:r1",
+        "FB-9037:r1",
+        "FB-9038:r1",
+        "FB-9039:r1"
+      ],
+      "backlogId": "JAL-118",
+      "status": "accepted",
+      "mergedInto": null,
+      "createdAt": "2026-11-27T07:00:00+01:00",
+      "updatedAt": "2026-11-27T07:00:00+01:00"
+    }
+  ]
+}

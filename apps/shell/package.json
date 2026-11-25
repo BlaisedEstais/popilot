@@ -1,0 +1,29 @@
+{
+  "name": "@popilot/shell",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le faux navigateur de la démo POpilot (V2), son guide de style et les maquettes d'écrans.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:gateway": "VITE_POPILOT_FRAMES=gateway vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/ui": "workspace:*",
+    "lucide-react": "1.68.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "tailwindcss": "4.3.4",
+    "typescript": "7.0.2",
+    "vite": "8.3.5"
+  }
+}

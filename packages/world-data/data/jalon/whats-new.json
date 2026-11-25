@@ -1,0 +1,32 @@
+[
+  {
+    "id": "REL-2026-11-24",
+    "name": "Gantt v2.0.1 (correctif)",
+    "date": "2026-11-24",
+    "notes": "Corrige l’affichage des jalons sous Safari et accélère l’ouverture des plannings de moins de 300 tâches."
+  },
+  {
+    "id": "REL-2026-11-17",
+    "name": "Gantt v2",
+    "date": "2026-11-17",
+    "notes": "Nouveau moteur de rendu du planning : zoom continu, glisser-déposer des barres avec recalcul des dépendances, jalons redessinés. Activé pour tous les comptes ; l’ancien Gantt n’est plus accessible."
+  },
+  {
+    "id": "REL-2026-10-20",
+    "name": "Appli mobile 3.4",
+    "date": "2026-10-20",
+    "notes": "Saisie des temps depuis le mobile et widget « Mes tâches du jour » (iOS et Android)."
+  },
+  {
+    "id": "REL-2026-10-06",
+    "name": "Kanban 2",
+    "date": "2026-10-06",
+    "notes": "Couloirs (swimlanes), glisser-déposer plus fluide, cartes compactes, filtres enregistrés."
+  },
+  {
+    "id": "REL-2026-09-29",
+    "name": "Intégration Slack",
+    "date": "2026-09-29",
+    "notes": "Notifications d’un projet dans un canal Slack et création de tâche depuis un message."
+  }
+]

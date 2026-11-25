@@ -1,0 +1,285 @@
+{
+  "organizationId": "ORG-0001",
+  "roles": [
+    {
+      "id": "owner",
+      "label": "Propriétaire",
+      "description": "Un seul par organisation ; tous les droits, dont l’abonnement."
+    },
+    {
+      "id": "admin",
+      "label": "Administrateur",
+      "description": "Gère les membres, les rôles, les intégrations et les réglages."
+    },
+    {
+      "id": "member",
+      "label": "Membre",
+      "description": "Crée et modifie projets et tâches ; occupe un siège."
+    },
+    {
+      "id": "guest",
+      "label": "Invité",
+      "description": "Accès à un ou plusieurs projets ; gratuit sur les plans Business et Enterprise, occupe un siège sur le plan Pro."
+    }
+  ],
+  "permissions": [
+    {
+      "key": "create_project",
+      "label": "Créer un projet",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": false
+    },
+    {
+      "key": "delete_project",
+      "label": "Supprimer un projet",
+      "owner": true,
+      "admin": true,
+      "member": false,
+      "guest": false
+    },
+    {
+      "key": "edit_tasks",
+      "label": "Créer et modifier des tâches",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": false
+    },
+    {
+      "key": "delete_tasks",
+      "label": "Supprimer des tâches (y compris par sélection multiple)",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": false
+    },
+    {
+      "key": "edit_gantt",
+      "label": "Modifier le planning (dates, dépendances)",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": false
+    },
+    {
+      "key": "comment",
+      "label": "Commenter",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": true
+    },
+    {
+      "key": "edit_assigned_tasks",
+      "label": "Modifier les tâches qui lui sont assignées",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": true
+    },
+    {
+      "key": "see_time_tracking",
+      "label": "Voir les temps passés du projet",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": true
+    },
+    {
+      "key": "see_member_list",
+      "label": "Voir la liste des membres et leurs adresses e-mail",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": true
+    },
+    {
+      "key": "invite_guests",
+      "label": "Inviter des invités sur un projet",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": false
+    },
+    {
+      "key": "export_csv",
+      "label": "Exporter en CSV (tâches, temps)",
+      "owner": true,
+      "admin": true,
+      "member": true,
+      "guest": false
+    },
+    {
+      "key": "manage_members",
+      "label": "Gérer les membres et les rôles",
+      "owner": true,
+      "admin": true,
+      "member": false,
+      "guest": false
+    },
+    {
+      "key": "manage_integrations",
+      "label": "Gérer les intégrations et les jetons d’API",
+      "owner": true,
+      "admin": true,
+      "member": false,
+      "guest": false
+    },
+    {
+      "key": "manage_billing",
+      "label": "Gérer l’abonnement et les factures",
+      "owner": true,
+      "admin": false,
+      "member": false,
+      "guest": false
+    }
+  ],
+  "customRoles": "not_available",
+  "security": {
+    "sso": {
+      "status": "not_available",
+      "helpText": "La connexion unique (SSO) n’est pas encore disponible. Votre interlocuteur Jalon peut vous tenir informé."
+    },
+    "twoFactor": "optional",
+    "passwordMinLength": 10,
+    "sessionDays": 30,
+    "auditLog": {
+      "status": "not_available",
+      "helpText": "Il n’existe pas d’historique des actions consultable. Le support peut restaurer des éléments supprimés depuis la sauvegarde de la nuit, dans les 30 jours."
+    },
+    "memberExport": {
+      "status": "available",
+      "formats": ["csv"],
+      "columns": ["nom", "e-mail", "rôle", "statut", "dernière connexion"]
+    },
+    "trash": "not_available"
+  },
+  "invitations": {
+    "linkValidityDays": 7,
+    "resendAvailable": true
+  },
+  "guests": {
+    "allowed": true,
+    "seeWholeProject": true,
+    "hideTimeTracking": "not_available",
+    "hideInternalComments": "not_available",
+    "hideMemberList": "not_available",
+    "readOnlyLink": "not_available"
+  },
+  "notifications": {
+    "channels": ["email", "push", "slack"],
+    "perEventType": [
+      "nouveau commentaire",
+      "mention",
+      "tâche assignée",
+      "changement de statut",
+      "échéance proche",
+      "fichier ajouté"
+    ],
+    "perProject": "not_available",
+    "dailyDigest": "not_available"
+  },
+  "integrations": [
+    {
+      "id": "slack",
+      "name": "Slack",
+      "status": "connected",
+      "since": "2026-09-29",
+      "detail": "Notifications d’un projet dans un canal, création de tâche depuis un message."
+    },
+    {
+      "id": "google_drive",
+      "name": "Google Drive",
+      "status": "connected",
+      "since": "2024-03-11",
+      "detail": "Joindre un fichier Drive à une tâche."
+    },
+    {
+      "id": "excel_import",
+      "name": "Import Excel",
+      "status": "available",
+      "since": "2026-04-20",
+      "detail": "Import d’un planning depuis un fichier .xlsx (dates JJ/MM/AAAA)."
+    },
+    {
+      "id": "ms_project_import",
+      "name": "Import MS Project (XML)",
+      "status": "available",
+      "since": "2026-05-18",
+      "detail": "Tâches, durées, dépendances fin-début et jalons ; pas les ressources. Pas d’export vers MS Project."
+    },
+    {
+      "id": "csv_export",
+      "name": "Exports CSV",
+      "status": "available",
+      "since": "2026-03-09",
+      "detail": "Tâches et temps passés (une ligne par saisie, UTF-8, séparateur point-virgule)."
+    }
+  ],
+  "api": {
+    "tokens": [
+      {
+        "id": "TOK-01",
+        "name": "Démo : synchronisation",
+        "createdAt": "2026-02-10",
+        "expiresAt": "2027-02-10",
+        "createdBy": "USR-002"
+      }
+    ],
+    "tokenValidityMonths": 12,
+    "rateLimitPerMinute": 100,
+    "webhooks": "not_available"
+  },
+  "files": {
+    "maxFileSizeMB": 25,
+    "totalStorageGB": 100
+  },
+  "gantt": {
+    "engine": "v2",
+    "version": "2.0.1",
+    "dependencyTypes": ["finish_to_start"],
+    "lags": "not_available",
+    "criticalPath": "not_available",
+    "pdfExport": "not_available",
+    "print": "browser"
+  },
+  "tasks": {
+    "recurring": "not_available",
+    "projectTemplates": "not_available",
+    "moveBetweenProjects": true,
+    "duplicateProject": true,
+    "archiveProject": true
+  },
+  "search": {
+    "scope": ["titres des tâches"],
+    "comments": "not_available",
+    "attachments": "not_available"
+  },
+  "workload": {
+    "capacity": "35 h par personne et par semaine, pour tout le monde",
+    "absences": "not_available",
+    "partTime": "not_available"
+  },
+  "timeTracking": {
+    "export": "csv",
+    "groupByClient": "not_available",
+    "rates": "not_available"
+  },
+  "mobile": {
+    "minimumVersion": "3.4",
+    "offline": "not_available",
+    "photoCompression": true
+  },
+  "ai": {
+    "enabled": true,
+    "featureIds": ["IA-01", "IA-02", "IA-03"]
+  },
+  "billing": {
+    "plan": "enterprise",
+    "seats": 25,
+    "billed": false,
+    "note": "Organisation de démonstration, non facturée."
+  }
+}

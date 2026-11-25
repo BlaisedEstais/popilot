@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import "@popilot/ui/theme.css";
+
+/* Jalon's own sources. */
+@source "./";
+
+/*
+ * Jalon is a product of its own, not POpilot: its brand color is the green-teal of its tab
+ * (`@popilot/ui/tools`, #1baf7a). The design system's accent scale (« pilot », the agent's cyan) is redrawn
+ * here in Jalon's hue, so that every component (sidebar, buttons, focus ring) wears Jalon's color
+ * and the cyan of POpilot's agent never shows in the client's SaaS. Jalon's own AI features
+ * use violet. 600 carries white text (≥ 4.5:1).
+ */
+:root {
+  --color-pilot-50: oklch(0.975 0.022 166);
+  --color-pilot-100: oklch(0.948 0.045 166);
+  --color-pilot-200: oklch(0.9 0.085 165);
+  --color-pilot-300: oklch(0.83 0.125 164);
+  --color-pilot-400: oklch(0.74 0.145 163);
+  --color-pilot-500: oklch(0.66 0.145 162);
+  --color-pilot-600: oklch(0.53 0.12 162);
+  --color-pilot-700: oklch(0.46 0.1 163);
+  --color-pilot-800: oklch(0.39 0.085 164);
+  --color-pilot-900: oklch(0.32 0.065 165);
+  --color-pilot-950: oklch(0.24 0.05 166);
+  --shadow-pilot: 0 1px 0 0 oklch(1 0 0 / 0.22) inset, 0 6px 18px -6px oklch(0.53 0.12 162 / 0.5);
+  --jalon-today: oklch(0.6 0.2 25);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* The Gantt's day grid: weekends shaded (a repeating gradient on the timeline's background). */
+.gantt-grid {
+  background-image: linear-gradient(to right, var(--color-ink-100) 1px, transparent 1px);
+}
+.gantt-bar-blocked {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    oklch(1 0 0 / 0.28) 0 6px,
+    transparent 6px 12px
+  );
+}

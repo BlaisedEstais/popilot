@@ -1,0 +1,26 @@
+[
+  {
+    "id": "IA-01",
+    "name": "Résumé d’avancement",
+    "status": "beta",
+    "since": "2026-06-15",
+    "plans": ["business", "enterprise"],
+    "description": "Résume en un clic la semaine d’un projet (tâches terminées, retards, points bloquants) pour l’équipe. Le résumé reste interne : il ne se partage pas avec un client."
+  },
+  {
+    "id": "IA-02",
+    "name": "Découper une tâche en sous-tâches",
+    "status": "available",
+    "since": "2026-03-16",
+    "plans": ["business", "enterprise"],
+    "description": "Propose une liste de sous-tâches à partir du titre et de la description d’une tâche ; chaque sous-tâche se garde ou se retire."
+  },
+  {
+    "id": "IA-03",
+    "name": "Alerte de glissement des jalons",
+    "status": "beta",
+    "since": "2026-10-20",
+    "plans": ["business", "enterprise"],
+    "description": "Signale les jalons menacés par des tâches en retard, en suivant les liens fin-début du planning."
+  }
+]

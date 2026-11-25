@@ -1,0 +1,46 @@
+{
+  "name": "@popilot/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le design system de POpilot (V2) : jetons, composants React + Tailwind, pont entre le faux navigateur et les apps.",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./theme.css": "./src/styles/theme.css",
+    "./bridge": "./src/bridge.ts",
+    "./tools": "./src/tools.ts",
+    "./format": "./src/lib/format.ts",
+    "./french/jsx-runtime": "./src/french/jsx-runtime.ts",
+    "./french/jsx-dev-runtime": "./src/french/jsx-dev-runtime.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.3.0",
+    "@fontsource-variable/instrument-sans": "5.3.0",
+    "@fontsource-variable/jetbrains-mono": "5.3.0",
+    "chart.js": "4.6.1",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.5.2",
+    "lucide-react": "1.68.0",
+    "radix-ui": "1.8.1",
+    "sonner": "2.0.8"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0"
+  }
+}

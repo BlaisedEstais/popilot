@@ -1,0 +1,511 @@
+[
+  {
+    "id": "N-001",
+    "label": "Recevoir les notifications projet dans Microsoft Teams",
+    "description": "Les équipes qui travaillent dans Microsoft Teams veulent suivre leurs projets sans quitter cet outil. Elles demandent que les notifications d’un projet arrivent dans le canal Teams correspondant, comme c’est déjà possible avec Slack.",
+    "area": "integrations",
+    "requestIds": [
+      "FB-0001:r1",
+      "FB-0045:r1",
+      "FB-0074:r1",
+      "FB-0102:r1",
+      "FB-0137:r1"
+    ],
+    "backlogId": "JAL-141",
+    "backlogRationale": "JAL-141 prévoit les notifications d’un projet dans un canal Teams, ce qui répond directement à la demande.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.119Z"
+  },
+  {
+    "id": "N-002",
+    "label": "Partager l’avancement d’un projet avec ses clients",
+    "description": "Les agences et prestataires doivent rendre compte régulièrement de l’avancement à leurs clients et en sont réduits à des captures d’écran. Ils demandent un export PDF des tableaux de bord avec leur logo, un vrai reporting client ou un lien de consultation sans compte.",
+    "area": "rapports",
+    "requestIds": [
+      "FB-0003:r1",
+      "FB-0022:r1",
+      "FB-0027:r1",
+      "FB-0054:r1",
+      "FB-0056:r1",
+      "FB-0085:r1",
+      "FB-0087:r2",
+      "FB-0096:r1",
+      "FB-0106:r1",
+      "FB-0120:r1",
+      "FB-0144:r1"
+    ],
+    "backlogId": "JAL-118",
+    "backlogRationale": "JAL-118 couvre la forme export PDF avec logo, mais pas le lien de suivi partagé sans compte ; JAL-150 en est un prérequis technique.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.119Z"
+  },
+  {
+    "id": "N-003",
+    "label": "Être informé des événements Jalon dans ses outils",
+    "description": "Des clients veulent mettre à jour automatiquement d’autres outils, comme leur facturation, quand une tâche change de statut, sans interroger l’API en boucle. Ils demandent des webhooks ou un mécanisme équivalent.",
+    "area": "api",
+    "requestIds": [
+      "FB-0004:r1",
+      "FB-0123:r1"
+    ],
+    "backlogId": "JAL-149",
+    "backlogRationale": "JAL-149 prévoit des webhooks sortants sur la création de tâche et le changement de statut.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-004",
+    "label": "Utiliser l’appli mobile sans réseau",
+    "description": "Les équipes de terrain travaillent souvent en sous-sol, en cave ou en chaufferie, sans réseau, et l’appli devient alors inutilisable, avec par exemple une page blanche. Elles demandent de pouvoir consulter et utiliser l’appli hors connexion.",
+    "area": "mobile",
+    "requestIds": [
+      "FB-0006:r1",
+      "FB-0015:r1",
+      "FB-0047:r1",
+      "FB-0058:r1",
+      "FB-0072:r1",
+      "FB-0087:r1",
+      "FB-0093:r1",
+      "FB-0094:r2",
+      "FB-0109:r1",
+      "FB-0133:r1",
+      "FB-0135:r1",
+      "FB-0139:r1"
+    ],
+    "backlogId": "JAL-124",
+    "backlogRationale": "JAL-124 couvre la consultation et la saisie hors-ligne avec synchronisation au retour du réseau.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.119Z"
+  },
+  {
+    "id": "N-005",
+    "label": "Créer rapidement des projets répétitifs",
+    "description": "Des clients recréent régulièrement des projets similaires (sessions de formation, événements) avec les mêmes tâches. Ils demandent de partir d’un modèle de projet, avec des dates relatives et sans les personnes assignées.",
+    "area": "projets-taches",
+    "requestIds": [
+      "FB-0007:r1",
+      "FB-0034:r1",
+      "FB-0092:r1",
+      "FB-0092:r2"
+    ],
+    "backlogId": "JAL-143",
+    "backlogRationale": "JAL-143 prévoit des modèles de projet avec tâches, durées relatives, dépendances et rôles.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.068Z"
+  },
+  {
+    "id": "N-006",
+    "label": "Se connecter avec le compte de l’entreprise (SSO)",
+    "description": "Les entreprises soumises à une politique de sécurité ou à un questionnaire d’achat exigent une connexion unique via leur annuaire, souvent Entra ID, et veulent éviter un mot de passe de plus à leurs utilisateurs. Sans SSO SAML, elles ne peuvent pas acheter ou étendre Jalon.",
+    "area": "admin-securite",
+    "requestIds": [
+      "FB-0010:r1",
+      "FB-0024:r1",
+      "FB-0035:r1",
+      "FB-0042:r1",
+      "FB-0068:r1",
+      "FB-0079:r1",
+      "FB-0101:r1",
+      "FB-0117:r2",
+      "FB-0119:r1"
+    ],
+    "backlogId": "JAL-134",
+    "backlogRationale": "JAL-134 prévoit le SSO SAML 2.0 avec Entra ID, Okta et Google Workspace.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-007",
+    "label": "Tracer et exporter les actions sensibles",
+    "description": "Des clients régulés ou soumis à des exigences de conformité doivent pouvoir prouver qui s’est connecté et qui a fait quoi. Ils demandent un journal d’audit exportable, notamment des connexions.",
+    "area": "admin-securite",
+    "requestIds": [
+      "FB-0010:r2",
+      "FB-0024:r3",
+      "FB-0041:r1",
+      "FB-0042:r2",
+      "FB-0077:r1",
+      "FB-0117:r1",
+      "FB-0124:r1",
+      "FB-0124:r2"
+    ],
+    "backlogId": "JAL-135",
+    "backlogRationale": "JAL-135 prévoit un journal d’audit consultable et exportable incluant les connexions.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-008",
+    "label": "Ne pas être noyé sous les notifications",
+    "description": "Les utilisateurs reçoivent trop de notifications et manquent les alertes importantes. Ils demandent un récapitulatif quotidien ou de choisir les notifications projet par projet.",
+    "area": "notifications",
+    "requestIds": [
+      "FB-0011:r1",
+      "FB-0038:r1",
+      "FB-0067:r1",
+      "FB-0083:r1",
+      "FB-0105:r1",
+      "FB-0114:r1"
+    ],
+    "backlogId": "JAL-140",
+    "backlogRationale": "JAL-140 prévoit les réglages par projet et un résumé quotidien par e-mail.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-009",
+    "label": "Imprimer le planning Gantt lisiblement",
+    "description": "Des chefs de chantier doivent présenter le planning en réunion, sur papier, à des interlocuteurs extérieurs. L’impression du navigateur coupe les barres et tronque les libellés ; ils demandent une impression ou un export propre du Gantt.",
+    "area": "gantt",
+    "requestIds": [
+      "FB-0013:r1",
+      "FB-0013:r2",
+      "FB-0046:r1",
+      "FB-0070:r1",
+      "FB-0103:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item ne traite l’impression ou l’export du Gantt ; nouveau besoin.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-010",
+    "label": "Distinguer visuellement les types de tâches",
+    "description": "Des équipes gèrent des tâches de natures différentes (répétition, montage, régie) et veulent les reconnaître d’un coup d’œil. Elles demandent par exemple une couleur par type de tâche.",
+    "area": "projets-taches",
+    "requestIds": [
+      "FB-0016:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "JAL-148 ajoute des champs personnalisés mais pas de rendu visuel par type ; aucun item ne répond, nouveau besoin.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.009Z"
+  },
+  {
+    "id": "N-011",
+    "label": "Tenir compte des absences dans la capacité",
+    "description": "Les responsables de staffing risquent d’affecter des personnes absentes car la vue Charge ignore les absences. Ils demandent de déclarer les absences pour qu’elles soient déduites de la capacité.",
+    "area": "charge",
+    "requestIds": [
+      "FB-0017:r1",
+      "FB-0036:r1",
+      "FB-0051:r1",
+      "FB-0078:r1",
+      "FB-0098:r1",
+      "FB-0131:r1",
+      "FB-0138:r1"
+    ],
+    "backlogId": "JAL-145",
+    "backlogRationale": "JAL-145 prévoit la saisie ou l’import des absences et leur déduction de la capacité.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.119Z"
+  },
+  {
+    "id": "N-012",
+    "label": "Ne plus recréer les tâches qui se répètent",
+    "description": "Des utilisateurs recréent chaque mois les mêmes tâches, par exemple des visites mensuelles. Ils demandent des tâches récurrentes.",
+    "area": "projets-taches",
+    "requestIds": [
+      "FB-0020:r1",
+      "FB-0055:r1",
+      "FB-0074:r2",
+      "FB-0125:r1"
+    ],
+    "backlogId": "JAL-138",
+    "backlogRationale": "JAL-138, en cours, permet de créer des tâches qui se répètent.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-013",
+    "label": "Planifier des enchaînements de tâches plus fins",
+    "description": "Des planificateurs de chantier doivent faire démarrer une tâche un certain temps après le début d’une autre. Ils demandent des dépendances début-début avec décalage, au-delà des seuls liens fin-début.",
+    "area": "gantt",
+    "requestIds": [
+      "FB-0021:r1",
+      "FB-0061:r1",
+      "FB-0129:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "JAL-131 ne recalcule que les liens fin-début ; aucun item ne prévoit d’autres types de liens ni de décalage.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-014",
+    "label": "Retrouver une information écrite dans les commentaires",
+    "description": "Des utilisateurs ne retrouvent pas une information validée dans un commentaire car la recherche ignore le contenu des commentaires. Ils demandent que la recherche porte aussi sur les commentaires.",
+    "area": "projets-taches",
+    "requestIds": [
+      "FB-0023:r1",
+      "FB-0086:r1",
+      "FB-0104:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item du backlog ne concerne la recherche ; nouveau besoin.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-015",
+    "label": "Réorganiser des tâches entre projets",
+    "description": "Des utilisateurs qui découpent leurs projets par période doivent faire passer des tâches d’un projet à un autre. Ils demandent de déplacer une tâche vers un autre projet en conservant ses commentaires.",
+    "area": "projets-taches",
+    "requestIds": [
+      "FB-0025:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item ne traite le déplacement de tâches entre projets ; nouveau besoin.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.009Z"
+  },
+  {
+    "id": "N-016",
+    "label": "Contrôler ce que voient les invités",
+    "description": "Des prestataires invitent leurs clients dans Jalon mais ne veulent pas leur montrer les temps passés ni les commentaires internes. Ils demandent de pouvoir masquer ces informations aux invités.",
+    "area": "admin-securite",
+    "requestIds": [
+      "FB-0026:r1",
+      "FB-0063:r1",
+      "FB-0097:r1",
+      "FB-0110:r1"
+    ],
+    "backlogId": "JAL-147",
+    "backlogRationale": "JAL-147 prévoit un réglage par projet pour masquer temps passés et commentaires internes aux invités.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  },
+  {
+    "id": "N-017",
+    "label": "Remettre les plannings au format MS Project",
+    "description": "Des sous-traitants industriels doivent livrer leurs plannings à des donneurs d’ordre qui exigent le format MS Project. Ils demandent un export des plannings dans ce format.",
+    "area": "integrations",
+    "requestIds": [
+      "FB-0033:r1",
+      "FB-0062:r1",
+      "FB-0095:r1",
+      "FB-0116:r1",
+      "FB-0132:r1",
+      "FB-0147:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "JAL-121 ne couvre que l’import MS Project, pas l’export ; nouveau besoin.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.009Z",
+    "updatedAt": "2026-11-27T07:00:02.119Z"
+  },
+  {
+    "id": "N-018",
+    "label": "Éviter l’accumulation de cartes dans une colonne",
+    "description": "Des équipes qui pilotent leur flux au Kanban voient des cartes s’entasser dans certaines colonnes sans alerte. Elles demandent de pouvoir fixer une limite de cartes par colonne pour repérer les engorgements.",
+    "area": "kanban",
+    "requestIds": [
+      "FB-0040:r1",
+      "FB-0080:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item du backlog ne prévoit de limite de cartes par colonne ; JAL-112 et JAL-153 portent sur les filtres et le compteur, pas sur une limite.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.041Z",
+    "updatedAt": "2026-11-27T07:00:02.068Z"
+  },
+  {
+    "id": "N-019",
+    "label": "Facturer au temps passé sans retraitement",
+    "description": "Des prestataires facturent leurs clients au temps passé et doivent retraiter à la main l’export des temps. Ils demandent un export regroupé par client et par mission, avec le taux journalier, prêt pour la facturation.",
+    "area": "temps",
+    "requestIds": [
+      "FB-0043:r1",
+      "FB-0098:r2",
+      "FB-0112:r1",
+      "FB-0131:r2",
+      "FB-0157:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "JAL-115, déjà livré, exporte les temps par projet et par personne mais sans regroupement par client ou mission ni taux journalier ; aucun item ne couvre ce besoin.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.041Z",
+    "updatedAt": "2026-11-27T07:00:02.119Z"
+  },
+  {
+    "id": "N-020",
+    "label": "Envoyer rapidement des photos depuis le mobile",
+    "description": "Des utilisateurs de l’appli mobile trouvent l’envoi des photos trop lent. Ils demandent que la taille des photos soit réduite automatiquement avant l’envoi.",
+    "area": "mobile",
+    "requestIds": [
+      "FB-0059:r1"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item du backlog ne traite de la taille ou de la vitesse d’envoi des photos depuis le mobile.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.041Z",
+    "updatedAt": "2026-11-27T07:00:02.041Z"
+  },
+  {
+    "id": "N-021",
+    "label": "Identifier les tâches critiques du planning",
+    "description": "Des planificateurs habitués à MS Project veulent savoir quelles tâches conditionnent la date de fin du projet. Ils demandent l’affichage du chemin critique dans le Gantt.",
+    "area": "gantt",
+    "requestIds": [
+      "FB-0061:r2"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item ne prévoit le calcul ou l’affichage du chemin critique ; JAL-131 ne couvre que le recalcul des dépendances au glisser-déposer.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.041Z",
+    "updatedAt": "2026-11-27T07:00:02.041Z"
+  },
+  {
+    "id": "N-022",
+    "label": "Corriger le compteur des colonnes Kanban filtrées",
+    "description": "Quand un filtre est appliqué au Kanban, le compteur en tête de colonne affiche toujours le total non filtré. Les utilisateurs demandent que le compteur corresponde aux cartes affichées.",
+    "area": "kanban",
+    "requestIds": [
+      "FB-0066:r1",
+      "FB-0099:r1"
+    ],
+    "backlogId": "JAL-153",
+    "backlogRationale": "JAL-153 décrit exactement ce bug du compteur qui ne se met pas à jour après un filtre.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.041Z",
+    "updatedAt": "2026-11-27T07:00:02.068Z"
+  },
+  {
+    "id": "N-023",
+    "label": "Corriger les déconnexions de l’appli Android",
+    "description": "Depuis la mise à jour 3.4 de l’appli mobile, des utilisateurs Android, notamment des techniciens, sont déconnectés une ou plusieurs fois par jour et doivent ressaisir leur mot de passe. Ils demandent de rester connectés.",
+    "area": "mobile",
+    "requestIds": [
+      "FB-0071:r1",
+      "FB-0073:r1",
+      "FB-0075:r1",
+      "FB-0089:r1",
+      "FB-0094:r1"
+    ],
+    "backlogId": "JAL-151",
+    "backlogRationale": "JAL-151 traite précisément les déconnexions Android apparues avec la version 3.4 (jeton de session non rafraîchi).",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.041Z",
+    "updatedAt": "2026-11-27T07:00:02.068Z"
+  },
+  {
+    "id": "N-024",
+    "label": "Importer depuis Excel des dates justes",
+    "description": "Lors de l’import Excel, les dates au format JJ/MM/AAAA dont le jour est inférieur ou égal à 12 sont lues en inversant jour et mois. Les utilisateurs qui importent leurs tâches obtiennent un planning faux et doivent ressaisir les dates à la main. Ils demandent que les dates importées soient correctes.",
+    "area": "integrations",
+    "requestIds": [
+      "FB-0082:r1",
+      "FB-0084:r1"
+    ],
+    "backlogId": "JAL-152",
+    "backlogRationale": "JAL-152 corrige exactement cette inversion jour/mois à l’import Excel.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.068Z",
+    "updatedAt": "2026-11-27T07:00:02.068Z"
+  },
+  {
+    "id": "N-025",
+    "label": "Récupérer des tâches supprimées par erreur",
+    "description": "Des utilisateurs constatent la disparition de tâches d’un projet, supprimées par erreur, et ne peuvent pas les récupérer eux-mêmes. Ils demandent de pouvoir restaurer les tâches supprimées.",
+    "area": "projets-taches",
+    "requestIds": [
+      "FB-0077:r2"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item ne prévoit de corbeille ni de restauration ; JAL-135 trace les suppressions mais ne permet pas de les annuler.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.068Z",
+    "updatedAt": "2026-11-27T07:00:02.068Z"
+  },
+  {
+    "id": "N-026",
+    "label": "Ouvrir et manipuler vite les grands plannings Gantt",
+    "description": "Depuis la bascule vers le Gantt v2 le 17 novembre, les plannings volumineux mettent très longtemps à s’afficher, voire ne s’ouvrent plus. Sur ces plannings, chaque déplacement de barre prend aussi plusieurs secondes. Les planificateurs d’ateliers et de grands chantiers demandent de retrouver un Gantt utilisable. Le correctif v2.0.1 n’a accéléré que les plannings de moins de 300 tâches.",
+    "area": "gantt",
+    "requestIds": [
+      "FB-0127:r1",
+      "FB-0128:r1",
+      "FB-0134:r1",
+      "FB-0136:r1",
+      "FB-0136:r2",
+      "FB-0140:r1",
+      "FB-0141:r1",
+      "FB-0142:r1",
+      "FB-0142:r2",
+      "FB-0145:r1",
+      "FB-0145:r2",
+      "FB-0146:r1",
+      "FB-0150:r1",
+      "FB-0151:r1",
+      "FB-0152:r1",
+      "FB-0152:r2",
+      "FB-0153:r1",
+      "FB-0155:r1",
+      "FB-0159:r1",
+      "FB-0159:r2"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item ne traite les performances du Gantt v2 au-delà de 300 tâches : JAL-131 concerne le glisser-déposer et JAL-156 la suppression du code v1.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.088Z",
+    "updatedAt": "2026-11-27T07:00:02.119Z"
+  },
+  {
+    "id": "N-027",
+    "label": "Synchroniser de gros volumes via l’API",
+    "description": "Des clients synchronisent leur ERP avec Jalon par l’API sur plusieurs milliers de tâches. La limite actuelle de requêtes par minute les empêche de mener cette synchronisation correctement. Ils demandent une limite plus haute ou un moyen de synchroniser de gros volumes.",
+    "area": "api",
+    "requestIds": [
+      "FB-0123:r2"
+    ],
+    "backlogId": null,
+    "backlogRationale": "Aucun item ne porte sur les limites de débit de l’API ; JAL-149 (webhooks) réduit le besoin d’interroger l’API mais ne relève pas la limite.",
+    "status": "proposed",
+    "mergedInto": null,
+    "createdAt": "2026-11-27T07:00:02.088Z",
+    "updatedAt": "2026-11-27T07:00:02.088Z"
+  }
+]

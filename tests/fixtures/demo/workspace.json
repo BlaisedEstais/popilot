@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "demoToday": "2026-11-27",
+  "company": {
+    "name": "Jalon (jeu de test)",
+    "tagline": "La gestion de projet des PME, sans friction.",
+    "description": "Petit jeu factice pour les tests automatiques de Boussole : il suit le contrat de data/demo/ sans en reprendre le contenu.",
+    "customerCount": 3,
+    "arrEUR": 50400
+  },
+  "plans": [
+    { "id": "free", "label": "Free", "pricePerSeatMonthEUR": 0 },
+    { "id": "pro", "label": "Pro", "pricePerSeatMonthEUR": 9 },
+    { "id": "business", "label": "Business", "pricePerSeatMonthEUR": 18 },
+    { "id": "enterprise", "label": "Enterprise", "pricePerSeatMonthEUR": 32 }
+  ],
+  "product": {
+    "description": "Tableaux Kanban, planning Gantt et rapports pour les équipes projet.",
+    "areas": [
+      {
+        "id": "gantt",
+        "label": "Planning Gantt",
+        "description": "Planning, dépendances et jalons."
+      },
+      { "id": "kanban", "label": "Kanban", "description": "Tableaux, colonnes et cartes." },
+      {
+        "id": "rapports",
+        "label": "Rapports",
+        "description": "Tableaux de bord, exports et partage."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "id": "rel-2026-11-17",
+      "name": "Gantt v2",
+      "date": "2026-11-17",
+      "notes": "Nouveau moteur de rendu du planning.",
+      "areas": ["gantt"]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "O1",
+      "label": "Réduire le churn des PME",
+      "metric": "Churn mensuel des comptes Pro et Business",
+      "target": "< 1,5 %",
+      "horizon": "T1 2027"
+    },
+    {
+      "id": "O2",
+      "label": "Monter en gamme vers l'Enterprise",
+      "metric": "ARR Enterprise signé",
+      "target": "+ 200 k€",
+      "horizon": "T1 2027"
+    }
+  ],
+  "team": {
+    "velocityPointsPerSprint": 30,
+    "sprintWeeks": 2,
+    "cycle": { "label": "Cycle T1 2027", "sprints": 6, "capacityPoints": 180 }
+  },
+  "personas": [
+    {
+      "id": "chef-de-projet",
+      "label": "Chef de projet",
+      "description": "Planifie et suit les projets de son équipe."
+    },
+    {
+      "id": "directeur-pmo",
+      "label": "Directeur PMO",
+      "description": "Pilote le portefeuille de projets et rend compte à la direction."
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ACC-001",
+      "name": "Atelier Durand",
+      "domain": "atelier-durand.example",
+      "plan": "pro",
+      "seats": 12,
+      "arrEUR": 1296,
+      "industry": "Artisanat",
+      "customerSince": "2024-03-01",
+      "renewalDate": "2027-03-01"
+    },
+    {
+      "id": "ACC-002",
+      "name": "Groupe Vasseur",
+      "domain": "vasseur.example",
+      "plan": "enterprise",
+      "seats": 120,
+      "arrEUR": 46080,
+      "industry": "BTP",
+      "customerSince": "2023-09-15",
+      "renewalDate": "2027-01-15",
+      "csmNote": "Compte stratégique, renouvellement en janvier."
+    },
+    {
+      "id": "ACC-003",
+      "name": "Studio Lune",
+      "domain": "studio-lune.example",
+      "plan": "business",
+      "seats": 14,
+      "arrEUR": 3024,
+      "industry": "Agence",
+      "customerSince": "2025-01-10",
+      "renewalDate": "2026-12-10"
+    }
+  ],
+  "prospects": [
+    {
+      "id": "PRO-01",
+      "name": "Banque Ardent",
+      "plan": "enterprise",
+      "seats": 300,
+      "potentialArrEUR": 115200,
+      "stage": "Proposition envoyée"
+    }
+  ],
+  "backlog": [
+    {
+      "id": "JAL-101",
+      "title": "Glisser-déposer des cartes entre tableaux",
+      "description": "Déplacer une carte d'un tableau Kanban à un autre.",
+      "area": "kanban",
+      "type": "feature",
+      "status": "done",
+      "storyPoints": 3,
+      "createdAt": "2026-05-04",
+      "labels": ["kanban"],
+      "isReference": true
+    },
+    {
+      "id": "JAL-102",
+      "title": "Export CSV des temps passés",
+      "description": "Exporter les temps saisis par projet.",
+      "area": "rapports",
+      "type": "feature",
+      "status": "done",
+      "storyPoints": 5,
+      "createdAt": "2026-06-12",
+      "labels": ["export"],
+      "isReference": true
+    },
+    {
+      "id": "JAL-103",
+      "title": "Lenteurs du Gantt sur les gros plannings",
+      "description": "Le planning met plusieurs secondes à s'afficher au-delà de 300 tâches.",
+      "area": "gantt",
+      "type": "bug",
+      "status": "ready",
+      "storyPoints": null,
+      "createdAt": "2026-11-19",
+      "labels": ["performance"],
+      "isReference": false
+    },
+    {
+      "id": "JAL-104",
+      "title": "Partager un rapport en lecture seule",
+      "description": "Envoyer un lien de rapport à un client sans compte.",
+      "area": "rapports",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-10-02",
+      "labels": ["partage"],
+      "isReference": false
+    }
+  ]
+}

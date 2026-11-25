@@ -1,0 +1,27 @@
+{
+  "name": "@popilot/popilot-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le Worker de POpilot, l'agent du PO (V2) : son état par monde (Durable Object AgentWorld : le Store de la V1 en SQL, les tâches par étapes, le journal), la garde des coûts (CostGuard), l'API de la V1 sous /popilot/api, la couche IA en rejeu ou avec le code d'accès.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@popilot/ai": "workspace:*",
+    "@popilot/api": "workspace:*",
+    "@popilot/core": "workspace:*",
+    "@popilot/ingest": "workspace:*",
+    "@popilot/platform": "workspace:*",
+    "@popilot/popilot-api": "workspace:*",
+    "@popilot/world-data": "workspace:*",
+    "hono": "4.13.16",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}

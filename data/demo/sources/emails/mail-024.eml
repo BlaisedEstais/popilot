@@ -1,0 +1,19 @@
+From: Stéphane Morin <stephane.morin@hestia-retail.example>
+To: Sarah Benali <sarah.benali@jalon.example>
+Subject: Politique groupe : SSO obligatoire au 30/06/2027
+Date: Thu, 05 Nov 2026 10:03:00 +0100
+Message-ID: <202611051003.93cb774137ca@mail.hestia-retail.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+Bonjour,
+
+Pour information, le comité sécurité du groupe a validé une nouvelle règle : à partir du 30 juin 2027, toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC). Les applications non conformes seront retirées du catalogue groupe.
+
+Jalon est concerné (220 utilisateurs). Pouvez-vous me confirmer votre calendrier sur ce sujet ?
+
+Cordialement,
+
+Stéphane Morin
+DSI adjoint - Hestia Retail

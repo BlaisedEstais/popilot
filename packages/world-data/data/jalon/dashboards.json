@@ -1,0 +1,59 @@
+[
+  {
+    "id": "DSH-01",
+    "name": "Avancement des chantiers",
+    "ownerId": "USR-003",
+    "widgets": [
+      {
+        "type": "progress_by_project",
+        "title": "Avancement par projet",
+        "projectIds": ["9101", "9102", "9103"]
+      },
+      {
+        "type": "upcoming_milestones",
+        "title": "Jalons des 30 prochains jours",
+        "projectIds": ["9101", "9102", "9103"]
+      },
+      {
+        "type": "late_tasks",
+        "title": "Tâches en retard",
+        "projectIds": ["9101", "9102", "9103", "9105"]
+      }
+    ],
+    "exportFormats": ["csv"],
+    "shareableLink": false
+  },
+  {
+    "id": "DSH-02",
+    "name": "Temps passés du mois",
+    "ownerId": "USR-003",
+    "widgets": [
+      {
+        "type": "hours_by_project",
+        "title": "Heures par projet",
+        "projectIds": ["9101", "9102", "9103", "9104", "9105"]
+      },
+      {
+        "type": "hours_by_person",
+        "title": "Heures par personne",
+        "projectIds": ["9101", "9102", "9103", "9104", "9105"]
+      }
+    ],
+    "exportFormats": ["csv"],
+    "shareableLink": false
+  },
+  {
+    "id": "DSH-03",
+    "name": "Charge de l’équipe (8 semaines)",
+    "ownerId": "USR-006",
+    "widgets": [
+      {
+        "type": "workload",
+        "title": "Charge par personne",
+        "projectIds": []
+      }
+    ],
+    "exportFormats": ["csv"],
+    "shareableLink": false
+  }
+]

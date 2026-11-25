@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+coverage/
+.playwright-cli/
+test-results/
+playwright-report/
+# App state (seeded from data/demo at the first start; `pnpm reset` puts it back)
+data/runtime/
+data/runtime-e2e/
+.vitest/
+*.tsbuildinfo
+# V2: wrangler's local state (wrangler dev), local secrets for wrangler dev
+.wrangler/
+# V2: the static files of POpilot's Worker, composed by scripts/v2/popilot-assets.ts
+apps/popilot/worker/public/
+.dev.vars*
+# V2: the answers of the models compared by the orchestration evals (scripts/v2/orchestration-eval.ts), not the demo replay
+data/replay-evals/

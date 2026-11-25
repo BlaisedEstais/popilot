@@ -1,0 +1,60 @@
+{
+  "judge": "claude-sonnet-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "A",
+        "why": "A cite les trois retours (FB-0071, 0075, 0094), le chantier, les 2 comptes Pro et renvoie le hors-ligne à JAL-124 ; B reprend aussi l'essentiel mais cite moins."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "A reste dans les sources et soumet 30 jours et 3 s comme questions ; B affirme « plus de 5 semaines » et « pèse sur le NPS » sans source solide, et MIUI/HyperOS."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A donne des seuils (3 secondes, 30 jours) et des scénarios d'erreur, mais contient un « Mais » caché ; B reste vague (« transparent », « directement ») sans mesure."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "B reste négociable et centré sur le besoin, sans seuil imposé ; A fixe 30 jours et 3 s dans les règles, et son périmètre déborde (révocation)."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare à JAL-112, JAL-109 et JAL-115 avec des facteurs explicites ; B passe à 5 points sans ancre de comparaison, de façon hésitante."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A pose des questions précises à trancher (30 jours, seuil, investigation Xiaomi) ; B liste des points à clarifier utiles mais mêle priorité, communication et tests non fonctionnels."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A est mieux ancrée dans les retours, mesurable, et son estimation est justifiée par comparaison avec les stories de référence. B est solide techniquement mais moins testable et moins justifiée côté points."
+    }
+  },
+  "meta": {
+    "callId": "2705c364-2ac7-4496-bf9f-5930fb5e12a8",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.018267,
+    "durationMs": 5323,
+    "tokens": {
+      "input": 5705,
+      "output": 621,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

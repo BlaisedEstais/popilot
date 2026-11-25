@@ -1,0 +1,41 @@
+# AGENTS.md : POpilot
+
+POpilot, l'agent IA du Product Owner (« Your backlog on autopilot. ») : notre réponse au test technique « Product Builder » de Thiga (novembre 2026), en ligne sur Cloudflare dans un faux navigateur avec les outils de Jalon, la startup de la démo. Blaise d'Estais porte le projet et le présentera au jury : tout doit pouvoir être expliqué et défendu. Avant de travailler, lis en entier le cahier de la V2, [`docs/chantiers/v2-cahier.md`](docs/chantiers/v2-cahier.md) (il fait foi), l'architecture, [`docs/v2/architecture.md`](docs/v2/architecture.md), et le sujet officiel, [`docs/sujet/sujet.md`](docs/sujet/sujet.md). La V1 (« Boussole ») avait pour référence [`docs/cahier-des-charges.md`](docs/cahier-des-charges.md) ; elle reste jouable à la racine et à l'étiquette git `v1-boussole`.
+
+## D'où vient la V2 (pour situer ton travail)
+
+- **18 → 20/11, la V1 « Boussole »** : vingt chantiers d'agents en deux jours, les trois blocs du sujet, des évals, une démo rejouable.
+- **23/11, le retour de Blaise** : il rejette la V1 sur l'expérience (« horrible comme design », « il est où le browser avec plusieurs onglets », « la démo doit être sur Cloudflare », et le nom). La cause : ses annotations du sujet n'avaient jamais été passées aux agents. D'où la règle : **le cahier de la V2 fait foi**, et chaque chantier coche dans son journal les exigences qu'il couvre.
+- **23 → 24/11, la V2 « POpilot »** : le passage au faux navigateur, où chaque outil (Support, Mail, Retours clients, Jalon, Back-office, Analytics) est une app à part, avec son code, sa base, son API et son MCP ; un monde par visiteur ; l'orchestration en direct ; « À valider » ; le Claude Code du PO par le MCP. Le cœur, la couche IA et les évals de la V1 sont réutilisés (`packages/`).
+- **24/11, la revue jury** : un agent qui joue le jury de Thiga, sur la démo en ligne, sans toucher au code : 13/20 ([`docs/revues/2026-11-24-jury-v2.md`](docs/revues/2026-11-24-jury-v2.md)), puis les corrections réparties entre les chantiers ([`docs/chantiers/v2-vague-3-corrections.md`](docs/chantiers/v2-vague-3-corrections.md)).
+- **Délégué et vérifié** : les agents écrivent le code, les données, la doc ; Blaise fixe le cadre et les règles, a fait le retour du 23/11, a contesté deux fois le modèle de lecture (ce qui a déclenché des mesures) et tient les budgets ; le contrôle repose sur les types, les tests, les vérifications de bout en bout en ligne, les évals contre une vérité terrain et les revues. Le récit complet : [`docs/v2/demarche.md`](docs/v2/demarche.md).
+
+## Règles de travail
+
+- **Langues** : code, identifiants et commentaires de code en anglais ; interface, contenus de démo, docs et messages de commit en français.
+- **Une tâche, une branche, un dossier** : `git worktree add ../boussole-wt/<nom> -b feat/<nom> main`, sauf consigne contraire de l'orchestrateur. Ne touche que ton périmètre. Commits petits, titre court (5 à 10 mots). Pousse ta branche ; la fusion dans `main` est faite par l'orchestrateur, sauf consigne contraire. En fin de tâche : `git status` propre, aucun rebase ni merge inachevé.
+- **Journal de bord** : écris ton entrée dans `docs/journal/AAAA-MM-JJ-<chantier>.md` (un fichier par chantier, pour éviter les conflits) : mission, ce qui est fait, ce qui a été vérifié et comment, ce qui a été essayé puis abandonné et pourquoi (avec la mesure), écarts au cahier des charges, ce qui reste. L'orchestrateur en fait la synthèse dans [`docs/journal-de-bord.md`](docs/journal-de-bord.md). C'est la matière de la partie « démarche » de la présentation : sois factuel et chiffré.
+- **Secrets** : les clés sont dans `.env` (jamais commité, jamais affiché, jamais copié dans un log). `.env.example` liste les variables sans valeur.
+- **Mac partagé, peu puissant (2 cœurs)** : toute commande lourde (installation de dépendances, tests, build, e2e, serveur de dev) passe par `scripts/lourd.sh <commande>` (verrou global : une seule à la fois entre agents). vitest avec un seul worker. Un seul navigateur à la fois (`playwright-cli … --config ~/.claude/playwright/cli.config.json`, muet), fermé dès la vérification finie. Aucun serveur laissé en marche.
+- **Qualité** : TypeScript strict ; logique métier pure et testée dans `packages/core` (`@popilot/core`, ex-`src/core`) ; toute sortie de modèle validée par zod ; un chiffre affiché vient des données ou d'un calcul, jamais du modèle ; une citation affichée est une sous-chaîne exacte de sa source.
+- **Docs à jour avant de coder** : vérifie la doc officielle et la version (publiée depuis au moins 2 semaines) avant d'utiliser une bibliothèque ou une API ; note la source dans [`docs/architecture.md`](docs/architecture.md) quand un choix en dépend.
+- **Rien vers l'extérieur** : dépôt privé ; pas de déploiement, de publication ni de message sans le feu vert de Blaise.
+- **Ce qui est public reste propre** : le dépôt sera envoyé à Thiga, et l'onglet Doc de la démo publie le README et des fichiers de `docs/v2/` (la liste : `apps/popilot/src/docs/pages.ts`). Dans ces fichiers, aucune adresse e-mail réelle, aucun chemin local (`~/…`, `/Users/…`, un autre projet de Blaise), aucun chemin de fichier de secrets, aucune note destinée aux agents hors du bandeau 🤖. L'onglet filtre ces fichiers à la construction (`apps/popilot/src/docs/public-text.ts`) ; c'est un filet, pas une raison d'écrire sale. Le cahier de la V2 est la mémoire des agents : il n'est pas publié, l'onglet montre sa version relue, [`docs/v2/brief.md`](docs/v2/brief.md), à tenir à jour avec lui.
+- **Appels au modèle pendant le développement** : modestes (les évals complètes sont lancées par l'orchestrateur) ; chaque appel passe par la couche IA (`@popilot/ai`, ex-`src/ai`) qui le compte dans le ledger.
+
+## V2 (POpilot, depuis le 23/11/2026)
+
+Le cahier de Blaise : [`docs/chantiers/v2-cahier.md`](docs/chantiers/v2-cahier.md) (il fait foi). L'architecture et les conventions de la V2 (monorepo pnpm, un Worker Cloudflare par app derrière une passerelle, un monde par visiteur, bus, garde des coûts, MCP) : [`docs/v2/architecture.md`](docs/v2/architecture.md), à lire avant de toucher à `apps/` ou `packages/`. Commandes : `scripts/lourd.sh pnpm v2:dev` (tous les Workers en local), `node scripts/v2/smoke.ts [adresse]` (vérifications de bout en bout), `scripts/lourd.sh pnpm v2:deploy` (déploiement, sur feu vert). La V1 ci-dessous reste à la racine, inchangée et jouable.
+
+## Commandes
+
+Depuis la racine, avec pnpm (installé par corepack, version fixée dans `package.json`). Détail, conventions et exemples : [`docs/architecture.md`](docs/architecture.md).
+
+- Installer : `scripts/lourd.sh pnpm install` (dans un worktree : `--frozen-lockfile`, rien à télécharger, moins d'une minute). pnpm refuse toute version publiée depuis moins de 14 jours.
+- Développer : `scripts/lourd.sh pnpm dev` (appli et API sur http://localhost:5173, un seul processus) ; appli construite : `scripts/lourd.sh pnpm build` puis `scripts/lourd.sh pnpm start` (port 4173).
+- Vérifier avant chaque push : `scripts/lourd.sh pnpm check` (types, Biome, tests unitaires, build) ; corriger le format : `pnpm format`.
+- E2E : `scripts/lourd.sh pnpm e2e` (build puis Playwright, Chromium muet, mode rejeu, port 4174).
+- Évals : `pnpm eval [suite…] [--fixture]` (rapport daté dans `evals/rapports/`, appels réels sauf `LLM_MODE=replay`).
+- État de la démo : `pnpm reset` (archive l'état, garde le ledger). Clé et ledger : `pnpm ai:ping` (un appel Haiku, moins d'un centième de centime).
+- Appels au modèle : `LLM_MODE=live` (défaut), `record` (appels réels enregistrés dans `data/replay/`, à commiter) ou `replay` (sans réseau ni coût, utilisé par les e2e et la CI). Toujours par `@popilot/ai` (`ai.runTask`), jamais en direct.
+- Imports relatifs avec l'extension `.ts` hors `src/web` (Node exécute le TypeScript tel quel) ; entre paquets, `@popilot/<paquet>/<fichier>.ts`. `@popilot/core` et `@popilot/ingest` restent purs, `@popilot/ai` et `@popilot/api` n'importent de Node que `node:crypto` (ils tournent aussi sur Workers) ; ce qui touche au disque va dans `src/node` (vérifié par Biome). Depuis le 23/11/2026 (portage de la V2) : `src/core`, `src/ingest`, `src/ai` et les routes de `src/server` sont dans `packages/` ([`docs/v2/architecture.md`](docs/v2/architecture.md) § 9).

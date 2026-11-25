@@ -1,0 +1,1265 @@
+{
+  "version": 1,
+  "demoToday": "2026-11-27",
+  "company": {
+    "name": "Jalon",
+    "tagline": "La gestion de projet des PME et ETI, du devis à la livraison",
+    "description": "Éditeur SaaS français de gestion de projet, fondé en 2019 à Nantes (85 salariés). Jalon réunit tableaux Kanban, planning Gantt, temps passés, charge des équipes, tableaux de bord, intégrations et appli mobile. Ses clients sont surtout des PME et des ETI : BTP, agences, ESN, industrie, associations et collectivités. Product Owner : Camille Martin.",
+    "customerCount": 1060,
+    "arrEUR": 5200000
+  },
+  "plans": [
+    {
+      "id": "free",
+      "label": "Free",
+      "pricePerSeatMonthEUR": 0
+    },
+    {
+      "id": "pro",
+      "label": "Pro",
+      "pricePerSeatMonthEUR": 10
+    },
+    {
+      "id": "business",
+      "label": "Business",
+      "pricePerSeatMonthEUR": 20
+    },
+    {
+      "id": "enterprise",
+      "label": "Enterprise",
+      "pricePerSeatMonthEUR": 32
+    }
+  ],
+  "product": {
+    "description": "Application web (et appli mobile iOS et Android) pour planifier et suivre des projets : tâches et sous-tâches, vues Kanban, Liste et Gantt, temps passés et feuilles de temps, charge des équipes, tableaux de bord, invités externes, intégrations (Slack, Google Drive, imports Excel et MS Project) et API publique. Plan Free limité à 5 membres et sans Gantt.",
+    "areas": [
+      {
+        "id": "kanban",
+        "label": "Tableaux Kanban",
+        "description": "Colonnes, cartes, couloirs, filtres et vues enregistrées (Kanban 2 depuis le 06/10/2026)."
+      },
+      {
+        "id": "gantt",
+        "label": "Planning Gantt",
+        "description": "Planning, dépendances, jalons, zoom (nouveau moteur Gantt v2 depuis le 17/11/2026)."
+      },
+      {
+        "id": "projets-taches",
+        "label": "Projets et tâches",
+        "description": "Création des projets et des tâches, sous-tâches, modèles, recherche, commentaires, pièces jointes."
+      },
+      {
+        "id": "temps",
+        "label": "Temps passés",
+        "description": "Saisie des temps, feuilles de temps, validation, exports."
+      },
+      {
+        "id": "charge",
+        "label": "Charge des équipes",
+        "description": "Plan de charge par personne et par équipe, capacité, affectations multi-projets."
+      },
+      {
+        "id": "rapports",
+        "label": "Tableaux de bord et rapports",
+        "description": "Widgets, indicateurs d’avancement, rapports et leurs exports."
+      },
+      {
+        "id": "integrations",
+        "label": "Intégrations, imports et exports",
+        "description": "Slack, Google Drive, imports Excel et MS Project, exports de fichiers."
+      },
+      {
+        "id": "mobile",
+        "label": "Appli mobile",
+        "description": "Applications iOS et Android (consultation, tâches, saisie des temps)."
+      },
+      {
+        "id": "notifications",
+        "label": "Notifications",
+        "description": "Notifications dans l’appli, par e-mail et push."
+      },
+      {
+        "id": "admin-securite",
+        "label": "Administration et sécurité",
+        "description": "Utilisateurs, rôles et droits, invités, authentification, conformité."
+      },
+      {
+        "id": "facturation",
+        "label": "Abonnement et facturation",
+        "description": "Plans, sièges, factures, moyens de paiement."
+      },
+      {
+        "id": "api",
+        "label": "API publique",
+        "description": "API REST, jetons d’accès, limites d’appels, webhooks."
+      },
+      {
+        "id": "plateforme",
+        "label": "Socle technique",
+        "description": "Performance générale, disponibilité, dépendances techniques et dette."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "id": "REL-2026-09-29",
+      "name": "Intégration Slack",
+      "date": "2026-09-29",
+      "notes": "Notifications d’un projet dans un canal Slack et création de tâche depuis un message.",
+      "areas": [
+        "integrations",
+        "notifications"
+      ]
+    },
+    {
+      "id": "REL-2026-10-06",
+      "name": "Kanban 2",
+      "date": "2026-10-06",
+      "notes": "Couloirs (swimlanes), glisser-déposer plus fluide, cartes compactes, filtres enregistrés.",
+      "areas": [
+        "kanban"
+      ]
+    },
+    {
+      "id": "REL-2026-10-20",
+      "name": "Appli mobile 3.4",
+      "date": "2026-10-20",
+      "notes": "Saisie des temps depuis le mobile et widget « Mes tâches du jour » (iOS et Android).",
+      "areas": [
+        "mobile",
+        "temps"
+      ]
+    },
+    {
+      "id": "REL-2026-11-17",
+      "name": "Gantt v2",
+      "date": "2026-11-17",
+      "notes": "Nouveau moteur de rendu du planning : zoom continu, glisser-déposer des barres avec recalcul des dépendances, jalons redessinés. Activé pour tous les comptes ; l’ancien Gantt n’est plus accessible.",
+      "areas": [
+        "gantt"
+      ]
+    },
+    {
+      "id": "REL-2026-11-24",
+      "name": "Gantt v2.0.1 (correctif)",
+      "date": "2026-11-24",
+      "notes": "Corrige l’affichage des jalons sous Safari et accélère l’ouverture des plannings de moins de 300 tâches.",
+      "areas": [
+        "gantt"
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "O1",
+      "label": "Réduire le churn des PME",
+      "metric": "Churn logo mensuel des comptes Pro et Business",
+      "target": "De 2,1 % à 1,5 %",
+      "horizon": "T1 2027"
+    },
+    {
+      "id": "O2",
+      "label": "Monter en gamme vers l’Enterprise",
+      "metric": "Nouvel ARR Enterprise signé (nouveaux comptes et extensions)",
+      "target": "+400 k€",
+      "horizon": "T1 2027"
+    },
+    {
+      "id": "O3",
+      "label": "Activer les nouveaux comptes",
+      "metric": "Part des comptes créés qui sont actifs à J30 (3 membres actifs et un projet mis à jour chaque semaine)",
+      "target": "De 38 % à 50 %",
+      "horizon": "T1 2027"
+    }
+  ],
+  "team": {
+    "velocityPointsPerSprint": 26,
+    "sprintWeeks": 2,
+    "cycle": {
+      "label": "Cycle hiver : 30 nov. 2026 → 8 janv. 2027 (congés de fin d’année déduits)",
+      "sprints": 3,
+      "capacityPoints": 64
+    }
+  },
+  "personas": [
+    {
+      "id": "chef-projet-agence",
+      "label": "Chef de projet en agence ou en ESN",
+      "description": "Pilote 5 à 15 projets clients en parallèle ; doit rendre compte de l’avancement à ses clients et facturer le temps passé."
+    },
+    {
+      "id": "conducteur-travaux",
+      "label": "Conducteur de travaux, technicien terrain",
+      "description": "Sur les chantiers ou en intervention toute la journée, souvent sans réseau ; utilise surtout l’appli mobile et le planning."
+    },
+    {
+      "id": "pmo-grand-compte",
+      "label": "Directeur PMO ou DSI d’un grand compte",
+      "description": "Déploie Jalon à des centaines d’utilisateurs ; exige sécurité (SSO, traçabilité), performance sur de gros plannings et engagements de service."
+    },
+    {
+      "id": "manager-ressources",
+      "label": "Responsable d’équipe ou de staffing",
+      "description": "Répartit les personnes entre les projets ; vit dans la vue Charge et les feuilles de temps."
+    },
+    {
+      "id": "admin-compte",
+      "label": "Administrateur du compte, office manager",
+      "description": "Gère les utilisateurs, les droits, les invités et la facturation ; peu de temps à y consacrer."
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ACC-001",
+      "name": "Groupe Ardanel",
+      "domain": "ardanel.example",
+      "plan": "enterprise",
+      "seats": 420,
+      "arrEUR": 137088,
+      "industry": "BTP (gros œuvre et réhabilitation)",
+      "customerSince": "2023-03-01",
+      "renewalDate": "2027-02-28",
+      "csmNote": "Compte stratégique (Lyon). 38 conducteurs de travaux sur le Gantt, plannings de chantier de 1 500 à 3 000 tâches. Sponsor : Nathalie Brun, directrice des opérations. Extension de 120 sièges prévue en janvier 2027."
+    },
+    {
+      "id": "ACC-002",
+      "name": "Solvane Industries",
+      "domain": "solvane.example",
+      "plan": "enterprise",
+      "seats": 360,
+      "arrEUR": 117504,
+      "industry": "Industrie (équipementier automobile)",
+      "customerSince": "2024-01-15",
+      "renewalDate": "2027-01-31",
+      "csmNote": "Programmes d'industrialisation suivis sur le Gantt (jusqu'à 2 400 tâches). La filiale britannique (Coventry) est sur le même compte. Renouvellement le 31/01/2027."
+    },
+    {
+      "id": "ACC-003",
+      "name": "Keralis Assurances",
+      "domain": "keralis.example",
+      "plan": "enterprise",
+      "seats": 280,
+      "arrEUR": 96768,
+      "industry": "Assurance (DSI et transformation)",
+      "customerSince": "2025-06-01",
+      "renewalDate": "2027-05-31",
+      "csmNote": "Extension à trois filiales envisagée (+250 sièges) si SSO SAML et journal d'audit."
+    },
+    {
+      "id": "ACC-004",
+      "name": "Néréis Ingénierie",
+      "domain": "nereis-ingenierie.example",
+      "plan": "enterprise",
+      "seats": 500,
+      "arrEUR": 153600,
+      "industry": "ESN et ingénierie",
+      "customerSince": "2022-09-01",
+      "renewalDate": "2027-08-31",
+      "csmNote": "500 consultants, très gros utilisateur des temps passés. Contrat de 3 ans négocié en 2024."
+    },
+    {
+      "id": "ACC-005",
+      "name": "Métropole de Lorvennes",
+      "domain": "lorvennes-metropole.example",
+      "plan": "enterprise",
+      "seats": 300,
+      "arrEUR": 92160,
+      "industry": "Collectivité (métropole)",
+      "customerSince": "2025-01-01",
+      "renewalDate": "2027-12-31",
+      "csmNote": "Marché public de 3 ans. Exigences de traçabilité ; factures à déposer sur Chorus Pro."
+    },
+    {
+      "id": "ACC-006",
+      "name": "Hestia Retail",
+      "domain": "hestia-retail.example",
+      "plan": "enterprise",
+      "seats": 220,
+      "arrEUR": 76032,
+      "industry": "Distribution (ouvertures et rénovations de magasins)",
+      "customerSince": "2024-05-01",
+      "renewalDate": "2027-04-30"
+    },
+    {
+      "id": "ACC-007",
+      "name": "Altimance",
+      "domain": "altimance.example",
+      "plan": "business",
+      "seats": 95,
+      "arrEUR": 22800,
+      "industry": "ESN (conseil et intégration)",
+      "customerSince": "2023-01-16",
+      "renewalDate": "2027-01-15",
+      "csmNote": "Renouvellement le 15/01/2027. Le sponsor (directeur des opérations) est parti en septembre ; le nouveau DAF revoit tous les abonnements."
+    },
+    {
+      "id": "ACC-008",
+      "name": "Atelier Novembre",
+      "domain": "ateliernovembre.example",
+      "plan": "business",
+      "seats": 32,
+      "arrEUR": 7680,
+      "industry": "Agence de design et de communication",
+      "customerSince": "2024-03-04",
+      "renewalDate": "2027-03-03"
+    },
+    {
+      "id": "ACC-009",
+      "name": "Thermaé Bureau d'études",
+      "domain": "thermae-be.example",
+      "plan": "business",
+      "seats": 45,
+      "arrEUR": 10800,
+      "industry": "Bureau d'études (fluides et thermique)",
+      "customerSince": "2023-10-02",
+      "renewalDate": "2027-10-01"
+    },
+    {
+      "id": "ACC-010",
+      "name": "Sefora Événements",
+      "domain": "sefora-events.example",
+      "plan": "business",
+      "seats": 28,
+      "arrEUR": 6720,
+      "industry": "Agence événementielle",
+      "customerSince": "2024-09-09",
+      "renewalDate": "2027-09-08"
+    },
+    {
+      "id": "ACC-011",
+      "name": "Ferrovia Maintenance",
+      "domain": "ferrovia-maintenance.example",
+      "plan": "business",
+      "seats": 70,
+      "arrEUR": 15120,
+      "industry": "Maintenance industrielle (techniciens itinérants)",
+      "customerSince": "2022-11-21",
+      "renewalDate": "2027-11-20",
+      "csmNote": "62 techniciens sur l'appli mobile, souvent en zone blanche."
+    },
+    {
+      "id": "ACC-012",
+      "name": "Archipel Architectes",
+      "domain": "archipel-archi.example",
+      "plan": "business",
+      "seats": 26,
+      "arrEUR": 6240,
+      "industry": "Architecture",
+      "customerSince": "2025-02-10",
+      "renewalDate": "2027-02-09"
+    },
+    {
+      "id": "ACC-013",
+      "name": "Fondation Lumen",
+      "domain": "fondation-lumen.example",
+      "plan": "business",
+      "seats": 40,
+      "arrEUR": 6720,
+      "industry": "Fondation (projets humanitaires)",
+      "customerSince": "2024-06-17",
+      "renewalDate": "2027-06-16",
+      "csmNote": "Tarif associatif (-30 %)."
+    },
+    {
+      "id": "ACC-014",
+      "name": "Domotiq Services",
+      "domain": "domotiq.example",
+      "plan": "business",
+      "seats": 55,
+      "arrEUR": 13200,
+      "industry": "Installation électrique et domotique",
+      "customerSince": "2023-05-22",
+      "renewalDate": "2027-05-21"
+    },
+    {
+      "id": "ACC-015",
+      "name": "Pixelune",
+      "domain": "pixelune.example",
+      "plan": "business",
+      "seats": 22,
+      "arrEUR": 5280,
+      "industry": "Studio digital",
+      "customerSince": "2025-04-07",
+      "renewalDate": "2027-04-06"
+    },
+    {
+      "id": "ACC-016",
+      "name": "Clinique du Parc Montclair",
+      "domain": "clinique-montclair.example",
+      "plan": "business",
+      "seats": 60,
+      "arrEUR": 14400,
+      "industry": "Santé (clinique privée : travaux et SI)",
+      "customerSince": "2024-11-04",
+      "renewalDate": "2027-11-03"
+    },
+    {
+      "id": "ACC-017",
+      "name": "Bati-Sud Rénovation",
+      "domain": "batisud-renovation.example",
+      "plan": "business",
+      "seats": 48,
+      "arrEUR": 11520,
+      "industry": "BTP (rénovation)",
+      "customerSince": "2023-08-28",
+      "renewalDate": "2027-08-27"
+    },
+    {
+      "id": "ACC-018",
+      "name": "Ellipse RH",
+      "domain": "ellipse-rh.example",
+      "plan": "business",
+      "seats": 30,
+      "arrEUR": 7200,
+      "industry": "Cabinet de conseil RH",
+      "customerSince": "2025-09-15",
+      "renewalDate": "2027-09-14"
+    },
+    {
+      "id": "ACC-019",
+      "name": "Communauté de communes des Trois Vallons",
+      "domain": "cc-troisvallons.example",
+      "plan": "business",
+      "seats": 35,
+      "arrEUR": 7560,
+      "industry": "Collectivité (intercommunalité)",
+      "customerSince": "2025-03-01",
+      "renewalDate": "2027-02-28"
+    },
+    {
+      "id": "ACC-020",
+      "name": "Inoxa Process",
+      "domain": "inoxa.example",
+      "plan": "business",
+      "seats": 50,
+      "arrEUR": 12000,
+      "industry": "Industrie (chaudronnerie et process)",
+      "customerSince": "2024-02-19",
+      "renewalDate": "2027-02-18"
+    },
+    {
+      "id": "ACC-021",
+      "name": "Logikis",
+      "domain": "logikis.example",
+      "plan": "business",
+      "seats": 38,
+      "arrEUR": 9120,
+      "industry": "Éditeur de logiciels",
+      "customerSince": "2025-01-20",
+      "renewalDate": "2027-01-19"
+    },
+    {
+      "id": "ACC-022",
+      "name": "Fontanel Ingénierie",
+      "domain": "fontanel-ingenierie.example",
+      "plan": "pro",
+      "seats": 7,
+      "arrEUR": 840,
+      "industry": "Ingénierie industrielle (sous-traitance)",
+      "customerSince": "2025-05-12",
+      "renewalDate": "2027-05-11",
+      "csmNote": "Gérant très présent (Régis Fontanel). Ses donneurs d'ordre industriels exigent des plannings au format MS Project."
+    },
+    {
+      "id": "ACC-023",
+      "name": "Agence Brindille",
+      "domain": "brindille.example",
+      "plan": "pro",
+      "seats": 9,
+      "arrEUR": 1080,
+      "industry": "Agence web",
+      "customerSince": "2024-10-01",
+      "renewalDate": "2027-09-30"
+    },
+    {
+      "id": "ACC-024",
+      "name": "Menuiseries Caradec",
+      "domain": "caradec-menuiseries.example",
+      "plan": "pro",
+      "seats": 6,
+      "arrEUR": 720,
+      "industry": "BTP (menuiserie)",
+      "customerSince": "2025-03-17",
+      "renewalDate": "2027-03-16"
+    },
+    {
+      "id": "ACC-025",
+      "name": "Studio Orage",
+      "domain": "studio-orage.example",
+      "plan": "pro",
+      "seats": 5,
+      "arrEUR": 600,
+      "industry": "Production vidéo",
+      "customerSince": "2025-07-07",
+      "renewalDate": "2027-07-06"
+    },
+    {
+      "id": "ACC-026",
+      "name": "Kiosque Conseil",
+      "domain": "kiosque-conseil.example",
+      "plan": "pro",
+      "seats": 12,
+      "arrEUR": 1440,
+      "industry": "Conseil en stratégie",
+      "customerSince": "2024-01-08",
+      "renewalDate": "2027-01-07"
+    },
+    {
+      "id": "ACC-027",
+      "name": "Paysages Le Floch",
+      "domain": "paysages-lefloch.example",
+      "plan": "pro",
+      "seats": 10,
+      "arrEUR": 1200,
+      "industry": "Paysagiste",
+      "customerSince": "2023-04-03",
+      "renewalDate": "2027-04-02"
+    },
+    {
+      "id": "ACC-028",
+      "name": "Moreau Électricité",
+      "domain": "moreau-elec.example",
+      "plan": "pro",
+      "seats": 8,
+      "arrEUR": 960,
+      "industry": "BTP (électricité)",
+      "customerSince": "2024-08-26",
+      "renewalDate": "2027-08-25"
+    },
+    {
+      "id": "ACC-029",
+      "name": "Les Jardins de Mirabel",
+      "domain": "jardins-mirabel.example",
+      "plan": "pro",
+      "seats": 11,
+      "arrEUR": 924,
+      "industry": "Association (chantier d'insertion)",
+      "customerSince": "2025-02-03",
+      "renewalDate": "2027-02-02",
+      "csmNote": "Tarif associatif (-30 %)."
+    },
+    {
+      "id": "ACC-030",
+      "name": "Nexum Formation",
+      "domain": "nexum-formation.example",
+      "plan": "pro",
+      "seats": 14,
+      "arrEUR": 1680,
+      "industry": "Organisme de formation",
+      "customerSince": "2024-12-02",
+      "renewalDate": "2026-12-01"
+    },
+    {
+      "id": "ACC-031",
+      "name": "Atelier Gaïa",
+      "domain": "atelier-gaia.example",
+      "plan": "pro",
+      "seats": 7,
+      "arrEUR": 840,
+      "industry": "Architecture",
+      "customerSince": "2025-06-16",
+      "renewalDate": "2027-06-15"
+    },
+    {
+      "id": "ACC-032",
+      "name": "Codalis",
+      "domain": "codalis.example",
+      "plan": "pro",
+      "seats": 18,
+      "arrEUR": 2160,
+      "industry": "Startup SaaS",
+      "customerSince": "2025-10-13",
+      "renewalDate": "2027-10-12"
+    },
+    {
+      "id": "ACC-033",
+      "name": "Imprimerie Vasseur",
+      "domain": "imprimerie-vasseur.example",
+      "plan": "pro",
+      "seats": 9,
+      "arrEUR": 1080,
+      "industry": "Imprimerie",
+      "customerSince": "2023-11-06",
+      "renewalDate": "2027-11-05"
+    },
+    {
+      "id": "ACC-034",
+      "name": "Horizon Syndic",
+      "domain": "horizon-syndic.example",
+      "plan": "pro",
+      "seats": 15,
+      "arrEUR": 1800,
+      "industry": "Syndic de copropriété",
+      "customerSince": "2024-04-15",
+      "renewalDate": "2027-04-14"
+    },
+    {
+      "id": "ACC-035",
+      "name": "Mistral Com",
+      "domain": "mistral-com.example",
+      "plan": "pro",
+      "seats": 13,
+      "arrEUR": 1560,
+      "industry": "Agence de communication",
+      "customerSince": "2024-07-01",
+      "renewalDate": "2027-06-30"
+    },
+    {
+      "id": "ACC-036",
+      "name": "Ateliers Berthelot",
+      "domain": "ateliers-berthelot.example",
+      "plan": "pro",
+      "seats": 16,
+      "arrEUR": 1920,
+      "industry": "Agencement et mobilier sur mesure",
+      "customerSince": "2023-09-11",
+      "renewalDate": "2027-09-10"
+    },
+    {
+      "id": "ACC-037",
+      "name": "Clé de Sol Productions",
+      "domain": "cledesol-prod.example",
+      "plan": "pro",
+      "seats": 6,
+      "arrEUR": 720,
+      "industry": "Spectacle vivant",
+      "customerSince": "2025-01-27",
+      "renewalDate": "2027-01-26"
+    },
+    {
+      "id": "ACC-038",
+      "name": "Rivière Géomètres-Experts",
+      "domain": "riviere-geometres.example",
+      "plan": "pro",
+      "seats": 8,
+      "arrEUR": 960,
+      "industry": "Géomètres-experts",
+      "customerSince": "2024-05-27",
+      "renewalDate": "2027-05-26"
+    },
+    {
+      "id": "ACC-039",
+      "name": "Coopérative Terra Nova",
+      "domain": "terranova-coop.example",
+      "plan": "pro",
+      "seats": 20,
+      "arrEUR": 2400,
+      "industry": "Coopérative agricole",
+      "customerSince": "2023-02-13",
+      "renewalDate": "2027-02-12"
+    },
+    {
+      "id": "ACC-040",
+      "name": "Studio Lagune",
+      "domain": "studio-lagune.example",
+      "plan": "pro",
+      "seats": 4,
+      "arrEUR": 480,
+      "industry": "Design UX",
+      "customerSince": "2026-02-02",
+      "renewalDate": "2027-02-01"
+    },
+    {
+      "id": "ACC-041",
+      "name": "Thermique Ouest Services",
+      "domain": "thermique-ouest.example",
+      "plan": "pro",
+      "seats": 12,
+      "arrEUR": 1440,
+      "industry": "Chauffage et climatisation",
+      "customerSince": "2024-03-25",
+      "renewalDate": "2027-03-24"
+    },
+    {
+      "id": "ACC-042",
+      "name": "Maison de santé des Tilleuls",
+      "domain": "msp-tilleuls.example",
+      "plan": "pro",
+      "seats": 9,
+      "arrEUR": 1080,
+      "industry": "Santé (maison de santé pluriprofessionnelle)",
+      "customerSince": "2025-11-03",
+      "renewalDate": "2027-11-02"
+    },
+    {
+      "id": "ACC-043",
+      "name": "Pollen RP",
+      "domain": "pollen-rp.example",
+      "plan": "pro",
+      "seats": 10,
+      "arrEUR": 1200,
+      "industry": "Relations presse",
+      "customerSince": "2024-06-03",
+      "renewalDate": "2027-06-02"
+    },
+    {
+      "id": "ACC-044",
+      "name": "Datavera",
+      "domain": "datavera.example",
+      "plan": "pro",
+      "seats": 17,
+      "arrEUR": 2040,
+      "industry": "Conseil en data",
+      "customerSince": "2025-04-22",
+      "renewalDate": "2027-04-21"
+    },
+    {
+      "id": "ACC-045",
+      "name": "Rénov'Habitat",
+      "domain": "renovhabitat.example",
+      "plan": "pro",
+      "seats": 11,
+      "arrEUR": 1320,
+      "industry": "Courtage et maîtrise d'œuvre de travaux",
+      "customerSince": "2024-09-30",
+      "renewalDate": "2027-09-29"
+    },
+    {
+      "id": "ACC-046",
+      "name": "Marceau Réceptions",
+      "domain": "marceau-receptions.example",
+      "plan": "pro",
+      "seats": 8,
+      "arrEUR": 960,
+      "industry": "Traiteur événementiel",
+      "customerSince": "2025-08-25",
+      "renewalDate": "2027-08-24"
+    },
+    {
+      "id": "ACC-047",
+      "name": "Bois Brut Charpente",
+      "domain": "boisbrut.example",
+      "plan": "pro",
+      "seats": 6,
+      "arrEUR": 720,
+      "industry": "BTP (charpente)",
+      "customerSince": "2026-03-09",
+      "renewalDate": "2027-03-08"
+    },
+    {
+      "id": "ACC-048",
+      "name": "BDE Hémisphère",
+      "domain": "bde-hemisphere.example",
+      "plan": "free",
+      "seats": 5,
+      "arrEUR": 0,
+      "industry": "Association étudiante",
+      "customerSince": "2026-09-14",
+      "renewalDate": "2027-09-13"
+    },
+    {
+      "id": "ACC-049",
+      "name": "Rugby Club des Coteaux",
+      "domain": "rc-coteaux.example",
+      "plan": "free",
+      "seats": 4,
+      "arrEUR": 0,
+      "industry": "Association sportive",
+      "customerSince": "2026-08-31",
+      "renewalDate": "2027-08-30"
+    },
+    {
+      "id": "ACC-050",
+      "name": "Inès Haddad Design",
+      "domain": "ineshaddad.example",
+      "plan": "free",
+      "seats": 1,
+      "arrEUR": 0,
+      "industry": "Designer indépendante",
+      "customerSince": "2026-05-18",
+      "renewalDate": "2027-05-17"
+    },
+    {
+      "id": "ACC-051",
+      "name": "Mobiloo",
+      "domain": "mobiloo.example",
+      "plan": "free",
+      "seats": 3,
+      "arrEUR": 0,
+      "industry": "Startup (mobilité)",
+      "customerSince": "2026-10-26",
+      "renewalDate": "2027-10-25"
+    },
+    {
+      "id": "ACC-052",
+      "name": "Association Courts-Circuits",
+      "domain": "courtscircuits.example",
+      "plan": "free",
+      "seats": 5,
+      "arrEUR": 0,
+      "industry": "Association (circuits courts alimentaires)",
+      "customerSince": "2025-12-01",
+      "renewalDate": "2026-11-30"
+    },
+    {
+      "id": "ACC-053",
+      "name": "Compagnie La Lucarne",
+      "domain": "lalucarne.example",
+      "plan": "free",
+      "seats": 2,
+      "arrEUR": 0,
+      "industry": "Compagnie de théâtre",
+      "customerSince": "2026-07-06",
+      "renewalDate": "2027-07-05"
+    }
+  ],
+  "prospects": [
+    {
+      "id": "PRO-01",
+      "name": "Mutuelle Varenne",
+      "plan": "enterprise",
+      "seats": 600,
+      "potentialArrEUR": 195840,
+      "stage": "Proposition envoyée, bloquée au questionnaire sécurité"
+    },
+    {
+      "id": "PRO-02",
+      "name": "Groupe Teknéo",
+      "plan": "enterprise",
+      "seats": 250,
+      "potentialArrEUR": 81600,
+      "stage": "Démo faite, en comparaison avec Wrike"
+    },
+    {
+      "id": "PRO-03",
+      "name": "Ingéplan",
+      "plan": "business",
+      "seats": 120,
+      "potentialArrEUR": 28800,
+      "stage": "Essai gratuit en cours (jusqu'au 04/12/2026)"
+    },
+    {
+      "id": "PRO-04",
+      "name": "Ville de Saint-Clarens",
+      "plan": "enterprise",
+      "seats": 180,
+      "potentialArrEUR": 55296,
+      "stage": "Appel d'offres : réponse à rendre le 11/12/2026"
+    },
+    {
+      "id": "PRO-05",
+      "name": "Navéo Logistique",
+      "plan": "enterprise",
+      "seats": 750,
+      "potentialArrEUR": 244800,
+      "stage": "Premier rendez-vous le 26/11/2026"
+    }
+  ],
+  "backlog": [
+    {
+      "id": "JAL-104",
+      "title": "Raccourci clavier « N » pour créer une tâche",
+      "description": "Depuis n'importe quelle vue d'un projet, la touche N ouvre le formulaire de création de tâche.",
+      "area": "projets-taches",
+      "type": "improvement",
+      "status": "done",
+      "storyPoints": 1,
+      "createdAt": "2025-11-04",
+      "labels": [
+        "ergonomie"
+      ],
+      "isReference": true
+    },
+    {
+      "id": "JAL-109",
+      "title": "Afficher la date de dernière mise à jour sur les cartes Kanban",
+      "description": "Mention discrète « modifiée il y a 3 j » sur chaque carte, au survol la date exacte et l’auteur.",
+      "area": "kanban",
+      "type": "improvement",
+      "status": "done",
+      "storyPoints": 2,
+      "createdAt": "2026-01-12",
+      "labels": [
+        "kanban"
+      ],
+      "isReference": true
+    },
+    {
+      "id": "JAL-112",
+      "title": "Filtrer le Kanban par étiquette et par personne assignée",
+      "description": "Filtres combinables, conservés dans l’URL pour pouvoir partager la vue filtrée.",
+      "area": "kanban",
+      "type": "feature",
+      "status": "done",
+      "storyPoints": 3,
+      "createdAt": "2026-02-02",
+      "labels": [
+        "kanban"
+      ],
+      "isReference": true
+    },
+    {
+      "id": "JAL-115",
+      "title": "Export CSV des temps passés par projet et par personne",
+      "description": "Export CSV (séparateur point-virgule, compatible Excel) des temps saisis, filtrable par période, projet et personne.",
+      "area": "temps",
+      "type": "feature",
+      "status": "done",
+      "storyPoints": 5,
+      "createdAt": "2026-02-23",
+      "labels": [
+        "export",
+        "temps"
+      ],
+      "isReference": true
+    },
+    {
+      "id": "JAL-118",
+      "title": "Export PDF des tableaux de bord",
+      "description": "Pouvoir télécharger un tableau de bord en PDF (logo, période choisie). Demandé à plusieurs reprises par le support ; jamais priorisé.",
+      "area": "rapports",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-03-16",
+      "labels": [
+        "export"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-121",
+      "title": "Import des plannings MS Project (format XML)",
+      "description": "Import d’un fichier MS Project enregistré en XML : tâches, durées, dépendances fin-début, jalons. Pas d’import des ressources.",
+      "area": "integrations",
+      "type": "feature",
+      "status": "done",
+      "storyPoints": 8,
+      "createdAt": "2026-03-30",
+      "labels": [
+        "import",
+        "gantt"
+      ],
+      "isReference": true
+    },
+    {
+      "id": "JAL-124",
+      "title": "Appli mobile : mode hors-ligne (consultation et saisie)",
+      "description": "Consulter ses projets et tâches sans réseau, cocher des tâches et saisir des temps hors connexion, synchronisation au retour du réseau avec gestion des conflits.",
+      "area": "mobile",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2025-12-01",
+      "labels": [
+        "mobile",
+        "terrain"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-127",
+      "title": "Intégration Slack : notifications d’un projet dans un canal",
+      "description": "Relier un projet à un canal Slack (OAuth), choisir les événements notifiés, créer une tâche depuis un message.",
+      "area": "integrations",
+      "type": "feature",
+      "status": "done",
+      "storyPoints": 13,
+      "createdAt": "2026-05-04",
+      "labels": [
+        "integration"
+      ],
+      "isReference": true
+    },
+    {
+      "id": "JAL-131",
+      "title": "Gantt v2 : glisser-déposer des barres avec recalcul des dépendances",
+      "description": "Déplacer ou étirer une barre dans le nouveau Gantt et recalculer en cascade les tâches dépendantes (liens fin-début).",
+      "area": "gantt",
+      "type": "feature",
+      "status": "done",
+      "storyPoints": 8,
+      "createdAt": "2026-06-08",
+      "labels": [
+        "gantt-v2"
+      ],
+      "isReference": true
+    },
+    {
+      "id": "JAL-134",
+      "title": "SSO SAML 2.0 (Entra ID, Okta, Google Workspace)",
+      "description": "Connexion unique SAML 2.0 configurable par l’administrateur du compte ; possibilité de désactiver la connexion par mot de passe.",
+      "area": "admin-securite",
+      "type": "feature",
+      "status": "ready",
+      "storyPoints": 13,
+      "createdAt": "2026-06-29",
+      "labels": [
+        "enterprise",
+        "securite"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-135",
+      "title": "Journal d’audit des actions sensibles",
+      "description": "Historique consultable et exportable des actions sensibles (connexions, suppressions, changements de droits, exports).",
+      "area": "admin-securite",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-07-06",
+      "labels": [
+        "enterprise",
+        "conformite"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-136",
+      "title": "Provisionnement des utilisateurs (SCIM)",
+      "description": "Création et désactivation automatiques des comptes depuis l’annuaire de l’entreprise (SCIM 2.0).",
+      "area": "admin-securite",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-07-06",
+      "labels": [
+        "enterprise"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-138",
+      "title": "Tâches récurrentes",
+      "description": "Créer une tâche qui se répète (quotidienne, hebdomadaire, mensuelle, personnalisée).",
+      "area": "projets-taches",
+      "type": "feature",
+      "status": "in_progress",
+      "storyPoints": 5,
+      "createdAt": "2026-07-20",
+      "labels": [
+        "taches"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-140",
+      "title": "Notifications : réglages par projet et résumé quotidien",
+      "description": "Choisir projet par projet les notifications reçues, et un résumé quotidien par e-mail au lieu d’un e-mail par événement.",
+      "area": "notifications",
+      "type": "improvement",
+      "status": "ready",
+      "storyPoints": 5,
+      "createdAt": "2026-08-03",
+      "labels": [
+        "notifications"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-141",
+      "title": "Intégration Microsoft Teams",
+      "description": "Notifications d’un projet dans un canal Teams et onglet Jalon dans Teams.",
+      "area": "integrations",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-08-10",
+      "labels": [
+        "integration"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-143",
+      "title": "Modèles de projet réutilisables",
+      "description": "Enregistrer un projet comme modèle (tâches, durées relatives, dépendances, rôles) et créer un projet à partir d’un modèle.",
+      "area": "projets-taches",
+      "type": "feature",
+      "status": "ready",
+      "storyPoints": 5,
+      "createdAt": "2026-08-24",
+      "labels": [
+        "activation"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-144",
+      "title": "Projet d’exemple à la création du compte",
+      "description": "Un projet de démonstration pré-rempli, supprimable en un clic, pour comprendre l’outil dès la première connexion.",
+      "area": "projets-taches",
+      "type": "improvement",
+      "status": "ready",
+      "storyPoints": 3,
+      "createdAt": "2026-08-31",
+      "labels": [
+        "activation",
+        "onboarding"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-145",
+      "title": "Vue Charge : prise en compte des absences et des temps partiels",
+      "description": "Saisir ou importer les absences et le temps de travail contractuel de chaque personne, et les déduire de la capacité affichée dans la vue Charge.",
+      "area": "charge",
+      "type": "improvement",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-09-07",
+      "labels": [
+        "charge"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-146",
+      "title": "Checklist de démarrage dans l’appli",
+      "description": "Une liste de 5 étapes (inviter, créer un projet, planifier…) affichée aux nouveaux comptes.",
+      "area": "projets-taches",
+      "type": "improvement",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-09-07",
+      "labels": [
+        "activation",
+        "onboarding"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-147",
+      "title": "Invités : masquer les temps passés et les commentaires internes",
+      "description": "Réglage par projet de ce que voient les invités (temps passés, coûts, commentaires marqués « interne », liste des membres).",
+      "area": "admin-securite",
+      "type": "improvement",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-09-14",
+      "labels": [
+        "invites"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-148",
+      "title": "Champs personnalisés sur les tâches",
+      "description": "Ajouter des champs (liste, nombre, date, texte) aux tâches d’un projet.",
+      "area": "projets-taches",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-09-14",
+      "labels": [
+        "taches"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-149",
+      "title": "Webhooks sortants (tâche créée, statut modifié)",
+      "description": "Appeler une URL configurable à chaque événement choisi, avec signature et nouvelles tentatives.",
+      "area": "api",
+      "type": "feature",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-09-21",
+      "labels": [
+        "api"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-150",
+      "title": "Migrer la bibliothèque de graphiques des tableaux de bord",
+      "description": "La bibliothèque actuelle n’est plus maintenue depuis 2025 ; elle bloque aussi un rendu PDF propre des tableaux de bord.",
+      "area": "rapports",
+      "type": "tech_debt",
+      "status": "ready",
+      "storyPoints": 8,
+      "createdAt": "2026-10-05",
+      "labels": [
+        "dette-technique"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-151",
+      "title": "Appli Android : déconnexions intempestives",
+      "description": "Depuis la version 3.4, certains utilisateurs Android doivent se reconnecter plusieurs fois par jour (jeton de session non rafraîchi).",
+      "area": "mobile",
+      "type": "bug",
+      "status": "ready",
+      "storyPoints": 3,
+      "createdAt": "2026-10-26",
+      "labels": [
+        "android"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-152",
+      "title": "Import Excel : jours et mois inversés dans certaines dates",
+      "description": "Les dates au format JJ/MM/AAAA dont le jour est inférieur ou égal à 12 sont lues comme MM/JJ.",
+      "area": "integrations",
+      "type": "bug",
+      "status": "in_progress",
+      "storyPoints": 2,
+      "createdAt": "2026-10-28",
+      "labels": [
+        "import"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-153",
+      "title": "Kanban : le compteur de cartes ne se met pas à jour après un filtre",
+      "description": "Le nombre affiché en tête de colonne reste celui de la colonne non filtrée.",
+      "area": "kanban",
+      "type": "bug",
+      "status": "ready",
+      "storyPoints": 1,
+      "createdAt": "2026-10-14",
+      "labels": [
+        "kanban"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-154",
+      "title": "Mettre à jour le framework front (fin de support en mars 2027)",
+      "description": "Montée de version majeure du framework de l’application web avant la fin du support de sécurité.",
+      "area": "plateforme",
+      "type": "tech_debt",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-11-02",
+      "labels": [
+        "dette-technique"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-155",
+      "title": "Index manquants sur la table des temps passés",
+      "description": "Les requêtes de la vue Temps dépassent 2 s sur les gros comptes ; ajouter les index manquants.",
+      "area": "temps",
+      "type": "tech_debt",
+      "status": "ready",
+      "storyPoints": 3,
+      "createdAt": "2026-11-09",
+      "labels": [
+        "dette-technique",
+        "performance"
+      ],
+      "isReference": false
+    },
+    {
+      "id": "JAL-156",
+      "title": "Retirer le code de l’ancien Gantt (v1)",
+      "description": "Le code du Gantt v1 reste dans l’application depuis la bascule du 17/11 ; à supprimer une fois le v2 stabilisé.",
+      "area": "gantt",
+      "type": "tech_debt",
+      "status": "idea",
+      "storyPoints": null,
+      "createdAt": "2026-11-18",
+      "labels": [
+        "dette-technique",
+        "gantt-v2"
+      ],
+      "isReference": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@popilot/platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "La plateforme du monde simulé de POpilot (V2) : apps et passerelle, identité du monde, garde des coûts, outils communs des Workers et de leurs Durable Objects.",
+  "type": "module",
+  "exports": {
+    "./apps": "./src/apps.ts",
+    "./world": "./src/world.ts",
+    "./costs": "./src/costs.ts",
+    "./gateway": "./src/gateway.ts",
+    "./sql": "./src/sql.ts",
+    "./worker": "./src/worker/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "typescript": "7.0.2"
+  }
+}

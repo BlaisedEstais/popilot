@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "A",
+        "why": "A couvre saisie et import fichier demandé par Néréis (120 consultants, Lucca) et l'échéance Altimance ; B reporte l'import à une story 2."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "B affirme que le périmètre « dépasse largement 13 points » et chiffre des stories sans base ; A soumet ses seuils (30 s, 5 jours) à validation."
+      },
+      {
+        "criterion": "G3",
+        "better": "B",
+        "why": "B donne des scénarios datés, chiffrés, avec erreurs et droits ; A a moins de cas, et son seuil de 30 s est non validé."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "B isole une tranche socle petite et testable ; A regroupe saisie et import à 8 points, découpage proposé mais story plus large."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare explicitement à JAL-131, JAL-115, JAL-127 ; B liste des facteurs sans ancre de référence de l'équipe."
+      },
+      {
+        "criterion": "G6",
+        "better": "B",
+        "why": "B tranche droits, confidentialité, date d'effet et pose les bonnes questions (fériés, maladie, unité) ; A laisse ces règles en questions ouvertes."
+      }
+    ],
+    "overall": {
+      "better": "B",
+      "why": "B est plus précise et directement discutable, avec des critères solides sur le socle de calcul. Il faudra toutefois retirer l'affirmation non étayée sur les 13 points et rattacher l'estimation aux stories de référence."
+    }
+  },
+  "meta": {
+    "callId": "23e2cd63-4844-49c2-a1dd-a2e3031a1681",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.044931,
+    "durationMs": 6667,
+    "tokens": {
+      "input": 8214,
+      "output": 539,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

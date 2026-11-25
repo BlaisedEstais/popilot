@@ -1,0 +1,36 @@
+// The Worker of Jalon's back-office (internal tool): private (no public address), reached through
+// the shell's gateway under /backoffice/ and by POpilot's service binding (docs/v2/architecture.md).
+// Deploy with `scripts/lourd.sh pnpm v2:deploy --only=backoffice` (after building its front).
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "popilot-backoffice",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false }
+  },
+  // One BackofficeWorld per world and generation: the CRM notes added, the change feed, the live channel.
+  "durable_objects": {
+    "bindings": [{ "name": "BACKOFFICE_WORLD", "class_name": "BackofficeWorld" }]
+  },
+  // Each applied once, in order; a later class gets a new tag, never an edit of an earlier one.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["BackofficeWorld"] }],
+  // The front (apps/backoffice, Vite, base /backoffice/); the Worker runs first to serve the page in its world.
+  // Built before each `wrangler deploy` (and its `--dry-run` in the CI) and at the start of `wrangler dev`.
+  // No `cwd`: wrangler takes it from where it runs, not from this file (read in its source, 23/11);
+  // pnpm finds the workspace from any folder of the repository. `watch_dir` is from this file.
+  "build": {
+    "command": "pnpm --filter @popilot/backoffice build",
+    "watch_dir": "../src"
+  },
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "id": "US-001",
+  "itemId": "N-901",
+  "backlogId": null,
+  "needIds": ["N-901"],
+  "area": "gantt",
+  "parentId": null,
+  "title": "Gantt v2 : ouvrir et manipuler sans gel les plannings de milliers de tâches",
+  "personaId": "conducteur-travaux",
+  "asA": "conducteur de travaux qui pilote un gros chantier",
+  "iWant": "ouvrir, faire défiler, zoomer et modifier mon planning Gantt de plusieurs milliers de tâches sans attente longue, gel ni plantage du navigateur",
+  "soThat": "tenir mes réunions de chantier sur Jalon plutôt que sur des plannings Excel",
+  "situation": "je prépare la réunion de chantier avec le maître d’ouvrage et je dois ouvrir et ajuster un planning de près de 2 000 tâches",
+  "context": "Depuis la bascule du 17/11/2026, 15 retours de 9 comptes (299 472 € d’ARR) signalent des ouvertures de 15 secondes à plus d’une minute, des gels au glisser-déposer et des plantages au zoom sur des plannings de 600 à 2 870 tâches [FB-9002] [FB-9005] [FB-9001] [FB-9014]. Le correctif 2.0.1 n’a rien changé [FB-9008] [FB-9011] [FB-9013]. Les clients reviennent à Excel, dont les 38 conducteurs de travaux d’Ardanel [FB-9004] [FB-9011]. Solvane conditionne son renouvellement du 31/01 à un correctif daté [FB-9011]. La demande de remettre l’ancien Gantt [FB-9007] [FB-9004] est une solution d’attente, traitée en question.",
+  "evidence": [
+    {
+      "feedbackId": "FB-9002",
+      "quote": "le planning du chantier \"Lyon Part-Dieu - Tour B\" (2 870 tâches) ne s'ouvre plus : la page reste blanche pendant plus d'une minute, puis Chrome affiche \"Cette page ne répond pas\"",
+      "channel": "ticket",
+      "receivedAt": "2026-11-18T08:34:00+01:00",
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "who": "Groupe Ardanel",
+      "plan": "enterprise"
+    },
+    {
+      "feedbackId": "FB-9011",
+      "quote": "Programme P8 (2 400 tâches) bloqué depuis le Gantt v2, la 2.0.1 n'a rien changé.",
+      "channel": "sales_note",
+      "receivedAt": "2026-11-25T18:20:00+01:00",
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "who": "Solvane Industries",
+      "plan": "enterprise"
+    },
+    {
+      "feedbackId": "FB-9005",
+      "quote": "our programme plans (around 2,400 tasks) take over a minute to load in the Gantt view and Chrome regularly crashes with an \"Out of Memory\" error when we zoom out to the full timeline",
+      "channel": "ticket",
+      "receivedAt": "2026-11-23T09:05:00+01:00",
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "who": "Solvane Industries",
+      "plan": "enterprise"
+    },
+    {
+      "feedbackId": "FB-9004",
+      "quote": "les plannings de plus de 1 500 tâches mettent plus d'une minute à s'ouvrir, quand ils s'ouvrent, et le navigateur se fige dès qu'on déplace une barre",
+      "channel": "email",
+      "receivedAt": "2026-11-20T08:12:00+01:00",
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "who": "Groupe Ardanel",
+      "plan": "enterprise"
+    },
+    {
+      "feedbackId": "FB-9006",
+      "quote": "le Gantt v2 est très lent et quand je fais glisser une barre, elle revient à sa place au bout de quelques secondes sans enregistrer le changement",
+      "channel": "ticket",
+      "receivedAt": "2026-11-23T09:41:00+01:00",
+      "accountId": "ACC-009",
+      "prospectId": null,
+      "who": "Thermaé Bureau d'études",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9013",
+      "quote": "toujours très lent même après votre correctif, on a perdu 2h ce matin en revue de planning",
+      "channel": "comment",
+      "receivedAt": "2026-11-26T10:12:00+01:00",
+      "accountId": "ACC-020",
+      "prospectId": null,
+      "who": "Inoxa Process",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9010",
+      "quote": "notre planning \"Médiathèque Jules-Verne\" (environ 900 tâches) met une vingtaine de secondes à s'afficher et le défilement est saccadé. Même après la mise à jour d'hier.",
+      "channel": "email",
+      "receivedAt": "2026-11-25T14:18:00+01:00",
+      "accountId": "ACC-012",
+      "prospectId": null,
+      "who": "Archipel Architectes",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9014",
+      "quote": "Le nouveau Gantt est inutilisable sur nos plannings de plus de 1 000 tâches.",
+      "channel": "nps",
+      "receivedAt": "2026-11-26T08:30:00+01:00",
+      "accountId": "ACC-017",
+      "prospectId": null,
+      "who": "Bati-Sud Rénovation",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9001",
+      "quote": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)",
+      "channel": "comment",
+      "receivedAt": "2026-11-17T18:40:00+01:00",
+      "accountId": "ACC-036",
+      "prospectId": null,
+      "who": "Ateliers Berthelot",
+      "plan": "pro"
+    },
+    {
+      "feedbackId": "FB-9008",
+      "quote": "Le planning \"Plateforme P8 - industrialisation\" (2 400 tâches) met toujours plus d'une minute à s'ouvrir, et le navigateur plante dès qu'on zoome.",
+      "channel": "ticket",
+      "receivedAt": "2026-11-24T15:12:00+01:00",
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "who": "Solvane Industries",
+      "plan": "enterprise"
+    },
+    {
+      "feedbackId": "FB-9007",
+      "quote": "ça rame à mort sur nos gros chantiers 😡 remettez l'ancien !!",
+      "channel": "comment",
+      "receivedAt": "2026-11-23T07:35:00+01:00",
+      "accountId": "ACC-017",
+      "prospectId": null,
+      "who": "Bati-Sud Rénovation",
+      "plan": "business"
+    },
+    {
+      "feedbackId": "FB-9012",
+      "quote": "Planning \"Écoquartier Confluence - îlot C\" (1 950 tâches) bloqué depuis hier soir, page figée.",
+      "channel": "ticket",
+      "receivedAt": "2026-11-26T07:55:00+01:00",
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "who": "Groupe Ardanel",
+      "plan": "enterprise"
+    },
+    {
+      "feedbackId": "FB-9003",
+      "quote": "nos plannings d'affaires (800 à 1 200 tâches) mettent 30 à 40 secondes à s'afficher et chaque déplacement de barre prend plusieurs secondes",
+      "channel": "ticket",
+      "receivedAt": "2026-11-19T14:30:00+01:00",
+      "accountId": "ACC-020",
+      "prospectId": null,
+      "who": "Inoxa Process",
+      "plan": "business"
+    }
+  ],
+  "acceptanceCriteria": [
+    {
+      "title": "Ouverture d’un très gros planning",
+      "kind": "nominal",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le planning du chantier contient 2 870 tâches"
+        },
+        {
+          "keyword": "Et",
+          "text": "l’utilisateur travaille sous Chrome sur un PC de 16 Go de RAM"
+        },
+        {
+          "keyword": "Quand",
+          "text": "il ouvre la vue Gantt du projet"
+        },
+        {
+          "keyword": "Alors",
+          "text": "les tâches visibles sont affichées et utilisables en moins de 5 secondes"
+        },
+        {
+          "keyword": "Et",
+          "text": "le navigateur ne signale à aucun moment que la page ne répond pas"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9002", "FB-9004", "FB-9012", "FB-9003"]
+    },
+    {
+      "title": "Déplacement enregistré sur 1 100 tâches sous Firefox",
+      "kind": "nominal",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le planning contient 1 100 tâches liées par des dépendances fin-début"
+        },
+        {
+          "keyword": "Et",
+          "text": "l’utilisateur travaille sous Firefox"
+        },
+        {
+          "keyword": "Quand",
+          "text": "il déplace la barre d’une tâche de 3 jours"
+        },
+        {
+          "keyword": "Alors",
+          "text": "la barre et ses tâches dépendantes sont repositionnées en moins de 1 seconde"
+        },
+        {
+          "keyword": "Et",
+          "text": "la nouvelle date est toujours présente après rechargement du planning"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9006", "FB-9003", "FB-9004"]
+    },
+    {
+      "title": "Vue d’ensemble par trimestres sur 2 400 tâches",
+      "kind": "edge",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le planning du programme contient 2 400 tâches"
+        },
+        {
+          "keyword": "Quand",
+          "text": "l’utilisateur passe le zoom à l’échelle des trimestres"
+        },
+        {
+          "keyword": "Alors",
+          "text": "les tâches visibles de toute la chronologie sont affichées et utilisables en moins de 3 secondes"
+        },
+        {
+          "keyword": "Et",
+          "text": "l’onglet ne plante pas et n’affiche aucune erreur de mémoire"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9005", "FB-9008"]
+    },
+    {
+      "title": "Défilement d’un planning de 900 tâches",
+      "kind": "edge",
+      "steps": [
+        {
+          "keyword": "Étant donné que",
+          "text": "le planning de la médiathèque contient 900 tâches"
+        },
+        {
+          "keyword": "Quand",
+          "text": "l’utilisateur fait défiler le planning du début à la fin"
+        },
+        {
+          "keyword": "Alors",
+          "text": "aucune pause d’affichage ne dépasse 200 millisecondes pendant le défilement"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9010"]
+    },
+    {
+      "title": "Déplacement non enregistré",
+      "kind": "error",
+      "steps": [
+        {
+          "keyword": "Étant donné qu'",
+          "text": "une modification de date ne peut pas être enregistrée, quelle qu’en soit la cause"
+        },
+        {
+          "keyword": "Quand",
+          "text": "l’utilisateur déplace la barre d’une tâche"
+        },
+        {
+          "keyword": "Alors",
+          "text": "un message indique que la modification n’a pas été enregistrée"
+        },
+        {
+          "keyword": "Et",
+          "text": "la barre et ses tâches dépendantes affichent leurs dates enregistrées"
+        }
+      ],
+      "sourceFeedbackIds": ["FB-9006"]
+    }
+  ],
+  "rules": [
+    "Chaque seuil mesure le délai jusqu’au premier affichage interactif des tâches visibles à l’écran.",
+    "Les seuils s’appliquent sur Chrome, Edge et Firefox à jour, navigateurs cités par les clients.",
+    "Un déplacement de barre n’est jamais affiché comme réussi s’il n’a pas été enregistré.",
+    "Le recalcul en cascade des dépendances fin-début livré par JAL-131 reste identique en résultat.",
+    "Les plannings de moins de 300 tâches ne doivent pas être plus lents qu’après le correctif 2.0.1."
+  ],
+  "edgeCases": [
+    "Planning de 2 870 tâches, le plus gros cité, ouvert sur un PC portable de 16 Go.",
+    "Planning de 650 tâches qui fait aujourd’hui planter Firefox à l’ouverture.",
+    "Déplacement d’une tâche qui entraîne le recalcul de centaines de tâches dépendantes.",
+    "Zoom arrière jusqu’aux trimestres, qui provoque aujourd’hui une erreur de mémoire."
+  ],
+  "outOfScope": [
+    "Réactiver l’ancien Gantt v1 pour tous les comptes : demandé [FB-9007] [FB-9004], mais solution d’attente à trancher séparément.",
+    "Consultation du Gantt hors ligne sur mobile, couverte par JAL-124.",
+    "Nouvelles fonctions du Gantt (filtres, vues, exports)."
+  ],
+  "dependencies": [
+    "Jeux de plannings de test anonymisés de 600 à 2 870 tâches, représentatifs des comptes Ardanel, Solvane et Inoxa."
+  ],
+  "openQuestions": [
+    "Confirmez-vous 5 secondes pour ouvrir 2 870 tâches, 1 seconde par déplacement et 3 secondes pour le zoom trimestres ?",
+    "Confirmez-vous une pause maximale de 200 millisecondes au défilement sur 900 tâches ?",
+    "Après le diagnostic de 2 jours, réestimons-nous les tranches 2 et 3 ?",
+    "Peut-on réactiver temporairement le Gantt v1 pour les comptes touchés, en attendant ?",
+    "Quelle date de correctif annoncer à Solvane avant son renouvellement du 31/01 ?"
+  ],
+  "estimation": {
+    "points": 13,
+    "anchors": [
+      {
+        "backlogId": "JAL-131",
+        "points": 8,
+        "comparison": "larger",
+        "rationale": "Touche le même moteur mais sur trois chemins (ouverture, déplacement, zoom) avec des causes encore inconnues."
+      },
+      {
+        "backlogId": "JAL-127",
+        "points": 13,
+        "comparison": "similar",
+        "rationale": "Volume de travail et incertitude comparables, avec un fort risque de régression sur le moteur de rendu."
+      },
+      {
+        "backlogId": "JAL-121",
+        "points": 8,
+        "comparison": "larger",
+        "rationale": "Plus de chemins à traiter et un diagnostic de performance et de mémoire à mener avant de corriger."
+      }
+    ],
+    "complexityFactors": [
+      "Causes de lenteur à diagnostiquer",
+      "Consommation mémoire au zoom arrière",
+      "Trois navigateurs à couvrir",
+      "Risque de régression sur le recalcul des dépendances"
+    ],
+    "confidence": "low",
+    "rationale": "13 points, somme des tranches, sans estimation préalable au backlog. Le découpage par chemin réduit l’incertitude et livre tôt l’ouverture aux comptes bloqués.",
+    "origin": "model",
+    "proposedPoints": null
+  },
+  "split": {
+    "reason": "Les causes sont inconnues et chaque chemin (ouverture, déplacement, zoom) débloque seul des comptes : livrer d’abord l’ouverture réduit le risque et apporte de la valeur tôt.",
+    "pattern": "paths",
+    "stories": [
+      {
+        "title": "Ouvrir et faire défiler un gros planning sans gel",
+        "asA": "conducteur de travaux qui pilote un gros chantier",
+        "iWant": "ouvrir et faire défiler un planning de 2 870 tâches sans gel du navigateur",
+        "soThat": "consulter mon planning en réunion au lieu d’un export Excel",
+        "scope": "Diagnostic de profilage limité à 2 jours, puis ouverture et défilement jusqu’à 2 870 tâches sous Chrome, Edge et Firefox.",
+        "points": 5
+      },
+      {
+        "title": "Déplacer une barre de façon fiable sur un gros planning",
+        "asA": "conducteur de travaux qui ajuste un gros planning",
+        "iWant": "déplacer une barre et voir ses dépendances recalculées sans gel ni perte de modification",
+        "soThat": "mettre à jour mon planning pendant la réunion de chantier",
+        "scope": "Glisser-déposer réactif sur plus de 1 000 tâches, et signalement de toute modification non enregistrée.",
+        "points": 5
+      },
+      {
+        "title": "Vue d’ensemble zoomée sans plantage",
+        "asA": "conducteur de travaux qui présente l’avancement global du chantier",
+        "iWant": "afficher toute la chronologie d’un planning de 2 400 tâches à l’échelle des trimestres",
+        "soThat": "montrer l’avancement global au maître d’ouvrage dans Jalon",
+        "scope": "Zoom arrière jusqu’aux trimestres sans erreur de mémoire sur des plannings de 2 400 tâches.",
+        "points": 3
+      }
+    ],
+    "createdStoryIds": []
+  },
+  "invest": [
+    {
+      "criterion": "independent",
+      "ok": true,
+      "comment": "Elle ne dépend que de jeux de test internes, et chaque tranche se livre seule.",
+      "source": "model"
+    },
+    {
+      "criterion": "negotiable",
+      "ok": true,
+      "comment": "Les seuils et le retour au v1 sont des questions ouvertes, sans solution technique imposée.",
+      "source": "model"
+    },
+    {
+      "criterion": "valuable",
+      "ok": true,
+      "comment": "Elle débloque 9 comptes et le renouvellement de Solvane.",
+      "source": "model"
+    },
+    {
+      "criterion": "estimable",
+      "ok": false,
+      "comment": "La confiance reste faible tant que le diagnostic de 2 jours n’a pas eu lieu ; il faudra réestimer les tranches à son issue.",
+      "source": "model"
+    },
+    {
+      "criterion": "small",
+      "ok": false,
+      "comment": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins).",
+      "source": "code"
+    },
+    {
+      "criterion": "testable",
+      "ok": true,
+      "comment": "5 scénarios Gherkin complets, aux résultats mesurables.",
+      "source": "code"
+    }
+  ],
+  "definitionOfReady": [
+    {
+      "item": "Persona identifié",
+      "ok": true,
+      "note": "conducteur-travaux"
+    },
+    {
+      "item": "Valeur explicite (« afin de… »)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "item": "Fondée sur des retours clients",
+      "ok": true,
+      "note": "13 verbatims cités"
+    },
+    {
+      "item": "Critères d’acceptation testables",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "item": "Estimée par comparaison à deux stories de référence",
+      "ok": true,
+      "note": "JAL-131, JAL-127, JAL-121"
+    },
+    {
+      "item": "Assez petite pour un sprint, ou découpée",
+      "ok": false,
+      "note": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins)."
+    },
+    {
+      "item": "Dépendances identifiées",
+      "ok": true,
+      "note": "Jeux de plannings de test anonymisés de 600 à 2 870 tâches, représentatifs des comptes Ardanel, Solvane et Inoxa."
+    },
+    {
+      "item": "Questions ouvertes tranchées",
+      "ok": false,
+      "note": "5 questions à trancher avec l’équipe."
+    },
+    {
+      "item": "Contrôles automatiques réussis",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "item": "Relue et validée par le PO",
+      "ok": false,
+      "note": "Brouillon de Boussole : à relire et valider."
+    }
+  ],
+  "status": "draft",
+  "version": 1,
+  "generation": {
+    "steps": [
+      {
+        "step": "write",
+        "section": null,
+        "at": "2026-11-27T09:00:00.000Z",
+        "model": "claude-opus-5-5",
+        "callId": "2aac5965-c70a-4084-a107-89b209d322d7",
+        "costUsd": 0.158151,
+        "durationMs": 42486,
+        "replayed": false,
+        "fallback": false
+      },
+      {
+        "step": "critique",
+        "section": null,
+        "at": "2026-11-27T09:00:00.000Z",
+        "model": "claude-opus-5-5",
+        "callId": "ecb88b7f-3d96-4350-978b-08cb898bcce2",
+        "costUsd": 0.09932,
+        "durationMs": 17096,
+        "replayed": false,
+        "fallback": false
+      },
+      {
+        "step": "revise",
+        "section": null,
+        "at": "2026-11-27T09:00:00.000Z",
+        "model": "claude-opus-5-5",
+        "callId": "09a5ca27-4050-48e7-b5d0-d23e24fa6f2e",
+        "costUsd": 0.194126,
+        "durationMs": 38223,
+        "replayed": false,
+        "fallback": false
+      }
+    ],
+    "review": {
+      "version": 1,
+      "verdict": "needs_revision",
+      "summary": "Story fidèle et bien sourcée, mais l’estimation est incohérente avec son découpage, le diagnostic n’est pas borné, le cas FB-9006 est mal couvert et le persona varie entre story et tranches.",
+      "findings": [
+        {
+          "id": "R1",
+          "section": "estimation",
+          "criterion": "consistency",
+          "severity": "major",
+          "problem": "La story est estimée à 13 points alors que les trois tranches du découpage totalisent 18 points (8+5+5), et « 13 points, trop gros pour un sprint » contredit la vélocité de 26 points par sprint.",
+          "suggestion": "Aligner l’estimation globale sur la somme des tranches (ou réestimer les tranches) et justifier le découpage par l’incertitude et la valeur livrée tôt, pas par une capacité de sprint inexacte.",
+          "resolution": "fixed",
+          "resolutionNote": "Tranches réestimées à 5+5+3 = 13 points ; découpage justifié par l’incertitude et la valeur livrée tôt, plus par la capacité du sprint."
+        },
+        {
+          "id": "R2",
+          "section": "estimation",
+          "criterion": "estimable",
+          "severity": "major",
+          "problem": "Les causes de lenteur sont « non diagnostiquées » (facteur de complexité, comparaison JAL-121) mais aucun spike de diagnostic borné n’est prévu, ce qui rend les 13 points en confiance low peu exploitables.",
+          "suggestion": "Ajouter un spike de diagnostic timeboxé (profilage mémoire et rendu sur les jeux de 600 à 2 870 tâches) avant l’estimation définitive des tranches, ou le nommer comme première tranche.",
+          "resolution": "fixed",
+          "resolutionNote": "La première tranche commence par un diagnostic de profilage limité à 2 jours sur les jeux de 600 à 2 870 tâches. Une question demande de réestimer les tranches suivantes à son issue."
+        },
+        {
+          "id": "R3",
+          "section": "criteria",
+          "criterion": "consistency",
+          "severity": "major",
+          "problem": "Le scénario d’erreur « Échec d’enregistrement » suppose une erreur serveur, alors que FB-9006 décrit une barre qui revient seule sans enregistrer, ce qui peut être un délai ou un conflit côté client ; et aucun scénario ne vérifie le cas nominal de FB-9006 (1 100 tâches sous Firefox, la modification est enregistrée).",
+          "suggestion": "Ajouter un scénario où un déplacement sur 1 100 tâches sous Firefox est bien enregistré, et formuler le scénario d’erreur sans présumer de la cause (toute non-persistance est signalée).",
+          "resolution": "fixed",
+          "resolutionNote": "Le scénario de déplacement porte sur 1 100 tâches sous Firefox avec vérification de l’enregistrement. Le scénario d’erreur signale toute non-persistance, quelle qu’en soit la cause."
+        },
+        {
+          "id": "R4",
+          "section": "split",
+          "criterion": "consistency",
+          "severity": "major",
+          "problem": "La tranche 3 utilise un persona « directeur PMO » alors que la story porte sur conducteur-travaux, et la tranche 1 inclut le défilement saccadé (FB-9010, 900 tâches) qui n’a aucun scénario dans la story mère.",
+          "suggestion": "Rattacher la tranche 3 au persona pmo-grand-compte de façon cohérente avec la story mère (ou revoir le persona principal), et ajouter un scénario de défilement fluide sur 900 tâches.",
+          "resolution": "fixed",
+          "resolutionNote": "Les trois tranches portent sur le persona conducteur de travaux. Ajout d’un scénario de défilement sur 900 tâches ; le cas Firefox 650 tâches passe en cas limite."
+        },
+        {
+          "id": "R5",
+          "section": "criteria",
+          "criterion": "testable",
+          "severity": "minor",
+          "problem": "Le scénario d’ouverture mesure « les tâches visibles », alors que les autres scénarios mesurent « le planning » ou « toute la chronologie » : la référence de mesure varie et n’est pas définie.",
+          "suggestion": "Définir une fois ce qui est mesuré (premier affichage interactif des tâches visibles) et l’appliquer à tous les seuils.",
+          "resolution": "fixed",
+          "resolutionNote": "Une règle définit la mesure comme le premier affichage interactif des tâches visibles, et tous les seuils l’appliquent."
+        },
+        {
+          "id": "R6",
+          "section": "context",
+          "criterion": "evidence",
+          "severity": "minor",
+          "problem": "Le contexte cite FB-9010 comme preuve que « le correctif 2.0.1 n’a rien changé », mais Archipel parle de « la mise à jour d’hier », ce qui ne nomme pas explicitement la 2.0.1 ; FB-9013 (Inoxa, « même après votre correctif ») est la preuve explicite et est omis.",
+          "suggestion": "Citer FB-9013 et FB-9011 pour le correctif inefficace, et mentionner FB-9013 et FB-9014 dans les verbatims cités.",
+          "resolution": "fixed",
+          "resolutionNote": "Le correctif inefficace est maintenant sourcé par FB-9008, FB-9011 et FB-9013. FB-9013 et FB-9014 sont ajoutés aux verbatims."
+        },
+        {
+          "id": "R7",
+          "section": "rules",
+          "criterion": "scope",
+          "severity": "minor",
+          "problem": "La dépendance « JAL-156 doit attendre la fin de cette story » décrit une contrainte sur une autre story, pas une dépendance de celle-ci.",
+          "suggestion": "Déplacer cette contrainte dans une note sur JAL-156 et ne garder ici que les vraies dépendances (jeux de test).",
+          "resolution": "fixed",
+          "resolutionNote": "La contrainte sur JAL-156 est retirée des dépendances. Seuls les jeux de test restent comme dépendance."
+        }
+      ],
+      "revised": true,
+      "draftChecks": {
+        "passed": 20,
+        "total": 20
+      }
+    },
+    "knownNumbers": [
+      "0",
+      "1",
+      "10",
+      "1000",
+      "11",
+      "1100",
+      "1200",
+      "14",
+      "15",
+      "1500",
+      "16",
+      "1950",
+      "2",
+      "2,4",
+      "20",
+      "2400",
+      "2870",
+      "299",
+      "299,5",
+      "299472",
+      "3",
+      "30",
+      "38",
+      "4",
+      "40",
+      "48262",
+      "600",
+      "650",
+      "7",
+      "8",
+      "800",
+      "9",
+      "900"
+    ],
+    "editedByPo": false
+  },
+  "createdAt": "2026-11-27T09:00:00.000Z",
+  "updatedAt": "2026-11-27T09:00:00.000Z"
+}

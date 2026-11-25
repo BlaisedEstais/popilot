@@ -1,0 +1,2905 @@
+[
+  {
+    "id": "ACC-001",
+    "name": "Groupe Ardanel",
+    "domain": "ardanel.example",
+    "status": "active",
+    "plan": "enterprise",
+    "seats": 420,
+    "activeUsers30d": 371,
+    "arrEUR": 137088,
+    "industry": "BTP (gros œuvre et réhabilitation)",
+    "city": "Lyon",
+    "customerSince": "2023-03-01",
+    "renewalDate": "2027-02-28",
+    "followUp": "am",
+    "accountManagerId": "EMP-03",
+    "salesOwnerId": "EMP-05",
+    "jalonOrganizationId": "ORG-1001",
+    "billing": {
+      "paymentSchedule": "annual_upfront",
+      "method": "transfer",
+      "discountPct": 15,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 34,
+      "label": "risk",
+      "reasons": [
+        "Gantt v2 inutilisable sur les plannings de chantier depuis le 17/11 (plaintes de la directrice des opérations, conducteurs revenus à Excel)",
+        "Extension de 120 sièges prévue en janvier"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 81,
+      "liste": 47,
+      "gantt": 88,
+      "temps": 52,
+      "charge": 22,
+      "rapports": 36,
+      "mobile": 74,
+      "invites": 15,
+      "slack": 0,
+      "import": 19,
+      "api": 10,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Philippe Delorme",
+        "email": "philippe.delorme@ardanel.example",
+        "role": "Directeur général",
+        "flags": ["decideur"]
+      },
+      {
+        "name": "Nathalie Brun",
+        "email": "nathalie.brun@ardanel.example",
+        "role": "Directrice des opérations",
+        "flags": ["sponsor", "admin"]
+      },
+      {
+        "name": "Jérôme Paris",
+        "email": "jerome.paris@ardanel.example",
+        "role": "Conducteur de travaux principal",
+        "flags": []
+      },
+      {
+        "name": "Lucas Ferreira",
+        "email": "lucas.ferreira@ardanel.example",
+        "role": "Conducteur de travaux",
+        "flags": []
+      },
+      {
+        "name": "Service achats Ardanel",
+        "email": "achats@ardanel.example",
+        "role": "Service achats",
+        "flags": ["facturation"]
+      }
+    ],
+    "tags": ["gros-plannings", "extension-prevue", "gantt-v2-touche"],
+    "csmNote": "Compte stratégique (Lyon). 38 conducteurs de travaux sur le Gantt, plannings de chantier de 1 500 à 3 000 tâches. Sponsor : Nathalie Brun, directrice des opérations. Extension de 120 sièges prévue en janvier 2027."
+  },
+  {
+    "id": "ACC-002",
+    "name": "Solvane Industries",
+    "domain": "solvane.example",
+    "status": "active",
+    "plan": "enterprise",
+    "seats": 360,
+    "activeUsers30d": 318,
+    "arrEUR": 117504,
+    "industry": "Industrie (équipementier automobile)",
+    "city": "Sochaux",
+    "customerSince": "2024-01-15",
+    "renewalDate": "2027-01-31",
+    "followUp": "am",
+    "accountManagerId": "EMP-03",
+    "salesOwnerId": "EMP-05",
+    "jalonOrganizationId": "ORG-1002",
+    "billing": {
+      "paymentSchedule": "annual_upfront",
+      "method": "transfer",
+      "discountPct": 15,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 31,
+      "label": "risk",
+      "reasons": [
+        "Programme P8 bloqué depuis le Gantt v2, correctif 2.0.1 sans effet",
+        "Renouvellement du 31/01/2027 conditionné à un correctif daté"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 47,
+      "liste": 32,
+      "gantt": 92,
+      "temps": 45,
+      "charge": 28,
+      "rapports": 39,
+      "mobile": 25,
+      "invites": 19,
+      "slack": 0,
+      "import": 21,
+      "api": 14,
+      "ia": 9
+    },
+    "contacts": [
+      {
+        "name": "Élodie Marchetti",
+        "email": "elodie.marchetti@solvane.example",
+        "role": "Responsable PMO",
+        "flags": ["sponsor", "admin"]
+      },
+      {
+        "name": "James Whitfield",
+        "email": "james.whitfield@solvane.example",
+        "role": "Programme manager (filiale de Coventry)",
+        "flags": []
+      }
+    ],
+    "tags": [
+      "gros-plannings",
+      "filiale-etrangere",
+      "gantt-v2-touche",
+      "renouvellement-sous-90-jours"
+    ],
+    "csmNote": "Programmes d'industrialisation suivis sur le Gantt (jusqu'à 2 400 tâches). La filiale britannique (Coventry) est sur le même compte. Renouvellement le 31/01/2027."
+  },
+  {
+    "id": "ACC-003",
+    "name": "Keralis Assurances",
+    "domain": "keralis.example",
+    "status": "active",
+    "plan": "enterprise",
+    "seats": 280,
+    "activeUsers30d": 241,
+    "arrEUR": 96768,
+    "industry": "Assurance (DSI et transformation)",
+    "city": "Paris",
+    "customerSince": "2025-06-01",
+    "renewalDate": "2027-05-31",
+    "followUp": "am",
+    "accountManagerId": "EMP-03",
+    "salesOwnerId": "EMP-05",
+    "jalonOrganizationId": "ORG-1003",
+    "billing": {
+      "paymentSchedule": "annual_upfront",
+      "method": "transfer",
+      "discountPct": 10,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 58,
+      "label": "watch",
+      "reasons": [
+        "Extension aux filiales (+250 sièges) conditionnée au SSO SAML et à un journal des connexions",
+        "Comité d’architecture le 14/01/2027"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 49,
+      "liste": 55,
+      "gantt": 55,
+      "temps": 32,
+      "charge": 28,
+      "rapports": 59,
+      "mobile": 25,
+      "invites": 18,
+      "slack": 0,
+      "import": 17,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Laurent Ferrand",
+        "email": "laurent.ferrand@keralis.example",
+        "role": "Responsable de la sécurité des systèmes d’information",
+        "flags": ["decideur"]
+      },
+      {
+        "name": "Équipe IAM Keralis",
+        "email": "iam@keralis.example",
+        "role": "Équipe identités et accès",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": ["extension-conditionnee", "exigences-securite"],
+    "csmNote": "Extension à trois filiales envisagée (+250 sièges) si SSO SAML et journal d'audit."
+  },
+  {
+    "id": "ACC-004",
+    "name": "Néréis Ingénierie",
+    "domain": "nereis-ingenierie.example",
+    "status": "active",
+    "plan": "enterprise",
+    "seats": 500,
+    "activeUsers30d": 430,
+    "arrEUR": 153600,
+    "industry": "ESN et ingénierie",
+    "city": "Toulouse",
+    "customerSince": "2022-09-01",
+    "renewalDate": "2027-08-31",
+    "followUp": "am",
+    "accountManagerId": "EMP-03",
+    "salesOwnerId": "EMP-05",
+    "jalonOrganizationId": "ORG-1004",
+    "billing": {
+      "paymentSchedule": "annual_upfront",
+      "method": "transfer",
+      "discountPct": 20,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 74,
+      "label": "good",
+      "reasons": [
+        "Usage très régulier des temps passés",
+        "Audit ISO 27001 fin janvier : demande de journal des connexions"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 70,
+      "liste": 52,
+      "gantt": 58,
+      "temps": 96,
+      "charge": 78,
+      "rapports": 55,
+      "mobile": 19,
+      "invites": 0,
+      "slack": 0,
+      "import": 19,
+      "api": 6,
+      "ia": 4
+    },
+    "contacts": [
+      {
+        "name": "Mathieu Roche",
+        "email": "mathieu.roche@nereis-ingenierie.example",
+        "role": "Directeur du pôle Énergie",
+        "flags": ["sponsor", "admin"]
+      },
+      {
+        "name": "Pauline Garcia",
+        "email": "pauline.garcia@nereis-ingenierie.example",
+        "role": "Cheffe de projet, pôle Énergie",
+        "flags": []
+      }
+    ],
+    "tags": ["gros-utilisateur-temps", "audit-iso-27001"],
+    "csmNote": "500 consultants, très gros utilisateur des temps passés. Contrat de 3 ans négocié en 2024."
+  },
+  {
+    "id": "ACC-005",
+    "name": "Métropole de Lorvennes",
+    "domain": "lorvennes-metropole.example",
+    "status": "active",
+    "plan": "enterprise",
+    "seats": 300,
+    "activeUsers30d": 258,
+    "arrEUR": 92160,
+    "industry": "Collectivité (métropole)",
+    "city": "Lorvennes",
+    "customerSince": "2025-01-01",
+    "renewalDate": "2027-12-31",
+    "followUp": "am",
+    "accountManagerId": "EMP-03",
+    "salesOwnerId": "EMP-05",
+    "jalonOrganizationId": "ORG-1005",
+    "billing": {
+      "paymentSchedule": "annual_upfront",
+      "method": "transfer",
+      "discountPct": 20,
+      "chorusPro": true
+    },
+    "health": {
+      "score": 71,
+      "label": "good",
+      "reasons": [
+        "Marché public de 3 ans",
+        "Factures à déposer sur Chorus Pro (dépôt manuel par l’ADV)"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 65,
+      "liste": 55,
+      "gantt": 59,
+      "temps": 26,
+      "charge": 17,
+      "rapports": 56,
+      "mobile": 21,
+      "invites": 32,
+      "slack": 0,
+      "import": 3,
+      "api": 8,
+      "ia": 17
+    },
+    "contacts": [
+      {
+        "name": "Céline Fabre",
+        "email": "celine.fabre@lorvennes-metropole.example",
+        "role": "Cheffe de projet PMO, DSI",
+        "flags": ["sponsor", "admin"]
+      },
+      {
+        "name": "Service mandatement",
+        "email": "mandatement@lorvennes-metropole.example",
+        "role": "Direction des finances",
+        "flags": ["facturation"]
+      }
+    ],
+    "tags": ["marche-public", "chorus-pro"],
+    "csmNote": "Marché public de 3 ans. Exigences de traçabilité ; factures à déposer sur Chorus Pro."
+  },
+  {
+    "id": "ACC-006",
+    "name": "Hestia Retail",
+    "domain": "hestia-retail.example",
+    "status": "active",
+    "plan": "enterprise",
+    "seats": 220,
+    "activeUsers30d": 189,
+    "arrEUR": 76032,
+    "industry": "Distribution (ouvertures et rénovations de magasins)",
+    "city": "Lille",
+    "customerSince": "2024-05-01",
+    "renewalDate": "2027-04-30",
+    "followUp": "am",
+    "accountManagerId": "EMP-03",
+    "salesOwnerId": "EMP-05",
+    "jalonOrganizationId": "ORG-1006",
+    "billing": {
+      "paymentSchedule": "annual_upfront",
+      "method": "transfer",
+      "discountPct": 10,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 55,
+      "label": "watch",
+      "reasons": ["Règle groupe : SSO obligatoire au 30/06/2027, sinon retrait du catalogue"]
+    },
+    "featureUsage30d": {
+      "kanban": 58,
+      "liste": 47,
+      "gantt": 84,
+      "temps": 42,
+      "charge": 20,
+      "rapports": 40,
+      "mobile": 61,
+      "invites": 37,
+      "slack": 0,
+      "import": 16,
+      "api": 1,
+      "ia": 3
+    },
+    "contacts": [
+      {
+        "name": "Stéphane Morin",
+        "email": "stephane.morin@hestia-retail.example",
+        "role": "DSI adjoint",
+        "flags": ["decideur", "admin"]
+      },
+      {
+        "name": "Karim Belkacem",
+        "email": "k.belkacem@hestia-retail.example",
+        "role": "Responsable PMO Travaux",
+        "flags": ["sponsor"]
+      }
+    ],
+    "tags": ["exigences-securite"]
+  },
+  {
+    "id": "ACC-007",
+    "name": "Altimance",
+    "domain": "altimance.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 95,
+    "activeUsers30d": 86,
+    "arrEUR": 22800,
+    "industry": "ESN (conseil et intégration)",
+    "city": "Paris",
+    "customerSince": "2023-01-16",
+    "renewalDate": "2027-01-15",
+    "followUp": "am",
+    "accountManagerId": "EMP-04",
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1007",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 22,
+      "label": "risk",
+      "reasons": [
+        "Renouvellement le 15/01/2027, nouveau DAF qui demande -20 %",
+        "Compare avec Monday et Furious",
+        "Vue Charge sans absences, export des temps à retraiter"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 55,
+      "liste": 49,
+      "gantt": 62,
+      "temps": 94,
+      "charge": 81,
+      "rapports": 33,
+      "mobile": 16,
+      "invites": 11,
+      "slack": 0,
+      "import": 9,
+      "api": 6,
+      "ia": 22
+    },
+    "contacts": [
+      {
+        "name": "Vincent Carrel",
+        "email": "vincent.carrel@altimance.example",
+        "role": "Directeur delivery",
+        "flags": ["sponsor"]
+      },
+      {
+        "name": "Marc Delaunay",
+        "email": "marc.delaunay@altimance.example",
+        "role": "Directeur administratif et financier",
+        "flags": ["decideur"]
+      },
+      {
+        "name": "Sophie Lemaire",
+        "email": "sophie.lemaire@altimance.example",
+        "role": "Responsable des opérations",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": ["risque-de-churn", "renouvellement-sous-90-jours", "concurrence-citee"],
+    "csmNote": "Renouvellement le 15/01/2027. Le sponsor (directeur des opérations) est parti en septembre ; le nouveau DAF revoit tous les abonnements."
+  },
+  {
+    "id": "ACC-008",
+    "name": "Atelier Novembre",
+    "domain": "ateliernovembre.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 32,
+    "activeUsers30d": 29,
+    "arrEUR": 7680,
+    "industry": "Agence de design et de communication",
+    "city": "Paris",
+    "customerSince": "2024-03-04",
+    "renewalDate": "2027-03-03",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1008",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 61,
+      "label": "watch",
+      "reasons": ["Invités retirés le 02/10 après la visibilité des temps passés"]
+    },
+    "featureUsage30d": {
+      "kanban": 88,
+      "liste": 28,
+      "gantt": 21,
+      "temps": 75,
+      "charge": 19,
+      "rapports": 33,
+      "mobile": 23,
+      "invites": 0,
+      "slack": 32,
+      "import": 9,
+      "api": 4,
+      "ia": 8
+    },
+    "contacts": [
+      {
+        "name": "Margaux Lefèvre",
+        "email": "margaux@ateliernovembre.example",
+        "role": "Directrice de clientèle",
+        "flags": ["admin"]
+      },
+      {
+        "name": "Lucas",
+        "email": "lucas@ateliernovembre.example",
+        "role": "Graphiste",
+        "flags": []
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-009",
+    "name": "Thermaé Bureau d'études",
+    "domain": "thermae-be.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 45,
+    "activeUsers30d": 40,
+    "arrEUR": 10800,
+    "industry": "Bureau d'études (fluides et thermique)",
+    "city": "Rennes",
+    "customerSince": "2023-10-02",
+    "renewalDate": "2027-10-01",
+    "followUp": "am",
+    "accountManagerId": "EMP-04",
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1009",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 63,
+      "label": "watch",
+      "reasons": ["Gantt v2 lent sur un planning de 1 100 tâches"]
+    },
+    "featureUsage30d": {
+      "kanban": 61,
+      "liste": 52,
+      "gantt": 92,
+      "temps": 44,
+      "charge": 30,
+      "rapports": 37,
+      "mobile": 65,
+      "invites": 29,
+      "slack": 0,
+      "import": 20,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Nadia Benhamou",
+        "email": "n.benhamou@thermae-be.example",
+        "role": "Ingénieure chargée d’affaires",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-010",
+    "name": "Sefora Événements",
+    "domain": "sefora-events.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 28,
+    "activeUsers30d": 25,
+    "arrEUR": 6720,
+    "industry": "Agence événementielle",
+    "city": "Paris",
+    "customerSince": "2024-09-09",
+    "renewalDate": "2027-09-08",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1010",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 83,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 94,
+      "liste": 40,
+      "gantt": 30,
+      "temps": 67,
+      "charge": 42,
+      "rapports": 50,
+      "mobile": 8,
+      "invites": 50,
+      "slack": 20,
+      "import": 12,
+      "api": 0,
+      "ia": 15
+    },
+    "contacts": [
+      {
+        "name": "Antoine Lacroix",
+        "email": "antoine@sefora-events.example",
+        "role": "Chef de projet",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-011",
+    "name": "Ferrovia Maintenance",
+    "domain": "ferrovia-maintenance.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 70,
+    "activeUsers30d": 66,
+    "arrEUR": 15120,
+    "industry": "Maintenance industrielle (techniciens itinérants)",
+    "city": "Dijon",
+    "customerSince": "2022-11-21",
+    "renewalDate": "2027-11-20",
+    "followUp": "am",
+    "accountManagerId": "EMP-04",
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1011",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 10,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 60,
+      "label": "watch",
+      "reasons": [
+        "Mode hors-ligne demandé depuis le printemps, comptes rendus perdus en zone blanche",
+        "Déconnexions Android depuis l’appli 3.4"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 48,
+      "liste": 41,
+      "gantt": 35,
+      "temps": 55,
+      "charge": 25,
+      "rapports": 28,
+      "mobile": 94,
+      "invites": 13,
+      "slack": 0,
+      "import": 17,
+      "api": 4,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Didier Masson",
+        "email": "d.masson@ferrovia-maintenance.example",
+        "role": "Responsable maintenance",
+        "flags": ["sponsor", "admin"]
+      }
+    ],
+    "tags": ["equipes-terrain", "zone-blanche"],
+    "csmNote": "62 techniciens sur l'appli mobile, souvent en zone blanche."
+  },
+  {
+    "id": "ACC-012",
+    "name": "Archipel Architectes",
+    "domain": "archipel-archi.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 26,
+    "activeUsers30d": 23,
+    "arrEUR": 6240,
+    "industry": "Architecture",
+    "city": "Nantes",
+    "customerSince": "2025-02-10",
+    "renewalDate": "2027-02-09",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1012",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 66,
+      "label": "watch",
+      "reasons": ["Gantt v2 lent sur un planning de 900 tâches"]
+    },
+    "featureUsage30d": {
+      "kanban": 60,
+      "liste": 51,
+      "gantt": 95,
+      "temps": 47,
+      "charge": 8,
+      "rapports": 33,
+      "mobile": 59,
+      "invites": 19,
+      "slack": 0,
+      "import": 32,
+      "api": 10,
+      "ia": 2
+    },
+    "contacts": [
+      {
+        "name": "Hugo Lambert",
+        "email": "h.lambert@archipel-archi.example",
+        "role": "Architecte associé",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-013",
+    "name": "Fondation Lumen",
+    "domain": "fondation-lumen.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 40,
+    "activeUsers30d": 36,
+    "arrEUR": 6720,
+    "industry": "Fondation (projets humanitaires)",
+    "city": "Paris",
+    "customerSince": "2024-06-17",
+    "renewalDate": "2027-06-16",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1013",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 30,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 71,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 67,
+      "liste": 40,
+      "gantt": 40,
+      "temps": 43,
+      "charge": 20,
+      "rapports": 22,
+      "mobile": 30,
+      "invites": 27,
+      "slack": 0,
+      "import": 6,
+      "api": 0,
+      "ia": 17
+    },
+    "contacts": [
+      {
+        "name": "Claire Dumas",
+        "email": "c.dumas@fondation-lumen.example",
+        "role": "Coordinatrice des programmes",
+        "flags": ["admin"]
+      },
+      {
+        "name": "Paul Ngata",
+        "email": "p.ngata@fondation-lumen.example",
+        "role": "Responsable logistique",
+        "flags": []
+      }
+    ],
+    "tags": ["tarif-associatif"],
+    "csmNote": "Tarif associatif (-30 %)."
+  },
+  {
+    "id": "ACC-014",
+    "name": "Domotiq Services",
+    "domain": "domotiq.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 55,
+    "activeUsers30d": 50,
+    "arrEUR": 13200,
+    "industry": "Installation électrique et domotique",
+    "city": "Bordeaux",
+    "customerSince": "2023-05-22",
+    "renewalDate": "2027-05-21",
+    "followUp": "am",
+    "accountManagerId": "EMP-04",
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1014",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 84,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 60,
+      "liste": 44,
+      "gantt": 75,
+      "temps": 46,
+      "charge": 29,
+      "rapports": 35,
+      "mobile": 48,
+      "invites": 35,
+      "slack": 0,
+      "import": 23,
+      "api": 10,
+      "ia": 4
+    },
+    "contacts": [
+      {
+        "name": "Olivier Perrin",
+        "email": "o.perrin@domotiq.example",
+        "role": "Directeur technique",
+        "flags": ["sponsor", "admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-015",
+    "name": "Pixelune",
+    "domain": "pixelune.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 22,
+    "activeUsers30d": 20,
+    "arrEUR": 5280,
+    "industry": "Studio digital",
+    "city": "Lille",
+    "customerSince": "2025-04-07",
+    "renewalDate": "2027-04-06",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1015",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 75,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 86,
+      "liste": 50,
+      "gantt": 33,
+      "temps": 54,
+      "charge": 24,
+      "rapports": 45,
+      "mobile": 14,
+      "invites": 64,
+      "slack": 72,
+      "import": 17,
+      "api": 0,
+      "ia": 6
+    },
+    "contacts": [
+      {
+        "name": "Lucie Fontaine",
+        "email": "lucie@pixelune.example",
+        "role": "Cheffe de projet digital",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-016",
+    "name": "Clinique du Parc Montclair",
+    "domain": "clinique-montclair.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 60,
+    "activeUsers30d": 54,
+    "arrEUR": 14400,
+    "industry": "Santé (clinique privée : travaux et SI)",
+    "city": "Montpellier",
+    "customerSince": "2024-11-04",
+    "renewalDate": "2027-11-03",
+    "followUp": "am",
+    "accountManagerId": "EMP-04",
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1016",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 70,
+      "label": "good",
+      "reasons": [
+        "Notifications trop nombreuses ; adresse d’une utilisatrice bloquée après des rebonds"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 71,
+      "liste": 47,
+      "gantt": 71,
+      "temps": 34,
+      "charge": 13,
+      "rapports": 62,
+      "mobile": 16,
+      "invites": 31,
+      "slack": 0,
+      "import": 25,
+      "api": 0,
+      "ia": 3
+    },
+    "contacts": [
+      {
+        "name": "Sophie Arnaud",
+        "email": "s.arnaud@clinique-montclair.example",
+        "role": "Responsable des services techniques",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-017",
+    "name": "Bati-Sud Rénovation",
+    "domain": "batisud-renovation.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 48,
+    "activeUsers30d": 43,
+    "arrEUR": 11520,
+    "industry": "BTP (rénovation)",
+    "city": "Marseille",
+    "customerSince": "2023-08-28",
+    "renewalDate": "2027-08-27",
+    "followUp": "am",
+    "accountManagerId": "EMP-04",
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1017",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 52,
+      "label": "watch",
+      "reasons": ["NPS de 4 le 26/11 : Gantt v2 inutilisable au-delà de 1 000 tâches"]
+    },
+    "featureUsage30d": {
+      "kanban": 52,
+      "liste": 42,
+      "gantt": 88,
+      "temps": 39,
+      "charge": 28,
+      "rapports": 21,
+      "mobile": 68,
+      "invites": 32,
+      "slack": 0,
+      "import": 16,
+      "api": 10,
+      "ia": 15
+    },
+    "contacts": [
+      {
+        "name": "Karim Haddadi",
+        "email": "k.haddadi@batisud-renovation.example",
+        "role": "Conducteur de travaux",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-018",
+    "name": "Ellipse RH",
+    "domain": "ellipse-rh.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 30,
+    "activeUsers30d": 27,
+    "arrEUR": 7200,
+    "industry": "Cabinet de conseil RH",
+    "city": "Lyon",
+    "customerSince": "2025-09-15",
+    "renewalDate": "2027-09-14",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1018",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 86,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 71,
+      "liste": 34,
+      "gantt": 59,
+      "temps": 79,
+      "charge": 68,
+      "rapports": 39,
+      "mobile": 12,
+      "invites": 25,
+      "slack": 0,
+      "import": 14,
+      "api": 10,
+      "ia": 10
+    },
+    "contacts": [
+      {
+        "name": "Julie Marchand",
+        "email": "julie.marchand@ellipse-rh.example",
+        "role": "Responsable administrative et financière",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-019",
+    "name": "Communauté de communes des Trois Vallons",
+    "domain": "cc-troisvallons.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 35,
+    "activeUsers30d": 32,
+    "arrEUR": 7560,
+    "industry": "Collectivité (intercommunalité)",
+    "city": "Saint-Gaudens",
+    "customerSince": "2025-03-01",
+    "renewalDate": "2027-02-28",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1019",
+    "billing": {
+      "paymentSchedule": "annual_upfront",
+      "method": "transfer",
+      "discountPct": 10,
+      "chorusPro": true
+    },
+    "health": {
+      "score": 86,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 54,
+      "liste": 60,
+      "gantt": 66,
+      "temps": 27,
+      "charge": 32,
+      "rapports": 43,
+      "mobile": 19,
+      "invites": 12,
+      "slack": 0,
+      "import": 5,
+      "api": 6,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Élise Chauvin",
+        "email": "e.chauvin@cc-troisvallons.example",
+        "role": "Directrice générale adjointe des services",
+        "flags": ["sponsor", "admin"]
+      },
+      {
+        "name": "Service finances",
+        "email": "finances@cc-troisvallons.example",
+        "role": "Service finances",
+        "flags": ["facturation"]
+      }
+    ],
+    "tags": ["collectivite", "chorus-pro"]
+  },
+  {
+    "id": "ACC-020",
+    "name": "Inoxa Process",
+    "domain": "inoxa.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 50,
+    "activeUsers30d": 45,
+    "arrEUR": 12000,
+    "industry": "Industrie (chaudronnerie et process)",
+    "city": "Reims",
+    "customerSince": "2024-02-19",
+    "renewalDate": "2027-02-18",
+    "followUp": "am",
+    "accountManagerId": "EMP-04",
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1020",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 54,
+      "label": "watch",
+      "reasons": [
+        "Gantt v2 très lent sur les plannings d’affaires (800 à 1 200 tâches), même après le correctif"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 60,
+      "liste": 27,
+      "gantt": 86,
+      "temps": 45,
+      "charge": 30,
+      "rapports": 34,
+      "mobile": 15,
+      "invites": 10,
+      "slack": 0,
+      "import": 25,
+      "api": 12,
+      "ia": 5
+    },
+    "contacts": [
+      {
+        "name": "Franck Meunier",
+        "email": "franck.meunier@inoxa.example",
+        "role": "Responsable méthodes",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-021",
+    "name": "Logikis",
+    "domain": "logikis.example",
+    "status": "active",
+    "plan": "business",
+    "seats": 38,
+    "activeUsers30d": 34,
+    "arrEUR": 9120,
+    "industry": "Éditeur de logiciels",
+    "city": "Nantes",
+    "customerSince": "2025-01-20",
+    "renewalDate": "2027-01-19",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1021",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 75,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 77,
+      "liste": 47,
+      "gantt": 31,
+      "temps": 62,
+      "charge": 22,
+      "rapports": 28,
+      "mobile": 4,
+      "invites": 19,
+      "slack": 70,
+      "import": 4,
+      "api": 55,
+      "ia": 18
+    },
+    "contacts": [
+      {
+        "name": "Nina Rousseau",
+        "email": "nina.rousseau@logikis.example",
+        "role": "Head of Operations",
+        "flags": ["admin"]
+      },
+      {
+        "name": "Thomas Brunet",
+        "email": "thomas.brunet@logikis.example",
+        "role": "Lead dev",
+        "flags": []
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-022",
+    "name": "Fontanel Ingénierie",
+    "domain": "fontanel-ingenierie.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 7,
+    "activeUsers30d": 6,
+    "arrEUR": 840,
+    "industry": "Ingénierie industrielle (sous-traitance)",
+    "city": "Mulhouse",
+    "customerSince": "2025-05-12",
+    "renewalDate": "2027-05-11",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1022",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 28,
+      "label": "risk",
+      "reasons": [
+        "Menace de résiliation (24/11) faute d’export MS Project",
+        "Six messages en sept semaines"
+      ]
+    },
+    "featureUsage30d": {
+      "kanban": 40,
+      "liste": 46,
+      "gantt": 100,
+      "temps": 60,
+      "charge": 31,
+      "rapports": 31,
+      "mobile": 30,
+      "invites": 0,
+      "slack": 0,
+      "import": 57,
+      "api": 15,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Régis Fontanel",
+        "email": "r.fontanel@fontanel-ingenierie.example",
+        "role": "Gérant",
+        "flags": ["decideur", "admin"]
+      }
+    ],
+    "tags": ["menace-de-resiliation", "client-insistant"],
+    "csmNote": "Gérant très présent (Régis Fontanel). Ses donneurs d'ordre industriels exigent des plannings au format MS Project."
+  },
+  {
+    "id": "ACC-023",
+    "name": "Agence Brindille",
+    "domain": "brindille.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 9,
+    "activeUsers30d": 8,
+    "arrEUR": 1080,
+    "industry": "Agence web",
+    "city": "Nantes",
+    "customerSince": "2024-10-01",
+    "renewalDate": "2027-09-30",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1023",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 78,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 94,
+      "liste": 51,
+      "gantt": 26,
+      "temps": 74,
+      "charge": 30,
+      "rapports": 28,
+      "mobile": 29,
+      "invites": 0,
+      "slack": 16,
+      "import": 10,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Jade Lemoine",
+        "email": "jade@brindille.example",
+        "role": "Cheffe de projet",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-024",
+    "name": "Menuiseries Caradec",
+    "domain": "caradec-menuiseries.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 6,
+    "activeUsers30d": 6,
+    "arrEUR": 720,
+    "industry": "BTP (menuiserie)",
+    "city": "Quimper",
+    "customerSince": "2025-03-17",
+    "renewalDate": "2027-03-16",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1024",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 75,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 57,
+      "liste": 38,
+      "gantt": 86,
+      "temps": 34,
+      "charge": 25,
+      "rapports": 29,
+      "mobile": 80,
+      "invites": 0,
+      "slack": 0,
+      "import": 27,
+      "api": 3,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Erwan Caradec",
+        "email": "erwan@caradec-menuiseries.example",
+        "role": "Gérant",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-025",
+    "name": "Studio Orage",
+    "domain": "studio-orage.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 5,
+    "activeUsers30d": 5,
+    "arrEUR": 600,
+    "industry": "Production vidéo",
+    "city": "Bordeaux",
+    "customerSince": "2025-07-07",
+    "renewalDate": "2027-07-06",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1025",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 85,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 89,
+      "liste": 41,
+      "gantt": 29,
+      "temps": 60,
+      "charge": 26,
+      "rapports": 49,
+      "mobile": 11,
+      "invites": 0,
+      "slack": 0,
+      "import": 13,
+      "api": 11,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Julien Mercier",
+        "email": "julien@studio-orage.example",
+        "role": "Producteur",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-026",
+    "name": "Kiosque Conseil",
+    "domain": "kiosque-conseil.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 12,
+    "activeUsers30d": 11,
+    "arrEUR": 1440,
+    "industry": "Conseil en stratégie",
+    "city": "Paris",
+    "customerSince": "2024-01-08",
+    "renewalDate": "2027-01-07",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1026",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 70,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 59,
+      "liste": 44,
+      "gantt": 50,
+      "temps": 97,
+      "charge": 65,
+      "rapports": 53,
+      "mobile": 21,
+      "invites": 0,
+      "slack": 0,
+      "import": 0,
+      "api": 11,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Bertrand Kessler",
+        "email": "bertrand.kessler@kiosque-conseil.example",
+        "role": "Associé",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-027",
+    "name": "Paysages Le Floch",
+    "domain": "paysages-lefloch.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 10,
+    "activeUsers30d": 9,
+    "arrEUR": 1200,
+    "industry": "Paysagiste",
+    "city": "Vannes",
+    "customerSince": "2023-04-03",
+    "renewalDate": "2027-04-02",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1027",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 70,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 55,
+      "liste": 29,
+      "gantt": 87,
+      "temps": 42,
+      "charge": 21,
+      "rapports": 36,
+      "mobile": 75,
+      "invites": 0,
+      "slack": 0,
+      "import": 20,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Gwenaël Le Floch",
+        "email": "gwenael@paysages-lefloch.example",
+        "role": "Gérant",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-028",
+    "name": "Moreau Électricité",
+    "domain": "moreau-elec.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 8,
+    "activeUsers30d": 7,
+    "arrEUR": 960,
+    "industry": "BTP (électricité)",
+    "city": "Tours",
+    "customerSince": "2024-08-26",
+    "renewalDate": "2027-08-25",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1028",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 78,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 55,
+      "liste": 38,
+      "gantt": 86,
+      "temps": 38,
+      "charge": 32,
+      "rapports": 27,
+      "mobile": 67,
+      "invites": 0,
+      "slack": 0,
+      "import": 32,
+      "api": 2,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Kevin Moreau",
+        "email": "kevin@moreau-elec.example",
+        "role": "Gérant",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-029",
+    "name": "Les Jardins de Mirabel",
+    "domain": "jardins-mirabel.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 11,
+    "activeUsers30d": 10,
+    "arrEUR": 924,
+    "industry": "Association (chantier d'insertion)",
+    "city": "Avignon",
+    "customerSince": "2025-02-03",
+    "renewalDate": "2027-02-02",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1029",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 30,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 72,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 64,
+      "liste": 50,
+      "gantt": 32,
+      "temps": 50,
+      "charge": 26,
+      "rapports": 26,
+      "mobile": 19,
+      "invites": 0,
+      "slack": 0,
+      "import": 19,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Coordination",
+        "email": "coordination@jardins-mirabel.example",
+        "role": "Coordination du chantier d’insertion",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": ["tarif-associatif"],
+    "csmNote": "Tarif associatif (-30 %)."
+  },
+  {
+    "id": "ACC-030",
+    "name": "Nexum Formation",
+    "domain": "nexum-formation.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 14,
+    "activeUsers30d": 13,
+    "arrEUR": 1680,
+    "industry": "Organisme de formation",
+    "city": "Lyon",
+    "customerSince": "2024-12-02",
+    "renewalDate": "2026-12-01",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1030",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 82,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 74,
+      "liste": 60,
+      "gantt": 40,
+      "temps": 37,
+      "charge": 3,
+      "rapports": 18,
+      "mobile": 25,
+      "invites": 0,
+      "slack": 0,
+      "import": 21,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Léa Martinez",
+        "email": "lea.martinez@nexum-formation.example",
+        "role": "Responsable administrative",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": ["renouvellement-sous-90-jours"]
+  },
+  {
+    "id": "ACC-031",
+    "name": "Atelier Gaïa",
+    "domain": "atelier-gaia.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 7,
+    "activeUsers30d": 6,
+    "arrEUR": 840,
+    "industry": "Architecture",
+    "city": "Brest",
+    "customerSince": "2025-06-16",
+    "renewalDate": "2027-06-15",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1031",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 69,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 67,
+      "liste": 41,
+      "gantt": 89,
+      "temps": 49,
+      "charge": 14,
+      "rapports": 26,
+      "mobile": 71,
+      "invites": 14,
+      "slack": 0,
+      "import": 31,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Léonie Barret",
+        "email": "leonie@atelier-gaia.example",
+        "role": "Architecte",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-032",
+    "name": "Codalis",
+    "domain": "codalis.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 18,
+    "activeUsers30d": 17,
+    "arrEUR": 2160,
+    "industry": "Startup SaaS",
+    "city": "Paris",
+    "customerSince": "2025-10-13",
+    "renewalDate": "2027-10-12",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1032",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 85,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 77,
+      "liste": 52,
+      "gantt": 28,
+      "temps": 51,
+      "charge": 37,
+      "rapports": 33,
+      "mobile": 14,
+      "invites": 0,
+      "slack": 89,
+      "import": 6,
+      "api": 61,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Maxime Girard",
+        "email": "maxime@codalis.example",
+        "role": "CTO",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-033",
+    "name": "Imprimerie Vasseur",
+    "domain": "imprimerie-vasseur.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 9,
+    "activeUsers30d": 8,
+    "arrEUR": 1080,
+    "industry": "Imprimerie",
+    "city": "Amiens",
+    "customerSince": "2023-11-06",
+    "renewalDate": "2027-11-05",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1033",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 64,
+      "label": "watch",
+      "reasons": ["Le Gantt v2 fait planter Firefox sur un planning de 650 tâches"]
+    },
+    "featureUsage30d": {
+      "kanban": 42,
+      "liste": 44,
+      "gantt": 89,
+      "temps": 47,
+      "charge": 37,
+      "rapports": 32,
+      "mobile": 11,
+      "invites": 0,
+      "slack": 0,
+      "import": 27,
+      "api": 11,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Julien Vasseur",
+        "email": "julien@imprimerie-vasseur.example",
+        "role": "Responsable de production",
+        "flags": ["admin"]
+      },
+      {
+        "name": "Comptabilité",
+        "email": "compta@imprimerie-vasseur.example",
+        "role": "Service comptabilité",
+        "flags": ["facturation"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-034",
+    "name": "Horizon Syndic",
+    "domain": "horizon-syndic.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 15,
+    "activeUsers30d": 14,
+    "arrEUR": 1800,
+    "industry": "Syndic de copropriété",
+    "city": "Grenoble",
+    "customerSince": "2024-04-15",
+    "renewalDate": "2027-04-14",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1034",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 87,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 72,
+      "liste": 40,
+      "gantt": 44,
+      "temps": 41,
+      "charge": 10,
+      "rapports": 19,
+      "mobile": 25,
+      "invites": 0,
+      "slack": 0,
+      "import": 13,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Franck Dubreuil",
+        "email": "f.dubreuil@horizon-syndic.example",
+        "role": "Gestionnaire de copropriétés",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-035",
+    "name": "Mistral Com",
+    "domain": "mistral-com.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 13,
+    "activeUsers30d": 12,
+    "arrEUR": 1560,
+    "industry": "Agence de communication",
+    "city": "Marseille",
+    "customerSince": "2024-07-01",
+    "renewalDate": "2027-06-30",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1035",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 83,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 95,
+      "liste": 37,
+      "gantt": 20,
+      "temps": 55,
+      "charge": 42,
+      "rapports": 45,
+      "mobile": 23,
+      "invites": 62,
+      "slack": 0,
+      "import": 0,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Justine Robert",
+        "email": "justine.robert@mistral-com.example",
+        "role": "Cheffe de projet",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-036",
+    "name": "Ateliers Berthelot",
+    "domain": "ateliers-berthelot.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 16,
+    "activeUsers30d": 15,
+    "arrEUR": 1920,
+    "industry": "Agencement et mobilier sur mesure",
+    "city": "Angers",
+    "customerSince": "2023-09-11",
+    "renewalDate": "2027-09-10",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1036",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "sepa",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 67,
+      "label": "watch",
+      "reasons": ["Gantt v2 lent sur le planning atelier (600 tâches)"]
+    },
+    "featureUsage30d": {
+      "kanban": 49,
+      "liste": 41,
+      "gantt": 95,
+      "temps": 62,
+      "charge": 26,
+      "rapports": 26,
+      "mobile": 17,
+      "invites": 0,
+      "slack": 0,
+      "import": 38,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Paul Berthelot",
+        "email": "paul@ateliers-berthelot.example",
+        "role": "Responsable de fabrication",
+        "flags": ["admin"]
+      },
+      {
+        "name": "Sandrine Berthelot",
+        "email": "compta@ateliers-berthelot.example",
+        "role": "Gérante",
+        "flags": ["decideur", "facturation"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-037",
+    "name": "Clé de Sol Productions",
+    "domain": "cledesol-prod.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 6,
+    "activeUsers30d": 6,
+    "arrEUR": 720,
+    "industry": "Spectacle vivant",
+    "city": "Lyon",
+    "customerSince": "2025-01-27",
+    "renewalDate": "2027-01-26",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1037",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 72,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 100,
+      "liste": 41,
+      "gantt": 37,
+      "temps": 68,
+      "charge": 32,
+      "rapports": 42,
+      "mobile": 15,
+      "invites": 0,
+      "slack": 0,
+      "import": 0,
+      "api": 12,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Margot Chevalier",
+        "email": "margot@cledesol-prod.example",
+        "role": "Chargée de production",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-038",
+    "name": "Rivière Géomètres-Experts",
+    "domain": "riviere-geometres.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 8,
+    "activeUsers30d": 7,
+    "arrEUR": 960,
+    "industry": "Géomètres-experts",
+    "city": "Pau",
+    "customerSince": "2024-05-27",
+    "renewalDate": "2027-05-26",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1038",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 78,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 61,
+      "liste": 40,
+      "gantt": 95,
+      "temps": 51,
+      "charge": 25,
+      "rapports": 18,
+      "mobile": 81,
+      "invites": 0,
+      "slack": 0,
+      "import": 13,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Agathe",
+        "email": "agathe@riviere-geometres.example",
+        "role": "Géomètre",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-039",
+    "name": "Coopérative Terra Nova",
+    "domain": "terranova-coop.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 20,
+    "activeUsers30d": 18,
+    "arrEUR": 2400,
+    "industry": "Coopérative agricole",
+    "city": "Agen",
+    "customerSince": "2023-02-13",
+    "renewalDate": "2027-02-12",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1039",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 81,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 87,
+      "liste": 46,
+      "gantt": 48,
+      "temps": 42,
+      "charge": 17,
+      "rapports": 16,
+      "mobile": 22,
+      "invites": 0,
+      "slack": 0,
+      "import": 18,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Isabelle Rouxel",
+        "email": "i.rouxel@terranova-coop.example",
+        "role": "Responsable des cultures",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-040",
+    "name": "Studio Lagune",
+    "domain": "studio-lagune.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 4,
+    "activeUsers30d": 4,
+    "arrEUR": 480,
+    "industry": "Design UX",
+    "city": "Bordeaux",
+    "customerSince": "2026-02-02",
+    "renewalDate": "2027-02-01",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1040",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 77,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 83,
+      "liste": 33,
+      "gantt": 31,
+      "temps": 62,
+      "charge": 36,
+      "rapports": 49,
+      "mobile": 17,
+      "invites": 0,
+      "slack": 0,
+      "import": 0,
+      "api": 12,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Théo Lagarde",
+        "email": "theo@studio-lagune.example",
+        "role": "Designer UX, fondateur",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-041",
+    "name": "Thermique Ouest Services",
+    "domain": "thermique-ouest.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 12,
+    "activeUsers30d": 11,
+    "arrEUR": 1440,
+    "industry": "Chauffage et climatisation",
+    "city": "Lorient",
+    "customerSince": "2024-03-25",
+    "renewalDate": "2027-03-24",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1041",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 65,
+      "label": "watch",
+      "reasons": ["Déconnexions Android depuis l’appli 3.4"]
+    },
+    "featureUsage30d": {
+      "kanban": 66,
+      "liste": 37,
+      "gantt": 94,
+      "temps": 39,
+      "charge": 14,
+      "rapports": 23,
+      "mobile": 71,
+      "invites": 0,
+      "slack": 0,
+      "import": 11,
+      "api": 4,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Ronan Guivarch",
+        "email": "ronan@thermique-ouest.example",
+        "role": "Technicien chef d’équipe",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-042",
+    "name": "Maison de santé des Tilleuls",
+    "domain": "msp-tilleuls.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 9,
+    "activeUsers30d": 8,
+    "arrEUR": 1080,
+    "industry": "Santé (maison de santé pluriprofessionnelle)",
+    "city": "Rodez",
+    "customerSince": "2025-11-03",
+    "renewalDate": "2027-11-02",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1042",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 75,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 70,
+      "liste": 41,
+      "gantt": 48,
+      "temps": 39,
+      "charge": 16,
+      "rapports": 27,
+      "mobile": 26,
+      "invites": 0,
+      "slack": 0,
+      "import": 22,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Anne Joly",
+        "email": "anne.joly@msp-tilleuls.example",
+        "role": "Médecin coordinatrice",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-043",
+    "name": "Pollen RP",
+    "domain": "pollen-rp.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 10,
+    "activeUsers30d": 9,
+    "arrEUR": 1200,
+    "industry": "Relations presse",
+    "city": "Paris",
+    "customerSince": "2024-06-03",
+    "renewalDate": "2027-06-02",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1043",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 86,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 79,
+      "liste": 40,
+      "gantt": 28,
+      "temps": 57,
+      "charge": 26,
+      "rapports": 43,
+      "mobile": 25,
+      "invites": 0,
+      "slack": 13,
+      "import": 14,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Chloé Vidalenc",
+        "email": "chloe@pollen-rp.example",
+        "role": "Directrice associée",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-044",
+    "name": "Datavera",
+    "domain": "datavera.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 17,
+    "activeUsers30d": 16,
+    "arrEUR": 2040,
+    "industry": "Conseil en data",
+    "city": "Lille",
+    "customerSince": "2025-04-22",
+    "renewalDate": "2027-04-21",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1044",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 69,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 75,
+      "liste": 51,
+      "gantt": 33,
+      "temps": 53,
+      "charge": 40,
+      "rapports": 24,
+      "mobile": 13,
+      "invites": 0,
+      "slack": 61,
+      "import": 6,
+      "api": 82,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Arnaud Petit",
+        "email": "arnaud.petit@datavera.example",
+        "role": "Consultant data",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-045",
+    "name": "Rénov'Habitat",
+    "domain": "renovhabitat.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 11,
+    "activeUsers30d": 10,
+    "arrEUR": 1320,
+    "industry": "Courtage et maîtrise d'œuvre de travaux",
+    "city": "Toulouse",
+    "customerSince": "2024-09-30",
+    "renewalDate": "2027-09-29",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1045",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 62,
+      "label": "watch",
+      "reasons": ["NPS de 5 le 24/11 : Gantt v2 lent sur les gros chantiers"]
+    },
+    "featureUsage30d": {
+      "kanban": 64,
+      "liste": 35,
+      "gantt": 96,
+      "temps": 54,
+      "charge": 26,
+      "rapports": 24,
+      "mobile": 77,
+      "invites": 0,
+      "slack": 0,
+      "import": 15,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Stéphanie Royer",
+        "email": "stephanie@renovhabitat.example",
+        "role": "Gérante",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-046",
+    "name": "Marceau Réceptions",
+    "domain": "marceau-receptions.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 8,
+    "activeUsers30d": 7,
+    "arrEUR": 960,
+    "industry": "Traiteur événementiel",
+    "city": "Annecy",
+    "customerSince": "2025-08-25",
+    "renewalDate": "2027-08-24",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1046",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 71,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 99,
+      "liste": 51,
+      "gantt": 14,
+      "temps": 55,
+      "charge": 22,
+      "rapports": 38,
+      "mobile": 25,
+      "invites": 0,
+      "slack": 0,
+      "import": 0,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Bruno Marceau",
+        "email": "bruno@marceau-receptions.example",
+        "role": "Gérant",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-047",
+    "name": "Bois Brut Charpente",
+    "domain": "boisbrut.example",
+    "status": "active",
+    "plan": "pro",
+    "seats": 6,
+    "activeUsers30d": 6,
+    "arrEUR": 720,
+    "industry": "BTP (charpente)",
+    "city": "Limoges",
+    "customerSince": "2026-03-09",
+    "renewalDate": "2027-03-08",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1047",
+    "billing": {
+      "paymentSchedule": "monthly",
+      "method": "card",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 77,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 44,
+      "liste": 32,
+      "gantt": 74,
+      "temps": 49,
+      "charge": 14,
+      "rapports": 30,
+      "mobile": 60,
+      "invites": 0,
+      "slack": 0,
+      "import": 30,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Yann Le Goff",
+        "email": "yann@boisbrut.example",
+        "role": "Gérant",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-048",
+    "name": "BDE Hémisphère",
+    "domain": "bde-hemisphere.example",
+    "status": "active",
+    "plan": "free",
+    "seats": 5,
+    "activeUsers30d": 5,
+    "arrEUR": 0,
+    "industry": "Association étudiante",
+    "city": "Rouen",
+    "customerSince": "2026-09-14",
+    "renewalDate": "2027-09-13",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1048",
+    "billing": {
+      "paymentSchedule": "none",
+      "method": "none",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 85,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 85,
+      "liste": 47,
+      "gantt": 0,
+      "temps": 40,
+      "charge": 0,
+      "rapports": 0,
+      "mobile": 37,
+      "invites": 0,
+      "slack": 0,
+      "import": 10,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Hugo Fernandes",
+        "email": "president@bde-hemisphere.example",
+        "role": "Président du BDE",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-049",
+    "name": "Rugby Club des Coteaux",
+    "domain": "rc-coteaux.example",
+    "status": "active",
+    "plan": "free",
+    "seats": 4,
+    "activeUsers30d": 4,
+    "arrEUR": 0,
+    "industry": "Association sportive",
+    "city": "Montauban",
+    "customerSince": "2026-08-31",
+    "renewalDate": "2027-08-30",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1049",
+    "billing": {
+      "paymentSchedule": "none",
+      "method": "none",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 82,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 63,
+      "liste": 47,
+      "gantt": 0,
+      "temps": 31,
+      "charge": 0,
+      "rapports": 0,
+      "mobile": 40,
+      "invites": 0,
+      "slack": 0,
+      "import": 2,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Tom Esnault",
+        "email": "tom@rc-coteaux.example",
+        "role": "Bénévole",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-050",
+    "name": "Inès Haddad Design",
+    "domain": "ineshaddad.example",
+    "status": "deleted",
+    "plan": "free",
+    "seats": 1,
+    "activeUsers30d": 0,
+    "arrEUR": 0,
+    "industry": "Designer indépendante",
+    "city": "Paris",
+    "customerSince": "2026-05-18",
+    "renewalDate": "2027-05-17",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1050",
+    "billing": {
+      "paymentSchedule": "none",
+      "method": "none",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 0,
+      "label": "churned",
+      "reasons": ["Compte supprimé le 02/10/2026 à la demande de sa titulaire (RGPD)"]
+    },
+    "featureUsage30d": {
+      "kanban": 100,
+      "liste": 42,
+      "gantt": 0,
+      "temps": 70,
+      "charge": 0,
+      "rapports": 0,
+      "mobile": 8,
+      "invites": 0,
+      "slack": 0,
+      "import": 0,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Inès Haddad",
+        "email": "contact@ineshaddad.example",
+        "role": "Designer indépendante",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": [],
+    "deletedAt": "2026-10-02"
+  },
+  {
+    "id": "ACC-051",
+    "name": "Mobiloo",
+    "domain": "mobiloo.example",
+    "status": "active",
+    "plan": "free",
+    "seats": 3,
+    "activeUsers30d": 3,
+    "arrEUR": 0,
+    "industry": "Startup (mobilité)",
+    "city": "Lyon",
+    "customerSince": "2026-10-26",
+    "renewalDate": "2027-10-25",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1051",
+    "billing": {
+      "paymentSchedule": "none",
+      "method": "none",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 84,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 73,
+      "liste": 62,
+      "gantt": 0,
+      "temps": 49,
+      "charge": 0,
+      "rapports": 0,
+      "mobile": 14,
+      "invites": 0,
+      "slack": 0,
+      "import": 8,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Yanis Belaïd",
+        "email": "yanis@mobiloo.example",
+        "role": "Cofondateur",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ACC-052",
+    "name": "Association Courts-Circuits",
+    "domain": "courtscircuits.example",
+    "status": "active",
+    "plan": "free",
+    "seats": 5,
+    "activeUsers30d": 5,
+    "arrEUR": 0,
+    "industry": "Association (circuits courts alimentaires)",
+    "city": "Nancy",
+    "customerSince": "2025-12-01",
+    "renewalDate": "2026-11-30",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1052",
+    "billing": {
+      "paymentSchedule": "none",
+      "method": "none",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 75,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 75,
+      "liste": 41,
+      "gantt": 0,
+      "temps": 49,
+      "charge": 0,
+      "rapports": 0,
+      "mobile": 37,
+      "invites": 0,
+      "slack": 0,
+      "import": 0,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Contact",
+        "email": "bonjour@courtscircuits.example",
+        "role": "Bénévole",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": ["renouvellement-sous-90-jours"]
+  },
+  {
+    "id": "ACC-053",
+    "name": "Compagnie La Lucarne",
+    "domain": "lalucarne.example",
+    "status": "active",
+    "plan": "free",
+    "seats": 2,
+    "activeUsers30d": 2,
+    "arrEUR": 0,
+    "industry": "Compagnie de théâtre",
+    "city": "Besançon",
+    "customerSince": "2026-07-06",
+    "renewalDate": "2027-07-05",
+    "followUp": "self_serve",
+    "accountManagerId": null,
+    "salesOwnerId": null,
+    "jalonOrganizationId": "ORG-1053",
+    "billing": {
+      "paymentSchedule": "none",
+      "method": "none",
+      "discountPct": 0,
+      "chorusPro": false
+    },
+    "health": {
+      "score": 80,
+      "label": "good",
+      "reasons": ["Usage stable, aucun signal négatif récent"]
+    },
+    "featureUsage30d": {
+      "kanban": 63,
+      "liste": 59,
+      "gantt": 0,
+      "temps": 30,
+      "charge": 0,
+      "rapports": 0,
+      "mobile": 20,
+      "invites": 0,
+      "slack": 0,
+      "import": 1,
+      "api": 0,
+      "ia": 0
+    },
+    "contacts": [
+      {
+        "name": "Salomé Bertin",
+        "email": "salome@lalucarne.example",
+        "role": "Administratrice de la compagnie",
+        "flags": ["admin"]
+      }
+    ],
+    "tags": []
+  }
+]

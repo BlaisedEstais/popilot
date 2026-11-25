@@ -1,0 +1,26 @@
+From: Laurent Ferrand <laurent.ferrand@keralis.example>
+To: Julien Morel <julien.morel@jalon.example>
+Subject: Re: Prérequis SSO avant extension aux filiales
+Date: Fri, 13 Nov 2026 11:40:00 +0100
+Message-ID: <202611131140.1d83d1b550df@mail.keralis.example>
+In-Reply-To: <20261002180500.7c1e2a9b04d3@mail.jalon.example>
+References: <202610011014.716df2ef162b@mail.keralis.example> <20261002180500.7c1e2a9b04d3@mail.jalon.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+Bonjour Julien,
+
+Merci pour votre réponse. "Courant 2027" ne me permet pas de planifier : notre comité d'architecture du 14 janvier doit statuer sur les outils retenus pour les filiales, et sans engagement daté sur le SSO, Jalon ne sera pas retenu.
+
+Pouvez-vous obtenir une date de votre équipe produit avant fin novembre ?
+
+Cordialement,
+Laurent Ferrand
+
+> Le 2 oct. 2026 à 18:05, Julien Morel <julien.morel@jalon.example> a écrit :
+> Bonjour Laurent,
+> Le SSO SAML est bien dans notre feuille de route, courant 2027. Je reviens vers vous dès que j'ai une date précise.
+> Le journal des connexions n'est pas exportable aujourd'hui.
+> Bien à vous,
+> Julien

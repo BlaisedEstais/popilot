@@ -1,0 +1,21 @@
+{
+  "name": "@popilot/analytics-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le Worker des analytics produit de Jalon (V2, P1) : usage par fonctionnalité, indicateurs, entonnoirs, rétention simple, usage d'un compte ; API et MCP en lecture seule, données en mémoire ; il sert aussi le front (apps/analytics).",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/platform": "workspace:*",
+    "@popilot/tool-kit": "workspace:*",
+    "@popilot/worker-kit": "workspace:*",
+    "@popilot/world-data": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "callId": "6dcc3e36-cc73-40c9-a882-a3791505a6fd",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.108316,
+    "durationMs": 47825,
+    "tokens": {
+      "input": 1219,
+      "output": 5172,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 1086
+    }
+  },
+  "durationMs": 47826
+}

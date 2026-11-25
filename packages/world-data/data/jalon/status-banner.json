@@ -1,0 +1,6 @@
+{
+  "active": true,
+  "since": "2026-11-17T11:00:00+01:00",
+  "level": "warning",
+  "text": "Lenteurs du Gantt sur les plannings de plus de 1 000 tâches : nos équipes y travaillent. Le correctif 2.0.1 du 24/11 améliore les plannings de moins de 300 tâches."
+}

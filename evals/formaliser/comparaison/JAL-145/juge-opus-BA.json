@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "BA",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "B",
+        "why": "B couvre aussi l'import fichier demandé par Néréis (Lucca, 120 consultants) ; A le repousse en story 2 mais reprend échéances et volumes fidèlement."
+      },
+      {
+        "criterion": "G2",
+        "better": "egalite",
+        "why": "A et B n'inventent rien : le seuil de 30 s de B est soumis à confirmation, les valeurs de A sont des exemples proposés."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A a des scénarios datés, chiffrés, avec erreurs et droits ; B laisse des cas limites hors Gherkin et un import aux formats indéfinis."
+      },
+      {
+        "criterion": "G4",
+        "better": "A",
+        "why": "A isole un socle livrable seul de 8 points ; B regroupe saisie et import dans une story qu'il redécoupe ensuite lui-même."
+      },
+      {
+        "criterion": "G5",
+        "better": "B",
+        "why": "B compare explicitement à JAL-131, JAL-115 et JAL-127 ; A liste des facteurs sans référence aux stories de l'équipe."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A a un périmètre net, des règles de droits et RGPD tranchées et des questions pertinentes ; B laisse ouverts droits et unité de base."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A propose une tranche socle claire, testable et adaptée à l'échéance d'Altimance, avec un découpage cohérent. B est mieux ancrée en estimation mais moins précise et plus large."
+    }
+  },
+  "meta": {
+    "callId": "8f021a4a-7543-4970-ba97-e08a32392143",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.044771,
+    "durationMs": 5627,
+    "tokens": {
+      "input": 8214,
+      "output": 531,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

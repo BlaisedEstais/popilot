@@ -1,0 +1,60 @@
+{
+  "judge": "claude-sonnet-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "A",
+        "why": "A reprend Ferrovia (70 sièges, deux CR perdus), Domotiq (40 techniciens) et lie FB-0094 à JAL-151 ; B invente « dégradent le NPS » et écarte FB-0094."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "A reste dans les sources, valeurs soumises à l'équipe ; B invente « Bois Brut et Moreau » ok mais aussi « dégradent le NPS », cache 72 h et MVP 21 points non sourcés."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A donne des seuils (60 s, 14 jours, 24 h) et un seul résultat par scénario ; B a des mots vagues (« immédiatement ») et des « par exemple » cachés."
+      },
+      {
+        "criterion": "G4",
+        "better": "A",
+        "why": "A est découpée en tranches livrables seules (5/8/5) ; B est une epic de 35-40 points avec spike, stories dépendantes et résolution de conflit imposée."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare à JAL-127, JAL-131, JAL-121 et JAL-115 et cite des facteurs de complexité ; B donne 35-40 points sans ancre, dépassant la capacité de 64."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A a un périmètre clair, des dépendances (JAL-151) et des questions précises à trancher ; B est trop vaste et exige une réécriture avant affinage."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A est fidèle aux retours, estimée par comparaison avec les stories connues, découpée en tranches livrables et testable avec des seuils. B est une epic non estimable avec des éléments inventés."
+    }
+  },
+  "meta": {
+    "callId": "e0134e52-7761-46d2-8867-36a202163ca2",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.040885,
+    "durationMs": 5558,
+    "tokens": {
+      "input": 9296,
+      "output": 611,
+      "cacheRead": 0,
+      "cacheWrite": 6473,
+      "reasoning": 0
+    }
+  }
+}

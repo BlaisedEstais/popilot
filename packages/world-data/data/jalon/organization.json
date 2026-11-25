@@ -1,0 +1,22 @@
+{
+  "id": "ORG-0001",
+  "name": "Démo Jalon - BTP et études",
+  "kind": "demo",
+  "description": "Organisation de démonstration de l’équipe commerciale et produit : des chantiers et des études fictifs, pour montrer Jalon aux prospects et tester les nouveautés.",
+  "plan": "enterprise",
+  "seats": 25,
+  "createdAt": "2024-02-05T10:00:00+01:00",
+  "ownerId": "USR-001",
+  "timezone": "Europe/Paris",
+  "locale": "fr-FR",
+  "workingCalendar": {
+    "days": ["lundi", "mardi", "mercredi", "jeudi", "vendredi"],
+    "hoursPerDay": 7,
+    "publicHolidays": "not_available"
+  },
+  "versions": {
+    "kanban": "2",
+    "gantt": "2.0.1",
+    "mobileMinimum": "3.4"
+  }
+}

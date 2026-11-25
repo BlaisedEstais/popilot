@@ -1,0 +1,112 @@
+[
+  {
+    "id": "note-01",
+    "at": "2026-09-24T17:45:00+02:00",
+    "authorId": "EMP-05",
+    "authorName": "Julien Morel",
+    "authorRole": "sales",
+    "accountId": null,
+    "prospectId": "PRO-01",
+    "text": "RDV DSI + RSSI Mutuelle Varenne (siège Nantes). 600 sièges, budget validé pour T1 2027. Ils adorent le Gantt et la charge. MAIS 2 prérequis bloquants dans leur questionnaire sécurité : SSO SAML via Entra ID + journal d'audit exportable (exigence DORA, ils sont régis par l'ACPR). Sans les deux, pas de passage en comité d'achat. Potentiel ≈ 196 k€ ARR. Proposition envoyée quand même, en attente de notre réponse au questionnaire. Next step : date produit pour SSO + audit."
+  },
+  {
+    "id": "note-02",
+    "at": "2026-10-08T11:20:00+02:00",
+    "authorId": "EMP-05",
+    "authorName": "Julien Morel",
+    "authorRole": "sales",
+    "accountId": "ACC-003",
+    "prospectId": null,
+    "text": "Call Keralis (L. Ferrand RSSI + sponsor métier). Extension aux 3 filiales = +250 sièges, ≈ 86 k€ ARR en plus. Conditionnée au SSO SAML (Entra ID) + journal des connexions exportable. Décision au comité d'architecture du 14/01. Je leur ai dit « courant 2027 » pour le SSO, ça ne suffira pas. Risque : ils prennent un concurrent pour les filiales et on reste coincés à 280 sièges."
+  },
+  {
+    "id": "note-03",
+    "at": "2026-10-15T16:05:00+02:00",
+    "authorId": "EMP-06",
+    "authorName": "Élodie Garnier",
+    "authorRole": "sales",
+    "accountId": null,
+    "prospectId": null,
+    "text": "Deal perdu : agence Studio Kobalt (35 sièges Business, ≈ 8,4 k€ ARR). Partis chez Monday. Raison n°1 donnée par la DG : « on ne peut pas montrer l'avancement à nos clients sans leur créer un compte ». Ils voulaient un lien en lecture seule par projet. Raison n°2 : prix (Monday leur a fait -20 %)."
+  },
+  {
+    "id": "note-04",
+    "at": "2026-10-16T10:30:00+02:00",
+    "authorId": "EMP-04",
+    "authorName": "Thomas Nguyen",
+    "authorRole": "csm",
+    "accountId": "ACC-011",
+    "prospectId": null,
+    "text": "Point trimestriel Ferrovia (D. Masson). Usage mobile en hausse : 62 techniciens actifs/semaine. Demande n°1 inchangée depuis le printemps : mode hors-ligne (saisie des comptes rendus en zone blanche, perte de données signalée). Pas de menace de départ, mais frustration réelle. Satisfaits du Kanban et des temps."
+  },
+  {
+    "id": "note-05",
+    "at": "2026-10-21T18:10:00+02:00",
+    "authorId": "EMP-05",
+    "authorName": "Julien Morel",
+    "authorRole": "sales",
+    "accountId": null,
+    "prospectId": "PRO-02",
+    "text": "Démo Groupe Teknéo (PMO groupe + IT). Très bon accueil du Gantt et de la vue charge. En comparaison finale avec Wrike. Point dur : Wrike a SSO + SCIM, nous non. Le DSI : « sans SSO on ne peut même pas lancer le pilote ». 250 sièges, ≈ 82 k€ ARR. Décision annoncée mi-décembre."
+  },
+  {
+    "id": "note-06",
+    "at": "2026-10-29T15:00:00+01:00",
+    "authorId": "EMP-03",
+    "authorName": "Sarah Benali",
+    "authorRole": "csm",
+    "accountId": "ACC-001",
+    "prospectId": null,
+    "text": "QBR Ardanel (N. Brun + 3 conducteurs de travaux). Très positif : Kanban adopté par toutes les équipes travaux, 38 conducteurs sur le Gantt. Extension de 120 sièges prévue en janvier (filiale génie climatique + agence d'Annecy). Demandes : 1) consulter le planning hors réseau sur les chantiers en sous-sol, 2) pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran."
+  },
+  {
+    "id": "note-07",
+    "at": "2026-11-04T12:15:00+01:00",
+    "authorId": "EMP-04",
+    "authorName": "Thomas Nguyen",
+    "authorRole": "csm",
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "text": "Point CSM Altimance (V. Carrel, delivery + M. Delaunay, nouveau DAF). Ambiance tendue. Le DAF demande -20 % au renouvellement du 15/01, sinon appel d'offres. Irritants : 1) vue Charge sans congés ni temps partiels, les 12 managers refont le staffing dans Excel ; 2) export des temps inexploitable pour la facturation client. Ils ont vu une démo Monday la semaine dernière. Risque de churn : élevé. 95 sièges, 22,8 k€ ARR."
+  },
+  {
+    "id": "note-08",
+    "at": "2026-11-06T17:30:00+01:00",
+    "authorId": "EMP-06",
+    "authorName": "Élodie Garnier",
+    "authorRole": "sales",
+    "accountId": null,
+    "prospectId": "PRO-03",
+    "text": "Essai Ingéplan (bureau d'études, 120 sièges potentiels, ≈ 28,8 k€ ARR), fin d'essai le 04/12. Le directeur technique a été clair : critère n°1 = partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre). Aujourd'hui ils font MS Project + PDF. Si on n'a rien à montrer d'ici la fin de l'essai, ils restent sur MS Project."
+  },
+  {
+    "id": "note-09",
+    "at": "2026-11-09T11:00:00+01:00",
+    "authorId": "EMP-03",
+    "authorName": "Sarah Benali",
+    "authorRole": "csm",
+    "accountId": "ACC-004",
+    "prospectId": null,
+    "text": "Néréis veut inviter ses sous-traitants (environ 80 personnes) sur les projets clients. Bloquant : les invités voient les temps passés et les taux des consultants. Demande : pouvoir masquer temps, coûts et commentaires internes aux invités. Sinon ils restent sur des exports Excel envoyés par mail."
+  },
+  {
+    "id": "note-10",
+    "at": "2026-11-12T09:40:00+01:00",
+    "authorId": "EMP-05",
+    "authorName": "Julien Morel",
+    "authorRole": "sales",
+    "accountId": null,
+    "prospectId": "PRO-04",
+    "text": "AO Ville de Saint-Clarens (180 sièges, ≈ 55 k€ ARR), réponse le 11/12. Critères techniques notés sur 40 : traçabilité des actions (journal d'audit exigé), authentification via l'annuaire de la ville (SAML), hébergement en France, accessibilité RGAA. On est conformes sur l'hébergement. Audit + SSO = environ 12 points perdus, probablement éliminatoire."
+  },
+  {
+    "id": "note-11",
+    "at": "2026-11-25T18:20:00+01:00",
+    "authorId": "EMP-03",
+    "authorName": "Sarah Benali",
+    "authorRole": "csm",
+    "accountId": "ACC-002",
+    "prospectId": null,
+    "text": "Call PMO Solvane (É. Marchetti) + filiale UK. Programme P8 (2 400 tâches) bloqué depuis le Gantt v2, la 2.0.1 n'a rien changé. Contournement : exports Excel pour le comité programme. Renouvellement le 31/01 : ils veulent un correctif daté avant de signer. Escaladé au CTO. 2e compte Enterprise touché après Ardanel."
+  }
+]

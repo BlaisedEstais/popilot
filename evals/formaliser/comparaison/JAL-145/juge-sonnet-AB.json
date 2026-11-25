@@ -1,0 +1,60 @@
+{
+  "judge": "claude-sonnet-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "A",
+        "why": "A reprend FB-0017, FB-0131 et Néréis (120 consultants, Lucca, import même par fichier) et couvre import et saisie ; B renvoie l'import à une story 2 hors périmètre."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "A reste dans les sources et soumet ses valeurs à l'équipe ; B invente « équipe Delivery », Alice, Bruno, Chloé et le RGPD/DPO, et affirme que « 13 points » est dépassé."
+      },
+      {
+        "criterion": "G3",
+        "better": "B",
+        "why": "B a des scénarios datés, chiffrés, un cas d'erreur et un refus de droits ; A a des « Et » multiples et un seuil de 30 s inventé."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "B livre une tranche indépendante (saisie) et négociable ; A mélange saisie et import dans 8 points, même découpée en 5+3 avec import dépendant."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare JAL-131, JAL-115 et JAL-127 avec facteurs de complexité ; B ne donne que des facteurs sans ancres de l'équipe."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A pose des questions ouvertes précises (format de fichier, qui saisit, motif visible, seuil) ; B tranche des règles RGPD et droits à la place de l'équipe."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A reste fidèle aux sources, sans invention, avec des estimations ancrées et des questions utiles pour l'affinage. B a de meilleurs critères d'acceptation mais invente des personnages et des règles tranchées, et sort l'import du périmètre."
+    }
+  },
+  "meta": {
+    "callId": "170d5fca-369d-4d29-a478-f9b9acbdcda2",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.023165,
+    "durationMs": 5713,
+    "tokens": {
+      "input": 8214,
+      "output": 609,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

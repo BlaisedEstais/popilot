@@ -1,0 +1,512 @@
+[
+  {
+    "id": "c-1001",
+    "createdAt": "2026-09-23T18:12:00+02:00",
+    "user": {
+      "name": "Erwan Caradec",
+      "email": "erwan@caradec-menuiseries.example"
+    },
+    "accountId": "ACC-024",
+    "platform": "android",
+    "page": "app-android/taches",
+    "projectId": null,
+    "text": "sur les chantiers en sous sol pas de réseau et l'appli affiche une page blanche. du coup je note sur un carnet et je ressaisis le soir...",
+    "rating": 2,
+    "status": "read"
+  },
+  {
+    "id": "c-1004",
+    "createdAt": "2026-09-24T10:41:00+02:00",
+    "user": {
+      "name": "Léa Martinez",
+      "email": "lea.martinez@nexum-formation.example"
+    },
+    "accountId": "ACC-030",
+    "platform": "web",
+    "page": "/projets/1187/liste",
+    "projectId": "1187",
+    "text": "Ce serait pratique de pouvoir partir d'un projet type pour chaque nouvelle session de formation (mêmes 40 tâches à chaque fois).",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1009",
+    "createdAt": "2026-09-30T17:03:00+02:00",
+    "user": {
+      "name": "Franck Dubreuil",
+      "email": "f.dubreuil@horizon-syndic.example"
+    },
+    "accountId": "ACC-034",
+    "platform": "web",
+    "page": "/projets/2210/liste",
+    "projectId": "2210",
+    "text": "des tâches récurrentes svp !! visite mensuelle de chaque immeuble = 34 tâches à recréer tous les mois",
+    "rating": 3,
+    "status": "read"
+  },
+  {
+    "id": "c-1011",
+    "createdAt": "2026-10-01T09:27:00+02:00",
+    "user": {
+      "name": "Bertrand Kessler",
+      "email": "bertrand.kessler@kiosque-conseil.example"
+    },
+    "accountId": "ACC-026",
+    "platform": "web",
+    "page": "/recherche",
+    "projectId": null,
+    "text": "La recherche ne trouve pas les mots écrits dans les commentaires. Je sais que le client a validé le budget quelque part dans un commentaire, impossible de le retrouver.",
+    "rating": 2,
+    "status": "read"
+  },
+  {
+    "id": "c-1013",
+    "createdAt": "2026-10-02T14:55:00+02:00",
+    "user": {
+      "name": "Jade Lemoine",
+      "email": "jade@brindille.example"
+    },
+    "accountId": "ACC-023",
+    "platform": "web",
+    "page": "/projets/3051/kanban",
+    "projectId": "3051",
+    "text": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1016",
+    "createdAt": "2026-10-05T21:14:00+02:00",
+    "user": {
+      "name": "Salomé Bertin",
+      "email": "salome@lalucarne.example"
+    },
+    "accountId": "ACC-053",
+    "platform": "web",
+    "page": "/admin/membres",
+    "projectId": null,
+    "text": "on est 7 dans la compagnie, pourquoi la version gratuite est limitée à 5 ? 😕",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1018",
+    "createdAt": "2026-10-07T10:02:00+02:00",
+    "user": {
+      "name": "Jade Lemoine",
+      "email": "jade@brindille.example"
+    },
+    "accountId": "ACC-023",
+    "platform": "web",
+    "page": "/projets/3051/kanban",
+    "projectId": "3051",
+    "text": "Le nouveau Kanban 😍 les couloirs par client c’est exactement ce qu’il nous fallait. Merci !!",
+    "rating": 5,
+    "status": "read"
+  },
+  {
+    "id": "c-1019",
+    "createdAt": "2026-10-07T11:48:00+02:00",
+    "user": {
+      "name": "Chloé Vidalenc",
+      "email": "chloe@pollen-rp.example"
+    },
+    "accountId": "ACC-043",
+    "platform": "web",
+    "page": "/parametres/notifications",
+    "projectId": null,
+    "text": "trop de notifs tue la notif 😅 on peut regrouper ça en un mail par jour ?",
+    "rating": 3,
+    "status": "read"
+  },
+  {
+    "id": "c-1021",
+    "createdAt": "2026-10-08T09:15:00+02:00",
+    "user": {
+      "name": "Chloé Vidalenc",
+      "email": "chloe@pollen-rp.example"
+    },
+    "accountId": "ACC-043",
+    "platform": "web",
+    "page": "/projets/905/kanban",
+    "projectId": "905",
+    "text": "Franchement le Kanban 2 est top, toute l’agence est passée dessus. Il manquerait juste une limite de cartes par colonne pour éviter les \"En cours\" à rallonge 😉",
+    "rating": 5,
+    "status": "read"
+  },
+  {
+    "id": "c-1024",
+    "createdAt": "2026-10-09T15:30:00+02:00",
+    "user": {
+      "name": "Sophie Arnaud",
+      "email": "s.arnaud@clinique-montclair.example"
+    },
+    "accountId": "ACC-016",
+    "platform": "web",
+    "page": "/parametres/integrations",
+    "projectId": null,
+    "text": "Intégration Teams ?? Tout le monde est sur Teams chez nous, personne n’utilise Slack.",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1027",
+    "createdAt": "2026-10-12T12:20:00+02:00",
+    "user": {
+      "name": "Anne Joly",
+      "email": "anne.joly@msp-tilleuls.example"
+    },
+    "accountId": "ACC-042",
+    "platform": "web",
+    "page": "/projets/4410/liste",
+    "projectId": "4410",
+    "text": "comment on archive un projet terminé ? je veux pas le supprimer",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1030",
+    "createdAt": "2026-10-13T16:44:00+02:00",
+    "user": {
+      "name": "Julie Marchand",
+      "email": "julie.marchand@ellipse-rh.example"
+    },
+    "accountId": "ACC-018",
+    "platform": "web",
+    "page": "/charge/equipe",
+    "projectId": null,
+    "text": "La charge compte nos consultantes à 80 % comme si elles étaient à 100 %. Résultat la vue dit qu'elles sont dispo le mercredi alors que non.",
+    "rating": 2,
+    "status": "read"
+  },
+  {
+    "id": "c-1034",
+    "createdAt": "2026-10-20T18:09:00+02:00",
+    "user": {
+      "name": "Margot Chevalier",
+      "email": "margot@cledesol-prod.example"
+    },
+    "accountId": "ACC-037",
+    "platform": "web",
+    "page": "/projets/2777/kanban",
+    "projectId": "2777",
+    "text": "bravo pour le glisser-déposer, c’est super fluide maintenant 👍",
+    "rating": 5,
+    "status": "read"
+  },
+  {
+    "id": "c-1036",
+    "createdAt": "2026-10-21T10:37:00+02:00",
+    "user": {
+      "name": "Isabelle Rouxel",
+      "email": "i.rouxel@terranova-coop.example"
+    },
+    "accountId": "ACC-039",
+    "platform": "web",
+    "page": "/projets/1520/kanban",
+    "projectId": "1520",
+    "text": "le compteur de la colonne \"Fait\" affiche 12 alors qu’avec mon filtre il y a 3 cartes",
+    "rating": 3,
+    "status": "read"
+  },
+  {
+    "id": "c-1038",
+    "createdAt": "2026-10-22T14:02:00+02:00",
+    "user": {
+      "name": "Léonie Barret",
+      "email": "leonie@atelier-gaia.example"
+    },
+    "accountId": "ACC-031",
+    "platform": "web",
+    "page": "/projets/688/gantt",
+    "projectId": "688",
+    "text": "Comment on imprime juste le planning d'un lot ? Mon client veut le papier pour sa réunion avec la banque.",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1041",
+    "createdAt": "2026-10-23T07:48:00+02:00",
+    "user": {
+      "name": "Kevin Moreau",
+      "email": "kevin@moreau-elec.example"
+    },
+    "accountId": "ACC-028",
+    "platform": "android",
+    "page": "app-android/connexion",
+    "projectId": null,
+    "text": "l'appli android me déconnecte tous les jours depuis la maj, faut retaper le mot de passe à chaque fois",
+    "rating": 1,
+    "status": "read"
+  },
+  {
+    "id": "c-1045",
+    "createdAt": "2026-10-28T11:26:00+01:00",
+    "user": {
+      "name": "Théo Lagarde",
+      "email": "theo@studio-lagune.example"
+    },
+    "accountId": "ACC-040",
+    "platform": "web",
+    "page": "/projets/5102/kanban",
+    "projectId": "5102",
+    "text": "Une limite WIP par colonne comme dans Jira, possible ?",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1047",
+    "createdAt": "2026-11-02T19:40:00+01:00",
+    "user": {
+      "name": "Ronan Guivarch",
+      "email": "ronan@thermique-ouest.example"
+    },
+    "accountId": "ACC-041",
+    "platform": "android",
+    "page": "app-android/taches",
+    "projectId": null,
+    "text": "Pouvoir cocher les tâches même sans 4G et que ça se synchronise après 🙏 dans les chaufferies ça capte jamais",
+    "rating": 3,
+    "status": "read"
+  },
+  {
+    "id": "c-1050",
+    "createdAt": "2026-11-04T10:18:00+01:00",
+    "user": {
+      "name": "Justine Robert",
+      "email": "justine.robert@mistral-com.example"
+    },
+    "accountId": "ACC-035",
+    "platform": "web",
+    "page": "/admin/invites",
+    "projectId": null,
+    "text": "un invité peut voir toute la liste des membres de l’équipe (avec leurs mails), c’est voulu ??",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1052",
+    "createdAt": "2026-11-06T15:51:00+01:00",
+    "user": {
+      "name": "Lucie Fontaine",
+      "email": "lucie@pixelune.example"
+    },
+    "accountId": "ACC-015",
+    "platform": "web",
+    "page": "/parametres/notifications",
+    "projectId": null,
+    "text": "Depuis qu’on a branché Slack on reçoit tout en double (Slack + mail). On peut choisir l’un ou l’autre par projet ?",
+    "rating": 3,
+    "status": "read"
+  },
+  {
+    "id": "c-1055",
+    "createdAt": "2026-11-08T20:33:00+01:00",
+    "user": {
+      "name": "Lucie Fontaine",
+      "email": "lucie@pixelune.example"
+    },
+    "accountId": "ACC-015",
+    "platform": "web",
+    "page": "/projets/3920/kanban",
+    "projectId": "3920",
+    "text": "les filtres enregistrés sur le kanban = game changer. merci l’équipe ✨",
+    "rating": 5,
+    "status": "read"
+  },
+  {
+    "id": "c-1058",
+    "createdAt": "2026-11-10T13:12:00+01:00",
+    "user": {
+      "name": "Yanis Belaïd",
+      "email": "yanis@mobiloo.example"
+    },
+    "accountId": "ACC-051",
+    "platform": "web",
+    "page": "/projets/nouveau",
+    "projectId": null,
+    "text": "les modèles de projet c’est que dans la version payante ? je trouve pas le bouton",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1061",
+    "createdAt": "2026-11-12T08:03:00+01:00",
+    "user": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    },
+    "accountId": "ACC-022",
+    "platform": "web",
+    "page": "/projets/6014/gantt",
+    "projectId": "6014",
+    "text": "EXPORT MS PROJECT SVP !!! Plus d'un mois que je le demande par mail et par ticket, personne ne me répond.",
+    "rating": 1,
+    "status": "read"
+  },
+  {
+    "id": "c-1063",
+    "createdAt": "2026-11-13T16:27:00+01:00",
+    "user": {
+      "name": "Julien Mercier",
+      "email": "julien@studio-orage.example"
+    },
+    "accountId": "ACC-025",
+    "platform": "web",
+    "page": "/projets/2398/kanban",
+    "projectId": "2398",
+    "text": "un mode présentation pour montrer l’avancement au client pendant les visios ? là je partage mon écran avec tous nos commentaires visibles 😬",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1065",
+    "createdAt": "2026-11-15T11:00:00+01:00",
+    "user": {
+      "name": "Tom Esnault",
+      "email": "tom@rc-coteaux.example"
+    },
+    "accountId": "ACC-049",
+    "platform": "web",
+    "page": "/projets/7001/liste",
+    "projectId": "7001",
+    "text": "test",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1067",
+    "createdAt": "2026-11-16T14:39:00+01:00",
+    "user": {
+      "name": "Arnaud Petit",
+      "email": "arnaud.petit@datavera.example"
+    },
+    "accountId": "ACC-044",
+    "platform": "web",
+    "page": "/parametres/api",
+    "projectId": null,
+    "text": "Limite de 100 requêtes/minute trop basse pour synchroniser notre ERP (6 000 tâches). Des webhooks éviteraient de tout relire toutes les 10 min.",
+    "rating": null,
+    "status": "read"
+  },
+  {
+    "id": "c-1070",
+    "createdAt": "2026-11-17T18:40:00+01:00",
+    "user": {
+      "name": "Paul Berthelot",
+      "email": "paul@ateliers-berthelot.example"
+    },
+    "accountId": "ACC-036",
+    "platform": "web",
+    "page": "/projets/4402/gantt",
+    "projectId": "4402",
+    "text": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)... avant c'était instantané",
+    "rating": 2,
+    "status": "read"
+  },
+  {
+    "id": "c-1072",
+    "createdAt": "2026-11-18T10:55:00+01:00",
+    "user": {
+      "name": "Léonie Barret",
+      "email": "leonie@atelier-gaia.example"
+    },
+    "accountId": "ACC-031",
+    "platform": "web",
+    "page": "/projets/688/gantt",
+    "projectId": "688",
+    "text": "chouette le nouveau gantt, plus lisible ! mais toujours pas de liens début-début 🙁",
+    "rating": 4,
+    "status": "read"
+  },
+  {
+    "id": "c-1075",
+    "createdAt": "2026-11-20T11:31:00+01:00",
+    "user": {
+      "name": "Nina Rousseau",
+      "email": "nina.rousseau@logikis.example"
+    },
+    "accountId": "ACC-021",
+    "platform": "web",
+    "page": "/charge/equipe",
+    "projectId": null,
+    "text": "la charge par semaine c’est bien mais on peut pas saisir une absence, dommage. Du coup Ahmed apparaît dispo pendant ses congés",
+    "rating": 3,
+    "status": "read"
+  },
+  {
+    "id": "c-1077",
+    "createdAt": "2026-11-21T08:20:00+01:00",
+    "user": {
+      "name": "Yann Le Goff",
+      "email": "yann@boisbrut.example"
+    },
+    "accountId": "ACC-047",
+    "platform": "ios",
+    "page": "app-ios/planning",
+    "projectId": null,
+    "text": "appli inutilisable sur les chantiers en campagne, pas de réseau = rien ne s’affiche. faudrait au moins garder le planning en mémoire",
+    "rating": 2,
+    "status": "read"
+  },
+  {
+    "id": "c-1079",
+    "createdAt": "2026-11-23T07:35:00+01:00",
+    "user": {
+      "name": "Karim Haddadi",
+      "email": "k.haddadi@batisud-renovation.example"
+    },
+    "accountId": "ACC-017",
+    "platform": "web",
+    "page": "/projets/3377/gantt",
+    "projectId": "3377",
+    "text": "Franchement le nouveau planning c'est une catastrophe, ça rame à mort sur nos gros chantiers 😡 remettez l'ancien !!",
+    "rating": 1,
+    "status": "read"
+  },
+  {
+    "id": "c-1082",
+    "createdAt": "2026-11-26T10:12:00+01:00",
+    "user": {
+      "name": "Franck Meunier",
+      "email": "franck.meunier@inoxa.example"
+    },
+    "accountId": "ACC-020",
+    "platform": "web",
+    "page": "/projets/2840/gantt",
+    "projectId": "2840",
+    "text": "toujours très lent même après votre correctif, on a perdu 2h ce matin en revue de planning",
+    "rating": 1,
+    "status": "new"
+  },
+  {
+    "id": "c-1084",
+    "createdAt": "2026-11-26T17:58:00+01:00",
+    "user": {
+      "name": "Sophie Lemaire",
+      "email": "sophie.lemaire@altimance.example"
+    },
+    "accountId": "ACC-007",
+    "platform": "web",
+    "page": "/temps/export",
+    "projectId": null,
+    "text": "Export des temps : on retraite tout dans Excel chaque fin de mois pour facturer, 2 jours de boulot pour notre ADV. Vraiment pénible.",
+    "rating": 2,
+    "status": "new"
+  },
+  {
+    "id": "c-1086",
+    "createdAt": "2026-11-27T08:15:00+01:00",
+    "user": {
+      "name": "Bruno Marceau",
+      "email": "bruno@marceau-receptions.example"
+    },
+    "accountId": "ACC-046",
+    "platform": "web",
+    "page": "/projets/6630/kanban",
+    "projectId": "6630",
+    "text": "Super pratique le kanban pour suivre nos mariages 💐 toute l’équipe s’y est mise",
+    "rating": 5,
+    "status": "new"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "@popilot/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le cœur de POpilot, repris de la V1 (Boussole) : modèles, calculs, contrôles, scores, diff, et l'interface du Store. Pur : tourne dans le navigateur, sous Node et sur Workers.",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}

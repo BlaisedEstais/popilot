@@ -1,0 +1,26 @@
+{
+  "name": "@popilot/ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "La couche IA de la V1, partagée par la V1 (Node) et le Worker de POpilot : une seule porte vers les modèles (runTask, runText, streamTask), rejeu par empreinte, journal des coûts, secours OpenAI. Mêmes empreintes partout, donc mêmes enregistrements.",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "4.0.96",
+    "@ai-sdk/openai": "4.0.108",
+    "@ai-sdk/provider": "4.0.35",
+    "@popilot/core": "workspace:*",
+    "@popilot/ingest": "workspace:*",
+    "ai": "7.0.162",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}

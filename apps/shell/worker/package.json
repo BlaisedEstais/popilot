@@ -1,0 +1,17 @@
+{
+  "name": "@popilot/shell-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le Worker public de la démo POpilot (V2) : la passerelle vers les apps, le monde de chaque visiteur (Durable Object World) et le faux navigateur.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/platform": "workspace:*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "typescript": "7.0.2"
+  }
+}

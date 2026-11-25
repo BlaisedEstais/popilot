@@ -1,0 +1,434 @@
+[
+  {
+    "userId": "USR-003",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-003",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 32
+  },
+  {
+    "userId": "USR-003",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-003",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 28
+  },
+  {
+    "userId": "USR-003",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 18
+  },
+  {
+    "userId": "USR-003",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 10
+  },
+  {
+    "userId": "USR-003",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-003",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 32
+  },
+  {
+    "userId": "USR-004",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-004",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-004",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-004",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-004",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-004",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 14
+  },
+  {
+    "userId": "USR-004",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-004",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-005",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-005",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 38
+  },
+  {
+    "userId": "USR-005",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-005",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-005",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 28
+  },
+  {
+    "userId": "USR-005",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 14
+  },
+  {
+    "userId": "USR-005",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-005",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-006",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 33
+  },
+  {
+    "userId": "USR-006",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 34
+  },
+  {
+    "userId": "USR-006",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 32
+  },
+  {
+    "userId": "USR-006",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-006",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 20
+  },
+  {
+    "userId": "USR-006",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 10
+  },
+  {
+    "userId": "USR-006",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-006",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-007",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 32
+  },
+  {
+    "userId": "USR-007",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-007",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-007",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-007",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 20
+  },
+  {
+    "userId": "USR-007",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 14
+  },
+  {
+    "userId": "USR-007",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-007",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-008",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 34
+  },
+  {
+    "userId": "USR-008",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-008",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 36
+  },
+  {
+    "userId": "USR-008",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-008",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 21
+  },
+  {
+    "userId": "USR-008",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 14
+  },
+  {
+    "userId": "USR-008",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-008",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-009",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-009",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-009",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-009",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-009",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 28
+  },
+  {
+    "userId": "USR-009",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 14
+  },
+  {
+    "userId": "USR-009",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-009",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-010",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 24
+  },
+  {
+    "userId": "USR-010",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 28
+  },
+  {
+    "userId": "USR-010",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-010",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-010",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 14
+  },
+  {
+    "userId": "USR-010",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 7
+  },
+  {
+    "userId": "USR-010",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 28
+  },
+  {
+    "userId": "USR-010",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 30
+  },
+  {
+    "userId": "USR-011",
+    "week": "2026-11-23",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-011",
+    "week": "2026-11-30",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-011",
+    "week": "2026-12-07",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-011",
+    "week": "2026-12-14",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-011",
+    "week": "2026-12-21",
+    "capacityHours": 35,
+    "plannedHours": 28
+  },
+  {
+    "userId": "USR-011",
+    "week": "2026-12-28",
+    "capacityHours": 35,
+    "plannedHours": 14
+  },
+  {
+    "userId": "USR-011",
+    "week": "2027-01-04",
+    "capacityHours": 35,
+    "plannedHours": 35
+  },
+  {
+    "userId": "USR-011",
+    "week": "2027-01-11",
+    "capacityHours": 35,
+    "plannedHours": 35
+  }
+]

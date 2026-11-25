@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "A",
+        "why": "A reprend chantier, mains sales, Xiaomi, 2 comptes Pro, 2 400 € d'ARR et renvoie le hors-ligne à JAL-124 ; B ignore l'ARR et ne relie pas JAL-124."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "A soumet ses valeurs (30 jours, 3 s) à l'équipe ; B affirme sans source « pèse déjà sur le NPS » et ajoute des détails MIUI/HyperOS non sourcés."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "Les scénarios de A ont des résultats mesurables (3 s, message, écran) ; B reste vague (« écran d'accueil », « retenté ») et ses critères non fonctionnels sont peu testables."
+      },
+      {
+        "criterion": "G4",
+        "better": "A",
+        "why": "A reste centrée sur le besoin ; B impose des solutions (Keystore, EncryptedSharedPreferences, intercepteur) et élargit le périmètre au suivi analytics."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare avec JAL-109, JAL-112 et JAL-115 et borne l'investigation ; B justifie ses 5 points par des facteurs sans aucune story de référence."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A a un périmètre et des questions ciblées ; B est discutable aussi, mais doit retirer ses solutions imposées et ses recommandations de communication."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A est fidèle aux retours, n'invente rien, ancre son estimation et relie le hors-ligne à JAL-124. B est solide techniquement mais prescriptive, moins fidèle et sans comparaison d'estimation."
+    }
+  },
+  "meta": {
+    "callId": "c81b24e7-239d-4cbc-aeb3-25e341252600",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.036515,
+    "durationMs": 5857,
+    "tokens": {
+      "input": 5705,
+      "output": 620,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

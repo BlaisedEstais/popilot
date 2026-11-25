@@ -1,0 +1,1157 @@
+[
+  {
+    "week": "2026-09-14",
+    "feature": "kanban",
+    "activeAccounts": 740,
+    "activeUsers": 12036,
+    "events": 273360
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "kanban",
+    "activeAccounts": 731,
+    "activeUsers": 11682,
+    "events": 265320
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "kanban",
+    "activeAccounts": 733,
+    "activeUsers": 11965,
+    "events": 271752
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "kanban",
+    "activeAccounts": 766,
+    "activeUsers": 12758,
+    "events": 289762
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "kanban",
+    "activeAccounts": 787,
+    "activeUsers": 13348,
+    "events": 303162
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "kanban",
+    "activeAccounts": 782,
+    "activeUsers": 13018,
+    "events": 295658
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "kanban",
+    "activeAccounts": 682,
+    "activeUsers": 11716,
+    "events": 266092
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "kanban",
+    "activeAccounts": 772,
+    "activeUsers": 13163,
+    "events": 298959
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "kanban",
+    "activeAccounts": 746,
+    "activeUsers": 12342,
+    "events": 280304
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "kanban",
+    "activeAccounts": 759,
+    "activeUsers": 13123,
+    "events": 298059
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "kanban",
+    "activeAccounts": 642,
+    "activeUsers": 10848,
+    "events": 246377
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "liste",
+    "activeAccounts": 680,
+    "activeUsers": 9042,
+    "events": 122936
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "liste",
+    "activeAccounts": 695,
+    "activeUsers": 9078,
+    "events": 123420
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "liste",
+    "activeAccounts": 678,
+    "activeUsers": 8927,
+    "events": 121363
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "liste",
+    "activeAccounts": 699,
+    "activeUsers": 8953,
+    "events": 121726
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "liste",
+    "activeAccounts": 687,
+    "activeUsers": 9042,
+    "events": 122936
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "liste",
+    "activeAccounts": 689,
+    "activeUsers": 8740,
+    "events": 118822
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "liste",
+    "activeAccounts": 623,
+    "activeUsers": 7954,
+    "events": 108138
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "liste",
+    "activeAccounts": 678,
+    "activeUsers": 8944,
+    "events": 121605
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "liste",
+    "activeAccounts": 652,
+    "activeUsers": 8463,
+    "events": 115065
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "liste",
+    "activeAccounts": 687,
+    "activeUsers": 8811,
+    "events": 119790
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "liste",
+    "activeAccounts": 565,
+    "activeUsers": 7276,
+    "events": 98922
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "gantt",
+    "activeAccounts": 400,
+    "activeUsers": 6107,
+    "events": 47863
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "gantt",
+    "activeAccounts": 408,
+    "activeUsers": 6212,
+    "events": 48682
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "gantt",
+    "activeAccounts": 402,
+    "activeUsers": 6119,
+    "events": 47959
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "gantt",
+    "activeAccounts": 398,
+    "activeUsers": 6150,
+    "events": 48200
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "gantt",
+    "activeAccounts": 407,
+    "activeUsers": 6168,
+    "events": 48345
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "gantt",
+    "activeAccounts": 404,
+    "activeUsers": 6076,
+    "events": 47622
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "gantt",
+    "activeAccounts": 357,
+    "activeUsers": 5568,
+    "events": 43640
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "gantt",
+    "activeAccounts": 403,
+    "activeUsers": 6242,
+    "events": 48923
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "gantt",
+    "activeAccounts": 382,
+    "activeUsers": 5895,
+    "events": 46202
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "gantt",
+    "activeAccounts": 394,
+    "activeUsers": 5613,
+    "events": 43994
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "gantt",
+    "activeAccounts": 313,
+    "activeUsers": 4478,
+    "events": 35094
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "temps",
+    "activeAccounts": 507,
+    "activeUsers": 9588,
+    "events": 216240
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "temps",
+    "activeAccounts": 506,
+    "activeUsers": 9306,
+    "events": 209880
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "temps",
+    "activeAccounts": 513,
+    "activeUsers": 9475,
+    "events": 213696
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "temps",
+    "activeAccounts": 511,
+    "activeUsers": 9522,
+    "events": 214756
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "temps",
+    "activeAccounts": 518,
+    "activeUsers": 9287,
+    "events": 209456
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "temps",
+    "activeAccounts": 508,
+    "activeUsers": 9532,
+    "events": 214968
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "temps",
+    "activeAccounts": 462,
+    "activeUsers": 8629,
+    "events": 194616
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "temps",
+    "activeAccounts": 518,
+    "activeUsers": 9221,
+    "events": 207972
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "temps",
+    "activeAccounts": 483,
+    "activeUsers": 9082,
+    "events": 204824
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "temps",
+    "activeAccounts": 519,
+    "activeUsers": 9550,
+    "events": 215392
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "temps",
+    "activeAccounts": 428,
+    "activeUsers": 7831,
+    "events": 176621
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "charge",
+    "activeAccounts": 120,
+    "activeUsers": 1492,
+    "events": 9878
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "charge",
+    "activeAccounts": 120,
+    "activeUsers": 1471,
+    "events": 9741
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "charge",
+    "activeAccounts": 116,
+    "activeUsers": 1467,
+    "events": 9712
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "charge",
+    "activeAccounts": 119,
+    "activeUsers": 1507,
+    "events": 9976
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "charge",
+    "activeAccounts": 119,
+    "activeUsers": 1501,
+    "events": 9937
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "charge",
+    "activeAccounts": 120,
+    "activeUsers": 1493,
+    "events": 9888
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "charge",
+    "activeAccounts": 108,
+    "activeUsers": 1335,
+    "events": 8838
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "charge",
+    "activeAccounts": 120,
+    "activeUsers": 1470,
+    "events": 9731
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "charge",
+    "activeAccounts": 111,
+    "activeUsers": 1407,
+    "events": 9319
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "charge",
+    "activeAccounts": 120,
+    "activeUsers": 1495,
+    "events": 9898
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "charge",
+    "activeAccounts": 96,
+    "activeUsers": 1215,
+    "events": 8044
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "rapports",
+    "activeAccounts": 330,
+    "activeUsers": 3270,
+    "events": 21207
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "rapports",
+    "activeAccounts": 325,
+    "activeUsers": 3280,
+    "events": 21272
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "rapports",
+    "activeAccounts": 333,
+    "activeUsers": 3267,
+    "events": 21186
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "rapports",
+    "activeAccounts": 332,
+    "activeUsers": 3287,
+    "events": 21314
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "rapports",
+    "activeAccounts": 337,
+    "activeUsers": 3270,
+    "events": 21207
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "rapports",
+    "activeAccounts": 327,
+    "activeUsers": 3247,
+    "events": 21058
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "rapports",
+    "activeAccounts": 299,
+    "activeUsers": 2917,
+    "events": 18913
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "rapports",
+    "activeAccounts": 336,
+    "activeUsers": 3303,
+    "events": 21421
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "rapports",
+    "activeAccounts": 312,
+    "activeUsers": 3198,
+    "events": 20737
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "rapports",
+    "activeAccounts": 327,
+    "activeUsers": 3326,
+    "events": 21571
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "rapports",
+    "activeAccounts": 275,
+    "activeUsers": 2728,
+    "events": 17688
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "mobile",
+    "activeAccounts": 291,
+    "activeUsers": 3871,
+    "events": 59780
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "mobile",
+    "activeAccounts": 288,
+    "activeUsers": 3962,
+    "events": 61183
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "mobile",
+    "activeAccounts": 284,
+    "activeUsers": 3993,
+    "events": 61671
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "mobile",
+    "activeAccounts": 290,
+    "activeUsers": 3962,
+    "events": 61183
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "mobile",
+    "activeAccounts": 291,
+    "activeUsers": 3997,
+    "events": 61732
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "mobile",
+    "activeAccounts": 286,
+    "activeUsers": 4102,
+    "events": 63345
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "mobile",
+    "activeAccounts": 257,
+    "activeUsers": 3684,
+    "events": 56896
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "mobile",
+    "activeAccounts": 294,
+    "activeUsers": 4073,
+    "events": 62897
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "mobile",
+    "activeAccounts": 273,
+    "activeUsers": 3905,
+    "events": 60300
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "mobile",
+    "activeAccounts": 291,
+    "activeUsers": 4230,
+    "events": 65331
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "mobile",
+    "activeAccounts": 240,
+    "activeUsers": 3343,
+    "events": 51628
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "invites",
+    "activeAccounts": 202,
+    "activeUsers": 1336,
+    "events": 7326
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "invites",
+    "activeAccounts": 205,
+    "activeUsers": 1369,
+    "events": 7504
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "invites",
+    "activeAccounts": 202,
+    "activeUsers": 1373,
+    "events": 7526
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "invites",
+    "activeAccounts": 200,
+    "activeUsers": 1359,
+    "events": 7452
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "invites",
+    "activeAccounts": 207,
+    "activeUsers": 1346,
+    "events": 7378
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "invites",
+    "activeAccounts": 205,
+    "activeUsers": 1355,
+    "events": 7430
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "invites",
+    "activeAccounts": 186,
+    "activeUsers": 1198,
+    "events": 6567
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "invites",
+    "activeAccounts": 206,
+    "activeUsers": 1345,
+    "events": 7370
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "invites",
+    "activeAccounts": 190,
+    "activeUsers": 1284,
+    "events": 7037
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "invites",
+    "activeAccounts": 201,
+    "activeUsers": 1351,
+    "events": 7407
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "invites",
+    "activeAccounts": 170,
+    "activeUsers": 1096,
+    "events": 6007
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "slack",
+    "activeAccounts": 0,
+    "activeUsers": 0,
+    "events": 0
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "slack",
+    "activeAccounts": 0,
+    "activeUsers": 0,
+    "events": 0
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "slack",
+    "activeAccounts": 4,
+    "activeUsers": 68,
+    "events": 4600
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "slack",
+    "activeAccounts": 14,
+    "activeUsers": 238,
+    "events": 16100
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "slack",
+    "activeAccounts": 23,
+    "activeUsers": 391,
+    "events": 26450
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "slack",
+    "activeAccounts": 31,
+    "activeUsers": 527,
+    "events": 35650
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "slack",
+    "activeAccounts": 38,
+    "activeUsers": 646,
+    "events": 43700
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "slack",
+    "activeAccounts": 44,
+    "activeUsers": 748,
+    "events": 50600
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "slack",
+    "activeAccounts": 50,
+    "activeUsers": 850,
+    "events": 57500
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "slack",
+    "activeAccounts": 56,
+    "activeUsers": 952,
+    "events": 64400
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "slack",
+    "activeAccounts": 61,
+    "activeUsers": 1037,
+    "events": 70150
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "import",
+    "activeAccounts": 97,
+    "activeUsers": 142,
+    "events": 417
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "import",
+    "activeAccounts": 96,
+    "activeUsers": 143,
+    "events": 418
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "import",
+    "activeAccounts": 95,
+    "activeUsers": 143,
+    "events": 418
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "import",
+    "activeAccounts": 98,
+    "activeUsers": 143,
+    "events": 418
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "import",
+    "activeAccounts": 96,
+    "activeUsers": 138,
+    "events": 404
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "import",
+    "activeAccounts": 95,
+    "activeUsers": 140,
+    "events": 410
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "import",
+    "activeAccounts": 85,
+    "activeUsers": 126,
+    "events": 369
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "import",
+    "activeAccounts": 97,
+    "activeUsers": 141,
+    "events": 414
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "import",
+    "activeAccounts": 91,
+    "activeUsers": 130,
+    "events": 382
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "import",
+    "activeAccounts": 97,
+    "activeUsers": 140,
+    "events": 411
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "import",
+    "activeAccounts": 78,
+    "activeUsers": 115,
+    "events": 336
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "export",
+    "activeAccounts": 260,
+    "activeUsers": 601,
+    "events": 2906
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "export",
+    "activeAccounts": 262,
+    "activeUsers": 601,
+    "events": 2906
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "export",
+    "activeAccounts": 261,
+    "activeUsers": 1018,
+    "events": 4925
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "export",
+    "activeAccounts": 260,
+    "activeUsers": 615,
+    "events": 2977
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "export",
+    "activeAccounts": 259,
+    "activeUsers": 613,
+    "events": 2965
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "export",
+    "activeAccounts": 258,
+    "activeUsers": 620,
+    "events": 2997
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "export",
+    "activeAccounts": 239,
+    "activeUsers": 951,
+    "events": 4599
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "export",
+    "activeAccounts": 262,
+    "activeUsers": 611,
+    "events": 2953
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "export",
+    "activeAccounts": 246,
+    "activeUsers": 570,
+    "events": 2755
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "export",
+    "activeAccounts": 265,
+    "activeUsers": 600,
+    "events": 2900
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "export",
+    "activeAccounts": 216,
+    "activeUsers": 833,
+    "events": 4030
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "api",
+    "activeAccounts": 42,
+    "activeUsers": 57,
+    "events": 1363440
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "api",
+    "activeAccounts": 41,
+    "activeUsers": 59,
+    "events": 1393800
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "api",
+    "activeAccounts": 41,
+    "activeUsers": 59,
+    "events": 1395180
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "api",
+    "activeAccounts": 41,
+    "activeUsers": 59,
+    "events": 1404840
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "api",
+    "activeAccounts": 41,
+    "activeUsers": 59,
+    "events": 1397940
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "api",
+    "activeAccounts": 41,
+    "activeUsers": 58,
+    "events": 1380000
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "api",
+    "activeAccounts": 37,
+    "activeUsers": 53,
+    "events": 1265598
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "api",
+    "activeAccounts": 42,
+    "activeUsers": 59,
+    "events": 1392420
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "api",
+    "activeAccounts": 39,
+    "activeUsers": 56,
+    "events": 1334598
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "api",
+    "activeAccounts": 40,
+    "activeUsers": 59,
+    "events": 1396560
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "api",
+    "activeAccounts": 34,
+    "activeUsers": 48,
+    "events": 1139521
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "recherche",
+    "activeAccounts": 624,
+    "activeUsers": 6173,
+    "events": 52422
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "recherche",
+    "activeAccounts": 617,
+    "activeUsers": 6039,
+    "events": 51282
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "recherche",
+    "activeAccounts": 609,
+    "activeUsers": 6063,
+    "events": 51489
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "recherche",
+    "activeAccounts": 616,
+    "activeUsers": 6008,
+    "events": 51023
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "recherche",
+    "activeAccounts": 616,
+    "activeUsers": 6045,
+    "events": 51334
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "recherche",
+    "activeAccounts": 610,
+    "activeUsers": 5978,
+    "events": 50764
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "recherche",
+    "activeAccounts": 550,
+    "activeUsers": 5550,
+    "events": 47133
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "recherche",
+    "activeAccounts": 618,
+    "activeUsers": 6027,
+    "events": 51178
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "recherche",
+    "activeAccounts": 590,
+    "activeUsers": 5685,
+    "events": 48275
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "recherche",
+    "activeAccounts": 624,
+    "activeUsers": 5978,
+    "events": 50764
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "recherche",
+    "activeAccounts": 494,
+    "activeUsers": 4907,
+    "events": 41669
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "notifications",
+    "activeAccounts": 861,
+    "activeUsers": 15018,
+    "events": 1442480
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "notifications",
+    "activeAccounts": 881,
+    "activeUsers": 14987,
+    "events": 1439560
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "notifications",
+    "activeAccounts": 882,
+    "activeUsers": 14896,
+    "events": 1430800
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "notifications",
+    "activeAccounts": 862,
+    "activeUsers": 15398,
+    "events": 1478980
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "notifications",
+    "activeAccounts": 857,
+    "activeUsers": 14957,
+    "events": 1436640
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "notifications",
+    "activeAccounts": 883,
+    "activeUsers": 15246,
+    "events": 1464380
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "notifications",
+    "activeAccounts": 793,
+    "activeUsers": 13488,
+    "events": 1295604
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "notifications",
+    "activeAccounts": 874,
+    "activeUsers": 15094,
+    "events": 1449780
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "notifications",
+    "activeAccounts": 816,
+    "activeUsers": 14296,
+    "events": 1373130
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "notifications",
+    "activeAccounts": 870,
+    "activeUsers": 15428,
+    "events": 1481900
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "notifications",
+    "activeAccounts": 714,
+    "activeUsers": 12476,
+    "events": 1198397
+  },
+  {
+    "week": "2026-09-14",
+    "feature": "ia",
+    "activeAccounts": 58,
+    "activeUsers": 411,
+    "events": 2154
+  },
+  {
+    "week": "2026-09-21",
+    "feature": "ia",
+    "activeAccounts": 58,
+    "activeUsers": 429,
+    "events": 2248
+  },
+  {
+    "week": "2026-09-28",
+    "feature": "ia",
+    "activeAccounts": 57,
+    "activeUsers": 427,
+    "events": 2238
+  },
+  {
+    "week": "2026-10-05",
+    "feature": "ia",
+    "activeAccounts": 59,
+    "activeUsers": 438,
+    "events": 2299
+  },
+  {
+    "week": "2026-10-12",
+    "feature": "ia",
+    "activeAccounts": 57,
+    "activeUsers": 461,
+    "events": 2415
+  },
+  {
+    "week": "2026-10-19",
+    "feature": "ia",
+    "activeAccounts": 59,
+    "activeUsers": 465,
+    "events": 2440
+  },
+  {
+    "week": "2026-10-26",
+    "feature": "ia",
+    "activeAccounts": 52,
+    "activeUsers": 427,
+    "events": 2238
+  },
+  {
+    "week": "2026-11-02",
+    "feature": "ia",
+    "activeAccounts": 57,
+    "activeUsers": 500,
+    "events": 2622
+  },
+  {
+    "week": "2026-11-09",
+    "feature": "ia",
+    "activeAccounts": 54,
+    "activeUsers": 475,
+    "events": 2492
+  },
+  {
+    "week": "2026-11-16",
+    "feature": "ia",
+    "activeAccounts": 57,
+    "activeUsers": 519,
+    "events": 2720
+  },
+  {
+    "week": "2026-11-23",
+    "feature": "ia",
+    "activeAccounts": 48,
+    "activeUsers": 439,
+    "events": 2301
+  }
+]

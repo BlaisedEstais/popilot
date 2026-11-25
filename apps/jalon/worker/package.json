@@ -1,0 +1,21 @@
+{
+  "name": "@popilot/jalon-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le Worker de Jalon, le SaaS de gestion de projet de la startup cliente (V2) : son API (projets, planning, tâches, réglages, fonctions IA), sa base par monde (Durable Object JalonWorld), son flux de changements et son MCP ; il sert aussi le front (apps/jalon).",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/platform": "workspace:*",
+    "@popilot/tool-kit": "workspace:*",
+    "@popilot/worker-kit": "workspace:*",
+    "@popilot/world-data": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "typescript": "7.0.2"
+  }
+}

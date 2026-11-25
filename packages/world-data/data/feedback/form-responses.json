@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rep-004",
+    "formId": "FRM-IDEE",
+    "submittedAt": "2026-09-28T09:15:00+02:00",
+    "user": {
+      "name": "Paul Ngata",
+      "email": "p.ngata@fondation-lumen.example"
+    },
+    "accountId": "ACC-013",
+    "answers": {
+      "title": "Un seul mail par jour",
+      "description": "Recevoir un résumé quotidien des notifications plutôt qu’un mail par commentaire.",
+      "importance": "pratique"
+    }
+  },
+  {
+    "id": "rep-001",
+    "formId": "FRM-IDEE",
+    "submittedAt": "2026-10-14T16:20:00+02:00",
+    "user": {
+      "name": "Jade Lemoine",
+      "email": "jade@brindille.example"
+    },
+    "accountId": "ACC-023",
+    "answers": {
+      "title": "Un lien de suivi pour nos clients",
+      "description": "Pouvoir générer un lien en lecture seule par projet, sans compte, pour que nos clients voient où en est leur site sans nous appeler.",
+      "importance": "important"
+    }
+  },
+  {
+    "id": "rep-002",
+    "formId": "FRM-IDEE",
+    "submittedAt": "2026-11-03T12:10:00+01:00",
+    "user": {
+      "name": "Julie Marchand",
+      "email": "julie.marchand@ellipse-rh.example"
+    },
+    "accountId": "ACC-018",
+    "answers": {
+      "title": "Temps partiels dans la vue Charge",
+      "description": "Pouvoir indiquer qu’une consultante travaille à 80 % (4 jours sur 5) pour que la vue Charge calcule la bonne capacité.",
+      "importance": "indispensable"
+    }
+  },
+  {
+    "id": "rep-003",
+    "formId": "FRM-IDEE",
+    "submittedAt": "2026-11-19T10:40:00+01:00",
+    "user": {
+      "name": "Maxime Girard",
+      "email": "maxime@codalis.example"
+    },
+    "accountId": "ACC-032",
+    "answers": {
+      "title": "Tâches récurrentes",
+      "description": "Créer une tâche qui revient toute seule chaque lundi (mise à jour des dépendances) ou chaque mois (revue de sécurité).",
+      "importance": "important"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+// The Worker of Jalon's product analytics (P1): private (no public address), reached through the
+// shell's gateway under /analytics/ and by POpilot's service binding (docs/v2/architecture.md).
+// Read only, in memory: no Durable Object. Deploy with `scripts/lourd.sh pnpm v2:deploy --only=analytics`.
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "popilot-analytics",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false }
+  },
+  // The front (apps/analytics, Vite, base /analytics/); the Worker runs first to serve the page in its world.
+  // Built before each `wrangler deploy` (and its `--dry-run` in the CI) and at the start of `wrangler dev`.
+  // No `cwd`: wrangler takes it from where it runs, not from this file (read in its source, 23/11);
+  // pnpm finds the workspace from any folder of the repository. `watch_dir` is from this file.
+  "build": {
+    "command": "pnpm --filter @popilot/analytics build",
+    "watch_dir": "../src"
+  },
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "single-page-application"
+  }
+}

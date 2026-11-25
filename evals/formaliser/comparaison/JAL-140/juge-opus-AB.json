@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "egalite",
+        "why": "A et B reprennent les trois retours : 34 projets d’Horizon Syndic, doublon Slack de Pixelune, mail quotidien de Pollen RP, sans déformation notable."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "B présente 8 h et le fuseau comme règle actée (RG3) et suppose un Slack personnel ; A soumet l’heure de 8 h à l’équipe en question ouverte."
+      },
+      {
+        "criterion": "G3",
+        "better": "egalite",
+        "why": "B empile deux actions dans « Désactiver un projet » et a un scénario vague (« des événements ») ; A a un scénario d’erreur au résultat peu cadré."
+      },
+      {
+        "criterion": "G4",
+        "better": "A",
+        "why": "A découpe en trois tranches livrables seules ; B impose un mode Slack individuel par utilisateur, une solution non vérifiée avec l’intégration existante JAL-127."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare à JAL-115, JAL-131 et JAL-127 avec des facteurs explicites ; B n’utilise aucune ancre et propose un découpage incohérent (5 + 3 à 5)."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A borne clairement le périmètre (hors périmètre, dépendance JAL-127, cas limites) ; B laisse flou le rapport entre Slack personnel et canal projet."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A est fidèle aux retours, justifie ses 8 points par les stories de référence et propose un découpage cohérent. B est riche mais impose des choix non validés et une estimation sans ancre."
+    }
+  },
+  "meta": {
+    "callId": "def417d3-3bba-46ca-8e08-6274377cc11a",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.040771,
+    "durationMs": 6712,
+    "tokens": {
+      "input": 6959,
+      "output": 582,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

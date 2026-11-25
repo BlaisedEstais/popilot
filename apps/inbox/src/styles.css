@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@popilot/ui/theme.css";
+
+/* The app's sources and the source tools' shared pieces. */
+@source "./";
+@source "../../../packages/tool-kit/src";
+
+html,
+body,
+#root {
+  height: 100%;
+}

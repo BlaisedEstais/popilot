@@ -1,0 +1,2342 @@
+[
+  {
+    "accountId": "ACC-001",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 64,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-002",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 12,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR", "en-GB"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-003",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "required",
+      "passwordMinLength": 12,
+      "sessionDays": 7,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 3,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-004",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-005",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "required",
+      "passwordMinLength": 12,
+      "sessionDays": 7,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 4,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-006",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "required",
+      "passwordMinLength": 12,
+      "sessionDays": 7,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 2,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-007",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 4,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-008",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-009",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 5,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-010",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 5,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-011",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 5,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-012",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 9,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-013",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 3,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-014",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 3,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-015",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 4,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-016",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 14,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-017",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 7,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-018",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 4,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-019",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 4,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-020",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 3,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-021",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": true,
+      "available": true
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": false,
+      "count": 4,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 2,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-022",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-023",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-024",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-025",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-026",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-027",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-028",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-029",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-030",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-031",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 3,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-032",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 2,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-033",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-034",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-035",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 2,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-036",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-037",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-038",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-039",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-040",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-041",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-042",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-043",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-044",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": true,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": true,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 2,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-045",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-046",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-047",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "v2",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": true,
+      "countsAsSeat": true,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": true,
+      "msProjectImport": true,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-048",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "not_included",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": false,
+      "countsAsSeat": false,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": false,
+      "msProjectImport": false,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-049",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "not_included",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": false,
+      "countsAsSeat": false,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": false,
+      "msProjectImport": false,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-051",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "not_included",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": false,
+      "countsAsSeat": false,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": false,
+      "msProjectImport": false,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-052",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "not_included",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": false,
+      "countsAsSeat": false,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": false,
+      "msProjectImport": false,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  },
+  {
+    "accountId": "ACC-053",
+    "security": {
+      "sso": "not_available",
+      "twoFactor": "optional",
+      "passwordMinLength": 10,
+      "sessionDays": 30,
+      "auditLog": "not_available"
+    },
+    "ai": {
+      "enabled": false,
+      "available": false
+    },
+    "gantt": {
+      "engine": "not_included",
+      "legacyEngineAvailable": false
+    },
+    "guests": {
+      "enabled": false,
+      "countsAsSeat": false,
+      "count": 0,
+      "seeTimeTracking": true,
+      "seeMemberList": true
+    },
+    "notifications": {
+      "email": "per_event",
+      "perProjectSettings": "not_available",
+      "dailyDigest": "not_available",
+      "slackConnected": false,
+      "teams": "not_available"
+    },
+    "integrations": {
+      "slack": false,
+      "googleDrive": false,
+      "msProjectImport": false,
+      "webhooks": "not_available"
+    },
+    "api": {
+      "activeTokens": 0,
+      "rateLimitPerMinute": 100,
+      "tokenValidityMonths": 12
+    },
+    "locales": ["fr-FR"],
+    "fileSizeLimitMB": 25
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "PRO-01",
+    "name": "Mutuelle Varenne",
+    "plan": "enterprise",
+    "seats": 600,
+    "potentialArrEUR": 195840,
+    "stage": "Proposition envoyée, bloquée au questionnaire sécurité",
+    "domain": "mutuelle-varenne.example",
+    "salesOwnerId": "EMP-05",
+    "city": "Nantes",
+    "competitor": null,
+    "decisionDate": "2027-01-15",
+    "nextStep": "Répondre au questionnaire sécurité (SSO SAML et journal d’audit exportable, exigence DORA)",
+    "blockers": ["SSO SAML via Entra ID", "Journal d’audit exportable"],
+    "contacts": [
+      {
+        "name": "Patrice Lenoir",
+        "email": "patrice.lenoir@mutuelle-varenne.example",
+        "role": "DSI",
+        "flags": ["decideur"]
+      },
+      {
+        "name": "Aïcha Benamar",
+        "email": "aicha.benamar@mutuelle-varenne.example",
+        "role": "RSSI",
+        "flags": ["decideur"]
+      }
+    ]
+  },
+  {
+    "id": "PRO-02",
+    "name": "Groupe Teknéo",
+    "plan": "enterprise",
+    "seats": 250,
+    "potentialArrEUR": 81600,
+    "stage": "Démo faite, en comparaison avec Wrike",
+    "domain": "tekneo.example",
+    "salesOwnerId": "EMP-05",
+    "city": "Grenoble",
+    "competitor": "Wrike",
+    "decisionDate": "2026-12-15",
+    "nextStep": "Donner une date pour le SSO avant la décision de mi-décembre",
+    "blockers": ["SSO", "Provisionnement SCIM (Wrike l’a)"],
+    "contacts": [
+      {
+        "name": "Grégoire Faure",
+        "email": "gregoire.faure@tekneo.example",
+        "role": "Directeur PMO groupe",
+        "flags": ["sponsor"]
+      },
+      {
+        "name": "Sylvain Marchal",
+        "email": "sylvain.marchal@tekneo.example",
+        "role": "DSI",
+        "flags": ["decideur"]
+      }
+    ]
+  },
+  {
+    "id": "PRO-03",
+    "name": "Ingéplan",
+    "plan": "business",
+    "seats": 120,
+    "potentialArrEUR": 28800,
+    "stage": "Essai gratuit en cours (jusqu'au 04/12/2026)",
+    "domain": "ingeplan.example",
+    "salesOwnerId": "EMP-06",
+    "city": "Angers",
+    "competitor": "MS Project",
+    "decisionDate": "2026-12-04",
+    "nextStep": "Montrer un partage en lecture seule des plannings avant la fin de l’essai",
+    "blockers": [
+      "Partager les plannings avec les maîtres d’ouvrage en lecture seule (lien ou PDF propre)"
+    ],
+    "contacts": [
+      {
+        "name": "Damien Verdier",
+        "email": "damien.verdier@ingeplan.example",
+        "role": "Directeur technique",
+        "flags": ["decideur"]
+      }
+    ]
+  },
+  {
+    "id": "PRO-04",
+    "name": "Ville de Saint-Clarens",
+    "plan": "enterprise",
+    "seats": 180,
+    "potentialArrEUR": 55296,
+    "stage": "Appel d'offres : réponse à rendre le 11/12/2026",
+    "domain": "saint-clarens.example",
+    "salesOwnerId": "EMP-05",
+    "city": "Saint-Clarens",
+    "competitor": null,
+    "decisionDate": "2026-12-11",
+    "nextStep": "Rendre la réponse à l’appel d’offres le 11/12/2026",
+    "blockers": ["Journal d’audit exigé", "Authentification SAML via l’annuaire de la ville"],
+    "contacts": [
+      {
+        "name": "Service de la commande publique",
+        "email": "marches@saint-clarens.example",
+        "role": "Acheteur public",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "id": "PRO-05",
+    "name": "Navéo Logistique",
+    "plan": "enterprise",
+    "seats": 750,
+    "potentialArrEUR": 244800,
+    "stage": "Premier rendez-vous le 26/11/2026",
+    "domain": "naveo-logistique.example",
+    "salesOwnerId": "EMP-05",
+    "city": "Le Havre",
+    "competitor": null,
+    "decisionDate": "2027-02-15",
+    "nextStep": "Être invité à l’appel d’offres de février",
+    "blockers": [
+      "SSO SAML (Okta), politique groupe « no SSO, no app »",
+      "Journaux de connexion pour le RSSI"
+    ],
+    "contacts": [
+      {
+        "name": "Olivia Strub",
+        "email": "olivia.strub@naveo-logistique.example",
+        "role": "DSI",
+        "flags": ["decideur"]
+      },
+      {
+        "name": "Mehdi Allaoui",
+        "email": "mehdi.allaoui@naveo-logistique.example",
+        "role": "Directeur des opérations",
+        "flags": ["sponsor"]
+      }
+    ]
+  }
+]

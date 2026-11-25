@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "description": "Données personnelles à masquer, relevées à la main dans 29 éléments de data/demo (texte de l'auteur et objet ; l'historique cité n'est pas envoyé au modèle). « pii » : ce qui ne doit plus apparaître dans le texte masqué ; « keep » : ce qui doit rester (noms d'entreprises, de produits, de lieux, références), pour mesurer le sur-masquage. Relevé par le chantier Comprendre le 18/11/2026 en lisant les textes bruts, avant d'avoir regardé la sortie du masquage.",
+  "items": [
+    {
+      "channel": "email",
+      "sourceId": "mail-001.eml",
+      "pii": [["person", "Sarah"], ["person", "Karim Belkacem"], ["phone", "04 65 71 23 18"]],
+      "keep": ["Hestia Retail", "Microsoft 365", "Teams"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-002.eml",
+      "pii": [["person", "Margaux Lefèvre"], ["phone", "01 99 00 41 27"]],
+      "keep": ["Atelier Novembre", "PowerPoint"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-004.eml",
+      "pii": [["person", "Yann"], ["phone", "06 39 98 07 45"]],
+      "keep": ["Bois Brut Charpente", "orange.fr", "iPhone"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-005.eml",
+      "pii": [["vat", "FR41512345678"]],
+      "keep": ["Imprimerie Vasseur", "F-2026-09-1187"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-006.eml",
+      "pii": [["person", "Julien"], ["person", "Laurent Ferrand"], ["phone", "01 99 00 72 64"]],
+      "keep": ["Keralis Assurances", "Entra ID", "SAML 2.0"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-007.eml",
+      "pii": [
+        ["person", "Mathieu Roche"],
+        ["email", "mathieu.roche@nereis-ingenierie.example"],
+        ["person", "Pauline Garcia"]
+      ],
+      "keep": ["pôle Énergie"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-012.eml",
+      "pii": [["person", "Antoine Lacroix"], ["phone", "06 39 98 12 77"]],
+      "keep": ["Sefora Événements"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-014.eml",
+      "pii": [["person", "Franck Meunier"], ["phone", "02 61 91 30 54"]],
+      "keep": ["Inoxa Process", "MS Project"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-016.eml",
+      "pii": [["person", "Nadia"]],
+      "keep": ["jalons intermédiaires"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-017.eml",
+      "pii": [["person", "Thomas"], ["person", "Olivier Perrin"]],
+      "keep": ["Domotiq Services"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-018.eml",
+      "pii": [["person", "Maxime"]],
+      "keep": ["Codalis", "Slack", "Teams"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-019.eml",
+      "pii": [["person", "Sarah"], ["person", "Mathieu Roche"], ["phone", "05 36 49 18 92"]],
+      "keep": ["Lucca", "Néréis Ingénierie"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-022.eml",
+      "pii": [["person", "Sarah"], ["person", "Céline Fabre"], ["phone", "02 61 91 77 08"]],
+      "keep": ["Métropole de Lorvennes"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-024.eml",
+      "pii": [["person", "Stéphane Morin"]],
+      "keep": ["Hestia Retail", "Entra ID"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-027.eml",
+      "pii": [["person", "Julien"], ["person", "Laurent Ferrand"]],
+      "keep": ["SSO", "Jalon"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-028.eml",
+      "pii": [
+        ["iban", "FR76 1234 5678 9012 3456 7890 104"],
+        ["person", "Sandrine Berthelot"],
+        ["phone", "02 61 91 45 03"]
+      ],
+      "keep": ["SARL Ateliers Berthelot", "Gérante - Ateliers Berthelot"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-029.eml",
+      "pii": [["person", "Thomas"], ["person", "Vincent Carrel"], ["phone", "01 99 00 58 31"]],
+      "keep": ["Monday", "Furious", "Altimance"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-030.eml",
+      "pii": [
+        ["person", "Camille"],
+        ["person", "Thomas"],
+        ["person", "Didier Masson"],
+        ["email", "d.masson@ferrovia-maintenance.example"],
+        ["person", "Thomas Nguyen"],
+        ["email", "thomas.nguyen@jalon.example"]
+      ],
+      "keep": ["Ferrovia Maintenance", "Responsable maintenance"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-031.eml",
+      "pii": [["person", "Sarah"], ["person", "Nathalie Brun"], ["phone", "04 65 71 90 12"]],
+      "keep": ["Groupe Ardanel"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-032.eml",
+      "pii": [["person", "Élise Chauvin"], ["phone", "05 36 49 61 20"]],
+      "keep": ["Communauté de communes des Trois Vallons"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-033.eml",
+      "pii": [["person", "Vidal"], ["person", "Régis Fontanel"]],
+      "keep": ["Fontanel Ingénierie", "MS Project"]
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-036.eml",
+      "pii": [["person", "Philippe Delorme"], ["phone", "04 65 71 00 01"]],
+      "keep": ["Groupe Ardanel", "MS Project"]
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48110",
+      "pii": [],
+      "keep": ["Service achats - Groupe Ardanel", "PO-2026-3312", "Grenoble"]
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48133",
+      "pii": [["person", "Sophie Lemaire"]],
+      "keep": ["Altimance"]
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48219",
+      "pii": [["person", "Leroy"], ["address", "12 rue des Lilas"], ["person", "Stéphanie Royer"]],
+      "keep": ["Rénov'Habitat"]
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48228",
+      "pii": [["person", "Arnaud Petit"]],
+      "keep": ["Datavera", "Microsoft Teams"]
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48262",
+      "pii": [["person", "James Whitfield"]],
+      "keep": ["Solvane Industries UK", "Coventry"]
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48278",
+      "pii": [["person", "Franck Dubreuil"]],
+      "keep": ["assemblées générales"]
+    },
+    {
+      "channel": "sales_note",
+      "sourceId": "note-02",
+      "pii": [["person", "L. Ferrand"]],
+      "keep": ["Keralis", "Entra ID"]
+    }
+  ]
+}

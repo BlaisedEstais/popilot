@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "BA",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "egalite",
+        "why": "A et B reprennent Ferrovia (CR perdus, 70 sièges), Domotiq (40 techniciens, condition), chaufferies, planning ; A cite Thermique Ouest, B cite l'ARR exact."
+      },
+      {
+        "criterion": "G2",
+        "better": "B",
+        "why": "A affirme « 2 mois », « dégradent le NPS » et invente 72 h sans les soumettre ; B soumet explicitement 24 h, 14 jours, 60 secondes à l'équipe."
+      },
+      {
+        "criterion": "G3",
+        "better": "B",
+        "why": "B fixe des seuils mesurables (60 s, 14 jours) et un résultat de conflit précis ; A garde « immédiatement », « fusionner » et des actions doubles."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "A est une epic de 35-40 points ; B découpe en trois tranches livrables seules, dont la consultation, sans imposer une solution."
+      },
+      {
+        "criterion": "G5",
+        "better": "B",
+        "why": "B compare explicitement à JAL-127, JAL-131, JAL-121 et JAL-115 ; A donne des points par tranche sans aucune référence aux ancres de l'équipe."
+      },
+      {
+        "criterion": "G6",
+        "better": "B",
+        "why": "B nomme la dépendance JAL-151 et pose les bonnes questions (règle de conflit, CR comme commentaire) ; A demande un spike et reste une epic."
+      }
+    ],
+    "overall": {
+      "better": "B",
+      "why": "B est découpée, estimée par comparaison aux ancres et soumet ses valeurs à l'équipe. A est riche mais reste une epic avec des seuils non validés et non mesurables."
+    }
+  },
+  "meta": {
+    "callId": "bc7e2ce1-d9f5-4dd6-bf6c-ad263687f322",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.049999,
+    "durationMs": 5616,
+    "tokens": {
+      "input": 9296,
+      "output": 576,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

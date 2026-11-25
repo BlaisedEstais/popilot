@@ -1,0 +1,14 @@
+// The demo's short address, https://popilot.pages.dev (docs/v2/architecture.md § 14): a Pages
+// project whose only code, `dist/_worker.js` (advanced mode), hands every request to the gateway,
+// Worker `popilot`. Its source is `../worker/src/pages-proxy.ts`; `scripts/v2/deploy.ts` writes
+// `dist/_worker.js` from it, then runs `wrangler pages deploy` in this folder (after the gateway).
+// No account_id: wrangler uses the account of `wrangler login`.
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "popilot",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-11-01",
+  "send_metrics": false,
+  // The gateway, the demo's one entrance (the same Worker as popilot.btdestais-615.workers.dev).
+  "services": [{ "binding": "GATEWAY", "service": "popilot" }]
+}

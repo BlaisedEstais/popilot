@@ -1,0 +1,32 @@
+[
+  {
+    "channel": "email",
+    "sourceId": "mail-036.eml",
+    "file": "emails/mail-036.eml"
+  },
+  {
+    "channel": "sales_note",
+    "sourceId": "note-12",
+    "file": "notes-commerciales.json"
+  },
+  {
+    "channel": "comment",
+    "sourceId": "c-1087",
+    "file": "commentaires.json"
+  },
+  {
+    "channel": "ticket",
+    "sourceId": "48277",
+    "file": "tickets.csv"
+  },
+  {
+    "channel": "ticket",
+    "sourceId": "48278",
+    "file": "tickets.csv"
+  },
+  {
+    "channel": "nps",
+    "sourceId": "nps-0225",
+    "file": "nps.csv"
+  }
+]

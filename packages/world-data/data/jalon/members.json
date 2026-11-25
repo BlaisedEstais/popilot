@@ -1,0 +1,145 @@
+[
+  {
+    "id": "USR-001",
+    "name": "Julien Morel",
+    "email": "julien.morel@jalon.example",
+    "role": "owner",
+    "title": "Account Executive Enterprise (Jalon)",
+    "team": "Jalon",
+    "employeeId": "EMP-05",
+    "lastLoginAt": "2026-11-26T17:42:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-002",
+    "name": "Camille Martin",
+    "email": "camille.martin@jalon.example",
+    "role": "admin",
+    "title": "Product Owner (Jalon)",
+    "team": "Jalon",
+    "employeeId": "EMP-02",
+    "lastLoginAt": "2026-11-27T08:51:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-003",
+    "name": "Marc Ollivier",
+    "email": "marc.ollivier@demo.jalon.example",
+    "role": "admin",
+    "title": "Directeur de travaux",
+    "team": "Travaux",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-26T18:05:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-004",
+    "name": "Sandra Petitjean",
+    "email": "sandra.petitjean@demo.jalon.example",
+    "role": "member",
+    "title": "Conductrice de travaux",
+    "team": "Travaux",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-27T07:58:00+01:00",
+    "about": "En congés du 21 décembre au 1er janvier."
+  },
+  {
+    "id": "USR-005",
+    "name": "Rémi Tanguy",
+    "email": "remi.tanguy@demo.jalon.example",
+    "role": "member",
+    "title": "Conducteur de travaux",
+    "team": "Travaux",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-27T07:31:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-006",
+    "name": "Clémence Arnoult",
+    "email": "clemence.arnoult@demo.jalon.example",
+    "role": "member",
+    "title": "Assistante planning",
+    "team": "Travaux",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-26T16:20:00+01:00",
+    "about": "À 80 % : absente le mercredi."
+  },
+  {
+    "id": "USR-007",
+    "name": "Yohan Marquet",
+    "email": "yohan.marquet@demo.jalon.example",
+    "role": "member",
+    "title": "Technicien SAV",
+    "team": "SAV",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-27T08:12:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-008",
+    "name": "Lou Bernier",
+    "email": "lou.bernier@demo.jalon.example",
+    "role": "member",
+    "title": "Cheffe de projet études",
+    "team": "Études",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-26T19:03:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-009",
+    "name": "Mathis Le Guen",
+    "email": "mathis.leguen@demo.jalon.example",
+    "role": "member",
+    "title": "Dessinateur-projeteur",
+    "team": "Études",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-26T17:10:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-010",
+    "name": "Aline Prévost",
+    "email": "aline.prevost@demo.jalon.example",
+    "role": "member",
+    "title": "Chargée d’affaires agencement",
+    "team": "Agencement",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-25T11:47:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-011",
+    "name": "Nicolas Barbier",
+    "email": "nicolas.barbier@demo.jalon.example",
+    "role": "member",
+    "title": "Chef d’équipe menuiserie",
+    "team": "Agencement",
+    "employeeId": null,
+    "lastLoginAt": "2026-11-27T07:05:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-012",
+    "name": "Valérie Duchemin",
+    "email": "v.duchemin@habitat-veze.example",
+    "role": "guest",
+    "title": "Maître d’ouvrage (Habitat Vèze)",
+    "team": null,
+    "employeeId": null,
+    "lastLoginAt": "2026-11-20T10:15:00+01:00",
+    "about": null
+  },
+  {
+    "id": "USR-013",
+    "name": "Hervé Collin",
+    "email": "herve.collin@quai12.example",
+    "role": "guest",
+    "title": "Client (Quai 12)",
+    "team": null,
+    "employeeId": null,
+    "lastLoginAt": "2026-11-24T09:40:00+01:00",
+    "about": null
+  }
+]

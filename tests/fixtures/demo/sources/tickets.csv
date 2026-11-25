@@ -1,0 +1,5 @@
+id,created_at,subject,description,requester_name,requester_email,organization,priority,status,tags,via
+48213,2026-11-24T14:05:00+01:00,Gantt très lent,"Le Gantt met 12 secondes à s'afficher sur notre projet de 320 tâches.",Hugo Martin,hugo@studio-lune.example,Studio Lune,high,open,gantt performance,web
+48214,2026-11-25T10:30:00+01:00,Envoyer un récap au client,"Bonjour,
+nous aimerions envoyer un récapitulatif d'avancement à nos clients, idéalement un lien en lecture seule.
+Merci !",Paul Durand,paul@atelier-durand.example,Atelier Durand,normal,new,rapports partage,email

@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "9101-001",
+    "projectId": "9101",
+    "title": "Installation de chantier",
+    "startDate": "2026-03-02",
+    "endDate": "2026-03-13",
+    "assigneeId": "USR-005",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Administratif",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 40,
+    "labels": ["préparation"],
+    "commentCount": 3,
+    "recurring": null
+  },
+  {
+    "id": "9101-002",
+    "projectId": "9101",
+    "title": "Terrassements généraux",
+    "startDate": "2026-03-16",
+    "endDate": "2026-04-10",
+    "assigneeId": "USR-005",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Gros œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-001",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 120,
+    "labels": ["gros œuvre"],
+    "commentCount": 5,
+    "recurring": null
+  },
+  {
+    "id": "9101-003",
+    "projectId": "9101",
+    "title": "Fondations du bâtiment A",
+    "startDate": "2026-04-13",
+    "endDate": "2026-05-15",
+    "assigneeId": "USR-004",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Gros œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 160,
+    "labels": ["gros œuvre", "bâtiment A"],
+    "commentCount": 4,
+    "recurring": null
+  },
+  {
+    "id": "9101-004",
+    "projectId": "9101",
+    "title": "Fondations du bâtiment B",
+    "startDate": "2026-05-04",
+    "endDate": "2026-06-05",
+    "assigneeId": "USR-005",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Gros œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 160,
+    "labels": ["gros œuvre", "bâtiment B"],
+    "commentCount": 2,
+    "recurring": null
+  },
+  {
+    "id": "9101-005",
+    "projectId": "9101",
+    "title": "Gros œuvre du bâtiment A (RDC à R+4)",
+    "startDate": "2026-05-18",
+    "endDate": "2026-10-09",
+    "assigneeId": "USR-004",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Gros œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-003",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 900,
+    "labels": ["gros œuvre", "bâtiment A"],
+    "commentCount": 12,
+    "recurring": null
+  },
+  {
+    "id": "9101-006",
+    "projectId": "9101",
+    "title": "Gros œuvre du bâtiment B (RDC à R+4)",
+    "startDate": "2026-06-08",
+    "endDate": "2026-12-11",
+    "assigneeId": "USR-005",
+    "status": "in_progress",
+    "kanbanColumn": "En cours",
+    "swimlane": "Gros œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-004",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 900,
+    "labels": ["gros œuvre", "bâtiment B"],
+    "commentCount": 9,
+    "recurring": null
+  },
+  {
+    "id": "9101-007",
+    "projectId": "9101",
+    "title": "Charpente et couverture du bâtiment A",
+    "startDate": "2026-10-12",
+    "endDate": "2026-11-13",
+    "assigneeId": "USR-004",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Clos et couvert",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-005",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 240,
+    "labels": ["clos-couvert", "bâtiment A"],
+    "commentCount": 6,
+    "recurring": null
+  },
+  {
+    "id": "9101-008",
+    "projectId": "9101",
+    "title": "Bâtiment A hors d’eau",
+    "startDate": "2026-11-13",
+    "endDate": "2026-11-13",
+    "assigneeId": "USR-004",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Clos et couvert",
+    "milestone": true,
+    "dependencies": [
+      {
+        "taskId": "9101-007",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 0,
+    "labels": ["jalon"],
+    "commentCount": 1,
+    "recurring": null
+  },
+  {
+    "id": "9101-009",
+    "projectId": "9101",
+    "title": "Menuiseries extérieures du bâtiment A",
+    "startDate": "2026-11-16",
+    "endDate": "2026-12-18",
+    "assigneeId": "USR-004",
+    "status": "in_progress",
+    "kanbanColumn": "En cours",
+    "swimlane": "Clos et couvert",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-008",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 280,
+    "labels": ["clos-couvert", "bâtiment A"],
+    "commentCount": 4,
+    "recurring": null
+  },
+  {
+    "id": "9101-010",
+    "projectId": "9101",
+    "title": "Bâtiment A hors d’air",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "assigneeId": "USR-004",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Clos et couvert",
+    "milestone": true,
+    "dependencies": [
+      {
+        "taskId": "9101-009",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 0,
+    "labels": ["jalon"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-011",
+    "projectId": "9101",
+    "title": "Cloisons et doublages du bâtiment A",
+    "startDate": "2027-01-04",
+    "endDate": "2027-02-26",
+    "assigneeId": "USR-004",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Second œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-010",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 420,
+    "labels": ["second œuvre", "bâtiment A"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-012",
+    "projectId": "9101",
+    "title": "Plomberie et chauffage du bâtiment A",
+    "startDate": "2027-01-11",
+    "endDate": "2027-03-19",
+    "assigneeId": "USR-005",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Second œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-010",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 380,
+    "labels": ["second œuvre", "bâtiment A"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-013",
+    "projectId": "9101",
+    "title": "Électricité du bâtiment A",
+    "startDate": "2027-01-11",
+    "endDate": "2027-03-26",
+    "assigneeId": "USR-005",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Second œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-010",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 360,
+    "labels": ["second œuvre", "bâtiment A"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-014",
+    "projectId": "9101",
+    "title": "Charpente et couverture du bâtiment B",
+    "startDate": "2026-12-14",
+    "endDate": "2027-01-29",
+    "assigneeId": "USR-005",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Clos et couvert",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-006",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 240,
+    "labels": ["clos-couvert", "bâtiment B"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-015",
+    "projectId": "9101",
+    "title": "Commande des menuiseries du bâtiment B",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-27",
+    "assigneeId": "USR-006",
+    "status": "blocked",
+    "kanbanColumn": "En attente",
+    "swimlane": "Administratif",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 6,
+    "labels": ["achats"],
+    "commentCount": 3,
+    "recurring": null
+  },
+  {
+    "id": "9101-016",
+    "projectId": "9101",
+    "title": "Réunion de chantier n° 38",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "assigneeId": "USR-004",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Administratif",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 2,
+    "labels": ["réunion"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-017",
+    "projectId": "9101",
+    "title": "Visite du maître d’ouvrage",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "assigneeId": "USR-003",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Administratif",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 3,
+    "labels": ["réunion"],
+    "commentCount": 1,
+    "recurring": null
+  },
+  {
+    "id": "9101-018",
+    "projectId": "9101",
+    "title": "Peinture et sols du bâtiment A",
+    "startDate": "2027-03-01",
+    "endDate": "2027-05-14",
+    "assigneeId": "USR-004",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Second œuvre",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-011",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 520,
+    "labels": ["second œuvre", "bâtiment A"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-019",
+    "projectId": "9101",
+    "title": "Opérations préalables à la réception du bâtiment A",
+    "startDate": "2027-06-14",
+    "endDate": "2027-06-25",
+    "assigneeId": "USR-003",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Administratif",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9101-018",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 40,
+    "labels": ["réception"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9101-020",
+    "projectId": "9101",
+    "title": "Réception des logements du bâtiment A",
+    "startDate": "2027-07-02",
+    "endDate": "2027-07-02",
+    "assigneeId": "USR-003",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Administratif",
+    "milestone": true,
+    "dependencies": [
+      {
+        "taskId": "9101-019",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 0,
+    "labels": ["jalon"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9102-001",
+    "projectId": "9102",
+    "title": "Permis de construire modificatif",
+    "startDate": "2026-09-07",
+    "endDate": "2026-10-16",
+    "assigneeId": "USR-006",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 24,
+    "labels": ["administratif"],
+    "commentCount": 2,
+    "recurring": null
+  },
+  {
+    "id": "9102-002",
+    "projectId": "9102",
+    "title": "Désamiantage de l’ancien vestiaire",
+    "startDate": "2026-10-19",
+    "endDate": "2026-11-20",
+    "assigneeId": "USR-005",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9102-001",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 120,
+    "labels": ["démolition"],
+    "commentCount": 4,
+    "recurring": null
+  },
+  {
+    "id": "9102-003",
+    "projectId": "9102",
+    "title": "Démolition partielle",
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-11",
+    "assigneeId": "USR-005",
+    "status": "in_progress",
+    "kanbanColumn": "En cours",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9102-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 160,
+    "labels": ["démolition"],
+    "commentCount": 2,
+    "recurring": null
+  },
+  {
+    "id": "9102-004",
+    "projectId": "9102",
+    "title": "Fondations de l’extension",
+    "startDate": "2027-01-04",
+    "endDate": "2027-02-05",
+    "assigneeId": "USR-005",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9102-003",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 200,
+    "labels": ["gros œuvre"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9102-005",
+    "projectId": "9102",
+    "title": "Point d’avancement mensuel pour la mairie",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "assigneeId": "USR-006",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 3,
+    "labels": ["reporting"],
+    "commentCount": 1,
+    "recurring": null
+  },
+  {
+    "id": "9102-006",
+    "projectId": "9102",
+    "title": "Clos et couvert de l’extension",
+    "startDate": "2027-02-08",
+    "endDate": "2027-04-02",
+    "assigneeId": "USR-005",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9102-004",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 300,
+    "labels": ["clos-couvert"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9102-007",
+    "projectId": "9102",
+    "title": "Livraison de l’extension",
+    "startDate": "2027-06-30",
+    "endDate": "2027-06-30",
+    "assigneeId": "USR-003",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": true,
+    "dependencies": [
+      {
+        "taskId": "9102-006",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 0,
+    "labels": ["jalon"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9103-001",
+    "projectId": "9103",
+    "title": "Relevés et plans d’agencement",
+    "startDate": "2026-10-05",
+    "endDate": "2026-10-23",
+    "assigneeId": "USR-010",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Niveau 1",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 60,
+    "labels": ["études"],
+    "commentCount": 5,
+    "recurring": null
+  },
+  {
+    "id": "9103-002",
+    "projectId": "9103",
+    "title": "Validation des plans par le client",
+    "startDate": "2026-10-26",
+    "endDate": "2026-11-06",
+    "assigneeId": "USR-013",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": "Niveau 1",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9103-001",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 4,
+    "labels": ["client"],
+    "commentCount": 6,
+    "recurring": null
+  },
+  {
+    "id": "9103-003",
+    "projectId": "9103",
+    "title": "Fabrication des banques d’accueil",
+    "startDate": "2026-11-09",
+    "endDate": "2026-12-04",
+    "assigneeId": "USR-011",
+    "status": "in_progress",
+    "kanbanColumn": "En fabrication",
+    "swimlane": "Mobilier",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9103-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 140,
+    "labels": ["atelier"],
+    "commentCount": 3,
+    "recurring": null
+  },
+  {
+    "id": "9103-004",
+    "projectId": "9103",
+    "title": "Cloisons vitrées du niveau 1",
+    "startDate": "2026-11-16",
+    "endDate": "2026-12-11",
+    "assigneeId": "USR-011",
+    "status": "in_progress",
+    "kanbanColumn": "En pose",
+    "swimlane": "Niveau 1",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9103-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 120,
+    "labels": ["pose"],
+    "commentCount": 2,
+    "recurring": null
+  },
+  {
+    "id": "9103-005",
+    "projectId": "9103",
+    "title": "Placards sur mesure du niveau 2",
+    "startDate": "2026-11-23",
+    "endDate": "2027-01-15",
+    "assigneeId": "USR-011",
+    "status": "todo",
+    "kanbanColumn": "En fabrication",
+    "swimlane": "Niveau 2",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9103-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 160,
+    "labels": ["atelier"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9103-006",
+    "projectId": "9103",
+    "title": "Choix des finitions avec le client",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-04",
+    "assigneeId": "USR-010",
+    "status": "todo",
+    "kanbanColumn": "À valider par le client",
+    "swimlane": "Mobilier",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 4,
+    "labels": ["client"],
+    "commentCount": 2,
+    "recurring": null
+  },
+  {
+    "id": "9103-007",
+    "projectId": "9103",
+    "title": "Pose du mobilier",
+    "startDate": "2027-01-18",
+    "endDate": "2027-02-19",
+    "assigneeId": "USR-011",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Mobilier",
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9103-003",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 120,
+    "labels": ["pose"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9103-008",
+    "projectId": "9103",
+    "title": "Remise des clés",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "assigneeId": "USR-010",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": "Niveau 1",
+    "milestone": true,
+    "dependencies": [
+      {
+        "taskId": "9103-007",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 0,
+    "labels": ["jalon"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9104-001",
+    "projectId": "9104",
+    "title": "Note d’hypothèses structure",
+    "startDate": "2026-09-21",
+    "endDate": "2026-10-09",
+    "assigneeId": "USR-008",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 70,
+    "labels": ["structure"],
+    "commentCount": 3,
+    "recurring": null
+  },
+  {
+    "id": "9104-002",
+    "projectId": "9104",
+    "title": "Plans de fondations",
+    "startDate": "2026-10-12",
+    "endDate": "2026-11-20",
+    "assigneeId": "USR-009",
+    "status": "done",
+    "kanbanColumn": "Fait",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9104-001",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 180,
+    "labels": ["structure", "plans"],
+    "commentCount": 5,
+    "recurring": null
+  },
+  {
+    "id": "9104-003",
+    "projectId": "9104",
+    "title": "Plans de charpente métallique",
+    "startDate": "2026-11-16",
+    "endDate": "2027-01-15",
+    "assigneeId": "USR-009",
+    "status": "in_progress",
+    "kanbanColumn": "En cours",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9104-001",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 260,
+    "labels": ["structure", "plans"],
+    "commentCount": 2,
+    "recurring": null
+  },
+  {
+    "id": "9104-004",
+    "projectId": "9104",
+    "title": "Réseaux de fluides (chaufferie, sprinklers)",
+    "startDate": "2026-11-23",
+    "endDate": "2027-02-12",
+    "assigneeId": "USR-008",
+    "status": "in_progress",
+    "kanbanColumn": "En cours",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9104-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 240,
+    "labels": ["fluides"],
+    "commentCount": 1,
+    "recurring": null
+  },
+  {
+    "id": "9104-005",
+    "projectId": "9104",
+    "title": "Revue interne des plans de fondations",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "assigneeId": "USR-008",
+    "status": "in_progress",
+    "kanbanColumn": "En revue",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9104-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 8,
+    "labels": ["revue"],
+    "commentCount": 4,
+    "recurring": null
+  },
+  {
+    "id": "9104-006",
+    "projectId": "9104",
+    "title": "Dossier des ouvrages exécutés",
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-31",
+    "assigneeId": "USR-009",
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9104-003",
+        "type": "finish_to_start"
+      },
+      {
+        "taskId": "9104-004",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 120,
+    "labels": ["livrable"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9105-001",
+    "projectId": "9105",
+    "title": "Fuite sous évier, logement 12 (résidence Les Acacias)",
+    "startDate": "2026-11-24",
+    "endDate": "2026-11-26",
+    "assigneeId": "USR-007",
+    "status": "done",
+    "kanbanColumn": "Levée",
+    "swimlane": "Urgent",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 3,
+    "labels": ["plomberie"],
+    "commentCount": 2,
+    "recurring": null
+  },
+  {
+    "id": "9105-002",
+    "projectId": "9105",
+    "title": "Porte palière qui frotte, logement 7",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-02",
+    "assigneeId": "USR-011",
+    "status": "in_progress",
+    "kanbanColumn": "Planifiée",
+    "swimlane": "Normal",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 2,
+    "labels": ["menuiserie"],
+    "commentCount": 1,
+    "recurring": null
+  },
+  {
+    "id": "9105-003",
+    "projectId": "9105",
+    "title": "VMC bruyante, logement 3",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-04",
+    "assigneeId": "USR-007",
+    "status": "todo",
+    "kanbanColumn": "Signalée",
+    "swimlane": "Normal",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 2,
+    "labels": ["ventilation"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9105-004",
+    "projectId": "9105",
+    "title": "Fissure en façade, école Pasteur",
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-11",
+    "assigneeId": "USR-003",
+    "status": "in_progress",
+    "kanbanColumn": "En intervention",
+    "swimlane": "Urgent",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 8,
+    "labels": ["gros œuvre"],
+    "commentCount": 3,
+    "recurring": null
+  },
+  {
+    "id": "9105-005",
+    "projectId": "9105",
+    "title": "Réglage des volets roulants, logement 21",
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-08",
+    "assigneeId": "USR-007",
+    "status": "todo",
+    "kanbanColumn": "Signalée",
+    "swimlane": "Normal",
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 2,
+    "labels": ["menuiserie"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9106-001",
+    "projectId": "9106",
+    "title": "Étude de sol",
+    "startDate": "2026-01-05",
+    "endDate": "2026-01-16",
+    "assigneeId": null,
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [],
+    "estimateHours": 16,
+    "labels": ["modèle"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9106-002",
+    "projectId": "9106",
+    "title": "Fondations",
+    "startDate": "2026-01-19",
+    "endDate": "2026-02-06",
+    "assigneeId": null,
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9106-001",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 80,
+    "labels": ["modèle"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9106-003",
+    "projectId": "9106",
+    "title": "Élévation des murs",
+    "startDate": "2026-02-09",
+    "endDate": "2026-03-20",
+    "assigneeId": null,
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9106-002",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 200,
+    "labels": ["modèle"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9106-004",
+    "projectId": "9106",
+    "title": "Charpente et couverture",
+    "startDate": "2026-03-23",
+    "endDate": "2026-04-17",
+    "assigneeId": null,
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9106-003",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 120,
+    "labels": ["modèle"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9106-005",
+    "projectId": "9106",
+    "title": "Second œuvre",
+    "startDate": "2026-04-20",
+    "endDate": "2026-07-17",
+    "assigneeId": null,
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": false,
+    "dependencies": [
+      {
+        "taskId": "9106-004",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 400,
+    "labels": ["modèle"],
+    "commentCount": 0,
+    "recurring": null
+  },
+  {
+    "id": "9106-006",
+    "projectId": "9106",
+    "title": "Réception",
+    "startDate": "2026-07-31",
+    "endDate": "2026-07-31",
+    "assigneeId": null,
+    "status": "todo",
+    "kanbanColumn": "À faire",
+    "swimlane": null,
+    "milestone": true,
+    "dependencies": [
+      {
+        "taskId": "9106-005",
+        "type": "finish_to_start"
+      }
+    ],
+    "estimateHours": 0,
+    "labels": ["modèle", "jalon"],
+    "commentCount": 0,
+    "recurring": null
+  }
+]

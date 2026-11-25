@@ -1,0 +1,155 @@
+[
+  {
+    "id": "FUN-ACTIVATION",
+    "name": "Activation des nouveaux comptes (cohortes de septembre et d’octobre)",
+    "objectiveId": "O3",
+    "period": {
+      "start": "2026-09-01",
+      "end": "2026-10-31"
+    },
+    "segments": [
+      {
+        "label": "Tous les nouveaux comptes",
+        "steps": [
+          {
+            "label": "Compte créé",
+            "count": 412
+          },
+          {
+            "label": "Premier projet créé",
+            "count": 318
+          },
+          {
+            "label": "Trois membres invités",
+            "count": 201
+          },
+          {
+            "label": "Première tâche planifiée",
+            "count": 176
+          },
+          {
+            "label": "Actif à J30 (3 membres actifs, un projet mis à jour chaque semaine)",
+            "count": 157
+          }
+        ]
+      }
+    ],
+    "note": "38 % des comptes créés sont actifs à J30 ; l’objectif O3 vise 50 %."
+  },
+  {
+    "id": "FUN-GANTT",
+    "name": "Ouvrir un planning Gantt, avant et après le Gantt v2",
+    "objectiveId": null,
+    "period": {
+      "start": "2026-10-26",
+      "end": "2026-11-26"
+    },
+    "segments": [
+      {
+        "label": "Plannings de moins de 300 tâches, du 26/10 au 16/11",
+        "steps": [
+          {
+            "label": "Ouverture demandée",
+            "count": 88400
+          },
+          {
+            "label": "Planning affiché",
+            "count": 88395
+          },
+          {
+            "label": "Affiché en moins de 5 s",
+            "count": 87900
+          }
+        ]
+      },
+      {
+        "label": "Plannings de moins de 300 tâches, du 17 au 26/11",
+        "steps": [
+          {
+            "label": "Ouverture demandée",
+            "count": 41800
+          },
+          {
+            "label": "Planning affiché",
+            "count": 41790
+          },
+          {
+            "label": "Affiché en moins de 5 s",
+            "count": 40100
+          }
+        ]
+      },
+      {
+        "label": "Plannings de plus de 1 000 tâches, du 26/10 au 16/11",
+        "steps": [
+          {
+            "label": "Ouverture demandée",
+            "count": 6900
+          },
+          {
+            "label": "Planning affiché",
+            "count": 6880
+          },
+          {
+            "label": "Affiché en moins de 5 s",
+            "count": 6420
+          }
+        ]
+      },
+      {
+        "label": "Plannings de plus de 1 000 tâches, du 17 au 26/11",
+        "steps": [
+          {
+            "label": "Ouverture demandée",
+            "count": 2650
+          },
+          {
+            "label": "Planning affiché",
+            "count": 1850
+          },
+          {
+            "label": "Affiché en moins de 5 s",
+            "count": 96
+          }
+        ]
+      }
+    ],
+    "note": "Après le 17/11, 800 ouvertures de gros plannings ont été interrompues au bout de 60 s ; les plannings de moins de 300 tâches sont revenus presque à la normale avec le correctif 2.0.1 du 24/11."
+  },
+  {
+    "id": "FUN-ESSAI",
+    "name": "De l’essai gratuit à l’abonnement (essais démarrés en septembre et octobre)",
+    "objectiveId": "O3",
+    "period": {
+      "start": "2026-09-01",
+      "end": "2026-10-31"
+    },
+    "segments": [
+      {
+        "label": "Tous les essais",
+        "steps": [
+          {
+            "label": "Essai démarré",
+            "count": 236
+          },
+          {
+            "label": "Projet créé",
+            "count": 190
+          },
+          {
+            "label": "Gantt ouvert",
+            "count": 121
+          },
+          {
+            "label": "Invitation envoyée",
+            "count": 98
+          },
+          {
+            "label": "Abonnement souscrit",
+            "count": 41
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+// POpilot's Worker: private (no public address), reached through the shell's gateway under
+// /popilot/ (docs/v2/architecture.md). Deploy with `pnpm v2:deploy`.
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "popilot-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  // The V1's model layer (@popilot/ai: node:crypto for the fingerprints) and the runner
+  // (node:async_hooks: AsyncLocalStorage, to pace the calls of a task).
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false }
+  },
+  // The Worker's static files, composed by `node scripts/v2/popilot-assets.ts` (run by v2:dev and
+  // v2:deploy): the front of POpilot when built (apps/popilot/dist), and the V1's private files
+  // (`_replay/`, `_v1/`), read by the Worker and never served to a browser (src/index.ts).
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "none"
+  },
+  // Ten tries of the access code a minute per address (docs/v2/architecture.md § 13).
+  "ratelimits": [
+    { "name": "ACCESS_LIMIT", "namespace_id": "2002", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "durable_objects": {
+    "bindings": [
+      { "name": "COST_GUARD", "class_name": "CostGuard" },
+      { "name": "AGENT_WORLD", "class_name": "AgentWorld" }
+    ]
+  },
+  // Each applied once, in order; a later class gets a new tag, never an edit of an earlier one.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CostGuard", "AgentWorld"] }],
+  // The tools, read like real integrations: their API, never their database.
+  "services": [
+    { "binding": "JALON", "service": "popilot-jalon" },
+    { "binding": "SUPPORT", "service": "popilot-support" },
+    { "binding": "INBOX", "service": "popilot-inbox" },
+    { "binding": "FEEDBACK", "service": "popilot-feedback" },
+    { "binding": "BACKOFFICE", "service": "popilot-backoffice" },
+    { "binding": "ANALYTICS", "service": "popilot-analytics" }
+  ],
+  // Blaise's caps are the defaults (packages/platform/src/costs.ts); these can only lower them.
+  // MAIL: who sends the guard's mails (apps/popilot/worker/src/mailer.ts). `gmail` sends once its four
+  // secrets are put (`node scripts/v2/mail-gmail.ts <address>`, Blaise's consent); until then the
+  // mails wait in the guard's outbox.
+  "vars": { "COST_DAY_USD": "20", "COST_WEEK_USD": "50", "COST_WARN_RATIO": "0.6", "MAIL": "gmail" }
+}

@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "US-001",
+    "itemId": "JAL-134",
+    "backlogId": "JAL-134",
+    "needIds": [
+      "N-006"
+    ],
+    "area": "admin-securite",
+    "parentId": null,
+    "title": "Connexion unique SAML 2.0 via l’annuaire Entra ID de l’entreprise",
+    "personaId": "pmo-grand-compte",
+    "asA": "DSI d’un grand compte qui déploie Jalon à des centaines d’utilisateurs",
+    "iWant": "que mes utilisateurs se connectent à Jalon via notre annuaire Entra ID en SAML 2.0, et pouvoir imposer ce mode de connexion",
+    "soThat": "respecter notre politique de sécurité, passer le questionnaire d’achat et épargner un mot de passe de plus à nos utilisateurs",
+    "situation": "je dois faire valider Jalon par notre comité sécurité ou d’architecture avant de l’ouvrir à de nouveaux utilisateurs",
+    "context": "Le besoin compte 9 retours de 2 comptes clients (2 Enterprise) et 3 prospects, pour 172 800 € d’ARR concerné et 332 736 € d’ARR potentiel. Le SSO SAML via Entra ID y est une condition d’achat ou d’extension [FB-0010] [FB-0024] [FB-0068], et les 220 utilisateurs d’Hestia gèrent aujourd’hui un mot de passe de plus [FB-0035]. Les échéances sont proches : réponse à l’appel d’offres de Saint-Clarens le 11/12, où audit et SSO coûtent environ 12 points [FB-0117] ; décision Teknéo mi-décembre [FB-0068] ; comité Keralis le 14/01 [FB-0119] ; règle SSO chez Hestia au 30 juin 2027 [FB-0101]. Tous les retours citent Entra ID ou l’annuaire du client, aucun ne cite Okta ou Google Workspace, pourtant nommés dans JAL-134 ; le journal d’audit relève de JAL-135.",
+    "evidence": [
+      {
+        "feedbackId": "FB-0024",
+        "quote": "nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID",
+        "channel": "email",
+        "receivedAt": "2026-10-01T10:14:00+02:00",
+        "accountId": "ACC-003",
+        "prospectId": null,
+        "who": "Keralis Assurances",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0119",
+        "quote": "sans engagement daté sur le SSO, Jalon ne sera pas retenu",
+        "channel": "email",
+        "receivedAt": "2026-11-13T11:40:00+01:00",
+        "accountId": "ACC-003",
+        "prospectId": null,
+        "who": "Keralis Assurances",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0010",
+        "quote": "SSO SAML via Entra ID",
+        "channel": "sales_note",
+        "receivedAt": "2026-09-24T17:45:00+02:00",
+        "accountId": null,
+        "prospectId": "PRO-01",
+        "who": "Mutuelle Varenne",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0068",
+        "quote": "sans SSO on ne peut même pas lancer le pilote",
+        "channel": "sales_note",
+        "receivedAt": "2026-10-21T18:10:00+02:00",
+        "accountId": null,
+        "prospectId": "PRO-02",
+        "who": "Groupe Teknéo",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0101",
+        "quote": "toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC)",
+        "channel": "email",
+        "receivedAt": "2026-11-05T10:03:00+01:00",
+        "accountId": "ACC-006",
+        "prospectId": null,
+        "who": "Hestia Retail",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0117",
+        "quote": "authentification via l'annuaire de la ville (SAML)",
+        "channel": "sales_note",
+        "receivedAt": "2026-11-12T09:40:00+01:00",
+        "accountId": null,
+        "prospectId": "PRO-04",
+        "who": "Ville de Saint-Clarens",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0079",
+        "quote": "Où se trouvent l'URL des métadonnées SAML et l'identifiant d'entité de Jalon ?",
+        "channel": "ticket",
+        "receivedAt": "2026-10-28T10:05:00+01:00",
+        "accountId": "ACC-003",
+        "prospectId": null,
+        "who": "Keralis Assurances",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0035",
+        "quote": "Mais pas de SSO : nos 220 utilisateurs gèrent un mot de passe de plus",
+        "channel": "nps",
+        "receivedAt": "2026-10-06T14:47:00+02:00",
+        "accountId": "ACC-006",
+        "prospectId": null,
+        "who": "Hestia Retail",
+        "plan": "enterprise"
+      }
+    ],
+    "acceptanceCriteria": [
+      {
+        "title": "L’administrateur obtient les informations SAML de Jalon",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "l’administrateur du compte prépare la configuration de Jalon dans Entra ID"
+          },
+          {
+            "keyword": "Quand",
+            "text": "il consulte les réglages de connexion unique de son compte"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il obtient l’URL des métadonnées SAML et l’identifiant d’entité de Jalon"
+          },
+          {
+            "keyword": "Et",
+            "text": "il obtient l’URL de retour des assertions à déclarer dans son fournisseur d’identité"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0079",
+          "FB-0024"
+        ]
+      },
+      {
+        "title": "Un utilisateur se connecte via l’annuaire de l’entreprise",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "l’administrateur a configuré la connexion SAML avec Entra ID"
+          },
+          {
+            "keyword": "Et",
+            "text": "l’utilisateur possède un compte Jalon avec la même adresse e-mail que dans Entra ID"
+          },
+          {
+            "keyword": "Quand",
+            "text": "l’utilisateur se connecte à Jalon avec son compte d’entreprise"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il accède à ses projets sans saisir de mot de passe Jalon"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0024",
+          "FB-0010",
+          "FB-0035",
+          "FB-0068"
+        ]
+      },
+      {
+        "title": "La connexion par mot de passe est refusée quand le SSO est imposé",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "l’administrateur a imposé la connexion SAML pour les membres du compte"
+          },
+          {
+            "keyword": "Quand",
+            "text": "un membre tente de se connecter avec son mot de passe Jalon"
+          },
+          {
+            "keyword": "Alors",
+            "text": "la connexion par mot de passe est refusée"
+          },
+          {
+            "keyword": "Et",
+            "text": "un message lui indique de se connecter avec son compte d’entreprise"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0101",
+          "FB-0035"
+        ]
+      },
+      {
+        "title": "L’administrateur garde un accès de secours si l’annuaire est indisponible",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "l’administrateur a imposé la connexion SAML pour les membres du compte"
+          },
+          {
+            "keyword": "Et",
+            "text": "Entra ID est indisponible"
+          },
+          {
+            "keyword": "Quand",
+            "text": "l’administrateur utilise l’accès de secours du compte"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il accède aux réglages de connexion unique"
+          },
+          {
+            "keyword": "Et",
+            "text": "il peut lever l’imposition du SSO pour rétablir la connexion par mot de passe"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0101",
+          "FB-0024"
+        ]
+      },
+      {
+        "title": "Une assertion SAML invalide est rejetée",
+        "kind": "error",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le certificat de signature déclaré dans Jalon ne correspond plus à celui d’Entra ID"
+          },
+          {
+            "keyword": "Quand",
+            "text": "un utilisateur se connecte avec son compte d’entreprise"
+          },
+          {
+            "keyword": "Alors",
+            "text": "aucune session Jalon n’est ouverte"
+          },
+          {
+            "keyword": "Et",
+            "text": "l’utilisateur voit un message indiquant l’échec de la connexion d’entreprise et l’invitant à contacter son administrateur"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0024",
+          "FB-0010"
+        ]
+      }
+    ],
+    "rules": [
+      "Seul l’administrateur du compte configure, active, impose ou désactive la connexion SAML.",
+      "Un utilisateur authentifié par l’annuaire est rattaché au membre Jalon de même adresse e-mail.",
+      "Jalon n’accepte que des assertions SAML 2.0 signées par le certificat déclaré pour le compte.",
+      "Tant que le SSO n’est pas imposé, la connexion par mot de passe reste possible pour tous les membres.",
+      "Règle provisoire, à confirmer : quand le SSO est imposé, les invités externes gardent la connexion par mot de passe."
+    ],
+    "edgeCases": [
+      "Le certificat du fournisseur d’identité arrive à expiration ou est renouvelé.",
+      "L’annuaire authentifie un utilisateur sans compte Jalon correspondant.",
+      "Un utilisateur change d’adresse e-mail dans l’annuaire.",
+      "Un invité externe est aussi présent dans l’annuaire du client."
+    ],
+    "outOfScope": [
+      "Journal d’audit et export des connexions, traités dans JAL-135.",
+      "Création et désactivation automatiques des comptes depuis l’annuaire (SCIM), traitées dans JAL-136.",
+      "Validation avec Okta, Google Workspace et OIDC, demandée par aucun retour hormis l’OIDC accepté par Hestia."
+    ],
+    "dependencies": [],
+    "openQuestions": [
+      "Faut-il créer automatiquement le compte Jalon à la première connexion SSO, ou refuser l’accès ?",
+      "Quel mécanisme d’accès de secours pour l’administrateur : codes de secours, mot de passe conservé, ou intervention du support ?",
+      "Confirmez-vous que les invités externes gardent le mot de passe quand le SSO est imposé ?",
+      "Faut-il valider Okta et Google Workspace sans demande client avérée, ou attendre un retour qui le demande ?",
+      "Quelle date de livraison communique-t-on à Keralis avant fin novembre, compte tenu du comité du 14/01 ?"
+    ],
+    "estimation": {
+      "points": 13,
+      "anchors": [
+        {
+          "backlogId": "JAL-127",
+          "points": 13,
+          "comparison": "similar",
+          "rationale": "Même ampleur : protocole d’authentification tiers, configuration admin, plusieurs parcours et tests avec un fournisseur externe."
+        },
+        {
+          "backlogId": "JAL-121",
+          "points": 8,
+          "comparison": "larger",
+          "rationale": "La tranche Entra ID seule équivaut à cet import d’un format standard ; l’imposition, l’accès de secours et les invités s’y ajoutent."
+        },
+        {
+          "backlogId": "JAL-131",
+          "points": 8,
+          "comparison": "larger",
+          "rationale": "La connexion SAML seule pèse autant ; le risque de verrouillage du compte et le sort des invités ajoutent travail et inconnues."
+        }
+      ],
+      "complexityFactors": [
+        "Sécurité de l’authentification",
+        "Imposition du SSO et accès de secours",
+        "Gestion des certificats",
+        "Sort des invités externes"
+      ],
+      "confidence": "medium",
+      "rationale": "13 points, en accord avec le backlog malgré le retrait d’Okta et Google, car l’accès de secours et les invités ajoutent du travail ; découpage en deux tranches de 8 et 5 points.",
+      "origin": "model",
+      "proposedPoints": null
+    },
+    "split": {
+      "reason": "À 13 points, la story occupe la moitié d’un sprint ; livrer d’abord la connexion Entra ID répond aux échéances de décembre et janvier.",
+      "pattern": "paths",
+      "stories": [
+        {
+          "title": "Connexion SAML via Entra ID, mot de passe toujours possible",
+          "asA": "DSI d’un grand compte sous Entra ID",
+          "iWant": "configurer Jalon dans Entra ID et que mes utilisateurs s’y connectent avec leur compte d’entreprise",
+          "soThat": "passer notre questionnaire sécurité et lancer le pilote",
+          "scope": "Métadonnées et identifiant d’entité exposés, connexion SAML Entra ID, rattachement par e-mail, rejet des assertions invalides.",
+          "points": 8
+        },
+        {
+          "title": "Imposer le SSO avec accès de secours",
+          "asA": "DSI d’un grand compte soumis à une politique SSO",
+          "iWant": "imposer la connexion d’entreprise aux membres du compte sans risquer de perdre l’accès",
+          "soThat": "rendre Jalon conforme à la règle SSO de notre groupe",
+          "scope": "Réglage d’imposition, refus du mot de passe pour les membres, mot de passe conservé pour les invités, accès de secours administrateur.",
+          "points": 5
+        }
+      ],
+      "createdStoryIds": []
+    },
+    "invest": [
+      {
+        "criterion": "independent",
+        "ok": true,
+        "comment": "Aucune dépendance bloquante ; l’audit et le SCIM sont des items séparés.",
+        "source": "model"
+      },
+      {
+        "criterion": "negotiable",
+        "ok": true,
+        "comment": "Création automatique des comptes, accès de secours, invités et autres fournisseurs restent en questions ouvertes.",
+        "source": "model"
+      },
+      {
+        "criterion": "valuable",
+        "ok": true,
+        "comment": "Chaque tranche répond à une exigence citée par des comptes Enterprise et des prospects, avec des échéances datées.",
+        "source": "model"
+      },
+      {
+        "criterion": "estimable",
+        "ok": true,
+        "comment": "L’estimation est triangulée sur trois ancres ; la confiance reste moyenne tant que le mécanisme de secours n’est pas tranché.",
+        "source": "model"
+      },
+      {
+        "criterion": "small",
+        "ok": false,
+        "comment": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins).",
+        "source": "code"
+      },
+      {
+        "criterion": "testable",
+        "ok": true,
+        "comment": "5 scénarios Gherkin complets, aux résultats mesurables.",
+        "source": "code"
+      }
+    ],
+    "definitionOfReady": [
+      {
+        "item": "Persona identifié",
+        "ok": true,
+        "note": "pmo-grand-compte"
+      },
+      {
+        "item": "Valeur explicite (« afin de… »)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Fondée sur des retours clients",
+        "ok": true,
+        "note": "8 verbatims cités"
+      },
+      {
+        "item": "Critères d’acceptation testables",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Estimée par comparaison à deux stories de référence",
+        "ok": true,
+        "note": "JAL-127, JAL-121, JAL-131"
+      },
+      {
+        "item": "Assez petite pour un sprint, ou découpée",
+        "ok": false,
+        "note": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (chemins)."
+      },
+      {
+        "item": "Dépendances identifiées",
+        "ok": true,
+        "note": "Aucune dépendance signalée : à confirmer en affinage."
+      },
+      {
+        "item": "Questions ouvertes tranchées",
+        "ok": false,
+        "note": "5 questions à trancher avec l’équipe."
+      },
+      {
+        "item": "Contrôles automatiques réussis",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Relue et validée par le PO",
+        "ok": false,
+        "note": "Brouillon de Boussole : à relire et valider."
+      }
+    ],
+    "status": "draft",
+    "version": 1,
+    "generation": {
+      "steps": [
+        {
+          "step": "write",
+          "section": null,
+          "at": "2026-11-27T07:03:26.479Z",
+          "model": "claude-opus-5-5",
+          "callId": "8fd97189-9f20-4536-8fc0-b3fb71e45a61",
+          "costUsd": 0.162325,
+          "durationMs": 44229,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "critique",
+          "section": null,
+          "at": "2026-11-27T07:03:37.821Z",
+          "model": "claude-opus-5-5",
+          "callId": "1d5dd932-7a05-410d-8517-c0584567d741",
+          "costUsd": 0.084792,
+          "durationMs": 11336,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "revise",
+          "section": null,
+          "at": "2026-11-27T07:04:18.656Z",
+          "model": "claude-opus-5-5",
+          "callId": "76b33653-8916-43cf-b1c9-0183327231eb",
+          "costUsd": 0.185218,
+          "durationMs": 40834,
+          "replayed": false,
+          "fallback": false
+        }
+      ],
+      "review": {
+        "version": 1,
+        "verdict": "needs_revision",
+        "summary": "Story fidèle et bien ciblée sur Entra ID, mais la tranche Okta/Google n’a aucun appui client et l’accès de secours comme le sort des invités sous SSO imposé manquent de critères.",
+        "findings": [
+          {
+            "id": "R1",
+            "section": "split",
+            "criterion": "valuable",
+            "severity": "major",
+            "problem": "La tranche 3 « Prise en charge d’Okta et Google Workspace » ne s’appuie sur aucun verbatim : les 9 retours citent tous Entra ID (ou « l’annuaire de la ville »), donc sa valeur client n’est pas démontrée.",
+            "suggestion": "Signaler que cette tranche n’est demandée par aucun retour, la sortir de la story ou la conditionner à une demande avérée, et le poser en question ouverte.",
+            "resolution": "fixed",
+            "resolutionNote": "Tranche Okta et Google Workspace retirée du découpage et passée hors périmètre, faute de verbatim. Une question ouverte demande s’il existe une demande avérée. Le contexte signale l’écart avec le titre de JAL-134."
+          },
+          {
+            "id": "R2",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "major",
+            "problem": "Le cas limite « le SSO est imposé alors que le fournisseur d’identité est indisponible : l’administrateur doit garder un accès de secours » est livré par la tranche 2 sans aucun scénario, alors que c’est un risque de verrouillage du compte.",
+            "suggestion": "Ajouter un scénario d’accès de secours de l’administrateur quand le SSO est imposé, avec le mécanisme laissé à la question ouverte.",
+            "resolution": "fixed",
+            "resolutionNote": "Scénario ajouté : accès de secours de l’administrateur quand le SSO est imposé et que le fournisseur d’identité est indisponible. Le mécanisme reste en question ouverte. Le cas de l’utilisateur sans compte Jalon passe dans les cas limites pour rester à 5 scénarios."
+          },
+          {
+            "id": "R3",
+            "section": "rules",
+            "criterion": "consistency",
+            "severity": "major",
+            "problem": "La règle « Seul l’administrateur du compte… impose » et le scénario d’imposition « pour les membres du compte » ne disent pas ce qui arrive aux invités externes, pourtant non présents dans l’annuaire ; la question ouverte reste sans comportement par défaut dans les critères.",
+            "suggestion": "Préciser dans une règle provisoire le sort des invités quand le SSO est imposé (par ex. mot de passe conservé pour les invités), soumise à l’équipe.",
+            "resolution": "fixed",
+            "resolutionNote": "Règle provisoire ajoutée : quand le SSO est imposé, les invités externes gardent la connexion par mot de passe. La question ouverte demande à l’équipe de confirmer ce comportement."
+          },
+          {
+            "id": "R4",
+            "section": "estimation",
+            "criterion": "estimable",
+            "severity": "minor",
+            "problem": "La comparaison avec JAL-121 et JAL-131 est jugée « larger » mais la tranche 1 est estimée à 8 points, égale à ces références, ce qui affaiblit la cohérence des comparaisons.",
+            "suggestion": "Justifier pourquoi la tranche 1 seule équivaut à JAL-121/JAL-131 et que le total supérieur vient des tranches 2 et 3.",
+            "resolution": "fixed",
+            "resolutionNote": "Les ancres sont justifiées ainsi : la tranche Entra ID seule équivaut à JAL-121 et JAL-131. Le surplus vient de l’imposition, de l’accès de secours et des invités (tranche 2)."
+          },
+          {
+            "id": "R5",
+            "section": "context",
+            "criterion": "evidence",
+            "severity": "minor",
+            "problem": "Le contexte n’exploite pas la réponse NPS Hestia (FB-0035, 220 utilisateurs) ni le chiffre de 180 sièges/12 points perdus de Saint-Clarens qui éclairent le poids de chaque échéance.",
+            "suggestion": "Rester sur les faits fournis mais mentionner ces éléments des verbatims pour hiérarchiser les échéances.",
+            "resolution": "fixed",
+            "resolutionNote": "Le contexte cite les 220 utilisateurs d’Hestia [FB-0035] et les environ 12 points perdus à l’appel d’offres de Saint-Clarens [FB-0117]."
+          }
+        ],
+        "revised": true,
+        "draftChecks": {
+          "passed": 22,
+          "total": 22
+        }
+      },
+      "knownNumbers": [
+        "1",
+        "12",
+        "13",
+        "14",
+        "172,8",
+        "172800",
+        "173",
+        "180",
+        "196",
+        "2",
+        "2027",
+        "220",
+        "250",
+        "280",
+        "3",
+        "30",
+        "332,7",
+        "332736",
+        "333",
+        "4",
+        "40",
+        "50",
+        "55",
+        "600",
+        "82",
+        "86",
+        "9"
+      ],
+      "editedByPo": false
+    },
+    "createdAt": "2026-11-27T07:02:42.249Z",
+    "updatedAt": "2026-11-27T07:02:42.249Z"
+  },
+  {
+    "id": "US-002",
+    "itemId": "JAL-118",
+    "backlogId": "JAL-118",
+    "needIds": [
+      "N-002"
+    ],
+    "area": "rapports",
+    "parentId": null,
+    "title": "Partager l’avancement d’un projet avec un client sans compte Jalon",
+    "personaId": "chef-projet-agence",
+    "asA": "chef de projet en agence qui rend compte chaque semaine à ses clients",
+    "iWant": "transmettre à un client sans compte Jalon un état d’avancement à jour de son projet, sans nos informations internes",
+    "soThat": "ne plus fabriquer de comptes rendus à partir de captures d’écran et paraître professionnel auprès du client",
+    "situation": "je prépare le point d’avancement hebdomadaire d’un client qui n’a pas de compte Jalon et n’en veut pas",
+    "context": "11 retours de 9 comptes clients et 1 prospect décrivent le même problème : rendre compte de l’avancement à des clients, des élus ou des maîtres d’ouvrage sans compte, aujourd’hui par captures d’écran collées dans PowerPoint ou Word [FB-0003] [FB-0144] [FB-0022] [FB-0087]. JAL-118 ne prévoit qu’un export PDF, alors que plusieurs comptes demandent d’abord un lien en lecture seule par projet [FB-0056] [FB-0027] [FB-0085] : la story couvre le besoin et fait de JAL-118 une tranche. Un deal a été perdu sur ce point [FB-0056], et l’essai Ingéplan (≈ 28,8 k€ ARR) se termine le 04/12 avec, comme critère n°1, le partage des plannings en lecture seule [FB-0106]. Les comptes concernés pèsent 165 048 € d’ARR.",
+    "evidence": [
+      {
+        "feedbackId": "FB-0106",
+        "quote": "partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre)",
+        "channel": "sales_note",
+        "receivedAt": "2026-11-06T17:30:00+01:00",
+        "accountId": null,
+        "prospectId": "PRO-03",
+        "who": "Ingéplan",
+        "plan": "business"
+      },
+      {
+        "feedbackId": "FB-0056",
+        "quote": "Ils voulaient un lien en lecture seule par projet.",
+        "channel": "sales_note",
+        "receivedAt": "2026-10-15T16:05:00+02:00",
+        "accountId": null,
+        "prospectId": null,
+        "who": "sans compte",
+        "plan": null
+      },
+      {
+        "feedbackId": "FB-0003",
+        "quote": "Est-il possible d'exporter un tableau de bord en PDF, idéalement avec notre logo ?",
+        "channel": "email",
+        "receivedAt": "2026-09-21T14:05:00+02:00",
+        "accountId": "ACC-008",
+        "prospectId": null,
+        "who": "Atelier Novembre",
+        "plan": "business"
+      },
+      {
+        "feedbackId": "FB-0144",
+        "quote": "Existe-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ?",
+        "channel": "email",
+        "receivedAt": "2026-11-24T10:26:00+01:00",
+        "accountId": "ACC-019",
+        "prospectId": null,
+        "who": "Communauté de communes des Trois Vallons",
+        "plan": "business"
+      },
+      {
+        "feedbackId": "FB-0085",
+        "quote": "Un accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire.",
+        "channel": "email",
+        "receivedAt": "2026-10-29T09:52:00+01:00",
+        "accountId": "ACC-026",
+        "prospectId": null,
+        "who": "Kiosque Conseil",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0087",
+        "quote": "pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran",
+        "channel": "sales_note",
+        "receivedAt": "2026-10-29T15:00:00+01:00",
+        "accountId": "ACC-001",
+        "prospectId": null,
+        "who": "Groupe Ardanel",
+        "plan": "enterprise"
+      },
+      {
+        "feedbackId": "FB-0096",
+        "quote": "J'aimerais leur donner un accès simple, sur téléphone, avec le planning et les photos du chantier, sans qu'ils puissent rien modifier ni voir mes autres clients.",
+        "channel": "ticket",
+        "receivedAt": "2026-11-03T10:40:00+01:00",
+        "accountId": "ACC-045",
+        "prospectId": null,
+        "who": "Rénov'Habitat",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0027",
+        "quote": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte",
+        "channel": "comment",
+        "receivedAt": "2026-10-02T14:55:00+02:00",
+        "accountId": "ACC-023",
+        "prospectId": null,
+        "who": "Agence Brindille",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0022",
+        "quote": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo.",
+        "channel": "nps",
+        "receivedAt": "2026-10-01T08:55:00+02:00",
+        "accountId": "ACC-035",
+        "prospectId": null,
+        "who": "Mistral Com",
+        "plan": "pro"
+      }
+    ],
+    "acceptanceCriteria": [
+      {
+        "title": "Le maître d’ouvrage consulte le planning par un lien en lecture seule",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le chef de projet a créé un lien de consultation pour le projet « Résidence Les Aulnes »"
+          },
+          {
+            "keyword": "Et",
+            "text": "le maître d’ouvrage n’a pas de compte Jalon"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le maître d’ouvrage ouvre le lien"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il voit le planning Gantt du projet avec ses jalons, le statut de chaque tâche et le pourcentage de tâches terminées"
+          },
+          {
+            "keyword": "Et",
+            "text": "il ne peut modifier aucune tâche"
+          },
+          {
+            "keyword": "Et",
+            "text": "les commentaires, les temps passés, les membres et les autres projets ne sont pas visibles"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0106",
+          "FB-0087",
+          "FB-0056",
+          "FB-0027",
+          "FB-0085"
+        ]
+      },
+      {
+        "title": "Export PDF d’un tableau de bord avec logo et période",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le compte de l’agence a enregistré son logo"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le chef de projet exporte le tableau de bord du client en PDF pour la période du 01/11 au 30/11"
+          },
+          {
+            "keyword": "Alors",
+            "text": "le PDF affiche le logo de l’agence et la période choisie"
+          },
+          {
+            "keyword": "Et",
+            "text": "tous les widgets du tableau de bord y figurent, avec les mêmes valeurs qu’à l’écran"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0003",
+          "FB-0144",
+          "FB-0022"
+        ]
+      },
+      {
+        "title": "Export PDF d’un tableau de bord couvrant 22 projets",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le tableau de bord de la collectivité agrège 22 projets"
+          },
+          {
+            "keyword": "Quand",
+            "text": "la directrice exporte ce tableau de bord en PDF"
+          },
+          {
+            "keyword": "Alors",
+            "text": "le PDF est disponible en moins de 30 secondes"
+          },
+          {
+            "keyword": "Et",
+            "text": "les 22 projets y figurent et aucun widget n’est coupé entre deux pages"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0144"
+        ]
+      },
+      {
+        "title": "Lien ouvert sur smartphone sans application",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le client a reçu le lien de consultation de son chantier"
+          },
+          {
+            "keyword": "Et",
+            "text": "l’application Jalon n’est pas installée sur son smartphone"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le client ouvre le lien dans le navigateur de son smartphone"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il voit le planning et l’avancement de son seul chantier, sans devoir installer d’application ni se connecter"
+          },
+          {
+            "keyword": "Et",
+            "text": "aucune modification ne lui est proposée"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0096"
+        ]
+      },
+      {
+        "title": "Lien révoqué : plus aucune donnée accessible",
+        "kind": "error",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le chef de projet a révoqué le lien de consultation du projet"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le client ouvre l’ancien lien"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il voit un message indiquant que le lien n’est plus valide"
+          },
+          {
+            "keyword": "Et",
+            "text": "aucune donnée du projet ne lui est affichée"
+          }
+        ],
+        "sourceFeedbackIds": [
+          "FB-0085",
+          "FB-0096"
+        ]
+      }
+    ],
+    "rules": [
+      "Un lien de consultation donne accès à un seul projet, en lecture seule, sans compte et sans siège consommé.",
+      "Le lien n’affiche qu’une liste blanche de données : planning Gantt, jalons, statut des tâches et pourcentage de tâches terminées.",
+      "Les commentaires, temps passés, coûts, membres et autres projets ne sont jamais visibles par le lien ni dans le PDF.",
+      "Seuls les membres du projet peuvent créer ou révoquer un lien de consultation.",
+      "Les données du lien sont à jour à l’ouverture ; le PDF reflète l’état au moment de l’export."
+    ],
+    "edgeCases": [
+      "Projet archivé ou supprimé alors qu’un lien est actif.",
+      "Compte sans logo enregistré au moment de l’export PDF.",
+      "Période choisie sans aucune donnée dans les widgets.",
+      "Planning de plusieurs centaines de tâches consulté par lien."
+    ],
+    "outOfScope": [
+      "Envoi automatique d’un récapitulatif hebdomadaire par e-mail [FB-0054] : à traiter après le lien et le PDF.",
+      "Mode présentation en visio [FB-0120] et photos de chantier sur le lien [FB-0096].",
+      "Consultation hors réseau sur les chantiers [FB-0087], couverte par JAL-124."
+    ],
+    "dependencies": [
+      "JAL-150 : migration de la bibliothèque de graphiques, prérequis de la tranche PDF, non comptée dans les 13 points."
+    ],
+    "openQuestions": [
+      "Le seuil de 30 secondes pour exporter un tableau de bord de 22 projets vous convient-il ?",
+      "Le contenu minimal du lien (Gantt, jalons, statuts, pourcentage terminé) suffit-il, ou faut-il aussi le tableau de bord ?",
+      "Le lien doit-il expirer ou être protégé par mot de passe, et le plan Free y a-t-il droit ?",
+      "Peut-on livrer la tranche lien avant le 04/12 pour l’essai Ingéplan, ou faut-il une démo sur maquette ?",
+      "Le PDF attend-il JAL-150, ou accepte-t-on un premier rendu avec la bibliothèque actuelle ?"
+    ],
+    "estimation": {
+      "points": 13,
+      "anchors": [
+        {
+          "backlogId": "JAL-127",
+          "points": 13,
+          "comparison": "similar",
+          "rationale": "Deux canaux de partage externes, avec accès sans compte et règles de visibilité : un volume comparable à l’intégration Slack."
+        },
+        {
+          "backlogId": "JAL-121",
+          "points": 8,
+          "comparison": "larger",
+          "rationale": "La tranche lien (accès public, révocation, liste blanche, rendu Gantt) est comparable à l’import MS Project, et le PDF s’y ajoute."
+        },
+        {
+          "backlogId": "JAL-115",
+          "points": 5,
+          "comparison": "larger",
+          "rationale": "L’export PDF paginé, avec logo, vaut à lui seul un export CSV, et le lien s’y ajoute."
+        }
+      ],
+      "complexityFactors": [
+        "Accès public sans compte et révocation",
+        "Liste blanche des données exposées",
+        "Rendu Gantt en lecture seule sur mobile",
+        "Pagination des gros tableaux de bord"
+      ],
+      "confidence": "low",
+      "rationale": "13 points pour le besoin complet : le lien, comparable à JAL-121, vaut 8 points, et le PDF 5 points. JAL-150 (8 points) reste un prérequis séparé, non inclus dans ce total.",
+      "origin": "model",
+      "proposedPoints": null
+    },
+    "split": {
+      "reason": "À 13 points, la story dépasse la moitié d’un sprint. Le lien et le PDF se livrent séparément, et le lien répond à l’échéance Ingéplan.",
+      "pattern": "interfaces",
+      "stories": [
+        {
+          "title": "Lien de consultation en lecture seule par projet",
+          "asA": "chef de projet en agence qui rend compte à ses clients",
+          "iWant": "envoyer à un client sans compte un lien révocable vers le planning et l’avancement de son seul projet",
+          "soThat": "qu’il suive son projet sans m’appeler ni consommer de siège",
+          "scope": "Création, consultation sur ordinateur et mobile, et révocation d’un lien en lecture seule limité à une liste blanche de données.",
+          "points": 8
+        },
+        {
+          "title": "Export PDF des tableaux de bord avec logo et période (JAL-118)",
+          "asA": "chef de projet en agence qui rend compte à ses clients",
+          "iWant": "exporter un tableau de bord en PDF avec mon logo et la période choisie",
+          "soThat": "envoyer un compte rendu propre sans captures d’écran",
+          "scope": "Export PDF paginé d’un tableau de bord, avec le logo du compte et la période, après JAL-150.",
+          "points": 5
+        }
+      ],
+      "createdStoryIds": []
+    },
+    "invest": [
+      {
+        "criterion": "independent",
+        "ok": true,
+        "comment": "La tranche lien ne dépend plus de JAL-147 ; seule la tranche PDF attend JAL-150, et c’est explicite.",
+        "source": "model"
+      },
+      {
+        "criterion": "negotiable",
+        "ok": true,
+        "comment": "Le contenu du lien, l’expiration et le recours à JAL-150 restent des questions ouvertes à trancher en affinage.",
+        "source": "model"
+      },
+      {
+        "criterion": "valuable",
+        "ok": true,
+        "comment": "Chaque tranche supprime les captures d’écran pour des comptes cités, et le lien répond au critère n°1 d’Ingéplan.",
+        "source": "model"
+      },
+      {
+        "criterion": "estimable",
+        "ok": true,
+        "comment": "Le total est triangulé sur trois références, avec un contenu de lien borné et JAL-150 sorti du compte, malgré une confiance faible.",
+        "source": "model"
+      },
+      {
+        "criterion": "small",
+        "ok": false,
+        "comment": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (interfaces).",
+        "source": "code"
+      },
+      {
+        "criterion": "testable",
+        "ok": true,
+        "comment": "5 scénarios Gherkin complets, aux résultats mesurables.",
+        "source": "code"
+      }
+    ],
+    "definitionOfReady": [
+      {
+        "item": "Persona identifié",
+        "ok": true,
+        "note": "chef-projet-agence"
+      },
+      {
+        "item": "Valeur explicite (« afin de… »)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Fondée sur des retours clients",
+        "ok": true,
+        "note": "9 verbatims cités"
+      },
+      {
+        "item": "Critères d’acceptation testables",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Estimée par comparaison à deux stories de référence",
+        "ok": true,
+        "note": "JAL-127, JAL-121, JAL-115"
+      },
+      {
+        "item": "Assez petite pour un sprint, ou découpée",
+        "ok": false,
+        "note": "13 points (50 % d’un sprint) : au-delà de 8, découpage proposé (interfaces)."
+      },
+      {
+        "item": "Dépendances identifiées",
+        "ok": true,
+        "note": "JAL-150 : migration de la bibliothèque de graphiques, prérequis de la tranche PDF, non comptée dans les 13 points."
+      },
+      {
+        "item": "Questions ouvertes tranchées",
+        "ok": false,
+        "note": "5 questions à trancher avec l’équipe."
+      },
+      {
+        "item": "Contrôles automatiques réussis",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Relue et validée par le PO",
+        "ok": false,
+        "note": "Brouillon de Boussole : à relire et valider."
+      }
+    ],
+    "status": "draft",
+    "version": 1,
+    "generation": {
+      "steps": [
+        {
+          "step": "write",
+          "section": null,
+          "at": "2026-11-27T07:04:56.531Z",
+          "model": "claude-opus-5-5",
+          "callId": "79fa609f-e6eb-46ac-8775-9d52199f8f39",
+          "costUsd": 0.152353,
+          "durationMs": 37501,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "critique",
+          "section": null,
+          "at": "2026-11-27T07:05:10.434Z",
+          "model": "claude-opus-5-5",
+          "callId": "5b8bc484-9caf-4a5f-96b5-e19b178ce76d",
+          "costUsd": 0.056004,
+          "durationMs": 13902,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "revise",
+          "section": null,
+          "at": "2026-11-27T07:05:55.299Z",
+          "model": "claude-opus-5-5",
+          "callId": "8b55057a-0504-46c9-a178-ce85a72d4aed",
+          "costUsd": 0.1961,
+          "durationMs": 44864,
+          "replayed": false,
+          "fallback": false
+        }
+      ],
+      "review": {
+        "version": 1,
+        "verdict": "needs_revision",
+        "summary": "Story fidèle au besoin mais qui regroupe deux canaux, laisse le contenu du lien indéfini, ignore le planning attendu par les comptes BTP et présente une estimation incohérente avec ses dépendances.",
+        "findings": [
+          {
+            "id": "R1",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "major",
+            "problem": "Le scénario nominal du lien affirme « il voit l’avancement et le planning » alors que la question ouverte « Que montre le lien : tableau de bord, Gantt, Kanban… » n’est pas tranchée, donc le résultat attendu n’est pas observable.",
+            "suggestion": "Définir le contenu minimal du lien (ex. liste des tâches avec statut et jalons) ou le marquer explicitement comme hypothèse liée à la question ouverte.",
+            "resolution": "fixed",
+            "resolutionNote": "Le contenu minimal du lien est défini : planning Gantt du projet avec jalons, statut des tâches et pourcentage de tâches terminées. Le scénario nominal le vérifie, et une question demande de confirmer ce périmètre."
+          },
+          {
+            "id": "R2",
+            "section": "scope",
+            "criterion": "small",
+            "severity": "major",
+            "problem": "La story mêle deux canaux (lien de consultation et export PDF JAL-118), avec des scénarios, règles et dépendances distincts : deux stories cachées dans une.",
+            "suggestion": "Scinder dès maintenant en deux stories selon le découpage proposé et répartir scénarios, règles et dépendances entre elles.",
+            "resolution": "declined",
+            "resolutionNote": "La consigne demande d’écrire la story du besoin et de faire de JAL-118 une tranche. Le découpage livre déjà deux stories indépendantes, à scinder dans l’outil au moment de l’affinage."
+          },
+          {
+            "id": "R3",
+            "section": "estimation",
+            "criterion": "consistency",
+            "severity": "major",
+            "problem": "Les tranches (8 + 5 = 13 points) égalent le total alors que le PDF est estimé « hors JAL-150 » qui est une dépendance bloquante de 8 points, et JAL-121 à 8 points est jugé « larger » sans justifier pourquoi la tranche lien vaut à elle seule 8.",
+            "suggestion": "Expliciter si JAL-150 est inclus ou prérequis, et justifier la tranche lien par une référence comparable (accès public, révocation, filtrage).",
+            "resolution": "fixed",
+            "resolutionNote": "JAL-150 est maintenant un prérequis explicite, hors des 13 points. La tranche lien est justifiée par sa comparaison avec JAL-121 (8 points, comparable)."
+          },
+          {
+            "id": "R4",
+            "section": "split",
+            "criterion": "independent",
+            "severity": "major",
+            "problem": "La tranche lien dépend de JAL-147 (statut idea) pour la règle de masquage, ce qui compromet la livraison avant le 04/12 pour Ingéplan.",
+            "suggestion": "Intégrer la règle de masquage minimale dans la tranche lien ou borner ce qui est réutilisé de JAL-147.",
+            "resolution": "fixed",
+            "resolutionNote": "La tranche lien n’affiche que des données explicitement autorisées (liste blanche) et n’attend plus JAL-147. Cette dépendance est retirée."
+          },
+          {
+            "id": "R5",
+            "section": "context",
+            "criterion": "evidence",
+            "severity": "major",
+            "problem": "Ingéplan [FB-0106] et Ardanel [FB-0087] demandent de partager des plannings avec des maîtres d’ouvrage (persona BTP), mais aucun scénario ne couvre le planning Gantt alors que le contexte invoque l’échéance Ingéplan.",
+            "suggestion": "Ajouter un scénario de consultation du planning Gantt par lien ou retirer l’argument Ingéplan comme justification de la tranche lien.",
+            "resolution": "fixed",
+            "resolutionNote": "Le scénario nominal du lien porte sur la consultation du planning Gantt par un maître d’ouvrage, en s’appuyant sur FB-0106 et FB-0087."
+          },
+          {
+            "id": "R6",
+            "section": "criteria",
+            "criterion": "evidence",
+            "severity": "minor",
+            "problem": "Le scénario nominal du lien cite FB-0120 et FB-0096 en preuves alors que ces besoins (mode présentation, photos de chantier) sont déclarés hors périmètre.",
+            "suggestion": "Retirer FB-0120 des preuves et préciser que FB-0096 ne sert que pour la lecture seule et le cloisonnement.",
+            "resolution": "fixed",
+            "resolutionNote": "FB-0120 est retiré des sources du scénario. FB-0096 ne sert plus qu’aux scénarios mobile et révocation, pour la lecture seule et le cloisonnement."
+          },
+          {
+            "id": "R7",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "minor",
+            "problem": "Le cas limite « client qui ouvre le lien sur smartphone » issu de FB-0096 n’a pas de scénario alors que c’est un usage explicite.",
+            "suggestion": "Ajouter un scénario d’ouverture du lien sur navigateur mobile sans application.",
+            "resolution": "fixed",
+            "resolutionNote": "Ajout d’un scénario de cas limite : ouverture du lien dans le navigateur d’un smartphone, sans application installée."
+          }
+        ],
+        "revised": true,
+        "draftChecks": {
+          "passed": 21,
+          "total": 22
+        }
+      },
+      "knownNumbers": [
+        "1",
+        "11",
+        "12",
+        "120",
+        "165",
+        "165048",
+        "2",
+        "20",
+        "22",
+        "28,8",
+        "28800",
+        "29",
+        "3",
+        "35",
+        "38",
+        "4",
+        "5",
+        "8,4",
+        "9"
+      ],
+      "editedByPo": false
+    },
+    "createdAt": "2026-11-27T07:04:19.030Z",
+    "updatedAt": "2026-11-27T07:04:19.030Z"
+  }
+]

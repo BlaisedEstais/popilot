@@ -1,0 +1,60 @@
+{
+  "judge": "claude-sonnet-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "egalite",
+        "why": "A et B reprennent tous deux FB-0067 (34 projets), FB-0105 (doublons Slack) et FB-0038 (mail par jour), avec une réponse par retour."
+      },
+      {
+        "criterion": "G2",
+        "better": "B",
+        "why": "A ajoute un scénario de lien Slack révoqué et des cas limites non issus des sources ; B reste dans les sources, ses valeurs (8 h) étant soumises à l'équipe."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A a un scénario d'erreur (lien Slack révoqué) provoqué puis observable ; B n'en a aucun et mélange plusieurs actions dans certains scénarios (Copro A/B)."
+      },
+      {
+        "criterion": "G4",
+        "better": "A",
+        "why": "A découpe en trois tranches de 3 points livrables seules ; B propose 140a à 5 et 140b à 3-5, moins petit et moins net."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare à JAL-115, JAL-131 et JAL-127 avec facteurs explicites et un découpage cohérent ; B ne cite aucune story de référence."
+      },
+      {
+        "criterion": "G6",
+        "better": "B",
+        "why": "Le périmètre de B est plus clair, avec des règles de gestion numérotées et des questions utiles ; A mêle un écart de périmètre et des cas limites sans critères."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A apporte une estimation justifiée par comparaison, un scénario d'erreur testable et un découpage en tranches livrables, ce qui le rend plus solide en affinage. B est clair et fidèle aux retours mais manque d'ancrage d'estimation et de cas d'erreur."
+    }
+  },
+  "meta": {
+    "callId": "6916ec19-40ef-4d26-85d6-2343219f15d2",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 2,
+    "costUsd": 0.04293,
+    "durationMs": 9572,
+    "tokens": {
+      "input": 14633,
+      "output": 1237,
+      "cacheRead": 12946,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

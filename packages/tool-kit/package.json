@@ -1,0 +1,32 @@
+{
+  "name": "@popilot/tool-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le socle commun des outils sources de la démo (Support, Boîte mail, Retours clients) : horloge de la démo et flux de changements sur SQLite, Durable Object par monde, temps réel, MCP, service de la page, et côté front l'accès à l'API, le temps réel et le routage.",
+  "type": "module",
+  "exports": {
+    "./store": "./src/store/index.ts",
+    "./worker": "./src/worker/index.ts",
+    "./client": "./src/client/index.ts",
+    "./react": "./src/react/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.client.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@popilot/platform": "workspace:*",
+    "@popilot/ui": "workspace:*",
+    "lucide-react": "1.68.0",
+    "zod": "4.6.7"
+  },
+  "peerDependencies": {
+    "react": "^19.3.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "@types/react": "19.3.0",
+    "react": "19.3.1",
+    "typescript": "7.0.2"
+  }
+}

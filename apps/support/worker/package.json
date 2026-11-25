@@ -1,0 +1,20 @@
+{
+  "name": "@popilot/support-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le Worker du support client de Jalon (V2) : tickets par monde (Durable Object SQLite amorcé depuis @popilot/world-data/support), API, flux de changements, temps réel et MCP ; sert le front d'apps/support.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/platform": "workspace:*",
+    "@popilot/tool-kit": "workspace:*",
+    "@popilot/world-data": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": [
+      "**",
+      "!!**/dist",
+      "!!data",
+      "!!test-results",
+      "!!playwright-report",
+      "!!evals/rapports",
+      "!**/*.md",
+      "!src/web/styles/shadcn-tailwind.css"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single",
+      "jsxQuoteStyle": "double",
+      "semicolons": "always",
+      "trailingCommas": "all"
+    }
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
+  "linter": {
+    "enabled": true,
+    "domains": {
+      "react": "recommended",
+      "test": "recommended"
+    },
+    "rules": {
+      "preset": "recommended"
+    }
+  },
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["packages/core/**", "packages/ingest/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "**/src/**",
+                      "@popilot/ai/**",
+                      "@popilot/api/**",
+                      "ai",
+                      "@ai-sdk/*",
+                      "hono"
+                    ],
+                    "message": "Le cœur et l'ingestion restent purs (navigateur, Node, Workers) : pas d'import de la couche IA, de l'API, de la V1 ni de Node."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/ai/**", "packages/api/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["node:*", "!node:crypto", "**/src/node/**", "**/src/server/**"],
+                    "message": "La couche IA et l'API tournent aussi sur Workers : rien de Node hors node:crypto (nodejs_compat), aucun fichier ni processus ; les adaptateurs Node vont dans src/node."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/web/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "**/node/**",
+                      "**/server/**",
+                      "@popilot/ai/**",
+                      "@popilot/api/**",
+                      "@popilot/ingest/**",
+                      "@ai-sdk/anthropic",
+                      "@ai-sdk/openai"
+                    ],
+                    "message": "Le navigateur n'importe que @popilot/core et ses propres modules : la couche IA et le serveur tournent côté serveur (clés d'API)."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/web/components/ui/**", "src/web/hooks/use-mobile.ts"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noDocumentCookie": "off",
+            "noArrayIndexKey": "off"
+          },
+          "correctness": {
+            "useExhaustiveDependencies": "off"
+          }
+        }
+      }
+    }
+  ]
+}

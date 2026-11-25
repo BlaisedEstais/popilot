@@ -1,0 +1,21 @@
+{
+  "name": "@popilot/ingest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "La lecture des sources de la V1 (mails, tickets, commentaires, NPS, notes commerciales) et le masquage des données personnelles. Pur : les fichiers sont lus par l'appelant.",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/core": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}

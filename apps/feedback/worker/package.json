@@ -1,0 +1,20 @@
+{
+  "name": "@popilot/feedback-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le Worker des retours clients de Jalon (V2) : commentaires in-app, réponses NPS, formulaires et mentions par monde (Durable Object SQLite amorcé depuis @popilot/world-data/feedback), API, flux de changements, temps réel et MCP ; sert le front d'apps/feedback.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@popilot/platform": "workspace:*",
+    "@popilot/tool-kit": "workspace:*",
+    "@popilot/world-data": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261109.1",
+    "typescript": "7.0.2"
+  }
+}

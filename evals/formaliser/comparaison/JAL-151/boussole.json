@@ -1,0 +1,626 @@
+{
+  "story": {
+    "id": "US-001",
+    "itemId": "JAL-151",
+    "backlogId": "JAL-151",
+    "needIds": ["N-019"],
+    "area": "mobile",
+    "parentId": null,
+    "title": "Android : rester connecté à l’appli sans retaper son mot de passe",
+    "personaId": "conducteur-travaux",
+    "asA": "conducteur de travaux qui ouvre l’appli Android sur chantier",
+    "iWant": "retrouver ma session ouverte à chaque ouverture de l’appli, sans ressaisir mon mot de passe",
+    "soThat": "accéder à l’appli sur chantier sans retaper mon mot de passe, même les mains sales",
+    "situation": "j’ouvre l’appli sur mon téléphone Android au chantier",
+    "context": "Depuis l’appli mobile 3.4 du 20/10/2026, des utilisateurs Android doivent ressaisir leur mot de passe tous les jours, voire à chaque ouverture [FB-0071] [FB-0075] [FB-0094]. Sur chantier, c’est un vrai frein : « C'est pénible quand on a les mains sales » [FB-0075]. Boussole compte 3 retours de 2 comptes Pro, pour 2 400 € d’ARR, entre le 23/10/2026 et le 03/11/2026. La cause identifiée dans JAL-151 est un jeton de session non rafraîchi ; la demande hors-ligne citée dans [FB-0094] relève de JAL-124.",
+    "evidence": [
+      {
+        "feedbackId": "FB-0075",
+        "quote": "C'est pénible quand on a les mains sales sur un chantier.",
+        "channel": "ticket",
+        "receivedAt": "2026-10-27T09:55:00+01:00",
+        "accountId": "ACC-041",
+        "prospectId": null,
+        "who": "Thermique Ouest Services",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0071",
+        "quote": "l'appli android me déconnecte tous les jours depuis la maj, faut retaper le mot de passe à chaque fois",
+        "channel": "comment",
+        "receivedAt": "2026-10-23T07:48:00+02:00",
+        "accountId": "ACC-028",
+        "prospectId": null,
+        "who": "Moreau Électricité",
+        "plan": "pro"
+      },
+      {
+        "feedbackId": "FB-0094",
+        "quote": "L'appli se déconnecte sans arrêt sur Android, et toujours rien sans réseau.",
+        "channel": "nps",
+        "receivedAt": "2026-11-03T07:22:00+01:00",
+        "accountId": "ACC-041",
+        "prospectId": null,
+        "who": "Thermique Ouest Services",
+        "plan": "pro"
+      }
+    ],
+    "acceptanceCriteria": [
+      {
+        "title": "Session conservée à la réouverture le lendemain",
+        "kind": "nominal",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le conducteur s’est connecté hier à l’appli Android corrigée"
+          },
+          {
+            "keyword": "Et",
+            "text": "il ne s’est pas déconnecté lui-même"
+          },
+          {
+            "keyword": "Quand",
+            "text": "il rouvre l’appli le lendemain avec du réseau"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il voit ses tâches sans qu’on lui demande son mot de passe"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0071", "FB-0094"]
+      },
+      {
+        "title": "Appli fermée par le système sur un Xiaomi",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le conducteur est connecté sur un téléphone Xiaomi"
+          },
+          {
+            "keyword": "Et",
+            "text": "le système a fermé l’appli en arrière-plan"
+          },
+          {
+            "keyword": "Quand",
+            "text": "il rouvre l’appli le jour même avec du réseau"
+          },
+          {
+            "keyword": "Alors",
+            "text": "sa session est conservée sans saisie de mot de passe"
+          },
+          {
+            "keyword": "Et",
+            "text": "ses tâches s’affichent en moins de 3 secondes"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0075"]
+      },
+      {
+        "title": "Échec du rafraîchissement faute de réseau",
+        "kind": "error",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "le jeton d’accès du conducteur a expiré"
+          },
+          {
+            "keyword": "Et",
+            "text": "le téléphone n’a pas de réseau"
+          },
+          {
+            "keyword": "Quand",
+            "text": "il ouvre l’appli"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il voit un message indiquant l’absence de connexion"
+          },
+          {
+            "keyword": "Mais",
+            "text": "l’écran de connexion ne lui est pas proposé"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0094"]
+      },
+      {
+        "title": "Session retrouvée au retour du réseau",
+        "kind": "edge",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "l’appli affiche le message d’absence de connexion avec un jeton expiré"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le réseau revient"
+          },
+          {
+            "keyword": "Alors",
+            "text": "la session est prolongée sans saisie de mot de passe"
+          },
+          {
+            "keyword": "Et",
+            "text": "ses tâches s’affichent en moins de 3 secondes"
+          }
+        ],
+        "sourceFeedbackIds": ["FB-0094"]
+      },
+      {
+        "title": "Session révoquée par l’administrateur",
+        "kind": "error",
+        "steps": [
+          {
+            "keyword": "Étant donné que",
+            "text": "l’administrateur du compte a désactivé l’accès du conducteur"
+          },
+          {
+            "keyword": "Quand",
+            "text": "le conducteur ouvre l’appli avec du réseau"
+          },
+          {
+            "keyword": "Alors",
+            "text": "il voit un message indiquant que sa session a pris fin"
+          },
+          {
+            "keyword": "Et",
+            "text": "l’écran de connexion lui est proposé"
+          }
+        ],
+        "sourceFeedbackIds": []
+      }
+    ],
+    "rules": [
+      "La session se prolonge sans action de l’utilisateur tant qu’il utilise l’appli au moins une fois tous les 30 jours.",
+      "Une panne réseau ou un serveur injoignable ne déconnecte jamais l’utilisateur.",
+      "Seuls la déconnexion volontaire, la révocation, le changement de mot de passe ou l’inactivité prolongée imposent une nouvelle connexion.",
+      "La fermeture de l’appli par le système Android ne met pas fin à la session."
+    ],
+    "edgeCases": [
+      "Deux rafraîchissements simultanés au réveil de l’appli, l’un invalidant l’autre.",
+      "Utilisateurs déjà déconnectés par la 3.4 qui mettent à jour l’appli.",
+      "Changement de mot de passe depuis l’appli web pendant une session mobile ouverte."
+    ],
+    "outOfScope": [
+      "Le mode hors-ligne (consultation et saisie sans réseau), traité par JAL-124.",
+      "Le déverrouillage par empreinte ou visage, à discuter séparément.",
+      "Les déconnexions sur iOS, non signalées dans les retours."
+    ],
+    "dependencies": [],
+    "openQuestions": [
+      "Confirmez-vous 30 jours d’inactivité comme durée maximale de session mobile ?",
+      "Le seuil de 3 secondes pour afficher les tâches après rafraîchissement de session convient-il ?",
+      "Une investigation limitée à une demi-journée suffit-elle pour vérifier le rôle des surcouches Xiaomi dans les déconnexions ?",
+      "Faut-il vérifier que l’appli iOS gère la session de la même façon, ou attendre des retours ?"
+    ],
+    "estimation": {
+      "points": 3,
+      "anchors": [
+        {
+          "backlogId": "JAL-112",
+          "points": 3,
+          "comparison": "similar",
+          "rationale": "Changement de taille comparable, localisé dans un seul module (gestion du jeton)."
+        },
+        {
+          "backlogId": "JAL-109",
+          "points": 2,
+          "comparison": "larger",
+          "rationale": "Touche la sécurité des sessions et demande des tests d’expiration, de réseau absent et de révocation."
+        },
+        {
+          "backlogId": "JAL-115",
+          "points": 5,
+          "comparison": "smaller",
+          "rationale": "Pas de nouvelle fonctionnalité ni de format à concevoir, seulement corriger le cycle de vie du jeton."
+        }
+      ],
+      "complexityFactors": [
+        "Rôle des surcouches Xiaomi inconnu",
+        "Concurrence des rafraîchissements de jeton",
+        "Tests d’expiration longs à reproduire"
+      ],
+      "confidence": "low",
+      "rationale": "Correctif ciblé du rafraîchissement de session à 3 points, d’accord avec le backlog, avec une investigation Xiaomi bornée à une demi-journée ; si elle révèle une seconde cause, réestimer.",
+      "origin": "model",
+      "proposedPoints": null
+    },
+    "split": null,
+    "invest": [
+      {
+        "criterion": "independent",
+        "ok": true,
+        "comment": "Corrige l’appli Android seule, sans attendre JAL-124 ni un autre item.",
+        "source": "model"
+      },
+      {
+        "criterion": "negotiable",
+        "ok": true,
+        "comment": "Durée de session, seuil d’affichage et périmètre iOS restent ouverts en questions.",
+        "source": "model"
+      },
+      {
+        "criterion": "valuable",
+        "ok": true,
+        "comment": "Supprime une gêne quotidienne signalée par 2 comptes Pro sur chantier.",
+        "source": "model"
+      },
+      {
+        "criterion": "estimable",
+        "ok": true,
+        "comment": "Estimable à 3 points, avec l’inconnue Xiaomi bornée par un timebox ; confiance faible assumée.",
+        "source": "model"
+      },
+      {
+        "criterion": "small",
+        "ok": true,
+        "comment": "3 points, soit 12 % d’un sprint de l’équipe : tient dans un sprint.",
+        "source": "code"
+      },
+      {
+        "criterion": "testable",
+        "ok": true,
+        "comment": "5 scénarios Gherkin complets, aux résultats mesurables.",
+        "source": "code"
+      }
+    ],
+    "definitionOfReady": [
+      {
+        "item": "Persona identifié",
+        "ok": true,
+        "note": "conducteur-travaux"
+      },
+      {
+        "item": "Valeur explicite (« afin de… »)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Fondée sur des retours clients",
+        "ok": true,
+        "note": "3 verbatims cités"
+      },
+      {
+        "item": "Critères d’acceptation testables",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Estimée par comparaison à deux stories de référence",
+        "ok": true,
+        "note": "JAL-112, JAL-109, JAL-115"
+      },
+      {
+        "item": "Assez petite pour un sprint, ou découpée",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Dépendances identifiées",
+        "ok": true,
+        "note": "Aucune dépendance signalée : à confirmer en affinage."
+      },
+      {
+        "item": "Questions ouvertes tranchées",
+        "ok": false,
+        "note": "4 questions à trancher avec l’équipe."
+      },
+      {
+        "item": "Contrôles automatiques réussis",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "item": "Relue et validée par le PO",
+        "ok": false,
+        "note": "Brouillon de Boussole : à relire et valider."
+      }
+    ],
+    "status": "draft",
+    "version": 1,
+    "generation": {
+      "steps": [
+        {
+          "step": "write",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "301daaca-90a0-41ce-9d7e-96d661d3b9c4",
+          "costUsd": 0.117161,
+          "durationMs": 30210,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "critique",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "0523aef7-89ea-4007-83cf-f801510659e4",
+          "costUsd": 0.041096,
+          "durationMs": 13047,
+          "replayed": false,
+          "fallback": false
+        },
+        {
+          "step": "revise",
+          "section": null,
+          "at": "2026-11-27T09:00:00.000Z",
+          "model": "claude-opus-5-5",
+          "callId": "ce92a999-b856-42b3-b74c-92b96b6d9f28",
+          "costUsd": 0.136154,
+          "durationMs": 24092,
+          "replayed": false,
+          "fallback": false
+        }
+      ],
+      "review": {
+        "version": 1,
+        "verdict": "needs_revision",
+        "summary": "La story est fidèle sur l’essentiel, mais elle contredit son propre périmètre sur iOS, attribue à tort une preuve au scénario de révocation, mêle deux chemins dans le scénario sans réseau et ne couvre pas par un scénario le cas Xiaomi de FB-0075.",
+        "findings": [
+          {
+            "id": "R1",
+            "section": "rules",
+            "criterion": "consistency",
+            "severity": "major",
+            "problem": "La règle « Le comportement doit être identique sur Android et iOS » contredit le hors-périmètre « Les déconnexions sur iOS, non signalées dans les retours » et élargit la story à iOS sans source.",
+            "suggestion": "Retirer cette règle ou la limiter à Android ; si un alignement iOS est souhaité, en faire une question ouverte.",
+            "resolution": "fixed",
+            "resolutionNote": "Règle iOS retirée ; l’alignement iOS devient une question ouverte."
+          },
+          {
+            "id": "R2",
+            "section": "criteria",
+            "criterion": "evidence",
+            "severity": "major",
+            "problem": "Le scénario « Session révoquée par l’administrateur » cite FB-0071 comme preuve, alors que ce verbatim ne parle que de déconnexions quotidiennes et jamais de révocation.",
+            "suggestion": "Retirer la preuve FB-0071 et présenter ce scénario comme une règle de sécurité attendue, sans source client, ou le supprimer.",
+            "resolution": "fixed",
+            "resolutionNote": "Scénario de révocation conservé comme règle de sécurité attendue, sans source client (sources vides)."
+          },
+          {
+            "id": "R3",
+            "section": "criteria",
+            "criterion": "testable",
+            "severity": "major",
+            "problem": "Le scénario « Échec du rafraîchissement faute de réseau » mêle deux chemins dans le « Mais il n’est pas déconnecté et retrouve sa session au retour du réseau », ce qui ajoute une seconde action (retour du réseau) non décrite dans le when.",
+            "suggestion": "Garder dans ce scénario le message et l’absence de déconnexion, et créer un scénario distinct pour le retour du réseau avec son propre given et when.",
+            "resolution": "fixed",
+            "resolutionNote": "Le scénario sans réseau s’arrête au message et à l’absence de déconnexion ; nouveau scénario distinct pour le retour du réseau."
+          },
+          {
+            "id": "R4",
+            "section": "criteria",
+            "criterion": "evidence",
+            "severity": "major",
+            "problem": "Le cas FB-0075 « à chaque fois que j'ouvre l'appli sur mon téléphone (Xiaomi) », appli tuée en arrière-plan, n’a pas de scénario alors qu’il n’apparaît qu’en cas limite.",
+            "suggestion": "Ajouter un scénario : appli fermée par le système (surcouche Xiaomi), réouverture le jour même, la session est conservée.",
+            "resolution": "fixed",
+            "resolutionNote": "Ajout d’un scénario limite : appli fermée par le système sur un Xiaomi, réouverture le jour même, session conservée."
+          },
+          {
+            "id": "R5",
+            "section": "story",
+            "criterion": "evidence",
+            "severity": "minor",
+            "problem": "Le « afin de… saisir mes temps… même les mains sales » et la situation « plusieurs fois par jour » sont plausibles mais ce sont des interprétations : aucun verbatim ne parle de saisie des temps.",
+            "suggestion": "Formuler la valeur à partir des verbatims : accéder à l’appli sans retaper son mot de passe sur chantier.",
+            "resolution": "fixed",
+            "resolutionNote": "Valeur et situation reformulées d’après les verbatims : accéder à l’appli sans retaper son mot de passe sur chantier."
+          },
+          {
+            "id": "R6",
+            "section": "estimation",
+            "criterion": "consistency",
+            "severity": "minor",
+            "problem": "La comparaison avec JAL-112 (filtres Kanban) mentionne « le test sur plusieurs modèles Android », ce qui n’a aucun rapport avec cette référence, et la confiance medium ne tient pas compte de la cause Xiaomi encore inconnue.",
+            "suggestion": "Justifier la similarité par la taille du changement, et borner l’inconnue sur les surcouches par un timebox d’investigation ou un spike.",
+            "resolution": "fixed",
+            "resolutionNote": "Comparaison JAL-112 justifiée par la taille du changement ; confiance passée à low et investigation Xiaomi bornée par un timebox d’une demi-journée, à confirmer."
+          }
+        ],
+        "revised": true,
+        "draftChecks": {
+          "passed": 22,
+          "total": 22
+        }
+      },
+      "knownNumbers": ["0", "1", "2", "2,4", "2400", "3", "3,4"],
+      "editedByPo": false
+    },
+    "createdAt": "2026-11-27T09:00:00.000Z",
+    "updatedAt": "2026-11-27T09:00:00.000Z"
+  },
+  "checks": [
+    {
+      "id": "persona",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "sentence",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "scenario-count",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "scenario-structure",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "step-order",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "single-action",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "scenario-meaning",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "vague-words",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "declarative",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "edge-cases",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "points",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "anchors",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "anchor-coherence",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "split",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "split-sum",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "evidence-present",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "evidence-exact",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "references",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "backlog-refs",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "context-figures",
+      "ok": true,
+      "severity": "error",
+      "details": []
+    },
+    {
+      "id": "proposed-thresholds",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    },
+    {
+      "id": "title",
+      "ok": true,
+      "severity": "warning",
+      "details": []
+    }
+  ],
+  "metas": [
+    {
+      "callId": "301daaca-90a0-41ce-9d7e-96d661d3b9c4",
+      "task": "write_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.117161,
+      "durationMs": 30210,
+      "tokens": {
+        "input": 989,
+        "output": 2897,
+        "cacheRead": 0,
+        "cacheWrite": 11053,
+        "reasoning": 651
+      }
+    },
+    {
+      "callId": "0523aef7-89ea-4007-83cf-f801510659e4",
+      "task": "critique_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.041096,
+      "durationMs": 13047,
+      "tokens": {
+        "input": 3098,
+        "output": 1365,
+        "cacheRead": 7020,
+        "cacheWrite": 0,
+        "reasoning": 0
+      }
+    },
+    {
+      "callId": "ce92a999-b856-42b3-b74c-92b96b6d9f28",
+      "task": "write_story",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "replayed": false,
+      "fallback": false,
+      "calls": 1,
+      "costUsd": 0.136154,
+      "durationMs": 24092,
+      "tokens": {
+        "input": 4546,
+        "output": 2935,
+        "cacheRead": 0,
+        "cacheWrite": 11854,
+        "reasoning": 0
+      }
+    }
+  ],
+  "durationMs": 67360
+}

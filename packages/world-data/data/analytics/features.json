@@ -1,0 +1,122 @@
+[
+  {
+    "key": "kanban",
+    "label": "Kanban",
+    "area": "kanban",
+    "plans": ["free", "pro", "business", "enterprise"],
+    "since": "2019-09-01",
+    "keyEvent": "Carte déplacée"
+  },
+  {
+    "key": "liste",
+    "label": "Vue Liste",
+    "area": "projets-taches",
+    "plans": ["free", "pro", "business", "enterprise"],
+    "since": "2019-09-01",
+    "keyEvent": "Tâche modifiée depuis la liste"
+  },
+  {
+    "key": "gantt",
+    "label": "Planning Gantt",
+    "area": "gantt",
+    "plans": ["pro", "business", "enterprise"],
+    "since": "2020-03-02",
+    "keyEvent": "Planning ouvert"
+  },
+  {
+    "key": "temps",
+    "label": "Temps passés",
+    "area": "temps",
+    "plans": ["pro", "business", "enterprise"],
+    "since": "2020-06-01",
+    "keyEvent": "Temps saisi"
+  },
+  {
+    "key": "charge",
+    "label": "Vue Charge",
+    "area": "charge",
+    "plans": ["business", "enterprise"],
+    "since": "2021-04-12",
+    "keyEvent": "Vue Charge ouverte"
+  },
+  {
+    "key": "rapports",
+    "label": "Tableaux de bord",
+    "area": "rapports",
+    "plans": ["pro", "business", "enterprise"],
+    "since": "2021-01-11",
+    "keyEvent": "Tableau de bord ouvert"
+  },
+  {
+    "key": "mobile",
+    "label": "Appli mobile",
+    "area": "mobile",
+    "plans": ["free", "pro", "business", "enterprise"],
+    "since": "2021-09-06",
+    "keyEvent": "Session mobile"
+  },
+  {
+    "key": "invites",
+    "label": "Invités",
+    "area": "admin-securite",
+    "plans": ["pro", "business", "enterprise"],
+    "since": "2020-11-02",
+    "keyEvent": "Projet consulté par un invité"
+  },
+  {
+    "key": "slack",
+    "label": "Intégration Slack",
+    "area": "integrations",
+    "plans": ["pro", "business", "enterprise"],
+    "since": "2026-09-29",
+    "keyEvent": "Notification envoyée dans Slack"
+  },
+  {
+    "key": "import",
+    "label": "Imports (Excel, MS Project)",
+    "area": "integrations",
+    "plans": ["pro", "business", "enterprise"],
+    "since": "2026-04-20",
+    "keyEvent": "Fichier importé"
+  },
+  {
+    "key": "export",
+    "label": "Exports CSV (tâches, temps)",
+    "area": "integrations",
+    "plans": ["pro", "business", "enterprise"],
+    "since": "2026-03-09",
+    "keyEvent": "Export téléchargé"
+  },
+  {
+    "key": "api",
+    "label": "API publique",
+    "area": "api",
+    "plans": ["business", "enterprise"],
+    "since": "2022-05-02",
+    "keyEvent": "Appel d’API"
+  },
+  {
+    "key": "recherche",
+    "label": "Recherche",
+    "area": "projets-taches",
+    "plans": ["free", "pro", "business", "enterprise"],
+    "since": "2019-09-01",
+    "keyEvent": "Recherche lancée"
+  },
+  {
+    "key": "notifications",
+    "label": "Notifications par e-mail",
+    "area": "notifications",
+    "plans": ["free", "pro", "business", "enterprise"],
+    "since": "2019-09-01",
+    "keyEvent": "E-mail de notification envoyé"
+  },
+  {
+    "key": "ia",
+    "label": "Fonctions IA",
+    "area": "projets-taches",
+    "plans": ["business", "enterprise"],
+    "since": "2026-03-16",
+    "keyEvent": "Résumé ou suggestion générés"
+  }
+]

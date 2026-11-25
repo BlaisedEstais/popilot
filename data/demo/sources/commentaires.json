@@ -1,0 +1,330 @@
+[
+  {
+    "id": "c-1001",
+    "created_at": "2026-09-23T18:12:00+02:00",
+    "user_name": "Erwan Caradec",
+    "user_email": "erwan@caradec-menuiseries.example",
+    "account_id": "ACC-024",
+    "page": "app-android/taches",
+    "text": "sur les chantiers en sous sol pas de réseau et l'appli affiche une page blanche. du coup je note sur un carnet et je ressaisis le soir...",
+    "rating": 2
+  },
+  {
+    "id": "c-1004",
+    "created_at": "2026-09-24T10:41:00+02:00",
+    "user_name": "Léa Martinez",
+    "user_email": "lea.martinez@nexum-formation.example",
+    "account_id": "ACC-030",
+    "page": "/projets/1187/liste",
+    "text": "Ce serait pratique de pouvoir partir d'un projet type pour chaque nouvelle session de formation (mêmes 40 tâches à chaque fois)."
+  },
+  {
+    "id": "c-1009",
+    "created_at": "2026-09-30T17:03:00+02:00",
+    "user_name": "Franck Dubreuil",
+    "user_email": "f.dubreuil@horizon-syndic.example",
+    "account_id": "ACC-034",
+    "page": "/projets/2210/liste",
+    "text": "des tâches récurrentes svp !! visite mensuelle de chaque immeuble = 34 tâches à recréer tous les mois",
+    "rating": 3
+  },
+  {
+    "id": "c-1011",
+    "created_at": "2026-10-01T09:27:00+02:00",
+    "user_name": "Bertrand Kessler",
+    "user_email": "bertrand.kessler@kiosque-conseil.example",
+    "account_id": "ACC-026",
+    "page": "/recherche",
+    "text": "La recherche ne trouve pas les mots écrits dans les commentaires. Je sais que le client a validé le budget quelque part dans un commentaire, impossible de le retrouver.",
+    "rating": 2
+  },
+  {
+    "id": "c-1013",
+    "created_at": "2026-10-02T14:55:00+02:00",
+    "user_name": "Jade Lemoine",
+    "user_email": "jade@brindille.example",
+    "account_id": "ACC-023",
+    "page": "/projets/3051/kanban",
+    "text": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte"
+  },
+  {
+    "id": "c-1016",
+    "created_at": "2026-10-05T21:14:00+02:00",
+    "user_name": "Salomé Bertin",
+    "user_email": "salome@lalucarne.example",
+    "account_id": "ACC-053",
+    "page": "/admin/membres",
+    "text": "on est 7 dans la compagnie, pourquoi la version gratuite est limitée à 5 ? 😕"
+  },
+  {
+    "id": "c-1018",
+    "created_at": "2026-10-07T10:02:00+02:00",
+    "user_name": "Jade Lemoine",
+    "user_email": "jade@brindille.example",
+    "account_id": "ACC-023",
+    "page": "/projets/3051/kanban",
+    "text": "Le nouveau Kanban 😍 les couloirs par client c’est exactement ce qu’il nous fallait. Merci !!",
+    "rating": 5
+  },
+  {
+    "id": "c-1019",
+    "created_at": "2026-10-07T11:48:00+02:00",
+    "user_name": "Chloé Vidalenc",
+    "user_email": "chloe@pollen-rp.example",
+    "account_id": "ACC-043",
+    "page": "/parametres/notifications",
+    "text": "trop de notifs tue la notif 😅 on peut regrouper ça en un mail par jour ?",
+    "rating": 3
+  },
+  {
+    "id": "c-1021",
+    "created_at": "2026-10-08T09:15:00+02:00",
+    "user_name": "Chloé Vidalenc",
+    "user_email": "chloe@pollen-rp.example",
+    "account_id": "ACC-043",
+    "page": "/projets/905/kanban",
+    "text": "Franchement le Kanban 2 est top, toute l’agence est passée dessus. Il manquerait juste une limite de cartes par colonne pour éviter les \"En cours\" à rallonge 😉",
+    "rating": 5
+  },
+  {
+    "id": "c-1024",
+    "created_at": "2026-10-09T15:30:00+02:00",
+    "user_name": "Sophie Arnaud",
+    "user_email": "s.arnaud@clinique-montclair.example",
+    "account_id": "ACC-016",
+    "page": "/parametres/integrations",
+    "text": "Intégration Teams ?? Tout le monde est sur Teams chez nous, personne n’utilise Slack."
+  },
+  {
+    "id": "c-1027",
+    "created_at": "2026-10-12T12:20:00+02:00",
+    "user_name": "Anne Joly",
+    "user_email": "anne.joly@msp-tilleuls.example",
+    "account_id": "ACC-042",
+    "page": "/projets/4410/liste",
+    "text": "comment on archive un projet terminé ? je veux pas le supprimer"
+  },
+  {
+    "id": "c-1030",
+    "created_at": "2026-10-13T16:44:00+02:00",
+    "user_name": "Julie Marchand",
+    "user_email": "julie.marchand@ellipse-rh.example",
+    "account_id": "ACC-018",
+    "page": "/charge/equipe",
+    "text": "La charge compte nos consultantes à 80 % comme si elles étaient à 100 %. Résultat la vue dit qu'elles sont dispo le mercredi alors que non.",
+    "rating": 2
+  },
+  {
+    "id": "c-1034",
+    "created_at": "2026-10-20T18:09:00+02:00",
+    "user_name": "Margot Chevalier",
+    "user_email": "margot@cledesol-prod.example",
+    "account_id": "ACC-037",
+    "page": "/projets/2777/kanban",
+    "text": "bravo pour le glisser-déposer, c’est super fluide maintenant 👍",
+    "rating": 5
+  },
+  {
+    "id": "c-1036",
+    "created_at": "2026-10-21T10:37:00+02:00",
+    "user_name": "Isabelle Rouxel",
+    "user_email": "i.rouxel@terranova-coop.example",
+    "account_id": "ACC-039",
+    "page": "/projets/1520/kanban",
+    "text": "le compteur de la colonne \"Fait\" affiche 12 alors qu’avec mon filtre il y a 3 cartes",
+    "rating": 3
+  },
+  {
+    "id": "c-1038",
+    "created_at": "2026-10-22T14:02:00+02:00",
+    "user_name": "Léonie Barret",
+    "user_email": "leonie@atelier-gaia.example",
+    "account_id": "ACC-031",
+    "page": "/projets/688/gantt",
+    "text": "Comment on imprime juste le planning d'un lot ? Mon client veut le papier pour sa réunion avec la banque."
+  },
+  {
+    "id": "c-1041",
+    "created_at": "2026-10-23T07:48:00+02:00",
+    "user_name": "Kevin Moreau",
+    "user_email": "kevin@moreau-elec.example",
+    "account_id": "ACC-028",
+    "page": "app-android/connexion",
+    "text": "l'appli android me déconnecte tous les jours depuis la maj, faut retaper le mot de passe à chaque fois",
+    "rating": 1
+  },
+  {
+    "id": "c-1045",
+    "created_at": "2026-10-28T11:26:00+01:00",
+    "user_name": "Théo Lagarde",
+    "user_email": "theo@studio-lagune.example",
+    "account_id": "ACC-040",
+    "page": "/projets/5102/kanban",
+    "text": "Une limite WIP par colonne comme dans Jira, possible ?"
+  },
+  {
+    "id": "c-1047",
+    "created_at": "2026-11-02T19:40:00+01:00",
+    "user_name": "Ronan Guivarch",
+    "user_email": "ronan@thermique-ouest.example",
+    "account_id": "ACC-041",
+    "page": "app-android/taches",
+    "text": "Pouvoir cocher les tâches même sans 4G et que ça se synchronise après 🙏 dans les chaufferies ça capte jamais",
+    "rating": 3
+  },
+  {
+    "id": "c-1050",
+    "created_at": "2026-11-04T10:18:00+01:00",
+    "user_name": "Justine Robert",
+    "user_email": "justine.robert@mistral-com.example",
+    "account_id": "ACC-035",
+    "page": "/admin/invites",
+    "text": "un invité peut voir toute la liste des membres de l’équipe (avec leurs mails), c’est voulu ??"
+  },
+  {
+    "id": "c-1052",
+    "created_at": "2026-11-06T15:51:00+01:00",
+    "user_name": "Lucie Fontaine",
+    "user_email": "lucie@pixelune.example",
+    "account_id": "ACC-015",
+    "page": "/parametres/notifications",
+    "text": "Depuis qu’on a branché Slack on reçoit tout en double (Slack + mail). On peut choisir l’un ou l’autre par projet ?",
+    "rating": 3
+  },
+  {
+    "id": "c-1055",
+    "created_at": "2026-11-08T20:33:00+01:00",
+    "user_name": "Lucie Fontaine",
+    "user_email": "lucie@pixelune.example",
+    "account_id": "ACC-015",
+    "page": "/projets/3920/kanban",
+    "text": "les filtres enregistrés sur le kanban = game changer. merci l’équipe ✨",
+    "rating": 5
+  },
+  {
+    "id": "c-1058",
+    "created_at": "2026-11-10T13:12:00+01:00",
+    "user_name": "Yanis Belaïd",
+    "user_email": "yanis@mobiloo.example",
+    "account_id": "ACC-051",
+    "page": "/projets/nouveau",
+    "text": "les modèles de projet c’est que dans la version payante ? je trouve pas le bouton"
+  },
+  {
+    "id": "c-1061",
+    "created_at": "2026-11-12T08:03:00+01:00",
+    "user_name": "Régis Fontanel",
+    "user_email": "r.fontanel@fontanel-ingenierie.example",
+    "account_id": "ACC-022",
+    "page": "/projets/6014/gantt",
+    "text": "EXPORT MS PROJECT SVP !!! Plus d'un mois que je le demande par mail et par ticket, personne ne me répond.",
+    "rating": 1
+  },
+  {
+    "id": "c-1063",
+    "created_at": "2026-11-13T16:27:00+01:00",
+    "user_name": "Julien Mercier",
+    "user_email": "julien@studio-orage.example",
+    "account_id": "ACC-025",
+    "page": "/projets/2398/kanban",
+    "text": "un mode présentation pour montrer l’avancement au client pendant les visios ? là je partage mon écran avec tous nos commentaires visibles 😬"
+  },
+  {
+    "id": "c-1065",
+    "created_at": "2026-11-15T11:00:00+01:00",
+    "user_name": "Tom Esnault",
+    "user_email": "tom@rc-coteaux.example",
+    "account_id": "ACC-049",
+    "page": "/projets/7001/liste",
+    "text": "test"
+  },
+  {
+    "id": "c-1067",
+    "created_at": "2026-11-16T14:39:00+01:00",
+    "user_name": "Arnaud Petit",
+    "user_email": "arnaud.petit@datavera.example",
+    "account_id": "ACC-044",
+    "page": "/parametres/api",
+    "text": "Limite de 100 requêtes/minute trop basse pour synchroniser notre ERP (6 000 tâches). Des webhooks éviteraient de tout relire toutes les 10 min."
+  },
+  {
+    "id": "c-1070",
+    "created_at": "2026-11-17T18:40:00+01:00",
+    "user_name": "Paul Berthelot",
+    "user_email": "paul@ateliers-berthelot.example",
+    "account_id": "ACC-036",
+    "page": "/projets/4402/gantt",
+    "text": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)... avant c'était instantané",
+    "rating": 2
+  },
+  {
+    "id": "c-1072",
+    "created_at": "2026-11-18T10:55:00+01:00",
+    "user_name": "Léonie Barret",
+    "user_email": "leonie@atelier-gaia.example",
+    "account_id": "ACC-031",
+    "page": "/projets/688/gantt",
+    "text": "chouette le nouveau gantt, plus lisible ! mais toujours pas de liens début-début 🙁",
+    "rating": 4
+  },
+  {
+    "id": "c-1075",
+    "created_at": "2026-11-20T11:31:00+01:00",
+    "user_name": "Nina Rousseau",
+    "user_email": "nina.rousseau@logikis.example",
+    "account_id": "ACC-021",
+    "page": "/charge/equipe",
+    "text": "la charge par semaine c’est bien mais on peut pas saisir une absence, dommage. Du coup Ahmed apparaît dispo pendant ses congés",
+    "rating": 3
+  },
+  {
+    "id": "c-1077",
+    "created_at": "2026-11-21T08:20:00+01:00",
+    "user_name": "Yann Le Goff",
+    "user_email": "yann@boisbrut.example",
+    "account_id": "ACC-047",
+    "page": "app-ios/planning",
+    "text": "appli inutilisable sur les chantiers en campagne, pas de réseau = rien ne s’affiche. faudrait au moins garder le planning en mémoire",
+    "rating": 2
+  },
+  {
+    "id": "c-1079",
+    "created_at": "2026-11-23T07:35:00+01:00",
+    "user_name": "Karim Haddadi",
+    "user_email": "k.haddadi@batisud-renovation.example",
+    "account_id": "ACC-017",
+    "page": "/projets/3377/gantt",
+    "text": "Franchement le nouveau planning c'est une catastrophe, ça rame à mort sur nos gros chantiers 😡 remettez l'ancien !!",
+    "rating": 1
+  },
+  {
+    "id": "c-1082",
+    "created_at": "2026-11-26T10:12:00+01:00",
+    "user_name": "Franck Meunier",
+    "user_email": "franck.meunier@inoxa.example",
+    "account_id": "ACC-020",
+    "page": "/projets/2840/gantt",
+    "text": "toujours très lent même après votre correctif, on a perdu 2h ce matin en revue de planning",
+    "rating": 1
+  },
+  {
+    "id": "c-1084",
+    "created_at": "2026-11-26T17:58:00+01:00",
+    "user_name": "Sophie Lemaire",
+    "user_email": "sophie.lemaire@altimance.example",
+    "account_id": "ACC-007",
+    "page": "/temps/export",
+    "text": "Export des temps : on retraite tout dans Excel chaque fin de mois pour facturer, 2 jours de boulot pour notre ADV. Vraiment pénible.",
+    "rating": 2
+  },
+  {
+    "id": "c-1086",
+    "created_at": "2026-11-27T08:15:00+01:00",
+    "user_name": "Bruno Marceau",
+    "user_email": "bruno@marceau-receptions.example",
+    "account_id": "ACC-046",
+    "page": "/projets/6630/kanban",
+    "text": "Super pratique le kanban pour suivre nos mariages 💐 toute l’équipe s’y est mise",
+    "rating": 5
+  }
+]

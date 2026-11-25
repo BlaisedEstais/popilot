@@ -1,0 +1,42 @@
+# V2, vague 3 : corrections des outils et des données (24/11/2026)
+
+> 🤖 **Mémoire des agents.** Journal du chantier `feat/v2-fix-outils` (worktree `boussole-wt/v2-fix-outils`, parti de main `73abd6e`), Claude Opus 5.5. Consigne : [`docs/chantiers/v2-vague-3-corrections.md`](../chantiers/v2-vague-3-corrections.md), défauts de la revue [`docs/revues/2026-11-24-jury-v2.md`](../revues/2026-11-24-jury-v2.md) : 🔥 4 (part données), m6 (part outils), m8, m9, m10 (part outils), m17.
+
+## Pour l'orchestration : les données changées qui entrent dans un prompt
+
+Une seule, dans `packages/world-data` :
+
+- **`data/backoffice/staff.json`, titres de EMP-03 et EMP-04** : « Customer Success Manager, comptes Enterprise » devient « Account manager (AM), comptes Enterprise » (Sarah Benali), et « …, comptes Business » de même (Thomas Nguyen). Le titre n'entre dans un prompt que par la ligne `Destinataire : <nom>, <titre>` du brouillon à un collègue (`routing.ts`, règle 3 : `role: emp.title`, puis `batch.ts:812`, puis `packages/ai/src/pipelines/orchestration/drafts.ts:103`). Enregistrements touchés aujourd'hui : **un seul**, `data/replay/write_draft/9b13729e116433687bd7c8f2.json` (le brouillon à Sarah Benali pour Néréis) ; rien dans `data/replay-evals`. L'enrichissement n'emploie que le nom de l'AM (`staffName`), pas son titre : inchangé.
+
+Changé sans entrer dans aucun prompt (vérifié par recherche dans `apps/popilot/worker/src`, `packages/ai/src` et les enregistrements) :
+
+- `data/jalon/status-banner.json`, `since` : 18/11 11:00 devient 17/11 11:00. POpilot ne lit pas la bannière (seuls l'écran, l'API et le MCP de Jalon la servent).
+- La constante nouvelle `JALON_BASE` (`{ accounts: 1060, arrEUR: 5 200 000 }`, `@popilot/world-data/backoffice`) : ajoutée, lue par le Back-office seulement.
+- Les rôles des « light agents » du Support (`CSM Enterprise` → `AM Enterprise`, `CSM Business` → `AM Business`, `apps/support/worker/src/store.ts`) : écran du Support seulement.
+- Les horloges des outils (m6, ci-dessous) : elles ne datent que les écritures faites à la main (réponse, note, avis du widget) ; toutes les arrivées des scénarios S1, S2 et S3 portent leur propre date (vérifié une par une), donc aucune empreinte enregistrée ne bouge.
+
+## Pour le front : la formule des comptes (🔥 4)
+
+**« 53 comptes suivis sur 1 060 »** : 53 = les comptes du Back-office (`accounts.json`, 52 actifs et 1 supprimé, 861 636 € d'ARR) ; 1 060 = toute la base de Jalon (5,2 M€ d'ARR), celle d'Analytics. Les deux nombres sont servis par l'API du Back-office : `GET /backoffice/api/accounts` rend `followed: 53` et `base: 1060` (en plus de `accounts` et `total`, le nombre filtré) ; `GET /backoffice/api/stats` rend `followed`, `base: { accounts, arrEUR }`. Le sélecteur de POpilot (« Jalon · Produit · 1 060 comptes ») peut dire « Jalon · Produit · 53 comptes suivis sur 1 060 » ou, s'il manque de place, « 53 suivis sur 1 060 comptes ».
+
+## Fait
+
+- **🔥 4, Back-office et Analytics** : Statistiques, sous-titre « 53 comptes suivis sur 1 060 au 27/11/2026 (52 actifs, 1 supprimé) : 861 636 € d'ARR sur 5,2 M€. Le reste de la base est dans Analytics. » ; tuiles « Comptes suivis 53 sur 1 060 » et « ARR suivi ». Comptes : « 53 comptes suivis sur 1 060 », et avec un filtre « 8 sur les 53 comptes suivis (base : 1 060 comptes) ». Analytics : « Jalon · production · toute la base · 1 060 comptes » (au lieu de « environ »), README dit « dont les 53 que suit le back-office ».
+- **m6, l'horloge des outils** : POpilot part, dans un monde neuf, de 10:58:30 (`apps/popilot/worker/src/orchestration/store.ts:151`, puis le temps réel ; un test le règle sur l'heure de son scénario). Les outils partaient de 9:00 (Support, Boîte mail, Retours clients : `DEMO_MORNING` de `@popilot/tool-kit/store`) et de 10:00 (Jalon et Back-office : `demoTime` de `@popilot/worker-kit/clock`). Les deux partent désormais de **10:58:30** : le ticket #48276 de 08:47 s'affiche « 08:47 » et non plus « il y a 13 min » quand POpilot dit 11:00 ; un avis du widget ou une réponse à la main est daté 10:59:30, plus une minute par écriture, au lieu de 09:01. Une arrivée garde sa date ; l'horloge d'un outil ne recule pas (S3, à 10:05, s'affiche donc avant le « maintenant » de l'outil). Si l'orchestration change le départ de POpilot, changer aussi `DEMO_MORNING` et `START_UTC_MS`. Reste propre à POpilot (orchestration) : son horloge court avec le temps réel, celles des outils avancent d'une minute par écriture ; un écart de quelques minutes reste possible après un long moment sans test.
+- **m8, Sarah Benali** : AM partout. Titre de l'équipe (ci-dessus), suiveurs du Support « AM Enterprise » / « AM Business ». Back-office : l'auteur d'une note CRM de l'équipe customer success est dit « (AM) » (écran seulement : la donnée reste `authorRole: 'csm'`), la note de compte « Note du customer success ». Reste côté orchestration : `sources.ts` (`fromNote`) écrit « (CSM) » dans la lecture d'une note d'AM ; aucune note d'AM dans les scénarios enregistrés (S3 n'a qu'une note commerciale), donc rien à réenregistrer pour ça.
+- **m9, la date de l'incident** : la bannière de Jalon dit « Incident en cours depuis le 17 nov. », comme la note de mise à jour Gantt v2 (17/11), JAL-157 (« Régression introduite le 17/11 ») et le compte Ardanel (« inutilisable depuis le 17/11 »). Non changé : l'exemple de brouillon de la vérité terrain (`data/truth/scenarios.json`, « bloqués depuis le 18/11 », les plannings d'Ardanel bloqués le lendemain) ; ni lu par un prompt de POpilot ni montré.
+- **m10, les journaux du Back-office** : le nombre de répétitions n'est plus collé au message (« …message(×11) ») : une espace, puis une petite pastille « 11 fois », dans Journaux et dans la fiche compte.
+- **m17, l'avis de Jalon** : le widget écrit toujours au nom de l'utilisateur de la session. Le pied de la barre latérale est un menu « Démo · se connecter en tant que » (Camille Martin, administratrice, ou l'un des trois clients : Jérôme Paris, Didier Masson, Yann Le Goff). Connecté en Camille (pas cliente : un avis a besoin d'un compte client), le widget explique « Votre avis part au nom de l'utilisateur connecté, client de Jalon » et propose les trois clients ; en choisir un connecte la session à ce client (le pied de la barre le montre). Connecté en client, le widget dit « Vous écrivez en tant que … » avec « Changer ». Choix gardé pour l'onglet (`sessionStorage`, `apps/jalon/src/lib/session.ts`).
+
+## Vérifié comment
+
+- `scripts/lourd.sh pnpm check` : typecheck, lint et build verts ; tests **561 sur 562**. Le seul rouge est attendu : `apps/popilot/worker/test/orchestration-replay.test.ts`, S2, « run-B-01 Brouillon pour Sarah Benali : Pas de réponse enregistrée » (le titre de Sarah change l'empreinte de ce brouillon). Il redevient vert quand l'orchestration réenregistre ce brouillon.
+- Tests mis à jour : horloges (`support`, `inbox`, `feedback`, `backoffice`, `jalon`, `worker-kit`), parcours Playwright du widget (`tests/v2/outils-jalon.spec.ts` : la session montre le client choisi), smoke des outils sources (horloge de départ 10:58:30).
+- Smokes en local (`scripts/v2/dev.ts --port 8790`) : `smoke-outils-sources` et `smoke-outils-jalon`, « All checks passed » tous les deux.
+- Captures avant (la démo en ligne de main) et après (en local), regardées : [`docs/v2/captures-fix-outils/`](../v2/captures-fix-outils/), script `scripts/v2/captures-fix-outils.ts`. On y voit « 53 comptes suivis sur 1 060 » et « 53 sur 1 060 », « toute la base · 1 060 comptes », les AM dans l'équipe, la pastille « 11 fois », « Incident en cours depuis le 17 nov. », Yann Le Goff au pied de la barre de Jalon et dans le widget, et #48276 affiché « 08:47 » (avant : « il y a 13 min »).
+- **Déployé** depuis cette branche (24/11) : `scripts/lourd.sh pnpm v2:deploy --only=support,inbox,feedback,jalon,backoffice,analytics` (ni `popilot` ni `shell`). En ligne : `GET /backoffice/api/accounts` rend `total 53, followed 53, base 1060` ; l'horloge du Support part de `2026-11-27T10:58:30+01:00`. Le Worker de POpilot en ligne n'a pas changé : il garde l'ancien titre de Sarah jusqu'au déploiement de l'orchestration, donc ses enregistrements se rejouent encore.
+
+## Ce qui reste
+
+- Front : le sélecteur de POpilot (formule ci-dessus) ; « Vendredi 27 novembre ·10:58 » et « 08:30 » / « 08 h 30 » (m10, part front).
+- Orchestration : réenregistrer le brouillon à Sarah Benali (et tout brouillon à Thomas Nguyen) avec le nouveau titre ; son horloge (m6, part POpilot).

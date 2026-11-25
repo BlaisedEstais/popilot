@@ -1,0 +1,15 @@
+{
+  "demoToday": "2026-11-27",
+  "lastBatchAt": "2026-11-27T08:55:00+01:00",
+  "lastValidationAt": "2026-11-27T09:00:00+01:00",
+  "validatedBy": "EMP-02",
+  "triggers": {
+    "perItem": true,
+    "batchSize": "taille du test en direct (N)",
+    "schedule": "lundi, mercredi et vendredi à 8 h 30",
+    "weeklyReview": "vendredi à 17 h"
+  },
+  "pendingUpdates": [],
+  "pendingDrafts": [],
+  "note": "État au matin du 27/11/2026 : tout ce qui est arrivé jusqu’à 8 h 47 est lu, rattaché et validé par Camille à 9 h. « À valider » est vide."
+}

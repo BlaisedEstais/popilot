@@ -1,0 +1,32 @@
+# Phase 5c : deux derniers défauts, puis le script, les captures, les documents et le texte du deck
+
+> 🤖 **Mémoire des agents.** Consignes écrites par l'orchestrateur le 20/11/2026, après le réenregistrement de la démo (phase 4e). Blaise a demandé (20/11) qu'on fasse tout ce qui peut l'être sans lui, avec de bons choix par défaut, puis de lui donner la présentation, la démo et une courte liste à vérifier : ce chantier prépare tout cela, sauf la fabrication du deck (faite par l'orchestrateur à partir du texte écrit ici).
+
+## Partie A : deux défauts (code, au plus 1 $ d'appels)
+
+1. **Une citation du copilote mal attribuée.** Dans une réponse enregistrée pour la démo (question de départ de Priorisation, le matin), « Solvane menace aussi de partir […] [FB-0152] » : FB-0152 est un ticket de Groupe Ardanel, celui de Solvane est FB-0151. Les contrôles disent « OK », car ils vérifient qu'une référence existe et a été lue, pas qu'elle appuie la phrase. Ajouter un contrôle du code : quand une phrase nomme une organisation des données et cite des retours, chaque retour cité doit venir d'une organisation nommée dans cette phrase (ou la phrase n'en nomme aucune) ; sinon la référence est signalée à l'écran avec sa raison (« FB-0152 vient de Groupe Ardanel »), comme un chiffre introuvable, et compte dans le pied « Vérifié ». Ajouter la règle dans la consigne du copilote. Tests, dont ce cas mot pour mot. Puis réenregistrer les questions de démo du copilote (`--apres-midi --seulement=copilot`) et vérifier qu'aucune n'est signalée ; si l'une l'est encore, la réenregistrer une fois de plus et le dire au journal, sinon la laisser signalée, visible.
+2. **Un découpage de story qui ne tombe pas juste.** US-003 est estimée à 13 points et ses tranches font 2 + 5 + 3 + 5 = 15 (le contrôle `split-sum` l'accepte : 25 % de tolérance, avertissement). Ne pas le cacher, l'expliquer : dans la fiche de la story et ses exports, afficher la somme des tranches à côté de l'estimation et, quand elles diffèrent, une phrase claire (« Le découpage révèle 15 points pour une story estimée à 13 : à réestimer en affinage »). Test.
+3. `scripts/lourd.sh pnpm check`, `pnpm e2e`, `--verifier` verts.
+
+## Partie B : le script, les captures, les documents, le texte du deck (0 $)
+
+4. **Rejouer la démo en suivant le script** en rejeu, comme la phase 5b (voir son journal), et corriger `script-demo.md` (dépôt de préparation) : les changements listés dans [`journal/2026-11-20-reenregistrement.md`](../journal/2026-11-20-reenregistrement.md) (le Gantt v2 devenu N-026, une seule fusion, ce qui change une décision après le courrier, la question « Passer le journal d'audit en Must ? », la story US-003), les durées, les pièges.
+5. **Refaire les 12 captures** de `docs/restitution/captures/` (mêmes noms, même cadrage, 1440 × 900, rejeu), en ajustant leur contenu si un moment de la démo a changé (par exemple la 08 et la 10).
+6. **Mettre à jour** `README.md`, `docs/restitution/demarche.md` et `docs/restitution/couverture.md` (Boussole), et `questions-reponses.md`, `deck-plan.md` (dépôt de préparation) : chiffres (tests, e2e, `--verifier`, 22 contrôles, coût total des appels de `journal-de-bord.md`), le parcours tel qu'il se joue, la comparaison des modèles pour l'analyse (Haiku gardé, et pourquoi), la comparaison des stories avec un prompt générique (résultat et limites), les limites (A7, l'urgence lue « medium » sur trois notes commerciales, aucun essai par un vrai PO, temps gagné non mesuré). **La part de Blaise**, dans le tableau « IA, Blaise, contrôle par le code » et la réponse à « Qu'avez-vous fait vous-même ? », s'écrit avec ce qui est établi, sans rien inventer ni rien gonfler : il a posé le sujet, le but et ses règles (qualité d'abord, OpenAI seulement en secours, rien vers l'extérieur, brouillons d'abord) ; il a remis en cause le choix de Haiku pour l'analyse, ce qui a déclenché la comparaison mesurée ; il a validé le budget de 30 $ ; il relit la présentation, la démo et la liste à vérifier (à compléter après sa relecture). Les vérifications humaines prévues (annotation à l'aveugle, temps de décision chronométré, calibrage du juge) n'ont pas été faites : le dire tel quel, avec ce qui les remplace (seconde annotation par un agent, juges à l'aveugle) et leurs limites.
+7. **Le texte du deck**, dans `deck-contenu.md` (dépôt de préparation, même dossier) : en suivant `deck-plan.md` (une diapositive de titre, la démo, quatre d'architecture, cinq de démarche au plus, la réserve R1 à R8), pour chaque diapositive : un titre qui affirme (une phrase), 2 à 4 puces courtes ou un chiffre clé, le visuel (nom de la capture, ou le schéma décrit en quelques boîtes et flèches), les notes de l'orateur (ce que Blaise dit, 2 à 4 phrases) et la preuve (fichier). La diapositive du temps de décision disparaît (non mesuré) ; sa phrase passe dans « Ce que Boussole ne fait pas, et la suite ». Le ton de Thiga, sans le réciter (`docs/recherche/thiga.md` § 4).
+
+## Ne pas faire
+
+- Ne pas changer les consignes d'analyse, de regroupement, de score ni de stories, ni les modèles : seule la consigne du copilote reçoit la règle du point 1.
+- Ne rien inventer sur Blaise. Pas de déploiement, pas de publication, pas de message.
+
+## Pratique
+
+- Worktree `../boussole-wt/derniere-ligne`, branche `feat/derniere-ligne`, `.env` copié (ne jamais l'afficher), pour la partie A ; la partie B se fait en rejeu.
+- Commandes lourdes par `scripts/lourd.sh` (il attend aussi les gros travaux des autres projets du Mac) ; fichiers temporaires préfixés `derniere-ligne-` ; `playwright-cli` muet, navigateur et serveurs fermés à la fin ; port libre (pas 4174) ; jamais de `pkill` large.
+- Le dépôt de préparation (dépôt privé de Blaise, synchronisé toutes les 2 à 4 minutes) : lire son `AGENTS.md` ; si l'écriture dans son dossier principal est refusée, écrire dans un de ses worktrees après un `git pull --ff-only origin main`, et pousser par `git push origin HEAD:main`, sans forcer ; seulement tes fichiers ; ne pas toucher à `LOG-AGENTS.md`.
+- **Budget : 1 $ d'appels réels**, plafond strict ; le ledger du worktree fait foi.
+
+## Fini quand
+
+Partie A vérifiée (check, e2e, `--verifier` verts) ; script rejoué et corrigé ; 12 captures refaites ; documents à jour ; `deck-contenu.md` écrit ; `docs/journal/2026-11-20-derniere-ligne.md` écrit ; tout commité et poussé (Boussole sur `feat/derniere-ligne`, le dépôt de préparation sur sa branche principale) ; rien d'ouvert. Rapport final de 300 mots au plus.

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "TPS-0001",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-16",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0002",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-17",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0003",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-18",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0004",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-19",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0005",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-20",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0006",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-23",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0007",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-24",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0008",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-25",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0009",
+    "userId": "USR-004",
+    "taskId": "9101-009",
+    "projectId": "9101",
+    "date": "2026-11-26",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0010",
+    "userId": "USR-005",
+    "taskId": "9101-006",
+    "projectId": "9101",
+    "date": "2026-11-16",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0011",
+    "userId": "USR-005",
+    "taskId": "9101-006",
+    "projectId": "9101",
+    "date": "2026-11-17",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0012",
+    "userId": "USR-005",
+    "taskId": "9101-006",
+    "projectId": "9101",
+    "date": "2026-11-18",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0013",
+    "userId": "USR-005",
+    "taskId": "9101-006",
+    "projectId": "9101",
+    "date": "2026-11-19",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0014",
+    "userId": "USR-005",
+    "taskId": "9102-003",
+    "projectId": "9102",
+    "date": "2026-11-20",
+    "hours": 5,
+    "note": null
+  },
+  {
+    "id": "TPS-0015",
+    "userId": "USR-005",
+    "taskId": "9102-003",
+    "projectId": "9102",
+    "date": "2026-11-23",
+    "hours": 5,
+    "note": null
+  },
+  {
+    "id": "TPS-0016",
+    "userId": "USR-005",
+    "taskId": "9102-003",
+    "projectId": "9102",
+    "date": "2026-11-24",
+    "hours": 5,
+    "note": null
+  },
+  {
+    "id": "TPS-0017",
+    "userId": "USR-005",
+    "taskId": "9102-003",
+    "projectId": "9102",
+    "date": "2026-11-25",
+    "hours": 5,
+    "note": null
+  },
+  {
+    "id": "TPS-0018",
+    "userId": "USR-005",
+    "taskId": "9102-003",
+    "projectId": "9102",
+    "date": "2026-11-26",
+    "hours": 5,
+    "note": null
+  },
+  {
+    "id": "TPS-0019",
+    "userId": "USR-006",
+    "taskId": "9101-015",
+    "projectId": "9101",
+    "date": "2026-11-23",
+    "hours": 3,
+    "note": null
+  },
+  {
+    "id": "TPS-0020",
+    "userId": "USR-006",
+    "taskId": "9101-015",
+    "projectId": "9101",
+    "date": "2026-11-24",
+    "hours": 3,
+    "note": null
+  },
+  {
+    "id": "TPS-0021",
+    "userId": "USR-006",
+    "taskId": "9101-015",
+    "projectId": "9101",
+    "date": "2026-11-26",
+    "hours": 3,
+    "note": null
+  },
+  {
+    "id": "TPS-0022",
+    "userId": "USR-006",
+    "taskId": "9102-005",
+    "projectId": "9102",
+    "date": "2026-11-26",
+    "hours": 2,
+    "note": null
+  },
+  {
+    "id": "TPS-0023",
+    "userId": "USR-007",
+    "taskId": "9105-001",
+    "projectId": "9105",
+    "date": "2026-11-24",
+    "hours": 2,
+    "note": null
+  },
+  {
+    "id": "TPS-0024",
+    "userId": "USR-007",
+    "taskId": "9105-001",
+    "projectId": "9105",
+    "date": "2026-11-25",
+    "hours": 2,
+    "note": null
+  },
+  {
+    "id": "TPS-0025",
+    "userId": "USR-007",
+    "taskId": "9105-004",
+    "projectId": "9105",
+    "date": "2026-11-20",
+    "hours": 4,
+    "note": null
+  },
+  {
+    "id": "TPS-0026",
+    "userId": "USR-007",
+    "taskId": "9105-004",
+    "projectId": "9105",
+    "date": "2026-11-23",
+    "hours": 4,
+    "note": null
+  },
+  {
+    "id": "TPS-0027",
+    "userId": "USR-008",
+    "taskId": "9104-004",
+    "projectId": "9104",
+    "date": "2026-11-23",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0028",
+    "userId": "USR-008",
+    "taskId": "9104-004",
+    "projectId": "9104",
+    "date": "2026-11-24",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0029",
+    "userId": "USR-008",
+    "taskId": "9104-004",
+    "projectId": "9104",
+    "date": "2026-11-25",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0030",
+    "userId": "USR-008",
+    "taskId": "9104-004",
+    "projectId": "9104",
+    "date": "2026-11-26",
+    "hours": 6,
+    "note": null
+  },
+  {
+    "id": "TPS-0031",
+    "userId": "USR-008",
+    "taskId": "9104-005",
+    "projectId": "9104",
+    "date": "2026-11-25",
+    "hours": 2,
+    "note": null
+  },
+  {
+    "id": "TPS-0032",
+    "userId": "USR-008",
+    "taskId": "9104-005",
+    "projectId": "9104",
+    "date": "2026-11-26",
+    "hours": 2,
+    "note": null
+  },
+  {
+    "id": "TPS-0033",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-16",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0034",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-17",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0035",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-18",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0036",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-19",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0037",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-20",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0038",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-23",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0039",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-24",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0040",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-25",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0041",
+    "userId": "USR-009",
+    "taskId": "9104-003",
+    "projectId": "9104",
+    "date": "2026-11-26",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0042",
+    "userId": "USR-010",
+    "taskId": "9103-006",
+    "projectId": "9103",
+    "date": "2026-11-24",
+    "hours": 3,
+    "note": null
+  },
+  {
+    "id": "TPS-0043",
+    "userId": "USR-010",
+    "taskId": "9103-006",
+    "projectId": "9103",
+    "date": "2026-11-25",
+    "hours": 3,
+    "note": null
+  },
+  {
+    "id": "TPS-0044",
+    "userId": "USR-011",
+    "taskId": "9103-003",
+    "projectId": "9103",
+    "date": "2026-11-16",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0045",
+    "userId": "USR-011",
+    "taskId": "9103-003",
+    "projectId": "9103",
+    "date": "2026-11-17",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0046",
+    "userId": "USR-011",
+    "taskId": "9103-003",
+    "projectId": "9103",
+    "date": "2026-11-18",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0047",
+    "userId": "USR-011",
+    "taskId": "9103-003",
+    "projectId": "9103",
+    "date": "2026-11-19",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0048",
+    "userId": "USR-011",
+    "taskId": "9103-003",
+    "projectId": "9103",
+    "date": "2026-11-20",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0049",
+    "userId": "USR-011",
+    "taskId": "9103-004",
+    "projectId": "9103",
+    "date": "2026-11-23",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0050",
+    "userId": "USR-011",
+    "taskId": "9103-004",
+    "projectId": "9103",
+    "date": "2026-11-24",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0051",
+    "userId": "USR-011",
+    "taskId": "9103-004",
+    "projectId": "9103",
+    "date": "2026-11-25",
+    "hours": 7,
+    "note": null
+  },
+  {
+    "id": "TPS-0052",
+    "userId": "USR-011",
+    "taskId": "9103-004",
+    "projectId": "9103",
+    "date": "2026-11-26",
+    "hours": 7,
+    "note": null
+  }
+]

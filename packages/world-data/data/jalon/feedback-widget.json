@@ -1,0 +1,19 @@
+{
+  "placement": "Bouton « Votre avis » en bas à droite de chaque page de l’appli web, et entrée « Votre avis » dans le menu de l’appli mobile.",
+  "fields": [
+    {
+      "key": "text",
+      "label": "Une idée, un problème ? Écrivez-nous",
+      "type": "long_text",
+      "required": true
+    },
+    {
+      "key": "rating",
+      "label": "Comment trouvez-vous cette page ?",
+      "type": "rating_1_5",
+      "required": false
+    }
+  ],
+  "capturedContext": ["page", "compte", "utilisateur", "plateforme (web, Android, iOS)"],
+  "destination": "Outil de retours clients (commentaires in-app)"
+}

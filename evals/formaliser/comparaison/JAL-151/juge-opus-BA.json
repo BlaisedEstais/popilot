@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "BA",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "B",
+        "why": "B reprend la réouverture quotidienne, le Xiaomi, le chantier, l'absence de réseau et les volumes exacts ; A cite le contexte mais oublie l'ARR."
+      },
+      {
+        "criterion": "G2",
+        "better": "B",
+        "why": "A affirme que le bug « pèse déjà sur le NPS », ce qui extrapole les sources ; B soumet ses 30 jours et 3 secondes à l'équipe, mais invente « Boussole »."
+      },
+      {
+        "criterion": "G3",
+        "better": "B",
+        "why": "B fixe des seuils mesurables (3 secondes) et un scénario d'erreur par réseau absent ; A utilise des « Alors » à plusieurs résultats et des critères non fonctionnels plus vagues."
+      },
+      {
+        "criterion": "G4",
+        "better": "B",
+        "why": "A impose des solutions comme Keystore, le suivi analytics et des tests multi-appareils ; B reste centré sur le besoin et renvoie le hors-ligne vers JAL-124."
+      },
+      {
+        "criterion": "G5",
+        "better": "B",
+        "why": "B compare à JAL-109, JAL-112 et JAL-115 et borne l'investigation ; A justifie ses 5 points par des facteurs sans aucune story de référence."
+      },
+      {
+        "criterion": "G6",
+        "better": "B",
+        "why": "B pose des questions ouvertes précises (durée de session, seuil, iOS) ; A ignore l'existence de JAL-124 et mêle priorité et communication client."
+      }
+    ],
+    "overall": {
+      "better": "B",
+      "why": "B est plus fidèle aux retours, propose des critères mesurables et une estimation ancrée sur les stories de référence, et ses valeurs proposées sont soumises à l'équipe. Il faudra seulement corriger la mention inventée de « Boussole »."
+    }
+  },
+  "meta": {
+    "callId": "8ab7cef1-00cb-4500-9034-12bad86ecd41",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.036395,
+    "durationMs": 6841,
+    "tokens": {
+      "input": 5705,
+      "output": 614,
+      "cacheRead": 6473,
+      "cacheWrite": 0,
+      "reasoning": 0
+    }
+  }
+}

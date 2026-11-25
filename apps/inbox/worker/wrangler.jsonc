@@ -1,0 +1,32 @@
+// The mailbox's Worker: private (no public address), reached through the shell's gateway under
+// /inbox/ and by POpilot's service binding (docs/v2/architecture.md). Deploy with
+// `scripts/lourd.sh pnpm v2:deploy --only=inbox`; its front is built first (`build` below).
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "popilot-inbox",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false }
+  },
+  // The front (apps/inbox, Vite), built before each `wrangler dev` and `wrangler deploy`.
+  "build": {
+    "command": "pnpm --filter @popilot/inbox build",
+    "watch_dir": "../src"
+  },
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "single-page-application"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "DB", "class_name": "Mailbox" }]
+  },
+  // Each applied once, in order; a later class gets a new tag, never an edit of an earlier one.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Mailbox"] }]
+}

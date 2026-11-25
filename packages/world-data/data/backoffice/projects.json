@@ -1,0 +1,233 @@
+[
+  {
+    "id": "5521",
+    "accountId": "ACC-001",
+    "name": "Lyon Part-Dieu - Tour B",
+    "taskCount": 2870,
+    "mainViews": ["gantt", "kanban"]
+  },
+  {
+    "id": "5634",
+    "accountId": "ACC-001",
+    "name": "Écoquartier Confluence - îlot C",
+    "taskCount": 1950,
+    "mainViews": ["gantt", "kanban"]
+  },
+  {
+    "id": "5410",
+    "accountId": "ACC-001",
+    "name": "Agence d’Annecy - réhabilitation des bureaux",
+    "taskCount": 640,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "4712",
+    "accountId": "ACC-002",
+    "name": "Plateforme P8 - industrialisation",
+    "taskCount": 2400,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "4790",
+    "accountId": "ACC-002",
+    "name": "EV Battery Line - Coventry",
+    "taskCount": 2380,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "5402",
+    "accountId": "ACC-004",
+    "name": "Pôle Énergie - rénovation des sous-stations",
+    "taskCount": 1420,
+    "mainViews": ["gantt", "temps"]
+  },
+  {
+    "id": "4120",
+    "accountId": "ACC-005",
+    "name": "Rénovation énergétique des écoles",
+    "taskCount": 312,
+    "mainViews": ["gantt", "liste"]
+  },
+  {
+    "id": "3988",
+    "accountId": "ACC-009",
+    "name": "Clinique des Aubépines - lot CVC",
+    "taskCount": 1100,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "2951",
+    "accountId": "ACC-012",
+    "name": "Groupe scolaire Les Tilleuls",
+    "taskCount": 180,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "3105",
+    "accountId": "ACC-012",
+    "name": "Médiathèque Jules-Verne",
+    "taskCount": 905,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "3377",
+    "accountId": "ACC-017",
+    "name": "Résidence Les Cèdres",
+    "taskCount": 1310,
+    "mainViews": ["gantt", "kanban"]
+  },
+  {
+    "id": "2840",
+    "accountId": "ACC-020",
+    "name": "Affaires 2026 - skids et cuves",
+    "taskCount": 1150,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "6014",
+    "accountId": "ACC-022",
+    "name": "Ligne d’assemblage - études pour un équipementier",
+    "taskCount": 420,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "3051",
+    "accountId": "ACC-023",
+    "name": "Site e-commerce - Maison Pradel",
+    "taskCount": 86,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "812",
+    "accountId": "ACC-024",
+    "name": "Cuisines - chantiers de décembre",
+    "taskCount": 64,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "2398",
+    "accountId": "ACC-025",
+    "name": "Film institutionnel - Coopérative laitière du Val",
+    "taskCount": 52,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "2604",
+    "accountId": "ACC-026",
+    "name": "Mission Durand 2026",
+    "taskCount": 140,
+    "mainViews": ["liste"]
+  },
+  {
+    "id": "1702",
+    "accountId": "ACC-027",
+    "name": "Entretien Mairie",
+    "taskCount": 96,
+    "mainViews": ["liste"]
+  },
+  {
+    "id": "6801",
+    "accountId": "ACC-027",
+    "name": "Entretien Mairie 2027",
+    "taskCount": 12,
+    "mainViews": ["liste"]
+  },
+  {
+    "id": "1187",
+    "accountId": "ACC-030",
+    "name": "Session « Manager une équipe hybride » - janvier 2027",
+    "taskCount": 40,
+    "mainViews": ["liste"]
+  },
+  {
+    "id": "688",
+    "accountId": "ACC-031",
+    "name": "Maison passive de Kerlann",
+    "taskCount": 210,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "6120",
+    "accountId": "ACC-033",
+    "name": "Production de fin d’année 2026",
+    "taskCount": 650,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "2210",
+    "accountId": "ACC-034",
+    "name": "Visites mensuelles des copropriétés",
+    "taskCount": 34,
+    "mainViews": ["liste"]
+  },
+  {
+    "id": "4402",
+    "accountId": "ACC-036",
+    "name": "Planning atelier - agencement de boutiques",
+    "taskCount": 600,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "2777",
+    "accountId": "ACC-037",
+    "name": "Tournée « Les Voix du large » 2026-2027",
+    "taskCount": 118,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "1520",
+    "accountId": "ACC-039",
+    "name": "Plan de culture 2027",
+    "taskCount": 230,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "5102",
+    "accountId": "ACC-040",
+    "name": "Refonte de l’appli de covoiturage Rouli",
+    "taskCount": 75,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "4410",
+    "accountId": "ACC-042",
+    "name": "Coordination 2026",
+    "taskCount": 48,
+    "mainViews": ["liste"]
+  },
+  {
+    "id": "905",
+    "accountId": "ACC-043",
+    "name": "Lancement presse - salon de l’habitat",
+    "taskCount": 61,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "3920",
+    "accountId": "ACC-015",
+    "name": "Site vitrine - Domaine des Ormes",
+    "taskCount": 92,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "5890",
+    "accountId": "ACC-045",
+    "name": "Réhabilitation d’un immeuble rue Pasteur",
+    "taskCount": 1040,
+    "mainViews": ["gantt"]
+  },
+  {
+    "id": "6630",
+    "accountId": "ACC-046",
+    "name": "Mariages 2027",
+    "taskCount": 160,
+    "mainViews": ["kanban"]
+  },
+  {
+    "id": "7001",
+    "accountId": "ACC-049",
+    "name": "Saison 2026-2027",
+    "taskCount": 22,
+    "mainViews": ["liste"]
+  }
+]

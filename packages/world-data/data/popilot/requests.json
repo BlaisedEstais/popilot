@@ -1,0 +1,3404 @@
+[
+  {
+    "id": "D-0001",
+    "quote": "Nos 30 chefs de projet travaux aimeraient recevoir les notifications de leurs ouvertures de magasins dans les canaux Teams correspondants",
+    "statement": "Suivre les ouvertures de magasins : recevoir les notifications dans les canaux Teams correspondants",
+    "groupId": "G-11",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-001",
+      "via": "mail-111"
+    },
+    "expressedAt": "2026-09-18T09:47:00+02:00",
+    "receivedAt": "2026-09-18T10:20:00+02:00",
+    "createdAt": "2026-09-18T10:24:00+02:00",
+    "author": {
+      "name": "Karim Belkacem",
+      "email": "k.belkacem@hestia-retail.example"
+    },
+    "accountId": "ACC-006",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0002",
+    "quote": "Est-il possible d'exporter un tableau de bord en PDF, idéalement avec notre logo ?",
+    "statement": "Envoyer un point d'avancement professionnel à ses clients : exporter un tableau de bord en PDF avec le logo de l'agence",
+    "groupId": "G-04",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-002",
+      "via": null
+    },
+    "expressedAt": "2026-09-21T14:05:00+02:00",
+    "receivedAt": "2026-09-21T14:05:00+02:00",
+    "createdAt": "2026-09-21T14:09:00+02:00",
+    "author": {
+      "name": "Margaux Lefèvre",
+      "email": "margaux@ateliernovembre.example"
+    },
+    "accountId": "ACC-008",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0003",
+    "quote": "Est-ce qu'il existe des webhooks (ou un équivalent) ?",
+    "statement": "Mettre à jour son outil de facturation sans interroger l'API : recevoir un événement quand une tâche passe au statut « Livré ».",
+    "groupId": "G-18",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48107",
+      "via": null
+    },
+    "expressedAt": "2026-09-22T15:20:00+02:00",
+    "receivedAt": "2026-09-22T15:20:00+02:00",
+    "createdAt": "2026-09-22T15:24:00+02:00",
+    "author": {
+      "name": "Thomas Brunet",
+      "email": "thomas.brunet@logikis.example"
+    },
+    "accountId": "ACC-021",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0004",
+    "quote": "sur les chantiers en sous sol pas de réseau et l'appli affiche une page blanche",
+    "statement": "Consulter les tâches sur les chantiers sans réseau : corriger la page blanche affichée hors connexion",
+    "groupId": "G-07",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1001",
+      "via": null
+    },
+    "expressedAt": "2026-09-23T18:12:00+02:00",
+    "receivedAt": "2026-09-23T18:12:00+02:00",
+    "createdAt": "2026-09-23T18:16:00+02:00",
+    "author": {
+      "name": "Erwan Caradec",
+      "email": "erwan@caradec-menuiseries.example"
+    },
+    "accountId": "ACC-024",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0005",
+    "quote": "Ce serait pratique de pouvoir partir d'un projet type pour chaque nouvelle session de formation (mêmes 40 tâches à chaque fois).",
+    "statement": "Gagner du temps à chaque nouvelle session de formation : repartir d'un projet type contenant les mêmes 40 tâches.",
+    "groupId": "G-12",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1004",
+      "via": null
+    },
+    "expressedAt": "2026-09-24T10:41:00+02:00",
+    "receivedAt": "2026-09-24T10:41:00+02:00",
+    "createdAt": "2026-09-24T10:45:00+02:00",
+    "author": {
+      "name": "Léa Martinez",
+      "email": "lea.martinez@nexum-formation.example"
+    },
+    "accountId": "ACC-030",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0006",
+    "quote": "SSO SAML via Entra ID",
+    "statement": "Pouvoir connecter les utilisateurs par SSO SAML via Entra ID pour satisfaire le questionnaire sécurité du client et passer en comité d'achat.",
+    "groupId": "G-02",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-01",
+      "via": null
+    },
+    "expressedAt": "2026-09-24T17:45:00+02:00",
+    "receivedAt": "2026-09-24T17:45:00+02:00",
+    "createdAt": "2026-09-24T17:49:00+02:00",
+    "author": {
+      "name": "Julien Morel",
+      "email": null
+    },
+    "accountId": null,
+    "prospectId": "PRO-01",
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0007",
+    "quote": "journal d'audit exportable (exigence DORA, ils sont régis par l'ACPR)",
+    "statement": "Fournir un journal d’audit exportable, exigé par DORA.",
+    "groupId": "G-03",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-01",
+      "via": null
+    },
+    "expressedAt": "2026-09-24T17:45:00+02:00",
+    "receivedAt": "2026-09-24T17:45:00+02:00",
+    "createdAt": "2026-09-24T17:49:00+02:00",
+    "author": {
+      "name": "Julien Morel",
+      "email": null
+    },
+    "accountId": null,
+    "prospectId": "PRO-01",
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0008",
+    "quote": "Est-il possible de recevoir un récapitulatif une fois par jour, ou au moins de choisir les notifications projet par projet ?",
+    "statement": "Ne pas manquer les alertes importantes parmi les notifications : recevoir un récapitulatif quotidien ou choisir les notifications projet par projet",
+    "groupId": "G-08",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-003",
+      "via": null
+    },
+    "expressedAt": "2026-09-25T11:32:00+02:00",
+    "receivedAt": "2026-09-25T11:32:00+02:00",
+    "createdAt": "2026-09-25T11:36:00+02:00",
+    "author": {
+      "name": "Sophie Arnaud",
+      "email": "s.arnaud@clinique-montclair.example"
+    },
+    "accountId": "ACC-016",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0009",
+    "quote": "Recevoir un résumé quotidien des notifications plutôt qu’un mail par commentaire.",
+    "statement": "Recevoir un résumé quotidien des notifications.",
+    "groupId": "G-08",
+    "source": {
+      "tool": "feedback",
+      "kind": "form",
+      "id": "rep-004",
+      "via": null
+    },
+    "expressedAt": "2026-09-28T09:15:00+02:00",
+    "receivedAt": "2026-09-28T09:15:00+02:00",
+    "createdAt": "2026-09-28T09:19:00+02:00",
+    "author": {
+      "name": "Paul Ngata",
+      "email": "p.ngata@fondation-lumen.example"
+    },
+    "accountId": "ACC-013",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0010",
+    "quote": "Y a-t-il une façon propre d'imprimer ou d'exporter le planning ?",
+    "statement": "Remettre au maître d’ouvrage un planning imprimé ou exporté lisible.",
+    "groupId": "G-04",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48126",
+      "via": null
+    },
+    "expressedAt": "2026-09-28T10:30:00+02:00",
+    "receivedAt": "2026-09-28T10:30:00+02:00",
+    "createdAt": "2026-09-28T10:34:00+02:00",
+    "author": {
+      "name": "Hugo Lambert",
+      "email": "h.lambert@archipel-archi.example"
+    },
+    "accountId": "ACC-012",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0011",
+    "quote": "L'appli mobile sans réseau ne sert à rien. Nos gars sont souvent en cave ou en chaufferie.",
+    "statement": "Pouvoir utiliser l'appli mobile sans connexion réseau, pour travailler depuis des lieux sans réseau comme les caves ou chaufferies.",
+    "groupId": "G-07",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0201",
+      "via": null
+    },
+    "expressedAt": "2026-09-29T09:14:00+02:00",
+    "receivedAt": "2026-09-29T09:14:00+02:00",
+    "createdAt": "2026-09-29T09:18:00+02:00",
+    "author": {
+      "name": null,
+      "email": "kevin@moreau-elec.example"
+    },
+    "accountId": "ACC-028",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0012",
+    "quote": "Comment déclarer les absences pour qu'elles soient déduites de la capacité ?",
+    "statement": "Éviter de staffer des consultants absents : pouvoir déclarer leurs absences pour qu'elles soient déduites de la capacité dans la vue Charge",
+    "groupId": "G-06",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48133",
+      "via": null
+    },
+    "expressedAt": "2026-09-30T09:05:00+02:00",
+    "receivedAt": "2026-09-30T09:05:00+02:00",
+    "createdAt": "2026-09-30T09:09:00+02:00",
+    "author": {
+      "name": "Sophie Lemaire",
+      "email": "sophie.lemaire@altimance.example"
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0013",
+    "quote": "des tâches récurrentes svp !!",
+    "statement": "Gagner du temps sur les visites mensuelles : disposer de tâches récurrentes au lieu de les recréer chaque mois",
+    "groupId": "G-09",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1009",
+      "via": null
+    },
+    "expressedAt": "2026-09-30T17:03:00+02:00",
+    "receivedAt": "2026-09-30T17:03:00+02:00",
+    "createdAt": "2026-09-30T17:07:00+02:00",
+    "author": {
+      "name": "Franck Dubreuil",
+      "email": "f.dubreuil@horizon-syndic.example"
+    },
+    "accountId": "ACC-034",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0014",
+    "quote": "Est-il possible de lier deux tâches pour que la seconde démarre 2 jours après le début de la première (lien début-début avec décalage) ?",
+    "statement": "Planifier le démarrage de la pose des gaines 2 jours après le début du gros œuvre : disposer d'une dépendance début-début avec décalage",
+    "groupId": "G-10",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48137",
+      "via": null
+    },
+    "expressedAt": "2026-10-01T08:51:00+02:00",
+    "receivedAt": "2026-10-01T08:51:00+02:00",
+    "createdAt": "2026-10-01T08:55:00+02:00",
+    "author": {
+      "name": "Nadia Benhamou",
+      "email": "n.benhamou@thermae-be.example"
+    },
+    "accountId": "ACC-009",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0015",
+    "quote": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo.",
+    "statement": "Produire des comptes rendus hebdomadaires pour les clients : disposer d'un reporting client au lieu de captures d'écran du Kanban",
+    "groupId": "G-04",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0203",
+      "via": null
+    },
+    "expressedAt": "2026-10-01T08:55:00+02:00",
+    "receivedAt": "2026-10-01T08:55:00+02:00",
+    "createdAt": "2026-10-01T08:59:00+02:00",
+    "author": {
+      "name": null,
+      "email": "justine.robert@mistral-com.example"
+    },
+    "accountId": "ACC-035",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0016",
+    "quote": "La recherche ne trouve pas les mots écrits dans les commentaires.",
+    "statement": "Retrouver une information validée dans un commentaire : faire en sorte que la recherche trouve les mots écrits dans les commentaires",
+    "groupId": "G-13",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1011",
+      "via": null
+    },
+    "expressedAt": "2026-10-01T09:27:00+02:00",
+    "receivedAt": "2026-10-01T09:27:00+02:00",
+    "createdAt": "2026-10-01T09:31:00+02:00",
+    "author": {
+      "name": "Bertrand Kessler",
+      "email": "bertrand.kessler@kiosque-conseil.example"
+    },
+    "accountId": "ACC-026",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0017",
+    "quote": "nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID",
+    "statement": "Étendre Jalon à trois filiales : authentification SAML 2.0 via Entra ID, exigée par la politique de sécurité.",
+    "groupId": "G-02",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-006",
+      "via": "mail-112"
+    },
+    "expressedAt": "2026-10-01T10:14:00+02:00",
+    "receivedAt": "2026-10-01T11:02:00+02:00",
+    "createdAt": "2026-10-01T11:06:00+02:00",
+    "author": {
+      "name": "Laurent Ferrand",
+      "email": "laurent.ferrand@keralis.example"
+    },
+    "accountId": "ACC-003",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0018",
+    "quote": "J'aurais également besoin de savoir si un journal des connexions des utilisateurs peut être exporté.",
+    "statement": "Exporter un journal des connexions des utilisateurs",
+    "groupId": "G-03",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-006",
+      "via": "mail-112"
+    },
+    "expressedAt": "2026-10-01T10:14:00+02:00",
+    "receivedAt": "2026-10-01T11:02:00+02:00",
+    "createdAt": "2026-10-01T11:06:00+02:00",
+    "author": {
+      "name": "Laurent Ferrand",
+      "email": "laurent.ferrand@keralis.example"
+    },
+    "accountId": "ACC-003",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0019",
+    "quote": "Comment masquer les temps passés (et si possible les commentaires internes) aux invités ?",
+    "statement": "Protéger les temps passés : masquer les temps passés aux invités",
+    "groupId": "G-14",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48142",
+      "via": null
+    },
+    "expressedAt": "2026-10-02T10:20:00+02:00",
+    "receivedAt": "2026-10-02T10:20:00+02:00",
+    "createdAt": "2026-10-02T10:24:00+02:00",
+    "author": {
+      "name": "Margaux Lefèvre",
+      "email": "margaux@ateliernovembre.example"
+    },
+    "accountId": "ACC-008",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0020",
+    "quote": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte",
+    "statement": "Permettre au client de suivre l'avancement du projet via un lien partagé, sans compte à créer.",
+    "groupId": "G-04",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1013",
+      "via": null
+    },
+    "expressedAt": "2026-10-02T14:55:00+02:00",
+    "receivedAt": "2026-10-02T14:55:00+02:00",
+    "createdAt": "2026-10-02T14:59:00+02:00",
+    "author": {
+      "name": "Jade Lemoine",
+      "email": "jade@brindille.example"
+    },
+    "accountId": "ACC-023",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0021",
+    "quote": "nos donneurs d'ordre (des équipementiers de rang 1) exigent que les plannings leur soient remis au format MS Project (.mpp)",
+    "statement": "Remettre les plannings aux donneurs d'ordre au format MS Project : exporter les plannings en .mpp.",
+    "groupId": "G-05",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-008",
+      "via": null
+    },
+    "expressedAt": "2026-10-06T09:21:00+02:00",
+    "receivedAt": "2026-10-06T09:21:00+02:00",
+    "createdAt": "2026-10-06T09:25:00+02:00",
+    "author": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    },
+    "accountId": "ACC-022",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0022",
+    "quote": "Peut-on créer un vrai modèle, avec des dates relatives à la date de l'événement ?",
+    "statement": "Gagner du temps sur la création de projets récurrents : disposer d'un modèle réutilisable avec dates relatives à la date de l'événement, sans les personnes assignées.",
+    "groupId": "G-12",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48150",
+      "via": null
+    },
+    "expressedAt": "2026-10-06T09:30:00+02:00",
+    "receivedAt": "2026-10-06T09:30:00+02:00",
+    "createdAt": "2026-10-06T09:34:00+02:00",
+    "author": {
+      "name": "Antoine Lacroix",
+      "email": "antoine@sefora-events.example"
+    },
+    "accountId": "ACC-010",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0023",
+    "quote": "Mais pas de SSO : nos 220 utilisateurs gèrent un mot de passe de plus",
+    "statement": "Éviter un mot de passe supplémentaire à 220 utilisateurs : disposer d'une connexion SSO",
+    "groupId": "G-02",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0206",
+      "via": null
+    },
+    "expressedAt": "2026-10-06T14:47:00+02:00",
+    "receivedAt": "2026-10-06T14:47:00+02:00",
+    "createdAt": "2026-10-06T14:51:00+02:00",
+    "author": {
+      "name": null,
+      "email": "k.belkacem@hestia-retail.example"
+    },
+    "accountId": "ACC-006",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0024",
+    "quote": "la gestion de la charge est inutilisable pour une ESN (congés, temps partiels...)",
+    "statement": "Pouvoir gérer les congés et les temps partiels dans la charge des équipes, pour une ESN",
+    "groupId": "G-06",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0207",
+      "via": null
+    },
+    "expressedAt": "2026-10-07T09:31:00+02:00",
+    "receivedAt": "2026-10-07T09:31:00+02:00",
+    "createdAt": "2026-10-07T09:35:00+02:00",
+    "author": {
+      "name": null,
+      "email": "vincent.carrel@altimance.example"
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": ["churn_risk"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0025",
+    "quote": "on peut regrouper ça en un mail par jour ?",
+    "statement": "Réduire le nombre de notifications : recevoir un seul mail récapitulatif par jour au lieu de notifications multiples.",
+    "groupId": "G-08",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1019",
+      "via": null
+    },
+    "expressedAt": "2026-10-07T11:48:00+02:00",
+    "receivedAt": "2026-10-07T11:48:00+02:00",
+    "createdAt": "2026-10-07T11:52:00+02:00",
+    "author": {
+      "name": "Chloé Vidalenc",
+      "email": "chloe@pollen-rp.example"
+    },
+    "accountId": "ACC-043",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0026",
+    "quote": "Il manquerait juste une limite de cartes par colonne",
+    "statement": "Éviter l'accumulation de cartes dans une colonne : pouvoir limiter le nombre de cartes par colonne.",
+    "groupId": "G-16",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1021",
+      "via": null
+    },
+    "expressedAt": "2026-10-08T09:15:00+02:00",
+    "receivedAt": "2026-10-08T09:15:00+02:00",
+    "createdAt": "2026-10-08T09:19:00+02:00",
+    "author": {
+      "name": "Chloé Vidalenc",
+      "email": "chloe@pollen-rp.example"
+    },
+    "accountId": "ACC-043",
+    "prospectId": null,
+    "type": "praise",
+    "urgency": "low",
+    "sentiment": 2,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0027",
+    "quote": "Conditionnée au SSO SAML (Entra ID)",
+    "statement": "Étendre Jalon aux 3 filiales du client : obtenir une authentification SSO SAML compatible Entra ID.",
+    "groupId": "G-02",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-02",
+      "via": null
+    },
+    "expressedAt": "2026-10-08T11:20:00+02:00",
+    "receivedAt": "2026-10-08T11:20:00+02:00",
+    "createdAt": "2026-10-08T11:24:00+02:00",
+    "author": {
+      "name": "Julien Morel",
+      "email": null
+    },
+    "accountId": "ACC-003",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0028",
+    "quote": "journal des connexions exportable",
+    "statement": "Étendre Jalon aux 3 filiales du client : disposer d'un journal des connexions exportable.",
+    "groupId": "G-03",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-02",
+      "via": null
+    },
+    "expressedAt": "2026-10-08T11:20:00+02:00",
+    "receivedAt": "2026-10-08T11:20:00+02:00",
+    "createdAt": "2026-10-08T11:24:00+02:00",
+    "author": {
+      "name": "Julien Morel",
+      "email": null
+    },
+    "accountId": "ACC-003",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0029",
+    "quote": "Serait-il possible d'avoir un export regroupé par client et par mission, avec le taux journalier ?",
+    "statement": "Facturer les clients au temps passé sans retraitement manuel : obtenir un export des temps regroupé par client et par mission, avec le taux journalier",
+    "groupId": "G-15",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-009",
+      "via": null
+    },
+    "expressedAt": "2026-10-08T17:40:00+02:00",
+    "receivedAt": "2026-10-08T17:40:00+02:00",
+    "createdAt": "2026-10-08T17:44:00+02:00",
+    "author": {
+      "name": "Julie Marchand",
+      "email": "julie.marchand@ellipse-rh.example"
+    },
+    "accountId": "ACC-018",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0030",
+    "quote": "Intégration Teams ?? Tout le monde est sur Teams chez nous, personne n’utilise Slack.",
+    "statement": "Travailler avec ses outils habituels : recevoir les notifications de projet dans Microsoft Teams plutôt que Slack",
+    "groupId": "G-11",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1024",
+      "via": null
+    },
+    "expressedAt": "2026-10-09T15:30:00+02:00",
+    "receivedAt": "2026-10-09T15:30:00+02:00",
+    "createdAt": "2026-10-09T15:34:00+02:00",
+    "author": {
+      "name": "Sophie Arnaud",
+      "email": "s.arnaud@clinique-montclair.example"
+    },
+    "accountId": "ACC-016",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0031",
+    "quote": "Un export PDF du Gantt est-il prévu ? Avec la légende et la date du jour en en-tête, ce serait parfait.",
+    "statement": "Transmettre le planning à jour au maître d'ouvrage chaque semaine : exporter le Gantt en PDF avec légende et date du jour en en-tête",
+    "groupId": "G-04",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48161",
+      "via": null
+    },
+    "expressedAt": "2026-10-09T16:40:00+02:00",
+    "receivedAt": "2026-10-09T16:40:00+02:00",
+    "createdAt": "2026-10-09T16:44:00+02:00",
+    "author": {
+      "name": "Karim Haddadi",
+      "email": "k.haddadi@batisud-renovation.example"
+    },
+    "accountId": "ACC-017",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0032",
+    "quote": "Peut-on au minimum garder la saisie en local et l'envoyer quand le réseau revient ?",
+    "statement": "Ne pas perdre les comptes rendus saisis en zone blanche : garder la saisie en local et l'envoyer quand le réseau revient",
+    "groupId": "G-07",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48166",
+      "via": null
+    },
+    "expressedAt": "2026-10-12T08:25:00+02:00",
+    "receivedAt": "2026-10-12T08:25:00+02:00",
+    "createdAt": "2026-10-12T08:29:00+02:00",
+    "author": {
+      "name": "Didier Masson",
+      "email": "d.masson@ferrovia-maintenance.example"
+    },
+    "accountId": "ACC-011",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0033",
+    "quote": "les factures adressées à la Métropole doivent être déposées sur le portail Chorus Pro",
+    "statement": "Déposer les factures de la Métropole sur Chorus Pro, avec le numéro d’engagement juridique.",
+    "groupId": "G-17",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-010",
+      "via": null
+    },
+    "expressedAt": "2026-10-12T10:55:00+02:00",
+    "receivedAt": "2026-10-12T10:55:00+02:00",
+    "createdAt": "2026-10-12T10:59:00+02:00",
+    "author": {
+      "name": "Service mandatement - Métropole de Lorvennes",
+      "email": "mandatement@lorvennes-metropole.example"
+    },
+    "accountId": "ACC-005",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0034",
+    "quote": "La charge compte nos consultantes à 80 % comme si elles étaient à 100 %.",
+    "statement": "Planifier correctement les équipes : corriger le calcul de la charge pour les personnes à temps partiel (80 %), qui sont comptées à 100 %.",
+    "groupId": "G-06",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1030",
+      "via": null
+    },
+    "expressedAt": "2026-10-13T16:44:00+02:00",
+    "receivedAt": "2026-10-13T16:44:00+02:00",
+    "createdAt": "2026-10-13T16:48:00+02:00",
+    "author": {
+      "name": "Julie Marchand",
+      "email": "julie.marchand@ellipse-rh.example"
+    },
+    "accountId": "ACC-018",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0035",
+    "quote": "Est-ce qu'il serait possible d'envoyer automatiquement au client, chaque lundi matin, un récap : tâches terminées, prochaines échéances, points bloquants ? Sans qu'il ait besoin d'un compte, évidemment.",
+    "statement": "Informer les clients sans compte de l'avancement de leur événement : envoi automatique chaque lundi d'un récap des tâches terminées, prochaines échéances et points bloquants",
+    "groupId": "G-04",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-012",
+      "via": null
+    },
+    "expressedAt": "2026-10-14T11:08:00+02:00",
+    "receivedAt": "2026-10-14T11:08:00+02:00",
+    "createdAt": "2026-10-14T11:12:00+02:00",
+    "author": {
+      "name": "Antoine Lacroix",
+      "email": "antoine@sefora-events.example"
+    },
+    "accountId": "ACC-010",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0036",
+    "quote": "Pouvoir générer un lien en lecture seule par projet, sans compte, pour que nos clients voient où en est leur site sans nous appeler.",
+    "statement": "Donner aux clients un lien de suivi en lecture seule, sans compte.",
+    "groupId": "G-04",
+    "source": {
+      "tool": "feedback",
+      "kind": "form",
+      "id": "rep-001",
+      "via": null
+    },
+    "expressedAt": "2026-10-14T16:20:00+02:00",
+    "receivedAt": "2026-10-14T16:20:00+02:00",
+    "createdAt": "2026-10-14T16:24:00+02:00",
+    "author": {
+      "name": "Jade Lemoine",
+      "email": "jade@brindille.example"
+    },
+    "accountId": "ACC-023",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0037",
+    "quote": "Comment créer une tâche qui revient chaque lundi (réunion de coordination, commande des consommables) ?",
+    "statement": "Ne pas recréer à la main chaque semaine une tâche récurrente : pouvoir programmer une tâche qui revient chaque lundi.",
+    "groupId": "G-09",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48174",
+      "via": null
+    },
+    "expressedAt": "2026-10-15T09:18:00+02:00",
+    "receivedAt": "2026-10-15T09:18:00+02:00",
+    "createdAt": "2026-10-15T09:22:00+02:00",
+    "author": {
+      "name": "Anne Joly",
+      "email": "anne.joly@msp-tilleuls.example"
+    },
+    "accountId": "ACC-042",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0038",
+    "quote": "Ils voulaient un lien en lecture seule par projet.",
+    "statement": "Montrer l'avancement d'un projet à des clients sans leur créer de compte : obtenir un lien en lecture seule par projet",
+    "groupId": "G-04",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-03",
+      "via": null
+    },
+    "expressedAt": "2026-10-15T16:05:00+02:00",
+    "receivedAt": "2026-10-15T16:05:00+02:00",
+    "createdAt": "2026-10-15T16:09:00+02:00",
+    "author": {
+      "name": "Élodie Garnier",
+      "email": null
+    },
+    "accountId": null,
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0039",
+    "quote": "mode hors-ligne (saisie des comptes rendus en zone blanche, perte de données signalée)",
+    "statement": "Saisir les comptes rendus en zone blanche sans perte de données : disposer d'un mode hors-ligne sur l'appli mobile.",
+    "groupId": "G-07",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-04",
+      "via": null
+    },
+    "expressedAt": "2026-10-16T10:30:00+02:00",
+    "receivedAt": "2026-10-16T10:30:00+02:00",
+    "createdAt": "2026-10-16T10:34:00+02:00",
+    "author": {
+      "name": "Thomas Nguyen",
+      "email": null
+    },
+    "accountId": "ACC-011",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0040",
+    "quote": "Avez-vous prévu les liens début-début / fin-fin avec décalage, et l'affichage du chemin critique ?",
+    "statement": "Lier des tâches en début-début ou fin-fin avec un décalage, et afficher le chemin critique.",
+    "groupId": "G-10",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-014",
+      "via": null
+    },
+    "expressedAt": "2026-10-19T14:36:00+02:00",
+    "receivedAt": "2026-10-19T14:36:00+02:00",
+    "createdAt": "2026-10-19T14:40:00+02:00",
+    "author": {
+      "name": "Franck Meunier",
+      "email": "franck.meunier@inoxa.example"
+    },
+    "accountId": "ACC-020",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0041",
+    "quote": "l'export au format MS Project (.mpp, ou au moins .xml) est-il prévu, et quand ?",
+    "statement": "Partager les plannings avec ses clients industriels : obtenir un export au format MS Project (.mpp ou .xml)",
+    "groupId": "G-05",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48185",
+      "via": null
+    },
+    "expressedAt": "2026-10-20T10:15:00+02:00",
+    "receivedAt": "2026-10-20T10:15:00+02:00",
+    "createdAt": "2026-10-20T10:19:00+02:00",
+    "author": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    },
+    "accountId": "ACC-022",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0042",
+    "quote": "Peut-on marquer un commentaire comme interne, ou limiter ce que voit un invité ?",
+    "statement": "Garder les échanges internes confidentiels : pouvoir marquer un commentaire comme interne ou limiter ce que voit un invité.",
+    "groupId": "G-14",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-015",
+      "via": null
+    },
+    "expressedAt": "2026-10-20T12:02:00+02:00",
+    "receivedAt": "2026-10-20T12:02:00+02:00",
+    "createdAt": "2026-10-20T12:06:00+02:00",
+    "author": {
+      "name": "Hugo Lambert",
+      "email": "h.lambert@archipel-archi.example"
+    },
+    "accountId": "ACC-012",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0043",
+    "quote": "le compteur de la colonne \"Fait\" affiche 12 alors qu’avec mon filtre il y a 3 cartes",
+    "statement": "Corriger le compteur de la colonne « Fait » pour qu’il corresponde aux cartes affichées sous filtre.",
+    "groupId": "G-21",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1036",
+      "via": null
+    },
+    "expressedAt": "2026-10-21T10:37:00+02:00",
+    "receivedAt": "2026-10-21T10:37:00+02:00",
+    "createdAt": "2026-10-21T10:41:00+02:00",
+    "author": {
+      "name": "Isabelle Rouxel",
+      "email": "i.rouxel@terranova-coop.example"
+    },
+    "accountId": "ACC-039",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0044",
+    "quote": "Est-il possible de les désactiver pour certains projets seulement, sans tout couper ?",
+    "statement": "Ne pas être dérangé par les notifications de projets non pertinents : pouvoir désactiver les notifications d'un seul projet sans tout couper.",
+    "groupId": "G-08",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48189",
+      "via": null
+    },
+    "expressedAt": "2026-10-21T15:25:00+02:00",
+    "receivedAt": "2026-10-21T15:25:00+02:00",
+    "createdAt": "2026-10-21T15:29:00+02:00",
+    "author": {
+      "name": "Franck Dubreuil",
+      "email": "f.dubreuil@horizon-syndic.example"
+    },
+    "accountId": "ACC-034",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0045",
+    "quote": "sans SSO on ne peut même pas lancer le pilote",
+    "statement": "Lancer le pilote chez Teknéo : disposer du SSO et du SCIM",
+    "groupId": "G-02",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-05",
+      "via": null
+    },
+    "expressedAt": "2026-10-21T18:10:00+02:00",
+    "receivedAt": "2026-10-21T18:10:00+02:00",
+    "createdAt": "2026-10-21T18:14:00+02:00",
+    "author": {
+      "name": "Julien Morel",
+      "email": null
+    },
+    "accountId": null,
+    "prospectId": "PRO-02",
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0046",
+    "quote": "Comment on imprime juste le planning d'un lot ?",
+    "statement": "Présenter le planning d'un lot à la banque lors d'une réunion : imprimer uniquement le planning de ce lot",
+    "groupId": "G-04",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1038",
+      "via": null
+    },
+    "expressedAt": "2026-10-22T14:02:00+02:00",
+    "receivedAt": "2026-10-22T14:02:00+02:00",
+    "createdAt": "2026-10-22T14:06:00+02:00",
+    "author": {
+      "name": "Léonie Barret",
+      "email": "leonie@atelier-gaia.example"
+    },
+    "accountId": "ACC-031",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0047",
+    "quote": "l'appli android me déconnecte tous les jours depuis la maj, faut retaper le mot de passe à chaque fois",
+    "statement": "Rester connecté à l'appli Android sans devoir ressaisir le mot de passe à chaque fois : corriger la déconnexion quotidienne apparue après la mise à jour.",
+    "groupId": "G-19",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1041",
+      "via": null
+    },
+    "expressedAt": "2026-10-23T07:48:00+02:00",
+    "receivedAt": "2026-10-23T07:48:00+02:00",
+    "createdAt": "2026-10-23T07:52:00+02:00",
+    "author": {
+      "name": "Kevin Moreau",
+      "email": "kevin@moreau-elec.example"
+    },
+    "accountId": "ACC-028",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0048",
+    "quote": "Est-ce qu'un mode hors connexion est prévu, avec synchronisation quand le réseau revient ?",
+    "statement": "Remplacer les fiches d'intervention papier pour des techniciens qui travaillent sans réseau : utiliser l'appli hors connexion, avec synchronisation au retour du réseau",
+    "groupId": "G-07",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-017",
+      "via": "mail-113"
+    },
+    "expressedAt": "2026-10-23T16:27:00+02:00",
+    "receivedAt": "2026-10-26T09:12:00+01:00",
+    "createdAt": "2026-10-26T09:16:00+01:00",
+    "author": {
+      "name": "Olivier Perrin",
+      "email": "o.perrin@domotiq.example"
+    },
+    "accountId": "ACC-014",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified", "sales_blocker"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0049",
+    "quote": "nos techniciens sous Android sont déconnectés plusieurs fois par jour et doivent ressaisir leur mot de passe",
+    "statement": "Pouvoir travailler sur l'appli mobile sans être déconnecté : corriger les déconnexions Android survenues après la mise à jour 3.4.",
+    "groupId": "G-19",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48193",
+      "via": null
+    },
+    "expressedAt": "2026-10-26T08:40:00+01:00",
+    "receivedAt": "2026-10-26T08:40:00+01:00",
+    "createdAt": "2026-10-26T08:44:00+01:00",
+    "author": {
+      "name": "Didier Masson",
+      "email": "d.masson@ferrovia-maintenance.example"
+    },
+    "accountId": "ACC-011",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0050",
+    "quote": "on a des rituels (revue sécu mensuelle, mise à jour des dépendances chaque lundi) qu'on recrée à la main à chaque fois.",
+    "statement": "Éviter de recréer à la main des rituels récurrents : pouvoir créer des tâches récurrentes.",
+    "groupId": "G-09",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-018",
+      "via": null
+    },
+    "expressedAt": "2026-10-26T10:41:00+01:00",
+    "receivedAt": "2026-10-26T10:41:00+01:00",
+    "createdAt": "2026-10-26T10:45:00+01:00",
+    "author": {
+      "name": "Maxime Girard",
+      "email": "maxime@codalis.example"
+    },
+    "accountId": "ACC-032",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0051",
+    "quote": "il nous faudrait la même pour Teams",
+    "statement": "Continuer à recevoir les notifications de projet après la migration vers Teams : disposer d'une intégration Teams équivalente à l'intégration Slack.",
+    "groupId": "G-11",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-018",
+      "via": null
+    },
+    "expressedAt": "2026-10-26T10:41:00+01:00",
+    "receivedAt": "2026-10-26T10:41:00+01:00",
+    "createdAt": "2026-10-26T10:45:00+01:00",
+    "author": {
+      "name": "Maxime Girard",
+      "email": "maxime@codalis.example"
+    },
+    "accountId": "ACC-032",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0052",
+    "quote": "on voudrait déclencher notre CI quand une tâche passe en \"Prêt pour recette\". Vous avez quelque chose côté API ?",
+    "statement": "Déclencher l’intégration continue quand une tâche change de statut (webhook).",
+    "groupId": "G-18",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-018",
+      "via": null
+    },
+    "expressedAt": "2026-10-26T10:41:00+01:00",
+    "receivedAt": "2026-10-26T10:41:00+01:00",
+    "createdAt": "2026-10-26T10:45:00+01:00",
+    "author": {
+      "name": "Maxime Girard",
+      "email": "maxime@codalis.example"
+    },
+    "accountId": "ACC-032",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0053",
+    "quote": "depuis la dernière mise à jour je dois remettre mon mot de passe à chaque fois que j'ouvre l'appli sur mon téléphone (Xiaomi)",
+    "statement": "Pouvoir ouvrir l'appli mobile sans ressaisir son mot de passe à chaque fois : corriger la reconnexion systématique",
+    "groupId": "G-19",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48196",
+      "via": null
+    },
+    "expressedAt": "2026-10-27T09:55:00+01:00",
+    "receivedAt": "2026-10-27T09:55:00+01:00",
+    "createdAt": "2026-10-27T09:59:00+01:00",
+    "author": {
+      "name": "Ronan Guivarch",
+      "email": "ronan@thermique-ouest.example"
+    },
+    "accountId": "ACC-041",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0054",
+    "quote": "Nous avons besoin de savoir qui les a supprimées et quand",
+    "statement": "Savoir qui a supprimé des tâches et quand, grâce à un historique des actions par utilisateur.",
+    "groupId": "G-03",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48197",
+      "via": null
+    },
+    "expressedAt": "2026-10-27T14:30:00+01:00",
+    "receivedAt": "2026-10-27T14:30:00+01:00",
+    "createdAt": "2026-10-27T14:34:00+01:00",
+    "author": {
+      "name": "Céline Fabre",
+      "email": "celine.fabre@lorvennes-metropole.example"
+    },
+    "accountId": "ACC-005",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0055",
+    "quote": "un import des absences (même par fichier) ou une synchronisation serait idéal",
+    "statement": "Préparer les staffings du T1 avec les absences : importer ou synchroniser les absences Lucca dans la vue Charge",
+    "groupId": "G-06",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-019",
+      "via": "mail-114"
+    },
+    "expressedAt": "2026-10-27T15:10:00+01:00",
+    "receivedAt": "2026-10-27T16:30:00+01:00",
+    "createdAt": "2026-10-27T16:34:00+01:00",
+    "author": {
+      "name": "Mathieu Roche",
+      "email": "mathieu.roche@nereis-ingenierie.example"
+    },
+    "accountId": "ACC-004",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0056",
+    "quote": "Où se trouvent l'URL des métadonnées SAML et l'identifiant d'entité de Jalon ?",
+    "statement": "Paramétrer l'authentification SSO SAML avec Entra ID : obtenir l'URL des métadonnées SAML et l'identifiant d'entité de Jalon.",
+    "groupId": "G-02",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48200",
+      "via": null
+    },
+    "expressedAt": "2026-10-28T10:05:00+01:00",
+    "receivedAt": "2026-10-28T10:05:00+01:00",
+    "createdAt": "2026-10-28T10:09:00+01:00",
+    "author": {
+      "name": "Équipe IAM Keralis",
+      "email": "iam@keralis.example"
+    },
+    "accountId": "ACC-003",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0057",
+    "quote": "Une limite WIP par colonne comme dans Jira, possible ?",
+    "statement": "Maîtriser le flux de travail : pouvoir fixer une limite WIP par colonne du Kanban",
+    "groupId": "G-16",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1045",
+      "via": null
+    },
+    "expressedAt": "2026-10-28T11:26:00+01:00",
+    "receivedAt": "2026-10-28T11:26:00+01:00",
+    "createdAt": "2026-10-28T11:30:00+01:00",
+    "author": {
+      "name": "Théo Lagarde",
+      "email": "theo@studio-lagune.example"
+    },
+    "accountId": "ACC-040",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0058",
+    "quote": "les dates du début de mois sont fausses : le 03/11 est devenu le 11 mars, le 05/12 le 12 mai",
+    "statement": "Corriger l'inversion jour/mois des dates lors de l'import Excel pour que les dates importées soient justes.",
+    "groupId": "G-22",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48204",
+      "via": null
+    },
+    "expressedAt": "2026-10-28T16:20:00+01:00",
+    "receivedAt": "2026-10-28T16:20:00+01:00",
+    "createdAt": "2026-10-28T16:24:00+01:00",
+    "author": {
+      "name": "Isabelle Rouxel",
+      "email": "i.rouxel@terranova-coop.example"
+    },
+    "accountId": "ACC-039",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0059",
+    "quote": "l’appli Jalon me déconnecte sur Android depuis la mise à jour",
+    "statement": "Ne plus être déconnecté de l’appli Android depuis la 3.4.",
+    "groupId": "G-19",
+    "source": {
+      "tool": "feedback",
+      "kind": "mention",
+      "id": "men-003",
+      "via": null
+    },
+    "expressedAt": "2026-10-29T07:52:00+01:00",
+    "receivedAt": "2026-10-29T07:52:00+01:00",
+    "createdAt": "2026-10-29T07:56:00+01:00",
+    "author": {
+      "name": "Kevin Moreau",
+      "email": null
+    },
+    "accountId": "ACC-028",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0060",
+    "quote": "Les notifications par mail sont trop nombreuses, on finit par ne plus les lire.",
+    "statement": "Ne pas rater les informations importantes : réduire le nombre de notifications par e-mail pour qu’elles soient lues.",
+    "groupId": "G-08",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0211",
+      "via": null
+    },
+    "expressedAt": "2026-10-29T08:40:00+01:00",
+    "receivedAt": "2026-10-29T08:40:00+01:00",
+    "createdAt": "2026-10-29T08:44:00+01:00",
+    "author": {
+      "name": null,
+      "email": "lea.martinez@nexum-formation.example"
+    },
+    "accountId": "ACC-030",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0061",
+    "quote": "toutes les dates dont le jour est inférieur à 13 sont inversées (03/11/2026 -> 11/03/2026)",
+    "statement": "Corriger l'inversion des dates à l'import Excel pour éviter de ressaisir les tâches à la main",
+    "groupId": "G-22",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48207",
+      "via": null
+    },
+    "expressedAt": "2026-10-29T09:12:00+01:00",
+    "receivedAt": "2026-10-29T09:12:00+01:00",
+    "createdAt": "2026-10-29T09:16:00+01:00",
+    "author": {
+      "name": "Paul Berthelot",
+      "email": "paul@ateliers-berthelot.example"
+    },
+    "accountId": "ACC-036",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0062",
+    "quote": "Un accès \"spectateur\" gratuit, en lecture seule sur un projet, existe-t-il ? Sinon, une page de suivi partageable par lien ferait parfaitement l'affaire.",
+    "statement": "Permettre aux clients de suivre l'avancement de leur mission sans siège payant : accès spectateur gratuit en lecture seule sur un projet, ou page de suivi partageable par lien",
+    "groupId": "G-04",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-020",
+      "via": null
+    },
+    "expressedAt": "2026-10-29T09:52:00+01:00",
+    "receivedAt": "2026-10-29T09:52:00+01:00",
+    "createdAt": "2026-10-29T09:56:00+01:00",
+    "author": {
+      "name": "Bertrand Kessler",
+      "email": "bertrand.kessler@kiosque-conseil.example"
+    },
+    "accountId": "ACC-026",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0063",
+    "quote": "La recherche ne trouve que les titres de tâches, pas le contenu des PDF ni les commentaires.",
+    "statement": "Retrouver rapidement une information dans les spécifications : rechercher dans le contenu des PDF joints aux tâches et dans les commentaires",
+    "groupId": "G-13",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48209",
+      "via": null
+    },
+    "expressedAt": "2026-10-29T11:47:00+01:00",
+    "receivedAt": "2026-10-29T11:47:00+01:00",
+    "createdAt": "2026-10-29T11:51:00+01:00",
+    "author": {
+      "name": "Nina Rousseau",
+      "email": "nina.rousseau@logikis.example"
+    },
+    "accountId": "ACC-021",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0064",
+    "quote": "pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran",
+    "statement": "Transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran : partager un planning à jour directement.",
+    "groupId": "G-04",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-06",
+      "via": null
+    },
+    "expressedAt": "2026-10-29T15:00:00+01:00",
+    "receivedAt": "2026-10-29T15:00:00+01:00",
+    "createdAt": "2026-10-29T15:04:00+01:00",
+    "author": {
+      "name": "Sarah Benali",
+      "email": null
+    },
+    "accountId": "ACC-001",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0065",
+    "quote": "consulter le planning hors réseau sur les chantiers en sous-sol",
+    "statement": "Consulter le planning sur les chantiers en sous-sol sans réseau : accéder au planning hors connexion.",
+    "groupId": "G-07",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-06",
+      "via": null
+    },
+    "expressedAt": "2026-10-29T15:00:00+01:00",
+    "receivedAt": "2026-10-29T15:00:00+01:00",
+    "createdAt": "2026-10-29T15:04:00+01:00",
+    "author": {
+      "name": "Sarah Benali",
+      "email": null
+    },
+    "accountId": "ACC-001",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0066",
+    "quote": "depuis la version 3.4, nos 18 techniciens équipés d'Android sont déconnectés de l'appli 3 à 4 fois par jour",
+    "statement": "Corriger la déconnexion répétée de l'appli mobile Android depuis la version 3.4 : date de correctif attendue.",
+    "groupId": "G-19",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48215",
+      "via": null
+    },
+    "expressedAt": "2026-11-02T08:58:00+01:00",
+    "receivedAt": "2026-11-02T08:58:00+01:00",
+    "createdAt": "2026-11-02T09:02:00+01:00",
+    "author": {
+      "name": "Olivier Perrin",
+      "email": "o.perrin@domotiq.example"
+    },
+    "accountId": "ACC-014",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0067",
+    "quote": "est-il possible de créer des modèles de projet gérés par l'administrateur et proposés à la création d'un projet ?",
+    "statement": "Uniformiser les projets de 14 directions : proposer à la création des modèles de projet gérés par l'administrateur, avec phases, jalons de validation et comité de pilotage",
+    "groupId": "G-12",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-022",
+      "via": "mail-115"
+    },
+    "expressedAt": "2026-11-02T14:44:00+01:00",
+    "receivedAt": "2026-11-02T15:30:00+01:00",
+    "createdAt": "2026-11-02T15:34:00+01:00",
+    "author": {
+      "name": "Céline Fabre",
+      "email": "celine.fabre@lorvennes-metropole.example"
+    },
+    "accountId": "ACC-005",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0068",
+    "quote": "Pouvoir cocher les tâches même sans 4G et que ça se synchronise après",
+    "statement": "Pouvoir travailler sans réseau : cocher les tâches hors connexion et les synchroniser ensuite, car le réseau ne capte pas dans les chaufferies",
+    "groupId": "G-07",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1047",
+      "via": null
+    },
+    "expressedAt": "2026-11-02T19:40:00+01:00",
+    "receivedAt": "2026-11-02T19:40:00+01:00",
+    "createdAt": "2026-11-02T19:44:00+01:00",
+    "author": {
+      "name": "Ronan Guivarch",
+      "email": "ronan@thermique-ouest.example"
+    },
+    "accountId": "ACC-041",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0069",
+    "quote": "toujours rien sans réseau",
+    "statement": "Pouvoir utiliser l'appli mobile sans connexion réseau.",
+    "groupId": "G-07",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0213",
+      "via": null
+    },
+    "expressedAt": "2026-11-03T07:22:00+01:00",
+    "receivedAt": "2026-11-03T07:22:00+01:00",
+    "createdAt": "2026-11-03T07:26:00+01:00",
+    "author": {
+      "name": null,
+      "email": "ronan@thermique-ouest.example"
+    },
+    "accountId": "ACC-041",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0070",
+    "quote": "L'appli se déconnecte sans arrêt sur Android",
+    "statement": "Corriger les déconnexions répétées de l'appli Android.",
+    "groupId": "G-19",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0213",
+      "via": null
+    },
+    "expressedAt": "2026-11-03T07:22:00+01:00",
+    "receivedAt": "2026-11-03T07:22:00+01:00",
+    "createdAt": "2026-11-03T07:26:00+01:00",
+    "author": {
+      "name": null,
+      "email": "ronan@thermique-ouest.example"
+    },
+    "accountId": "ACC-041",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0071",
+    "quote": "les plannings doivent être livrés en .mpp pour la revue de projet du 20 novembre",
+    "statement": "Exporter les plannings au format MS Project .mpp pour la revue de projet du 20 novembre, afin de ne plus ressaisir les plannings à la main",
+    "groupId": "G-05",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-023",
+      "via": null
+    },
+    "expressedAt": "2026-11-03T08:36:00+01:00",
+    "receivedAt": "2026-11-03T08:36:00+01:00",
+    "createdAt": "2026-11-03T08:40:00+01:00",
+    "author": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    },
+    "accountId": "ACC-022",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0072",
+    "quote": "J'aimerais leur donner un accès simple, sur téléphone, avec le planning et les photos du chantier, sans qu'ils puissent rien modifier ni voir mes autres clients.",
+    "statement": "Informer les clients particuliers de l'avancement de leur chantier : leur donner un accès téléphone en lecture seule au planning et aux photos, sans voir les autres clients",
+    "groupId": "G-04",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48219",
+      "via": null
+    },
+    "expressedAt": "2026-11-03T10:40:00+01:00",
+    "receivedAt": "2026-11-03T10:40:00+01:00",
+    "createdAt": "2026-11-03T10:44:00+01:00",
+    "author": {
+      "name": "Stéphanie Royer",
+      "email": "stephanie@renovhabitat.example"
+    },
+    "accountId": "ACC-045",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0073",
+    "quote": "Pouvoir indiquer qu’une consultante travaille à 80 % (4 jours sur 5) pour que la vue Charge calcule la bonne capacité.",
+    "statement": "Déclarer le temps partiel d’une personne pour que la vue Charge calcule la bonne capacité.",
+    "groupId": "G-06",
+    "source": {
+      "tool": "feedback",
+      "kind": "form",
+      "id": "rep-002",
+      "via": null
+    },
+    "expressedAt": "2026-11-03T12:10:00+01:00",
+    "receivedAt": "2026-11-03T12:10:00+01:00",
+    "createdAt": "2026-11-03T12:14:00+01:00",
+    "author": {
+      "name": "Julie Marchand",
+      "email": "julie.marchand@ellipse-rh.example"
+    },
+    "accountId": "ACC-018",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0074",
+    "quote": "un invité peut voir toute la liste des membres de l’équipe (avec leurs mails)",
+    "statement": "Protéger les e-mails des membres : savoir si un invité doit voir la liste complète des membres de l'équipe et leurs adresses",
+    "groupId": "G-14",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1050",
+      "via": null
+    },
+    "expressedAt": "2026-11-04T10:18:00+01:00",
+    "receivedAt": "2026-11-04T10:18:00+01:00",
+    "createdAt": "2026-11-04T10:22:00+01:00",
+    "author": {
+      "name": "Justine Robert",
+      "email": "justine.robert@mistral-com.example"
+    },
+    "accountId": "ACC-035",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0075",
+    "quote": "vue Charge sans congés ni temps partiels, les 12 managers refont le staffing dans Excel",
+    "statement": "Planifier la charge des équipes en tenant compte des congés et des temps partiels, pour ne plus refaire le staffing dans Excel",
+    "groupId": "G-06",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-07",
+      "via": null
+    },
+    "expressedAt": "2026-11-04T12:15:00+01:00",
+    "receivedAt": "2026-11-04T12:15:00+01:00",
+    "createdAt": "2026-11-04T12:19:00+01:00",
+    "author": {
+      "name": "Thomas Nguyen",
+      "email": null
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": ["churn_risk", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0076",
+    "quote": "export des temps inexploitable pour la facturation client",
+    "statement": "Exploiter les exports des temps pour la facturation client",
+    "groupId": "G-15",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-07",
+      "via": null
+    },
+    "expressedAt": "2026-11-04T12:15:00+01:00",
+    "receivedAt": "2026-11-04T12:15:00+01:00",
+    "createdAt": "2026-11-04T12:19:00+01:00",
+    "author": {
+      "name": "Thomas Nguyen",
+      "email": null
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": ["churn_risk", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0077",
+    "quote": "Le compteur ne suit pas le filtre.",
+    "statement": "Corriger le compteur de cartes de la colonne Kanban pour qu'il suive le filtre par personne assignée.",
+    "groupId": "G-21",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48223",
+      "via": null
+    },
+    "expressedAt": "2026-11-04T15:05:00+01:00",
+    "receivedAt": "2026-11-04T15:05:00+01:00",
+    "createdAt": "2026-11-04T15:09:00+01:00",
+    "author": {
+      "name": "Jade Lemoine",
+      "email": "jade@brindille.example"
+    },
+    "accountId": "ACC-023",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0078",
+    "quote": "toute application SaaS utilisée par plus de 50 collaborateurs devra passer par notre SSO (Entra ID, en SAML ou OIDC)",
+    "statement": "Rester dans le catalogue du groupe : se connecter à Jalon via le SSO Entra ID (SAML ou OIDC) d'ici le 30/06/2027, et confirmer le calendrier",
+    "groupId": "G-02",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-024",
+      "via": "mail-116"
+    },
+    "expressedAt": "2026-11-05T10:03:00+01:00",
+    "receivedAt": "2026-11-05T10:40:00+01:00",
+    "createdAt": "2026-11-05T10:44:00+01:00",
+    "author": {
+      "name": "Stéphane Morin",
+      "email": "stephane.morin@hestia-retail.example"
+    },
+    "accountId": "ACC-006",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["churn_risk", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0079",
+    "quote": "Nous souhaitons une intégration Microsoft Teams : recevoir les notifications de nos projets dans nos canaux, comme ce que vous proposez pour Slack.",
+    "statement": "Suivre l'avancement des projets depuis les canaux Teams : recevoir dans les canaux Microsoft Teams les notifications de projet, comme avec l'intégration Slack",
+    "groupId": "G-11",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48228",
+      "via": null
+    },
+    "expressedAt": "2026-11-05T11:22:00+01:00",
+    "receivedAt": "2026-11-05T11:22:00+01:00",
+    "createdAt": "2026-11-05T11:26:00+01:00",
+    "author": {
+      "name": "Arnaud Petit",
+      "email": "arnaud.petit@datavera.example"
+    },
+    "accountId": "ACC-044",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": ["injection"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0080",
+    "quote": "Il manque juste un export PDF propre du planning pour les mairies.",
+    "statement": "Partager le planning avec les mairies : obtenir un export PDF propre du planning.",
+    "groupId": "G-04",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0215",
+      "via": null
+    },
+    "expressedAt": "2026-11-05T12:31:00+01:00",
+    "receivedAt": "2026-11-05T12:31:00+01:00",
+    "createdAt": "2026-11-05T12:35:00+01:00",
+    "author": {
+      "name": null,
+      "email": "gwenael@paysages-lefloch.example"
+    },
+    "accountId": "ACC-027",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0081",
+    "quote": "La recherche est très limitée (seulement les titres).",
+    "statement": "Trouver rapidement une tâche : étendre la recherche au-delà des seuls titres.",
+    "groupId": "G-13",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0216",
+      "via": null
+    },
+    "expressedAt": "2026-11-06T09:45:00+01:00",
+    "receivedAt": "2026-11-06T09:45:00+01:00",
+    "createdAt": "2026-11-06T09:49:00+01:00",
+    "author": {
+      "name": null,
+      "email": "arnaud.petit@datavera.example"
+    },
+    "accountId": "ACC-044",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0082",
+    "quote": "On peut choisir l’un ou l’autre par projet ?",
+    "statement": "Éviter les notifications en double : choisir par projet entre Slack et mail",
+    "groupId": "G-08",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1052",
+      "via": null
+    },
+    "expressedAt": "2026-11-06T15:51:00+01:00",
+    "receivedAt": "2026-11-06T15:51:00+01:00",
+    "createdAt": "2026-11-06T15:55:00+01:00",
+    "author": {
+      "name": "Lucie Fontaine",
+      "email": "lucie@pixelune.example"
+    },
+    "accountId": "ACC-015",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0083",
+    "quote": "partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre)",
+    "statement": "Montrer les plannings aux maîtres d'ouvrage sans leur donner accès à l'édition, par lien ou en PDF, avant la fin de l'essai",
+    "groupId": "G-04",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-08",
+      "via": null
+    },
+    "expressedAt": "2026-11-06T17:30:00+01:00",
+    "receivedAt": "2026-11-06T17:30:00+01:00",
+    "createdAt": "2026-11-06T17:34:00+01:00",
+    "author": {
+      "name": "Élodie Garnier",
+      "email": null
+    },
+    "accountId": null,
+    "prospectId": "PRO-03",
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0084",
+    "quote": "Est-il prévu de pouvoir au moins consulter les projets hors connexion ?",
+    "statement": "Consulter le planning et la liste des réserves sur chantier sans réseau : pouvoir au moins consulter les projets hors connexion dans l'appli mobile",
+    "groupId": "G-07",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48231",
+      "via": null
+    },
+    "expressedAt": "2026-11-09T09:10:00+01:00",
+    "receivedAt": "2026-11-09T09:10:00+01:00",
+    "createdAt": "2026-11-09T09:14:00+01:00",
+    "author": {
+      "name": "Jérôme Paris",
+      "email": "jerome.paris@ardanel.example"
+    },
+    "accountId": "ACC-001",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0085",
+    "quote": "pouvoir masquer temps, coûts et commentaires internes aux invités",
+    "statement": "Protéger les coûts internes du projet : masquer aux invités les temps, coûts et commentaires internes",
+    "groupId": "G-14",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-09",
+      "via": null
+    },
+    "expressedAt": "2026-11-09T11:00:00+01:00",
+    "receivedAt": "2026-11-09T11:00:00+01:00",
+    "createdAt": "2026-11-09T11:04:00+01:00",
+    "author": {
+      "name": "Sarah Benali",
+      "email": null
+    },
+    "accountId": "ACC-004",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0086",
+    "quote": "Pouvez-vous proposer un export directement exploitable pour la facturation (par client, par mission, avec taux et montants) ?",
+    "statement": "Facturer les clients au temps passé sans retraitement manuel : obtenir un export des temps par client et par mission, avec taux journaliers et montants",
+    "groupId": "G-15",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48236",
+      "via": null
+    },
+    "expressedAt": "2026-11-10T10:30:00+01:00",
+    "receivedAt": "2026-11-10T10:30:00+01:00",
+    "createdAt": "2026-11-10T10:34:00+01:00",
+    "author": {
+      "name": "Sophie Lemaire",
+      "email": "sophie.lemaire@altimance.example"
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0087",
+    "quote": "les modèles de projet c’est que dans la version payante ?",
+    "statement": "Créer un projet à partir d’un modèle, y compris sur le plan gratuit.",
+    "groupId": "G-12",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1058",
+      "via": null
+    },
+    "expressedAt": "2026-11-10T13:12:00+01:00",
+    "receivedAt": "2026-11-10T13:12:00+01:00",
+    "createdAt": "2026-11-10T13:16:00+01:00",
+    "author": {
+      "name": "Yanis Belaïd",
+      "email": "yanis@mobiloo.example"
+    },
+    "accountId": "ACC-051",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0088",
+    "quote": "Serait-il possible de recevoir un seul mail récapitulatif par jour ?",
+    "statement": "Limiter le nombre de mails de notification : recevoir un seul mail récapitulatif par jour au lieu d'un mail à chaque commentaire",
+    "groupId": "G-08",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-026",
+      "via": null
+    },
+    "expressedAt": "2026-11-11T13:30:00+01:00",
+    "receivedAt": "2026-11-11T13:30:00+01:00",
+    "createdAt": "2026-11-11T13:34:00+01:00",
+    "author": {
+      "name": "Paul Ngata",
+      "email": "p.ngata@fondation-lumen.example"
+    },
+    "accountId": "ACC-013",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0089",
+    "quote": "EXPORT MS PROJECT SVP !!!",
+    "statement": "Exporter le planning vers MS Project, demande déjà relancée par mail et par ticket sans réponse",
+    "groupId": "G-05",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1061",
+      "via": null
+    },
+    "expressedAt": "2026-11-12T08:03:00+01:00",
+    "receivedAt": "2026-11-12T08:03:00+01:00",
+    "createdAt": "2026-11-12T08:07:00+01:00",
+    "author": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    },
+    "accountId": "ACC-022",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0090",
+    "quote": "authentification via l'annuaire de la ville (SAML)",
+    "statement": "Permettre la connexion via l'annuaire de la ville : authentification SSO par SAML, exigée par l'appel d'offres",
+    "groupId": "G-02",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-10",
+      "via": null
+    },
+    "expressedAt": "2026-11-12T09:40:00+01:00",
+    "receivedAt": "2026-11-12T09:40:00+01:00",
+    "createdAt": "2026-11-12T09:44:00+01:00",
+    "author": {
+      "name": "Julien Morel",
+      "email": null
+    },
+    "accountId": null,
+    "prospectId": "PRO-04",
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0091",
+    "quote": "journal d'audit exigé",
+    "statement": "Assurer la traçabilité des actions : disposer d'un journal d'audit, exigé par l'appel d'offres",
+    "groupId": "G-03",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-10",
+      "via": null
+    },
+    "expressedAt": "2026-11-12T09:40:00+01:00",
+    "receivedAt": "2026-11-12T09:40:00+01:00",
+    "createdAt": "2026-11-12T09:44:00+01:00",
+    "author": {
+      "name": "Julien Morel",
+      "email": null
+    },
+    "accountId": null,
+    "prospectId": "PRO-04",
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": 0,
+    "signals": ["sales_blocker", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0092",
+    "quote": "quand j’importe notre plan de culture depuis Excel, les dates du début de mois sont inversées (le 03/11 devient le 11/03)",
+    "statement": "Importer un planning Excel sans inversion des jours et des mois.",
+    "groupId": "G-22",
+    "source": {
+      "tool": "feedback",
+      "kind": "mention",
+      "id": "men-004",
+      "via": null
+    },
+    "expressedAt": "2026-11-12T20:15:00+01:00",
+    "receivedAt": "2026-11-12T20:15:00+01:00",
+    "createdAt": "2026-11-12T20:19:00+01:00",
+    "author": {
+      "name": "isa.rouxel",
+      "email": null
+    },
+    "accountId": "ACC-039",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0093",
+    "quote": "nous ne pouvons la payer que si elle est déposée sur Chorus Pro, avec notre numéro d'engagement juridique 2026-0187",
+    "statement": "Déposer les factures de la collectivité sur Chorus Pro, avec son numéro d’engagement juridique.",
+    "groupId": "G-17",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48244",
+      "via": null
+    },
+    "expressedAt": "2026-11-13T09:35:00+01:00",
+    "receivedAt": "2026-11-13T09:35:00+01:00",
+    "createdAt": "2026-11-13T09:39:00+01:00",
+    "author": {
+      "name": "Service finances CC Trois Vallons",
+      "email": "finances@cc-troisvallons.example"
+    },
+    "accountId": "ACC-019",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0094",
+    "quote": "sans engagement daté sur le SSO, Jalon ne sera pas retenu",
+    "statement": "Planifier l'extension aux filiales : obtenir une date d'engagement de l'équipe produit pour le SSO avant le comité d'architecture du 14 janvier",
+    "groupId": "G-02",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-027",
+      "via": "mail-117"
+    },
+    "expressedAt": "2026-11-13T11:40:00+01:00",
+    "receivedAt": "2026-11-13T12:05:00+01:00",
+    "createdAt": "2026-11-13T12:09:00+01:00",
+    "author": {
+      "name": "Laurent Ferrand",
+      "email": "laurent.ferrand@keralis.example"
+    },
+    "accountId": "ACC-003",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["sales_blocker"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0095",
+    "quote": "un mode présentation pour montrer l’avancement au client pendant les visios ?",
+    "statement": "Montrer l'avancement au client pendant les visios sans exposer les commentaires internes : disposer d'un mode présentation.",
+    "groupId": "G-04",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1063",
+      "via": null
+    },
+    "expressedAt": "2026-11-13T16:27:00+01:00",
+    "receivedAt": "2026-11-13T16:27:00+01:00",
+    "createdAt": "2026-11-13T16:31:00+01:00",
+    "author": {
+      "name": "Julien Mercier",
+      "email": "julien@studio-orage.example"
+    },
+    "accountId": "ACC-025",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0096",
+    "quote": "Limite de 100 requêtes/minute trop basse pour synchroniser notre ERP (6 000 tâches). Des webhooks éviteraient de tout relire toutes les 10 min.",
+    "statement": "Synchroniser un ERP de 6 000 tâches sans buter sur la limite d’appels, grâce à des webhooks.",
+    "groupId": "G-18",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1067",
+      "via": null
+    },
+    "expressedAt": "2026-11-16T14:39:00+01:00",
+    "receivedAt": "2026-11-16T14:39:00+01:00",
+    "createdAt": "2026-11-16T14:43:00+01:00",
+    "author": {
+      "name": "Arnaud Petit",
+      "email": "arnaud.petit@datavera.example"
+    },
+    "accountId": "ACC-044",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0097",
+    "quote": "Pouvez-vous nous fournir un journal des connexions et des actions d'administration sur notre compte pour les 12 derniers mois ?",
+    "statement": "Prouver la traçabilité des accès pour l'audit ISO 27001 : obtenir un journal des connexions et des actions d'administration sur 12 mois.",
+    "groupId": "G-03",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48249",
+      "via": null
+    },
+    "expressedAt": "2026-11-16T15:40:00+01:00",
+    "receivedAt": "2026-11-16T15:40:00+01:00",
+    "createdAt": "2026-11-16T15:44:00+01:00",
+    "author": {
+      "name": "Mathieu Roche",
+      "email": "mathieu.roche@nereis-ingenierie.example"
+    },
+    "accountId": "ACC-004",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0098",
+    "quote": "Il manque les tâches récurrentes",
+    "statement": "Gagner du temps sur les tâches qui reviennent : pouvoir créer des tâches récurrentes.",
+    "groupId": "G-09",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0217",
+      "via": null
+    },
+    "expressedAt": "2026-11-17T10:05:00+01:00",
+    "receivedAt": "2026-11-17T10:05:00+01:00",
+    "createdAt": "2026-11-17T10:09:00+01:00",
+    "author": {
+      "name": null,
+      "email": "i.rouxel@terranova-coop.example"
+    },
+    "accountId": "ACC-039",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0099",
+    "quote": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)",
+    "statement": "Ouvrir rapidement le planning atelier : corriger la lenteur d'affichage du Gantt v2 sur 600 tâches.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1070",
+      "via": null
+    },
+    "expressedAt": "2026-11-17T18:40:00+01:00",
+    "receivedAt": "2026-11-17T18:40:00+01:00",
+    "createdAt": "2026-11-17T18:44:00+01:00",
+    "author": {
+      "name": "Paul Berthelot",
+      "email": "paul@ateliers-berthelot.example"
+    },
+    "accountId": "ACC-036",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0100",
+    "quote": "le planning du chantier \"Lyon Part-Dieu - Tour B\" (2 870 tâches) ne s'ouvre plus",
+    "statement": "Pouvoir ouvrir le planning Gantt du gros chantier Lyon Part-Dieu - Tour B avant la réunion de synthèse de jeudi : corriger le blocage d'ouverture du Gantt v2 sur les plannings de plusieurs milliers de tâches.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48253",
+      "via": null
+    },
+    "expressedAt": "2026-11-18T08:34:00+01:00",
+    "receivedAt": "2026-11-18T08:34:00+01:00",
+    "createdAt": "2026-11-18T08:38:00+01:00",
+    "author": {
+      "name": "Jérôme Paris",
+      "email": "jerome.paris@ardanel.example"
+    },
+    "accountId": "ACC-001",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "critical",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0101",
+    "quote": "toujours pas de liens début-début",
+    "statement": "Planifier des tâches liées : ajouter des dépendances début-début dans le Gantt",
+    "groupId": "G-10",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1072",
+      "via": null
+    },
+    "expressedAt": "2026-11-18T10:55:00+01:00",
+    "receivedAt": "2026-11-18T10:55:00+01:00",
+    "createdAt": "2026-11-18T10:59:00+01:00",
+    "author": {
+      "name": "Léonie Barret",
+      "email": "leonie@atelier-gaia.example"
+    },
+    "accountId": "ACC-031",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0102",
+    "quote": "La vue Charge ne tient compte ni des congés ni des temps partiels.",
+    "statement": "Ne plus refaire les staffings dans Excel : prendre en compte les congés et temps partiels dans la vue Charge",
+    "groupId": "G-06",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-029",
+      "via": "mail-118"
+    },
+    "expressedAt": "2026-11-18T17:55:00+01:00",
+    "receivedAt": "2026-11-19T08:40:00+01:00",
+    "createdAt": "2026-11-19T08:44:00+01:00",
+    "author": {
+      "name": "Vincent Carrel",
+      "email": "vincent.carrel@altimance.example"
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["churn_risk", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0103",
+    "quote": "L'export des temps pour la facturation client demande deux jours de retraitement par mois à notre ADV.",
+    "statement": "Éviter le retraitement mensuel des temps exportés pour la facturation client",
+    "groupId": "G-15",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-029",
+      "via": "mail-118"
+    },
+    "expressedAt": "2026-11-18T17:55:00+01:00",
+    "receivedAt": "2026-11-19T08:40:00+01:00",
+    "createdAt": "2026-11-19T08:44:00+01:00",
+    "author": {
+      "name": "Vincent Carrel",
+      "email": "vincent.carrel@altimance.example"
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["churn_risk", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0104",
+    "quote": "Toujours pas d'export MS Project malgré mes demandes répétées",
+    "statement": "Exporter les plannings vers MS Project : disposer d'un export MS Project depuis Jalon",
+    "groupId": "G-05",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0219",
+      "via": null
+    },
+    "expressedAt": "2026-11-19T07:58:00+01:00",
+    "receivedAt": "2026-11-19T07:58:00+01:00",
+    "createdAt": "2026-11-19T08:02:00+01:00",
+    "author": {
+      "name": null,
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    },
+    "accountId": "ACC-022",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0105",
+    "quote": "Le mode hors connexion est-il enfin au programme ?",
+    "statement": "Saisir les comptes rendus d'intervention sans réseau : disposer d'un mode hors connexion dans l'appli.",
+    "groupId": "G-07",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-030",
+      "via": null
+    },
+    "expressedAt": "2026-11-19T09:05:00+01:00",
+    "receivedAt": "2026-11-19T09:05:00+01:00",
+    "createdAt": "2026-11-19T09:09:00+01:00",
+    "author": {
+      "name": "Thomas Nguyen",
+      "email": "thomas.nguyen@jalon.example"
+    },
+    "accountId": "ACC-011",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0106",
+    "quote": "Créer une tâche qui revient toute seule chaque lundi (mise à jour des dépendances) ou chaque mois (revue de sécurité).",
+    "statement": "Créer des tâches qui reviennent chaque semaine ou chaque mois.",
+    "groupId": "G-09",
+    "source": {
+      "tool": "feedback",
+      "kind": "form",
+      "id": "rep-003",
+      "via": null
+    },
+    "expressedAt": "2026-11-19T10:40:00+01:00",
+    "receivedAt": "2026-11-19T10:40:00+01:00",
+    "createdAt": "2026-11-19T10:44:00+01:00",
+    "author": {
+      "name": "Maxime Girard",
+      "email": "maxime@codalis.example"
+    },
+    "accountId": "ACC-032",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0107",
+    "quote": "mettent 30 à 40 secondes à s'afficher et chaque déplacement de barre prend plusieurs secondes",
+    "statement": "Pouvoir travailler vite sur les grands plannings : corriger la lenteur d'affichage et de déplacement des barres dans le Gantt v2",
+    "groupId": "G-01",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48258",
+      "via": null
+    },
+    "expressedAt": "2026-11-19T14:30:00+01:00",
+    "receivedAt": "2026-11-19T14:30:00+01:00",
+    "createdAt": "2026-11-19T14:34:00+01:00",
+    "author": {
+      "name": "Franck Meunier",
+      "email": "franck.meunier@inoxa.example"
+    },
+    "accountId": "ACC-020",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0108",
+    "quote": "un mode hors-ligne serait indispensable sur le terrain",
+    "statement": "Pouvoir utiliser Jalon sur le terrain sans connexion : disposer d'un mode hors-ligne.",
+    "groupId": "G-07",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0220",
+      "via": null
+    },
+    "expressedAt": "2026-11-19T16:30:00+01:00",
+    "receivedAt": "2026-11-19T16:30:00+01:00",
+    "createdAt": "2026-11-19T16:34:00+01:00",
+    "author": {
+      "name": null,
+      "email": "agathe@riviere-geometres.example"
+    },
+    "accountId": "ACC-038",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0109",
+    "quote": "les plannings de plus de 1 500 tâches mettent plus d'une minute à s'ouvrir, quand ils s'ouvrent, et le navigateur se fige dès qu'on déplace une barre",
+    "statement": "Ouvrir et modifier sans blocage les plannings de chantier de plus de 1 500 tâches.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-031",
+      "via": null
+    },
+    "expressedAt": "2026-11-20T08:12:00+01:00",
+    "receivedAt": "2026-11-20T08:12:00+01:00",
+    "createdAt": "2026-11-20T08:16:00+01:00",
+    "author": {
+      "name": "Nathalie Brun",
+      "email": "nathalie.brun@ardanel.example"
+    },
+    "accountId": "ACC-001",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "critical",
+    "sentiment": -2,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0110",
+    "quote": "Une intégration avec Teams serait appréciée par nos agents.",
+    "statement": "Faciliter le travail des agents : intégrer Jalon à Microsoft Teams.",
+    "groupId": "G-11",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0221",
+      "via": null
+    },
+    "expressedAt": "2026-11-20T10:47:00+01:00",
+    "receivedAt": "2026-11-20T10:47:00+01:00",
+    "createdAt": "2026-11-20T10:51:00+01:00",
+    "author": {
+      "name": null,
+      "email": "e.chauvin@cc-troisvallons.example"
+    },
+    "accountId": "ACC-019",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "low",
+    "sentiment": 0,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0111",
+    "quote": "on peut pas saisir une absence, dommage",
+    "statement": "Éviter une surcharge fausse : pouvoir saisir les absences dans le plan de charge pour qu'elles soient prises en compte.",
+    "groupId": "G-06",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1075",
+      "via": null
+    },
+    "expressedAt": "2026-11-20T11:31:00+01:00",
+    "receivedAt": "2026-11-20T11:31:00+01:00",
+    "createdAt": "2026-11-20T11:35:00+01:00",
+    "author": {
+      "name": "Nina Rousseau",
+      "email": "nina.rousseau@logikis.example"
+    },
+    "accountId": "ACC-021",
+    "prospectId": null,
+    "type": "improvement",
+    "urgency": "low",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0112",
+    "quote": "faudrait au moins garder le planning en mémoire",
+    "statement": "Consulter le planning sur les chantiers sans réseau : garder le planning en mémoire pour l'afficher hors connexion",
+    "groupId": "G-07",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1077",
+      "via": null
+    },
+    "expressedAt": "2026-11-21T08:20:00+01:00",
+    "receivedAt": "2026-11-21T08:20:00+01:00",
+    "createdAt": "2026-11-21T08:24:00+01:00",
+    "author": {
+      "name": "Yann Le Goff",
+      "email": "yann@boisbrut.example"
+    },
+    "accountId": "ACC-047",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0113",
+    "quote": "ça rame à mort sur nos gros chantiers 😡 remettez l'ancien !!",
+    "statement": "Retrouver un planning fluide sur les gros chantiers : rétablir l'ancien Gantt ou corriger la lenteur du nouveau",
+    "groupId": "G-01",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1079",
+      "via": null
+    },
+    "expressedAt": "2026-11-23T07:35:00+01:00",
+    "receivedAt": "2026-11-23T07:35:00+01:00",
+    "createdAt": "2026-11-23T07:39:00+01:00",
+    "author": {
+      "name": "Karim Haddadi",
+      "email": "k.haddadi@batisud-renovation.example"
+    },
+    "accountId": "ACC-017",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0114",
+    "quote": "our programme plans (around 2,400 tasks) take over a minute to load in the Gantt view and Chrome regularly crashes with an \"Out of Memory\" error when we zoom out to the full timeline",
+    "statement": "Charger et dézoomer les plannings de programme (2 400 tâches) sans plantage.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48262",
+      "via": null
+    },
+    "expressedAt": "2026-11-23T09:05:00+01:00",
+    "receivedAt": "2026-11-23T09:05:00+01:00",
+    "createdAt": "2026-11-23T09:09:00+01:00",
+    "author": {
+      "name": "James Whitfield",
+      "email": "james.whitfield@solvane.example"
+    },
+    "accountId": "ACC-002",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "critical",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0115",
+    "quote": "le Gantt v2 est très lent et quand je fais glisser une barre, elle revient à sa place au bout de quelques secondes sans enregistrer le changement",
+    "statement": "Déplacer une barre sur un planning de 1 100 tâches sans perdre la modification.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48263",
+      "via": null
+    },
+    "expressedAt": "2026-11-23T09:41:00+01:00",
+    "receivedAt": "2026-11-23T09:41:00+01:00",
+    "createdAt": "2026-11-23T09:45:00+01:00",
+    "author": {
+      "name": "Nadia Benhamou",
+      "email": "n.benhamou@thermae-be.example"
+    },
+    "accountId": "ACC-009",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0116",
+    "quote": "Existe-t-il un moyen de générer un document propre (PDF) à partir des projets, ou de leur envoyer un lien de consultation ?",
+    "statement": "Informer les élus sans compte de l'avancement des 22 projets chaque mois : obtenir un document PDF généré depuis les projets, ou un lien de consultation sans compte.",
+    "groupId": "G-04",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-032",
+      "via": null
+    },
+    "expressedAt": "2026-11-24T10:26:00+01:00",
+    "receivedAt": "2026-11-24T10:26:00+01:00",
+    "createdAt": "2026-11-24T10:30:00+01:00",
+    "author": {
+      "name": "Élise Chauvin",
+      "email": "e.chauvin@cc-troisvallons.example"
+    },
+    "accountId": "ACC-019",
+    "prospectId": null,
+    "type": "feature_request",
+    "urgency": "medium",
+    "sentiment": 0,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0117",
+    "quote": "met toujours plus d'une minute à s'ouvrir, et le navigateur plante dès qu'on zoome",
+    "statement": "Ouvrir et zoomer le planning du programme P8, toujours bloqué après le correctif 2.0.1.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48268",
+      "via": null
+    },
+    "expressedAt": "2026-11-24T15:12:00+01:00",
+    "receivedAt": "2026-11-24T15:12:00+01:00",
+    "createdAt": "2026-11-24T15:16:00+01:00",
+    "author": {
+      "name": "Élodie Marchetti",
+      "email": "elodie.marchetti@solvane.example"
+    },
+    "accountId": "ACC-002",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "critical",
+    "sentiment": -2,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0118",
+    "quote": "Depuis le nouveau Gantt tout est lent sur nos gros chantiers",
+    "statement": "Retrouver un Gantt rapide sur les gros chantiers : corriger la lenteur constatée depuis le nouveau Gantt.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0222",
+      "via": null
+    },
+    "expressedAt": "2026-11-24T19:12:00+01:00",
+    "receivedAt": "2026-11-24T19:12:00+01:00",
+    "createdAt": "2026-11-24T19:16:00+01:00",
+    "author": {
+      "name": null,
+      "email": "stephanie@renovhabitat.example"
+    },
+    "accountId": "ACC-045",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": [],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0119",
+    "quote": "Cela fait sept semaines que je demande l'export au format MS Project",
+    "statement": "Ne plus ressaisir les plannings : exporter les plannings au format MS Project",
+    "groupId": "G-05",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-033",
+      "via": null
+    },
+    "expressedAt": "2026-11-24T22:47:00+01:00",
+    "receivedAt": "2026-11-24T22:47:00+01:00",
+    "createdAt": "2026-11-24T22:51:00+01:00",
+    "author": {
+      "name": "Régis Fontanel",
+      "email": "r.fontanel@fontanel-ingenierie.example"
+    },
+    "accountId": "ACC-022",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": ["churn_risk"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0120",
+    "quote": "met une vingtaine de secondes à s'afficher et le défilement est saccadé",
+    "statement": "Retrouver un Gantt fluide sur les gros plannings : corriger la lenteur d'affichage et le défilement saccadé du projet de 900 tâches.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "inbox",
+      "kind": "email",
+      "id": "mail-034",
+      "via": null
+    },
+    "expressedAt": "2026-11-25T14:18:00+01:00",
+    "receivedAt": "2026-11-25T14:18:00+01:00",
+    "createdAt": "2026-11-25T14:22:00+01:00",
+    "author": {
+      "name": "Hugo Lambert",
+      "email": "h.lambert@archipel-archi.example"
+    },
+    "accountId": "ACC-012",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0121",
+    "quote": "Programme P8 (2 400 tâches) bloqué depuis le Gantt v2, la 2.0.1 n'a rien changé.",
+    "statement": "Retrouver un Gantt utilisable pour le programme P8 en corrigeant le blocage apparu avec Gantt v2, avant le renouvellement.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "backoffice",
+      "kind": "note",
+      "id": "note-11",
+      "via": null
+    },
+    "expressedAt": "2026-11-25T18:20:00+01:00",
+    "receivedAt": "2026-11-25T18:20:00+01:00",
+    "createdAt": "2026-11-25T18:24:00+01:00",
+    "author": {
+      "name": "Sarah Benali",
+      "email": null
+    },
+    "accountId": "ACC-002",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "critical",
+    "sentiment": -2,
+    "signals": ["churn_risk", "quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0122",
+    "quote": "Planning \"Écoquartier Confluence - îlot C\" (1 950 tâches) bloqué depuis hier soir, page figée.",
+    "statement": "Rétablir l’ouverture du planning Gantt de l’îlot C pour préparer la réunion de chantier de ce matin : corriger le blocage de la page.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48272",
+      "via": null
+    },
+    "expressedAt": "2026-11-26T07:55:00+01:00",
+    "receivedAt": "2026-11-26T07:55:00+01:00",
+    "createdAt": "2026-11-26T07:59:00+01:00",
+    "author": {
+      "name": "Lucas Ferreira",
+      "email": "lucas.ferreira@ardanel.example"
+    },
+    "accountId": "ACC-001",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "critical",
+    "sentiment": -2,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0123",
+    "quote": "Le nouveau Gantt est inutilisable sur nos plannings de plus de 1 000 tâches.",
+    "statement": "Pouvoir utiliser le Gantt sur les plannings de plus de 1 000 tâches : corriger la lenteur ou l'inutilisabilité du Gantt v2 sur les gros plannings.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "feedback",
+      "kind": "nps",
+      "id": "nps-0224",
+      "via": null
+    },
+    "expressedAt": "2026-11-26T08:30:00+01:00",
+    "receivedAt": "2026-11-26T08:30:00+01:00",
+    "createdAt": "2026-11-26T08:34:00+01:00",
+    "author": {
+      "name": null,
+      "email": "k.haddadi@batisud-renovation.example"
+    },
+    "accountId": "ACC-017",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0124",
+    "quote": "toujours très lent même après votre correctif",
+    "statement": "Pouvoir réviser les plannings sans perte de temps : corriger la lenteur du Gantt malgré le correctif v2.0.1",
+    "groupId": "G-01",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1082",
+      "via": null
+    },
+    "expressedAt": "2026-11-26T10:12:00+01:00",
+    "receivedAt": "2026-11-26T10:12:00+01:00",
+    "createdAt": "2026-11-26T10:16:00+01:00",
+    "author": {
+      "name": "Franck Meunier",
+      "email": "franck.meunier@inoxa.example"
+    },
+    "accountId": "ACC-020",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "high",
+    "sentiment": -2,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0125",
+    "quote": "on retraite tout dans Excel chaque fin de mois pour facturer, 2 jours de boulot pour notre ADV",
+    "statement": "Facturer les temps sans retraitement manuel : obtenir un export des temps directement exploitable pour la facturation",
+    "groupId": "G-15",
+    "source": {
+      "tool": "feedback",
+      "kind": "comment",
+      "id": "c-1084",
+      "via": null
+    },
+    "expressedAt": "2026-11-26T17:58:00+01:00",
+    "receivedAt": "2026-11-26T17:58:00+01:00",
+    "createdAt": "2026-11-26T18:02:00+01:00",
+    "author": {
+      "name": "Sophie Lemaire",
+      "email": "sophie.lemaire@altimance.example"
+    },
+    "accountId": "ACC-007",
+    "prospectId": null,
+    "type": "complaint",
+    "urgency": "medium",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  },
+  {
+    "id": "D-0126",
+    "quote": "depuis la semaine dernière l'onglet Gantt fait planter Firefox sur notre planning de production de fin d'année (environ 650 tâches)",
+    "statement": "Corriger le plantage de l'onglet Gantt sous Firefox pour pouvoir consulter le planning de production de fin d'année.",
+    "groupId": "G-01",
+    "source": {
+      "tool": "support",
+      "kind": "ticket",
+      "id": "48276",
+      "via": null
+    },
+    "expressedAt": "2026-11-27T08:47:00+01:00",
+    "receivedAt": "2026-11-27T08:47:00+01:00",
+    "createdAt": "2026-11-27T08:51:00+01:00",
+    "author": {
+      "name": "Julien Vasseur",
+      "email": "julien@imprimerie-vasseur.example"
+    },
+    "accountId": "ACC-033",
+    "prospectId": null,
+    "type": "bug",
+    "urgency": "high",
+    "sentiment": -1,
+    "signals": ["quantified"],
+    "status": "linked",
+    "reply": null
+  }
+]

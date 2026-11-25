@@ -1,0 +1,33 @@
+{
+  "name": "@popilot/world-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le monde de démo de POpilot (V2) : l'état « avant » de chaque outil (Jalon, support, boîte mail, retours clients, back-office, analytics, POpilot), ses schémas zod, les scénarios du mode live et leur vérité terrain.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./common": "./src/common.ts",
+    "./jalon": "./src/jalon.ts",
+    "./support": "./src/support.ts",
+    "./inbox": "./src/inbox.ts",
+    "./feedback": "./src/feedback.ts",
+    "./backoffice": "./src/backoffice.ts",
+    "./analytics": "./src/analytics.ts",
+    "./popilot": "./src/popilot.ts",
+    "./scenarios": "./src/scenarios.ts",
+    "./coherence": "./src/coherence.ts",
+    "./truth": "./src/truth.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0"
+  }
+}

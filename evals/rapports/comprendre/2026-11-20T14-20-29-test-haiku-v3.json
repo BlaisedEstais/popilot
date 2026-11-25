@@ -1,0 +1,2843 @@
+{
+  "split": "test",
+  "sample": null,
+  "stages": [
+    "analyse"
+  ],
+  "models": {
+    "analyse": "claude-haiku-5-5",
+    "effortAnalyse": null,
+    "regroupement": null
+  },
+  "analyses": [
+    {
+      "feedbackId": "FB-0003",
+      "language": "fr",
+      "summary": "Une cliente demande un export PDF de tableau de bord, idéalement avec son logo, pour ses points d'avancement hebdomadaires envoyés à 12 clients.",
+      "requests": [
+        {
+          "id": "FB-0003:r1",
+          "statement": "Partager l'avancement de projets avec ses clients : exporter un tableau de bord en PDF avec son logo",
+          "quote": "Est-il possible d'exporter un tableau de bord en PDF, idéalement avec notre logo ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "rapports"
+      ],
+      "rationale": "L'export PDF d'un tableau de bord avec logo n'existe pas dans les fonctionnalités livrées, d'où une demande de fonctionnalité. La cliente contourne le manque par des captures d'écran, ce qui donne une urgence moyenne ; le chiffre de 12 clients actifs est un signal quantifié.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00045,
+      "durationMs": 4960,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0004",
+      "language": "fr",
+      "summary": "Un client API (Logikis) demande s'il existe des webhooks pour être notifié quand une tâche passe en « Livré », car l'interrogation de l'API toutes les 5 minutes provoque des erreurs 429.",
+      "requests": [
+        {
+          "id": "FB-0004:r1",
+          "statement": "Mettre à jour son outil de facturation sans interroger l'API : recevoir un webhook quand une tâche passe au statut « Livré ».",
+          "quote": "Est-ce qu'il existe des webhooks (ou un équivalent) ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "api"
+      ],
+      "rationale": "Le client demande une fonction de notification par webhook qui ne figure pas dans les fonctionnalités livrées ; il contourne aujourd'hui le problème par un interrogation de l'API, avec des erreurs 429, d'où une urgence moyenne.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000544,
+      "durationMs": 4912,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0005",
+      "language": "fr",
+      "summary": "Demande de facture au prorata pour 15 utilisateurs ajoutés le 3 septembre, avec référence de commande PO-2026-3312.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Demande de facture pour l'ajout de 15 utilisateurs : question de facturation, sans besoin produit ni défaut, donc type noise. Le chiffre de 15 utilisateurs chiffre l'enjeu.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00019,
+      "durationMs": 1747,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0007",
+      "language": "fr",
+      "summary": "Client de formation qui souhaite partir d'un projet type de 40 tâches pour chaque nouvelle session.",
+      "requests": [
+        {
+          "id": "FB-0007:r1",
+          "statement": "Gagner du temps à chaque nouvelle session de formation : repartir d'un projet type comportant les mêmes 40 tâches.",
+          "quote": "Ce serait pratique de pouvoir partir d'un projet type pour chaque nouvelle session de formation"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "improvement",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "projets-taches"
+      ],
+      "rationale": "Le client décrit un usage répétitif et suggère de partir d'un projet type ; la zone projets-taches mentionne des modèles, donc il s'agit surtout d'améliorer une fonction existante. Aucun signal commercial ni risque de départ, et aucune gêne bloquante n'est décrite.",
+      "confidence": 0.6,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000485,
+      "durationMs": 4229,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0008",
+      "language": "fr",
+      "summary": "Un client Pro ne peut pas joindre une vidéo de 32 Mo à une tâche (« Fichier trop volumineux ») et demande s'il existe une limite.",
+      "requests": [
+        {
+          "id": "FB-0008:r1",
+          "statement": "Partager une vidéo de présentation sur une tâche : pouvoir joindre un fichier de 32 Mo ou connaître la limite applicable",
+          "quote": "quand j'essaie d'ajouter notre vidéo de présentation (32 Mo) à une tâche, j'ai le message \"Fichier trop volumineux\". Il y a une limite ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "improvement",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "projets-taches"
+      ],
+      "rationale": "Le client est bloqué pour joindre une vidéo à une tâche, sans contournement mentionné, ce qui relève d'une amélioration des pièces jointes plutôt que d'un bug confirmé. Aucun signal commercial ni risque de départ n'apparaît, et l'urgence reste moyenne.",
+      "confidence": 0.6,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000616,
+      "durationMs": 5532,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0015",
+      "language": "fr",
+      "summary": "Client NPS 6/10 : l'appli mobile ne fonctionne pas sans réseau, gênant pour les équipes en cave ou chaufferie.",
+      "requests": [
+        {
+          "id": "FB-0015:r1",
+          "statement": "Pouvoir utiliser l'appli mobile hors réseau, pour les équipes travaillant en cave ou en chaufferie.",
+          "quote": "L'appli mobile sans réseau ne sert à rien. Nos gars sont souvent en cave ou en chaufferie."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "mobile"
+      ],
+      "rationale": "Le client signale une gêne réelle liée à l'absence de mode hors ligne sur l'appli mobile, avec un contournement possible; le message ne décrit pas de blocage total ni de menace de départ.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000228,
+      "durationMs": 1993,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0017",
+      "language": "fr",
+      "summary": "Un client ESN signale que la vue Charge ne déduit pas les absences des consultants et demande comment les déclarer pour réduire la capacité.",
+      "requests": [
+        {
+          "id": "FB-0017:r1",
+          "statement": "Éviter de staffer des consultants absents : déclarer leurs congés pour qu'ils soient déduits de la capacité dans la vue Charge",
+          "quote": "Comment déclarer les absences pour qu'elles soient déduites de la capacité ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "charge"
+      ],
+      "rationale": "Aucune fonction de déclaration d'absences n'existe dans la description ni les livraisons, donc la question n'est pas une question d'usage mais une demande de fonctionnalité. Les managers staffent des personnes absentes, ce qui crée une gêne forte, sans blocage total ni signal commercial explicite.",
+      "confidence": 0.7,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000641,
+      "durationMs": 5505,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0020",
+      "language": "fr",
+      "summary": "Demande de tâches récurrentes, car une visite mensuelle de 34 immeubles oblige à recréer 34 tâches chaque mois.",
+      "requests": [
+        {
+          "id": "FB-0020:r1",
+          "statement": "Éviter de recréer chaque mois les tâches de visite mensuelle : pouvoir créer des tâches récurrentes.",
+          "quote": "des tâches récurrentes svp !!"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "projets-taches"
+      ],
+      "rationale": "Le client demande une fonction de tâches récurrentes qui n'existe pas dans les fonctionnalités livrées, et chiffre la charge à 34 tâches recréées chaque mois ; la gêne est réelle mais contournable.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000221,
+      "durationMs": 2070,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0021",
+      "language": "fr",
+      "summary": "Une cliente demande un lien de dépendance début-début avec décalage de 2 jours entre deux tâches du Gantt.",
+      "requests": [
+        {
+          "id": "FB-0021:r1",
+          "statement": "Planifier la pose des gaines pour qu'elle démarre 2 jours après le début du gros œuvre, grâce à un lien début-début avec décalage entre deux tâches.",
+          "quote": "Est-il possible de lier deux tâches pour que la seconde démarre 2 jours après le début de la première (lien début-début avec décalage) ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "gantt"
+      ],
+      "rationale": "La question porte sur un type de lien de dépendance (début-début avec décalage) qui n'est pas proposé, les liens existants étant fin-début ; c'est donc une demande de fonctionnalité. Aucun signal commercial ni enjeu chiffré, et aucun blocage immédiat décrit.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000261,
+      "durationMs": 1886,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0022",
+      "language": "fr",
+      "summary": "Client NPS 7/10 demandant un reporting client, car il fait aujourd'hui des captures d'écran du Kanban pour ses comptes rendus hebdomadaires.",
+      "requests": [
+        {
+          "id": "FB-0022:r1",
+          "statement": "Produire des comptes rendus hebdomadaires destinés aux clients : disposer d'un reporting client, au lieu de faire des captures d'écran du Kanban.",
+          "quote": "Il manque un vrai reporting client : on fait des captures d'écran du Kanban pour nos comptes rendus hebdo."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "rapports"
+      ],
+      "rationale": "Le client signale l'absence d'un reporting client et contourne le manque par des captures d'écran, ce qui relève d'une demande de fonctionnalité avec contournement. Aucun départ, aucun chiffre ni blocage de vente n'est mentionné.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000246,
+      "durationMs": 1787,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0023",
+      "language": "fr",
+      "summary": "La recherche ne trouve pas les mots présents dans les commentaires, empêchant de retrouver une information.",
+      "requests": [
+        {
+          "id": "FB-0023:r1",
+          "statement": "Retrouver une information dans les commentaires : que la recherche trouve les mots écrits dans les commentaires",
+          "quote": "La recherche ne trouve pas les mots écrits dans les commentaires."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "projets-taches"
+      ],
+      "rationale": "La recherche ne trouve pas les mots des commentaires, ce qui est un défaut ; la gêne est réelle avec un contournement possible, sans blocage total du travail.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000204,
+      "durationMs": 1461,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0027",
+      "language": "fr",
+      "summary": "Un utilisateur souhaite pouvoir envoyer à son client un lien pour suivre l'avancement d'un site, sans création de compte.",
+      "requests": [
+        {
+          "id": "FB-0027:r1",
+          "statement": "Permettre à un client de suivre l'avancement de son projet sans compte : envoyer un lien de consultation",
+          "quote": "ce serait top de pouvoir envoyer un lien au client pour qu'il voie l'avancement de son site sans devoir lui créer un compte"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "La demande porte sur une fonction de partage par lien sans compte, qui n'existe pas dans le produit tel que décrit ; c'est une simple suggestion sans enjeu chiffré ni blocage, d'où une urgence basse.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000432,
+      "durationMs": 3411,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0029",
+      "language": "fr",
+      "summary": "Réponse automatique d'absence d'une cliente, sans demande produit.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Message automatique d'absence (en-tête Auto-Submitted) sans aucun besoin ni retour sur le produit. Aucun signal commercial ni risque de départ.",
+      "confidence": 0.95,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000166,
+      "durationMs": 1161,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0030",
+      "language": "fr",
+      "summary": "Réponse NPS 10/10 saluant la simplicité de Jalon, sans demande sur le produit.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Éloge sans demande ni problème exprimé, donc type praise, sentiment enthousiaste et urgence basse. Aucun signal commercial ou de départ.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000157,
+      "durationMs": 1151,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0032",
+      "language": "fr",
+      "summary": "Un client de 7 personnes demande pourquoi le plan gratuit est limité à 5 membres.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "low",
+      "areas": [
+        "facturation"
+      ],
+      "rationale": "Le message porte sur les limites du plan gratuit, une question de facturation ou commerciale sans demande produit. Il contient un chiffre (7 personnes), d'où le signal quantifié.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00031,
+      "durationMs": 2888,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0033",
+      "language": "fr",
+      "summary": "Un client satisfait demande si l'export de plannings au format MS Project (.mpp) est prévu, car ses donneurs d'ordre l'exigent.",
+      "requests": [
+        {
+          "id": "FB-0033:r1",
+          "statement": "Remettre les plannings aux donneurs d'ordre : exporter les plannings au format MS Project (.mpp), aujourd'hui seul l'import existe",
+          "quote": "Je vois que vous savez importer un fichier MS Project, mais pas l'exporter. Est-ce prévu ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 1,
+      "urgency": "medium",
+      "areas": [
+        "integrations"
+      ],
+      "rationale": "L'export MS Project n'existe pas, seul l'import est livré, d'où une feature_request. Le client est satisfait et contourne le manque en ressaisissant ses plannings, donc urgence medium sans blocage ni risque de départ.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000477,
+      "durationMs": 3982,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0038",
+      "language": "fr",
+      "summary": "Un utilisateur demande de regrouper les notifications en un seul mail par jour, car il y en a trop.",
+      "requests": [
+        {
+          "id": "FB-0038:r1",
+          "statement": "Limiter le nombre de notifications : recevoir un seul mail récapitulatif par jour au lieu de notifications multiples.",
+          "quote": "on peut regrouper ça en un mail par jour ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "improvement",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "low",
+      "areas": [
+        "notifications"
+      ],
+      "rationale": "Le message signale un excès de notifications et propose un regroupement quotidien par e-mail, ce qui améliore une fonctionnalité existante sans blocage du travail. Aucun signal de risque de départ ni de chiffre n'est présent.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000213,
+      "durationMs": 2080,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0040",
+      "language": "fr",
+      "summary": "Éloge du Kanban 2 et demande d'une limite de cartes par colonne pour éviter des colonnes « En cours » trop longues.",
+      "requests": [
+        {
+          "id": "FB-0040:r1",
+          "statement": "Maîtriser le volume de travail en cours : pouvoir limiter le nombre de cartes par colonne du Kanban.",
+          "quote": "Il manquerait juste une limite de cartes par colonne"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 1,
+      "urgency": "low",
+      "areas": [
+        "kanban"
+      ],
+      "rationale": "Le client salue le Kanban 2 et demande une fonctionnalité absente du produit (limite de cartes par colonne), sans enjeu bloquant ni chiffrage.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000211,
+      "durationMs": 1433,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0041",
+      "language": "fr",
+      "summary": "Un DSI adjoint demande si la liste des utilisateurs avec leur rôle et leur date de dernière connexion peut être exportée depuis l'administration, pour une revue annuelle des accès.",
+      "requests": [
+        {
+          "id": "FB-0041:r1",
+          "statement": "Vérifier les accès lors de la revue annuelle : exporter la liste des utilisateurs avec leur rôle et leur date de dernière connexion",
+          "quote": "j'ai besoin de la liste des utilisateurs Jalon avec leur rôle et leur date de dernière connexion"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "L'export de la liste des utilisateurs avec rôle et dernière connexion n'existe pas parmi les fonctionnalités livrées, donc ce n'est pas une question d'usage. Aucun blocage immédiat n'est signalé, mais la revue d'accès est une échéance argumentée.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000436,
+      "durationMs": 3273,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0042",
+      "language": "fr",
+      "summary": "Extension de 250 sièges aux trois filiales de Keralis (environ 86 k€ ARR) conditionnée au SSO SAML Entra ID et à un journal des connexions exportable, avec décision au comité d'architecture du 14/01.",
+      "requests": [
+        {
+          "id": "FB-0042:r1",
+          "statement": "Étendre Jalon aux trois filiales : disposer d'une connexion SSO SAML via Entra ID",
+          "quote": "Conditionnée au SSO SAML (Entra ID)"
+        },
+        {
+          "id": "FB-0042:r2",
+          "statement": "Contrôler les accès des filiales : disposer d'un journal des connexions exportable",
+          "quote": "journal des connexions exportable"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "sales_blocker",
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le client demande explicitement le SSO SAML et un journal des connexions pour étendre l'usage, ce qui bloque une vente chiffrée. Décision au comité du 14/01, échéance proche, d'où une urgence haute ; le commercial juge le calendrier insuffisant, d'où un ton inquiet.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000656,
+      "durationMs": 5307,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0043",
+      "language": "fr",
+      "summary": "Une responsable administrative demande un export des temps regroupé par client et par mission, avec le taux journalier, pour éviter un retraitement manuel avant facturation.",
+      "requests": [
+        {
+          "id": "FB-0043:r1",
+          "statement": "Facturer les clients au temps passé sans retraitement manuel : obtenir un export des temps regroupé par client et par mission, avec le taux journalier",
+          "quote": "Serait-il possible d'avoir un export regroupé par client et par mission, avec le taux journalier ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "temps"
+      ],
+      "rationale": "L'export CSV existe mais ne regroupe pas par client ni par mission et n'a pas de taux journalier, donc c'est une demande d'évolution avec un contournement (une demi-journée de retraitement dans Excel). Le délai de demi-journée chaque fin de mois justifie le signal quantifié.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000259,
+      "durationMs": 1824,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0044",
+      "language": "fr",
+      "summary": "Réponse NPS 9/10 : éloge de la simplicité et de la rapidité, adoption immédiate par l'équipe, sans demande.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Le message est un éloge sans demande ni gêne, donc type praise, sentiment positif et urgence basse. Aucun signal commercial, de départ ou chiffré n'est présent.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000167,
+      "durationMs": 1193,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0045",
+      "language": "fr",
+      "summary": "Demande d'une intégration Microsoft Teams, l'utilisateur indiquant que son équipe utilise Teams et non Slack.",
+      "requests": [
+        {
+          "id": "FB-0045:r1",
+          "statement": "Travailler dans Teams avec les projets Jalon : disposer d'une intégration Microsoft Teams, car toute l'équipe utilise Teams et personne n'utilise Slack.",
+          "quote": "Intégration Teams ?? Tout le monde est sur Teams chez nous, personne n’utilise Slack."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "integrations"
+      ],
+      "rationale": "Le message demande une intégration Teams absente du produit ; l'intégration Slack existante ne répond pas au besoin. Aucun blocage, chiffre ni menace de départ.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000226,
+      "durationMs": 1461,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0046",
+      "language": "fr",
+      "summary": "Client BTP demandant un export PDF du Gantt avec légende et date, pour envoyer un planning hebdomadaire au maître d'ouvrage.",
+      "requests": [
+        {
+          "id": "FB-0046:r1",
+          "statement": "Envoyer le planning à jour chaque semaine au maître d'ouvrage : exporter le Gantt en PDF avec légende et date du jour en en-tête",
+          "quote": "Un export PDF du Gantt est-il prévu ? Avec la légende et la date du jour en en-tête, ce serait parfait."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "gantt",
+        "integrations"
+      ],
+      "rationale": "Export PDF du Gantt inexistant, demandé pour un usage récurrent ; le client contourne par des captures d'écran qui lui prennent une heure à chaque fois, d'où une urgence moyenne.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000255,
+      "durationMs": 1634,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0050",
+      "language": "fr",
+      "summary": "Client signale un double prélèvement de 50 € le 5 octobre et demande le remboursement du doublon.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Question de facturation et demande de remboursement, sans rapport avec une fonctionnalité du produit, donc bruit selon les règles. Le ton est légèrement mécontent mais les faits ne montrent pas de blocage de travail.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000176,
+      "durationMs": 1233,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0052",
+      "language": "fr",
+      "summary": "La Fondation Lumen remercie l'équipe pour le nouveau Kanban, dont les couloirs par pays répondent à leur besoin.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": [
+        "kanban"
+      ],
+      "rationale": "Le message est un éloge sans aucune demande ni gêne, portant sur les couloirs du Kanban 2 livrés le 06/10/2026. Aucun signal commercial ou de départ n'apparaît.",
+      "confidence": 0.95,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000184,
+      "durationMs": 1180,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0054",
+      "language": "fr",
+      "summary": "Cliente demande l'envoi automatique hebdomadaire d'un récap (tâches terminées, échéances, points bloquants) à ses clients externes, sans compte, pour gagner 2 h par semaine et par chef de projet.",
+      "requests": [
+        {
+          "id": "FB-0054:r1",
+          "statement": "Informer les clients sans compte de l'avancement de leur événement : recevoir automatiquement chaque lundi un récap des tâches terminées, des prochaines échéances et des points bloquants.",
+          "quote": "Est-ce qu'il serait possible d'envoyer automatiquement au client, chaque lundi matin, un récap : tâches terminées, prochaines échéances, points bloquants ? Sans qu'il ait besoin d'un compte, évidemment."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "notifications",
+        "projets-taches",
+        "rapports",
+        "admin-securite"
+      ],
+      "rationale": "La fonction d'envoi automatique de récap hebdomadaire aux clients externes sans compte n'existe pas aujourd'hui, donc c'est une demande de fonctionnalité ; le gain de 2 h par semaine est chiffré mais il n'y a ni blocage ni échéance.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000313,
+      "durationMs": 2147,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0059",
+      "language": "fr",
+      "summary": "Sur iPhone, l'ajout de 5 à 6 photos de 4 Mo depuis l'appli prend plusieurs minutes et échoue parfois ; le client demande si la taille peut être réduite automatiquement.",
+      "requests": [
+        {
+          "id": "FB-0059:r1",
+          "statement": "Envoyer plusieurs photos depuis l'appli sans attente excessive ni échec, en réduisant automatiquement leur taille.",
+          "quote": "quand on ajoute 5 ou 6 photos d'un tableau électrique depuis l'appli, l'envoi prend plusieurs minutes et parfois échoue"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "mobile",
+        "projets-taches"
+      ],
+      "rationale": "Le client décrit un défaut de l'envoi de photos depuis l'iPhone (lenteur et échecs), avec un contournement possible en réduisant la taille des images, d'où une urgence moyenne. Les chiffres (5 à 6 photos, 4 Mo) donnent l'ampleur du problème.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00072,
+      "durationMs": 5963,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0060",
+      "language": "fr",
+      "summary": "Deux utilisateurs d'une clinique ne reçoivent pas le mail de réinitialisation du mot de passe.",
+      "requests": [
+        {
+          "id": "FB-0060:r1",
+          "statement": "Pouvoir réinitialiser son mot de passe : corriger l'envoi du mail de réinitialisation qui n'arrive pas",
+          "quote": "deux infirmières n'arrivent pas à réinitialiser leur mot de passe, le mail n'arrive jamais"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "admin-securite",
+        "notifications"
+      ],
+      "rationale": "Un défaut bloque deux utilisateurs qui ne peuvent pas réinitialiser leur mot de passe, avec un contournement possible mais une gêne forte. Le chiffre de deux utilisateurs mesure l'enjeu.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000239,
+      "durationMs": 2054,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0061",
+      "language": "fr",
+      "summary": "Un responsable méthodes demande les liens début-début et fin-fin avec décalage, ainsi que l'affichage du chemin critique dans le Gantt.",
+      "requests": [
+        {
+          "id": "FB-0061:r1",
+          "statement": "Planifier des tâches qui démarrent en parallèle avec un décalage : lier les tâches par début-début et fin-fin avec décalage",
+          "quote": "Avez-vous prévu les liens début-début / fin-fin avec décalage"
+        },
+        {
+          "id": "FB-0061:r2",
+          "statement": "Suivre les tâches critiques d'un planning : afficher le chemin critique dans le Gantt",
+          "quote": "l'affichage du chemin critique ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "gantt"
+      ],
+      "rationale": "Le client demande des fonctions absentes du Gantt (liens début-début et fin-fin, chemin critique), dont il dit se passer en contournant avec des jalons fictifs, d'où une urgence moyenne. Le message ne chiffre pas l'enjeu et ne menace pas de départ ni ne bloque une vente.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000664,
+      "durationMs": 5468,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0064",
+      "language": "fr",
+      "summary": "Éloge du glisser-déposer fluide du Kanban, sans demande.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": [
+        "kanban"
+      ],
+      "rationale": "Le commentaire félicite la fluidité du glisser-déposer sans formuler de demande ni signaler de problème. Il s'agit donc d'un éloge sans signal commercial ni risque de départ.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000163,
+      "durationMs": 1700,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0065",
+      "language": "fr",
+      "summary": "Un bénévole invité a reçu le message « lien expiré » 10 jours après l'invitation, et le client demande comment lui renvoyer un lien.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "question",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le message est une question d'usage sur le renvoi d'une invitation expirée, sans demande de nouveauté ni défaut décrit comme bloquant. La gêne est réelle mais contournable par un nouvel envoi, d'où une urgence moyenne. La réponse n'est pas listée dans les fonctionnalités livrées, ce qui réduit la confiance.",
+      "confidence": 0.5,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000452,
+      "durationMs": 4041,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0066",
+      "language": "fr",
+      "summary": "Le compteur de la colonne « Fait » affiche 12 alors qu'un filtre actif ne montre que 3 cartes.",
+      "requests": [
+        {
+          "id": "FB-0066:r1",
+          "statement": "Fiabiliser l'affichage du compteur de colonne Kanban : afficher le nombre de cartes filtrées quand un filtre est actif.",
+          "quote": "le compteur de la colonne \"Fait\" affiche 12 alors qu’avec mon filtre il y a 3 cartes"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "kanban"
+      ],
+      "rationale": "Le client signale un écart entre le compteur de colonne et le nombre de cartes affichées avec un filtre, ce qui est un défaut. Il a un contournement (compter les cartes), d'où une urgence moyenne, et le message ne contient ni menace ni chiffre d'enjeu.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000427,
+      "durationMs": 4146,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0067",
+      "language": "fr",
+      "summary": "Un gestionnaire membre de 34 projets demande s'il est possible de désactiver les notifications de certains projets seulement.",
+      "requests": [
+        {
+          "id": "FB-0067:r1",
+          "statement": "Ne plus être dérangé par les notifications de projets non pertinents : pouvoir désactiver les notifications de certains projets sans tout couper.",
+          "quote": "Est-il possible de les désactiver pour certains projets seulement, sans tout couper ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "notifications"
+      ],
+      "rationale": "Aucune désactivation des notifications par projet n'figure dans les fonctionnalités livrées ni dans les sorties récentes, donc c'est une demande de fonctionnalité et non une question d'usage. Le ton est neutre, sans blocage du travail, d'où une urgence basse ; le chiffre de 34 projets quantifie l'enjeu.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000394,
+      "durationMs": 3490,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0068",
+      "language": "fr",
+      "summary": "Démo Teknéo : prospect de 250 sièges (≈ 82 k€ ARR) bloqué par l'absence de SSO et de SCIM face à Wrike, décision annoncée mi-décembre.",
+      "requests": [
+        {
+          "id": "FB-0068:r1",
+          "statement": "Pouvoir lancer le pilote chez Teknéo : disposer du SSO pour que le DSI puisse l'autoriser.",
+          "quote": "sans SSO on ne peut même pas lancer le pilote"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "sales_blocker",
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le besoin est une fonctionnalité absente (SSO, et SCIM d'après la comparaison avec Wrike), qui bloque une vente nouvelle à un prospect, avec une décision attendue mi-décembre. Le chiffrage (250 sièges, 82 k€ ARR) est donné et l'accueil de la démo est positif.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000592,
+      "durationMs": 4820,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0069",
+      "language": "fr",
+      "summary": "Remerciement d'un client pour une réponse rapide, indiquant qu'un contournement par jalons intermédiaires fonctionne.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [],
+      "sentiment": 1,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Simple remerciement sans demande produit ; le client indique que le contournement fonctionne, sans besoin nouveau exprimé.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000163,
+      "durationMs": 1666,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0071",
+      "language": "fr",
+      "summary": "Sur l'appli Android, l'utilisateur est déconnecté chaque jour depuis une mise à jour et doit ressaisir son mot de passe à chaque fois.",
+      "requests": [
+        {
+          "id": "FB-0071:r1",
+          "statement": "Rester connecté à l'appli Android sans ressaisir le mot de passe à chaque fois : corriger la déconnexion quotidienne apparue après la mise à jour",
+          "quote": "l'appli android me déconnecte tous les jours depuis la maj, faut retaper le mot de passe à chaque fois"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "mobile",
+        "admin-securite"
+      ],
+      "rationale": "Une régression après mise à jour sur l'appli Android : la déconnexion quotidienne force une ressaisie du mot de passe, gêne réelle avec contournement, d'où un type bug et une urgence medium. Aucun signal commercial ou de départ n'est mentionné.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000407,
+      "durationMs": 3062,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0072",
+      "language": "fr",
+      "summary": "Un directeur technique envisage d'équiper 40 techniciens de l'appli mobile, mais demande si un mode hors connexion avec synchronisation est prévu, condition de son lancement.",
+      "requests": [
+        {
+          "id": "FB-0072:r1",
+          "statement": "Pouvoir utiliser l'appli sans réseau sur les interventions en sous-sol ou en local technique, avec synchronisation au retour du réseau",
+          "quote": "Est-ce qu'un mode hors connexion est prévu, avec synchronisation quand le réseau revient ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "sales_blocker",
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "mobile"
+      ],
+      "rationale": "Le mode hors connexion n'existe pas dans le produit, la demande porte donc sur une fonctionnalité future. Le client est un prospect dont la mise en service dépend de cette fonction, sans échéance précise ni travail actuellement bloqué, d'où une urgence moyenne.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000502,
+      "durationMs": 4631,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0075",
+      "language": "fr",
+      "summary": "Sur Android, l'appli mobile demande de ressaisir le mot de passe à chaque ouverture depuis une mise à jour.",
+      "requests": [
+        {
+          "id": "FB-0075:r1",
+          "statement": "Pouvoir ouvrir l'appli mobile sans ressaisir le mot de passe à chaque fois : corriger la reconnexion systématique",
+          "quote": "depuis la dernière mise à jour je dois remettre mon mot de passe à chaque fois que j'ouvre l'appli sur mon téléphone (Xiaomi)"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "mobile",
+        "admin-securite"
+      ],
+      "rationale": "Régression signalée après une mise à jour : la reconnexion à chaque ouverture est une gêne réelle avec contournement (saisie du mot de passe), sans blocage total. Aucun chiffrage ni risque de départ.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000248,
+      "durationMs": 2255,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0077",
+      "language": "fr",
+      "summary": "Une quarantaine de tâches du projet « Rénovation énergétique des écoles » ont disparu entre vendredi soir et lundi matin ; le client demande qui les a supprimées et si elles peuvent être restaurées.",
+      "requests": [
+        {
+          "id": "FB-0077:r1",
+          "statement": "Savoir qui a supprimé les tâches et quand, via un historique des actions par utilisateur, pour un projet suivi par le cabinet du président",
+          "quote": "Nous avons besoin de savoir qui les a supprimées et quand"
+        },
+        {
+          "id": "FB-0077:r2",
+          "statement": "Consulter un historique des actions par utilisateur",
+          "quote": "Existe-t-il un historique des actions par utilisateur ?"
+        },
+        {
+          "id": "FB-0077:r3",
+          "statement": "Récupérer les tâches disparues en les restaurant",
+          "quote": "peut-on restaurer les tâches ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "projets-taches",
+        "admin-securite"
+      ],
+      "rationale": "Une quarantaine de tâches ont disparu sans explication, ce qui relève d'un défaut ou d'une perte de données ; la gêne est forte et la restauration est demandée, sans blocage total signalé. Les demandes d'historique et de restauration sont distinctes, la première n'existant pas dans les fonctions livrées.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000615,
+      "durationMs": 5094,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0078",
+      "language": "fr",
+      "summary": "Directeur de pôle demandant l'import ou la synchronisation des absences depuis Lucca dans la vue Charge pour préparer les staffings du T1.",
+      "requests": [
+        {
+          "id": "FB-0078:r1",
+          "statement": "Préparer les staffings du T1 avec les absences : importer les absences depuis Lucca dans la vue Charge, par fichier ou par synchronisation.",
+          "quote": "un import des absences (même par fichier) ou une synchronisation serait idéal"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "charge",
+        "integrations"
+      ],
+      "rationale": "La vue Charge ne tient pas compte des absences, ce qui crée un écart important sur 120 consultants, sans blocage immédiat signalé ; c'est donc une demande de fonctionnalité absente avec une gêne réelle. Le client existant ne menace pas de partir et il n'y a pas de vente bloquée.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000544,
+      "durationMs": 5111,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0079",
+      "language": "fr",
+      "summary": "L'équipe IAM de Keralis ne trouve pas, dans l'administration, l'URL des métadonnées SAML et l'identifiant d'entité de Jalon pour configurer Entra ID.",
+      "requests": [
+        {
+          "id": "FB-0079:r1",
+          "statement": "Paramétrer la connexion SSO avec Entra ID : obtenir l'URL des métadonnées SAML et l'identifiant d'entité de Jalon.",
+          "quote": "Je dois paramétrer Jalon dans notre Entra ID. Où se trouvent l'URL des métadonnées SAML et l'identifiant d'entité de Jalon ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le client cherche une configuration SAML qui ne figure ni dans la description du produit ni dans les fonctionnalités livrées, donc il ne s'agit pas d'une simple question d'usage. Le ton est factuel, sans signal de blocage commercial ou de départ, et la gêne a probablement un contournement.",
+      "confidence": 0.6,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000566,
+      "durationMs": 5005,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0084",
+      "language": "fr",
+      "summary": "Import Excel : les dates dont le jour est inférieur à 13 sont inversées (jour et mois), 85 tâches corrigées à la main.",
+      "requests": [
+        {
+          "id": "FB-0084:r1",
+          "statement": "Corriger l'inversion des dates jour/mois lors de l'import Excel, pour ne plus avoir à ressaisir les tâches à la main.",
+          "quote": "toutes les dates dont le jour est inférieur à 13 sont inversées (03/11/2026 -> 11/03/2026)"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "integrations"
+      ],
+      "rationale": "Le message décrit un défaut d'import qui corrompt les dates d'un planning de fabrication ; le client a dû corriger 85 tâches à la main, gêne forte avec contournement coûteux. Le chiffre de 85 tâches quantifie l'enjeu.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000253,
+      "durationMs": 2212,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0086",
+      "language": "fr",
+      "summary": "Client demande que la recherche couvre le contenu des PDF joints aux tâches et les commentaires, pas seulement les titres.",
+      "requests": [
+        {
+          "id": "FB-0086:r1",
+          "statement": "Retrouver rapidement une information dans les spécifications stockées en PDF : rechercher dans le contenu des pièces jointes et des commentaires des tâches",
+          "quote": "La recherche ne trouve que les titres de tâches, pas le contenu des PDF ni les commentaires."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "projets-taches"
+      ],
+      "rationale": "La recherche ne couvre pas le contenu des PDF ni les commentaires, fonction absente du produit, donc une demande de fonctionnalité. La gêne est réelle avec un contournement possible, d'où une urgence moyenne ; le chiffre de 600 tâches mesure l'enjeu.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000253,
+      "durationMs": 1710,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0087",
+      "language": "fr",
+      "summary": "QBR Ardanel très positif : extension de 120 sièges prévue en janvier, avec deux demandes (planning consultable hors réseau sur chantiers en sous-sol, partage du planning à jour sans captures d'écran).",
+      "requests": [
+        {
+          "id": "FB-0087:r1",
+          "statement": "Consulter le planning sans connexion réseau sur les chantiers en sous-sol",
+          "quote": "consulter le planning hors réseau sur les chantiers en sous-sol"
+        },
+        {
+          "id": "FB-0087:r2",
+          "statement": "Transmettre le planning à jour aux maîtres d'ouvrage sans passer par des captures d'écran",
+          "quote": "pouvoir transmettre le planning à jour aux maîtres d'ouvrage sans captures d'écran"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 1,
+      "urgency": "medium",
+      "areas": [
+        "mobile",
+        "gantt",
+        "integrations"
+      ],
+      "rationale": "Le message est très positif mais contient deux demandes de fonctionnalités qui n'existent pas encore (consultation hors réseau, partage du planning). Aucun départ ni blocage de vente n'est évoqué, l'extension est annoncée sans condition ; les chiffres 38 conducteurs et 120 sièges quantifient l'enjeu.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000652,
+      "durationMs": 5442,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0088",
+      "language": "fr",
+      "summary": "Une coopérative demande si Jalon propose une session de prise en main en visio ou des tutoriels vidéo pour six nouveaux salariés, et à quel tarif.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Le message porte sur une offre de formation et son tarif, qui relèvent du commercial et non d'une fonctionnalité du produit, donc aucune demande produit. Le chiffre de six nouveaux salariés chiffre l'enjeu.",
+      "confidence": 0.7,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00039,
+      "durationMs": 3943,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0090",
+      "language": "fr",
+      "summary": "Réponse NPS 10/10 saluant une interface claire, utilisable sans formation par les salariés en insertion ; aucune demande.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Éloge et remerciement sans demande ni défaut ; le ton est enthousiaste et l'interface est saluée sans référence à une zone précise.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00016,
+      "durationMs": 1812,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0091",
+      "language": "fr",
+      "summary": "Export CSV des tâches : accents illisibles (« Ã© ») à l'ouverture dans Excel sur Mac, et demande d'une option d'encodage.",
+      "requests": [
+        {
+          "id": "FB-0091:r1",
+          "statement": "Lire correctement les accents de l'export CSV des tâches dans Excel sur Mac : corriger l'encodage ou proposer une option d'encodage.",
+          "quote": "les accents sont remplacés par des caractères bizarres (\"Ã©\" au lieu de \"é\"). Il y a une option d'encodage ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "integrations"
+      ],
+      "rationale": "L'export CSV des tâches produit des accents corrompus dans Excel Mac, ce qui est un défaut du produit ; le client demande une correction ou une option d'encodage, sans blocage total signalé. Aucun signal commercial, de départ ni chiffre n'apparaît.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000524,
+      "durationMs": 4656,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0092",
+      "language": "fr",
+      "summary": "Une cheffe de projet PMO d'une métropole demande des modèles de projet communs, gérés par l'administrateur et proposés à la création, car la duplication actuelle reprend les dates et les personnes assignées.",
+      "requests": [
+        {
+          "id": "FB-0092:r1",
+          "statement": "Uniformiser les projets des 14 directions : proposer à la création des modèles de projet communs gérés par l'administrateur.",
+          "quote": "est-il possible de créer des modèles de projet gérés par l'administrateur et proposés à la création d'un projet ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "projets-taches",
+        "admin-securite"
+      ],
+      "rationale": "Le client demande si des modèles de projet administrables et proposés à la création existent, ce qui n'est pas décrit dans les fonctionnalités livrées ; la duplication actuelle cause des erreurs, d'où une urgence moyenne. Le chiffre de 14 directions quantifie l'enjeu.",
+      "confidence": 0.6,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000658,
+      "durationMs": 5617,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0093",
+      "language": "fr",
+      "summary": "Un utilisateur Android demande de pouvoir cocher les tâches hors connexion, avec synchronisation ultérieure, car il n'y a pas de réseau dans les chaufferies.",
+      "requests": [
+        {
+          "id": "FB-0093:r1",
+          "statement": "Pouvoir travailler sur les tâches sans réseau : cocher les tâches hors connexion avec synchronisation automatique ensuite, car le signal ne passe pas dans les chaufferies.",
+          "quote": "Pouvoir cocher les tâches même sans 4G et que ça se synchronise après"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "mobile"
+      ],
+      "rationale": "Le message décrit une gêne réelle sur le terrain et demande un mode hors connexion avec synchronisation, fonction qui n'existe pas dans le produit. Pas de blocage total signalé, donc urgence moyenne.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000245,
+      "durationMs": 2220,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0094",
+      "language": "fr",
+      "summary": "Déconnexions fréquentes de l'appli Android et absence de fonctionnement hors réseau.",
+      "requests": [
+        {
+          "id": "FB-0094:r1",
+          "statement": "Corriger les déconnexions répétées de l'appli Android.",
+          "quote": "L'appli se déconnecte sans arrêt sur Android"
+        },
+        {
+          "id": "FB-0094:r2",
+          "statement": "Pouvoir utiliser l'appli mobile sans réseau.",
+          "quote": "toujours rien sans réseau"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "mobile"
+      ],
+      "rationale": "Le client signale un défaut récurrent de l'appli Android (déconnexions fréquentes), ce qui relève d'un bug, avec une gêne réelle mais un contournement possible via la version web. Le manque de mode hors réseau est une demande distincte, formulée de façon plus neutre.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000232,
+      "durationMs": 1657,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0095",
+      "language": "fr",
+      "summary": "Un client demande une date pour un export de plannings au format MS Project .mpp, nécessaire pour une revue de projet le 20 novembre.",
+      "requests": [
+        {
+          "id": "FB-0095:r1",
+          "statement": "Livrer les plannings au format .mpp pour la revue de projet du 20 novembre : obtenir un export MS Project natif plutôt qu'une ressaisie manuelle",
+          "quote": "les plannings doivent être livrés en .mpp pour la revue de projet du 20 novembre"
+        },
+        {
+          "id": "FB-0095:r2",
+          "statement": "Obtenir une date de réponse concernant l'export MS Project : sortir du statut « en attente » du ticket",
+          "quote": "Pouvez-vous me donner une date ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "integrations"
+      ],
+      "rationale": "Le client demande un export .mpp qui n'existe pas (Jalon n'importe que le MS Project XML et n'exporte pas en .mpp), et il subit une ressaisie manuelle avec une échéance proche le 20 novembre. Le ton est frustré mais la gêne est forte, d'où une urgence haute.",
+      "confidence": 0.7,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000293,
+      "durationMs": 2078,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0097",
+      "language": "fr",
+      "summary": "Un commentaire signale qu'un invité peut voir la liste complète des membres de l'équipe avec leurs adresses mail, et demande si c'est voulu.",
+      "requests": [
+        {
+          "id": "FB-0097:r1",
+          "statement": "Protéger les adresses mail des membres : vérifier que les invités ne voient pas la liste complète de l'équipe.",
+          "quote": "un invité peut voir toute la liste des membres de l’équipe (avec leurs mails)"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le commentaire décrit une exposition probable de données personnelles (mails des membres) visible par des invités, ce qui relève d'un défaut de droits plutôt que d'une question d'usage, car la description produit ne dit pas que ce comportement est prévu. Aucun blocage de travail n'est décrit, d'où une urgence moyenne.",
+      "confidence": 0.6,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000533,
+      "durationMs": 5199,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0100",
+      "language": "fr",
+      "summary": "Réponse NPS 8/10 : adoption réussie du Kanban par les équipes travaux, et demande de fiabiliser l'appli mobile sur chantier.",
+      "requests": [
+        {
+          "id": "FB-0100:r1",
+          "statement": "Pouvoir utiliser l'appli mobile de façon fiable sur chantier : fiabiliser le mobile sur chantier.",
+          "quote": "Reste à fiabiliser le mobile sur chantier."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "improvement",
+      "signals": [],
+      "sentiment": 1,
+      "urgency": "low",
+      "areas": [
+        "mobile",
+        "kanban"
+      ],
+      "rationale": "Le client salue l'adoption du Kanban et demande une amélioration de la fiabilité du mobile, sans blocage signalé ni enjeu chiffré.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000213,
+      "durationMs": 1884,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0105",
+      "language": "fr",
+      "summary": "Client gêné par des notifications reçues en double depuis le branchement Slack (Slack et mail), qui demande s'il peut choisir l'un ou l'autre par projet.",
+      "requests": [
+        {
+          "id": "FB-0105:r1",
+          "statement": "Ne pas recevoir les notifications en double : pouvoir choisir par projet entre Slack et le mail.",
+          "quote": "On peut choisir l’un ou l’autre par projet ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "notifications",
+        "integrations"
+      ],
+      "rationale": "Le client décrit une gêne réelle (doublons Slack et mail) avec un contournement possible, et demande un choix par projet qui ne figure pas dans le produit, d'où une feature_request. Aucun signal de départ ni de vente bloquée n'est évoqué.",
+      "confidence": 0.75,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000537,
+      "durationMs": 4249,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0106",
+      "language": "fr",
+      "summary": "Un essai chez Ingéplan (bureau d'études, 120 sièges potentiels, ≈ 28,8 k€ ARR) est bloqué faute de partage de plannings en lecture seule avec les maîtres d'ouvrage, fin d'essai le 04/12.",
+      "requests": [
+        {
+          "id": "FB-0106:r1",
+          "statement": "Montrer les plannings aux maîtres d'ouvrage sans leur donner accès à l'édition : partager en lecture seule, par lien ou en PDF propre",
+          "quote": "partager les plannings avec les maîtres d'ouvrage en lecture seule (lien ou PDF propre)"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "sales_blocker",
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": [
+        "gantt",
+        "admin-securite",
+        "integrations"
+      ],
+      "rationale": "Le besoin est une fonction de partage en lecture seule qui n'existe pas encore, et il bloque une vente nouvelle dont l'essai finit le 04/12, avec un enjeu chiffré (120 sièges, 28,8 k€ ARR). Le ton est factuel, donc sentiment neutre.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000589,
+      "durationMs": 5447,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0108",
+      "language": "fr",
+      "summary": "Démarchage commercial d'un guide sponsorisé demandant une participation payante de 1 490 € HT pour figurer dans un classement.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Message de démarchage commercial sans rapport avec une fonctionnalité du produit, donc du bruit ; le chiffre de 45 000 décideurs et le tarif mesurent une offre publicitaire, pas l'enjeu client.",
+      "confidence": 0.95,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00019,
+      "durationMs": 1336,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0110",
+      "language": "fr",
+      "summary": "Néréis veut inviter environ 80 sous-traitants sur les projets clients, bloqué faute de pouvoir masquer temps, coûts et commentaires internes aux invités.",
+      "requests": [
+        {
+          "id": "FB-0110:r1",
+          "statement": "Inviter les sous-traitants sur les projets clients sans leur montrer les temps, taux et commentaires internes : masquer ces éléments aux invités.",
+          "quote": "pouvoir masquer temps, coûts et commentaires internes aux invités"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "sales_blocker",
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "admin-securite",
+        "temps",
+        "projets-taches"
+      ],
+      "rationale": "Le client demande une fonctionnalité absente : masquer temps, coûts et commentaires aux invités. Cela bloque l'extension à environ 80 sous-traitants, mais un contournement existe (exports Excel par mail) et aucune échéance n'est donnée.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000524,
+      "durationMs": 4491,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0111",
+      "language": "fr",
+      "summary": "Le gérant demande comment transférer la propriété du compte Jalon à lui-même, car l'ancienne propriétaire a quitté l'entreprise.",
+      "requests": [
+        {
+          "id": "FB-0111:r1",
+          "statement": "Reprendre la main sur le compte après le départ de l'ancienne propriétaire : transférer la propriété du compte à un administrateur",
+          "quote": "Comment transférer la propriété à moi (gérant) ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le message demande comment transférer la propriété du compte, fonction absente de la description produit et des livraisons récentes, donc classée en demande de fonctionnalité. Il n'y a ni blocage immédiat ni chiffre ni menace, d'où une urgence moyenne.",
+      "confidence": 0.6,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000486,
+      "durationMs": 3901,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0116",
+      "language": "fr",
+      "summary": "Demande d'un export MS Project depuis le Gantt, relancée depuis plus d'un mois sans réponse, avec une note de 1 sur 5.",
+      "requests": [
+        {
+          "id": "FB-0116:r1",
+          "statement": "Exporter le planning du projet au format MS Project",
+          "quote": "EXPORT MS PROJECT SVP !!!"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "integrations",
+        "gantt"
+      ],
+      "rationale": "Le client demande un export MS Project, fonction absente du produit (seul l'import MS Project existe). Il est mécontent de l'absence de réponse, sans blocage chiffré ni menace de départ.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000376,
+      "durationMs": 3446,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0118",
+      "language": "fr",
+      "summary": "Une collectivité demande que les factures Jalon soient déposées sur Chorus Pro avec son numéro d'engagement, pour les factures de novembre et suivantes.",
+      "requests": [
+        {
+          "id": "FB-0118:r1",
+          "statement": "Pouvoir payer les factures Jalon : déposer les factures sur Chorus Pro avec le numéro d'engagement juridique du client",
+          "quote": "nous ne pouvons la payer que si elle est déposée sur Chorus Pro, avec notre numéro d'engagement juridique 2026-0187"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": [],
+      "rationale": "Le message concerne la facturation et le dépôt sur Chorus Pro, sujet hors produit selon les catégories, donc classé bruit, sans signal commercial ni churn. Le client attend une action de facturation qui bloque son paiement, d'où une urgence moyenne.",
+      "confidence": 0.6,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000256,
+      "durationMs": 1812,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0119",
+      "language": "fr",
+      "summary": "Un client demande une date engagée pour le SSO, préalable à l'extension de Jalon à ses filiales, avant le comité d'architecture du 14 janvier.",
+      "requests": [
+        {
+          "id": "FB-0119:r1",
+          "statement": "Étendre Jalon aux filiales : obtenir une date engagée de livraison du SSO",
+          "quote": "sans engagement daté sur le SSO, Jalon ne sera pas retenu"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "sales_blocker"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le SSO n'existe pas dans les fonctionnalités livrées, donc c'est une demande de fonctionnalité. L'extension aux filiales est bloquée par ce manque avant un comité le 14 janvier, ce qui relève de sales_blocker et d'une échéance proche (high).",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000565,
+      "durationMs": 4406,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0120",
+      "language": "fr",
+      "summary": "Un utilisateur demande un mode présentation pour montrer l'avancement au client en visio sans que les commentaires soient visibles.",
+      "requests": [
+        {
+          "id": "FB-0120:r1",
+          "statement": "Montrer l'avancement au client en visio sans exposer les commentaires internes : disposer d'un mode présentation.",
+          "quote": "un mode présentation pour montrer l’avancement au client pendant les visios ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "kanban"
+      ],
+      "rationale": "La fonction de mode présentation n'existe pas dans les fonctionnalités livrées, donc c'est une demande de fonctionnalité ; le client partage son écran sans gêne bloquante immédiate, d'où une urgence basse et un sentiment neutre.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000223,
+      "durationMs": 2197,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0124",
+      "language": "fr",
+      "summary": "Client en audit ISO 27001 demande un journal des connexions et des actions d'administration sur 12 mois, et s'il est disponible en libre-service.",
+      "requests": [
+        {
+          "id": "FB-0124:r1",
+          "statement": "Prouver la traçabilité des accès pour l'audit ISO 27001 : obtenir un journal des connexions et des actions d'administration sur 12 mois",
+          "quote": "Pouvez-vous nous fournir un journal des connexions et des actions d'administration sur notre compte pour les 12 derniers mois ?"
+        },
+        {
+          "id": "FB-0124:r2",
+          "statement": "Accéder seul au journal des connexions et des modifications de droits en libre-service",
+          "quote": "Est-ce disponible en libre-service ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": [
+        "admin-securite"
+      ],
+      "rationale": "Le client demande un journal d'audit absent des fonctions décrites, avec une échéance d'audit fin janvier dans les semaines qui viennent, d'où une urgence haute. Aucun signal commercial ou de départ n'est exprimé.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000283,
+      "durationMs": 1808,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0127",
+      "language": "fr",
+      "summary": "Le nouveau Gantt v2 met 15 secondes à s'afficher sur un planning de 600 tâches, alors que l'affichage était instantané avant.",
+      "requests": [
+        {
+          "id": "FB-0127:r1",
+          "statement": "Ouvrir le planning atelier sans attente : corriger la lenteur d'affichage du Gantt v2 sur un planning de 600 tâches.",
+          "quote": "le nouveau gantt met 15 sec à s'afficher sur notre planning atelier (600 tâches)"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "gantt"
+      ],
+      "rationale": "Régression de performance signalée juste après la sortie du Gantt v2 : l'affichage est passé de instantané à 15 secondes sur un gros planning, ce qui gêne mais ne bloque pas le travail. Le chiffre de 15 secondes et le volume de 600 tâches quantifient l'enjeu.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000419,
+      "durationMs": 3211,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0128",
+      "language": "fr",
+      "summary": "Le planning Gantt d'un gros chantier (2 870 tâches) ne s'ouvre plus depuis la mise à jour Gantt v2, la page se fige sous Chrome avant une réunion jeudi.",
+      "requests": [
+        {
+          "id": "FB-0128:r1",
+          "statement": "Pouvoir ouvrir le planning du chantier Lyon Part-Dieu - Tour B pour préparer la réunion de synthèse de jeudi : corriger le blocage du Gantt sur les plannings volumineux.",
+          "quote": "Depuis hier, le planning du chantier \"Lyon Part-Dieu - Tour B\" (2 870 tâches) ne s'ouvre plus : la page reste blanche pendant plus d'une minute, puis Chrome affiche \"Cette page ne répond pas\". Les petits projets s'ouvrent normalement."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "critical",
+      "areas": [
+        "gantt",
+        "plateforme"
+      ],
+      "rationale": "Le Gantt v2 publié le 17/11 bloque l'ouverture d'un planning de 2 870 tâches, le travail est bloqué maintenant avant une réunion jeudi ; les petits projets fonctionnent, ce qui pointe la performance sur gros volumes.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00033,
+      "durationMs": 1999,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0131",
+      "language": "fr",
+      "summary": "Client menacé de non-renouvellement au 15 janvier : vue Charge sans prise en compte des absences et export des temps nécessitant un retraitement mensuel.",
+      "requests": [
+        {
+          "id": "FB-0131:r1",
+          "statement": "Éviter les staffings manuels dans Excel : faire tenir compte des congés et temps partiels dans la vue Charge.",
+          "quote": "La vue Charge ne tient compte ni des congés ni des temps partiels."
+        },
+        {
+          "id": "FB-0131:r2",
+          "statement": "Limiter le retraitement mensuel des temps pour la facturation client, aujourd'hui de deux jours par mois à l'ADV.",
+          "quote": "L'export des temps pour la facturation client demande deux jours de retraitement par mois à notre ADV."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "churn_risk",
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "charge",
+        "temps"
+      ],
+      "rationale": "Le client compare Jalon à des concurrents et conditionne le renouvellement du 15 janvier à une date crédible sur les absences dans la vue Charge, d'où un risque de départ et une échéance proche ; les deux demandes portent sur des fonctions existantes à améliorer ou absentes.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000756,
+      "durationMs": 6284,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0133",
+      "language": "fr",
+      "summary": "Ferrovia Maintenance (70 sièges) demande un mode hors connexion pour saisir les comptes rendus d'intervention en zone sans réseau, deux ayant été perdus récemment.",
+      "requests": [
+        {
+          "id": "FB-0133:r1",
+          "statement": "Saisir les comptes rendus d'intervention en zone sans réseau : disposer d'un mode hors connexion dans l'appli",
+          "quote": "Le mode hors connexion est-il enfin au programme ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "mobile"
+      ],
+      "rationale": "Le client demande une fonction absente du produit (mode hors connexion) ; il chiffre l'enjeu à 70 sièges et deux comptes rendus perdus, avec un contournement papier, d'où une urgence moyenne. Pas de menace de départ, donc pas de churn_risk.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000622,
+      "durationMs": 5488,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0134",
+      "language": "fr",
+      "summary": "Client Inoxa Process : le nouveau Gantt v2 met 30 à 40 secondes à afficher les plannings de 800 à 1 200 tâches et ralentit chaque déplacement de barre.",
+      "requests": [
+        {
+          "id": "FB-0134:r1",
+          "statement": "Retrouver un Gantt réactif : corriger la lenteur d'affichage et de déplacement des barres sur les plannings de 800 à 1 200 tâches.",
+          "quote": "mettent 30 à 40 secondes à s'afficher et chaque déplacement de barre prend plusieurs secondes"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "gantt",
+        "plateforme"
+      ],
+      "rationale": "Régression claire depuis la sortie du Gantt v2 (17/11/2026), avec des temps d'attente chiffrés sur de gros plannings ; le client perd un temps important mais continue de travailler, d'où une urgence haute et non critique. Aucun signal de départ ni de vente bloquée n'est exprimé.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000279,
+      "durationMs": 1978,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0136",
+      "language": "fr",
+      "summary": "Depuis la mise à jour Gantt v2 du 17/11, les plannings de plus de 1 500 tâches sont très lents et se figent au déplacement de barres ; 38 conducteurs de travaux sont revenus à Excel et le client demande un délai de correction et un retour à l'ancienne version.",
+      "requests": [
+        {
+          "id": "FB-0136:r1",
+          "statement": "Pouvoir utiliser les plannings de plus de 1 500 tâches sans lenteur à l'ouverture ni blocage au déplacement des barres : corriger la performance du Gantt v2.",
+          "quote": "les plannings de plus de 1 500 tâches mettent plus d'une minute à s'ouvrir"
+        },
+        {
+          "id": "FB-0136:r2",
+          "statement": "Pouvoir travailler en attendant la correction : revenir à l'ancienne version du Gantt.",
+          "quote": "peut-on revenir à l'ancienne version en attendant ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -2,
+      "urgency": "critical",
+      "areas": [
+        "gantt"
+      ],
+      "rationale": "Le Gantt v2 rend les plannings inutilisables pour 38 conducteurs de travaux, ce qui bloque le travail maintenant ; c'est un défaut produit introduit par la mise à jour du 17/11. Le message chiffre l'enjeu (38 personnes, plus de 1 500 tâches) sans menacer explicitement de résiliation.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000837,
+      "durationMs": 6943,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0137",
+      "language": "fr",
+      "summary": "Un client NPS demande une intégration avec Microsoft Teams pour ses agents.",
+      "requests": [
+        {
+          "id": "FB-0137:r1",
+          "statement": "Travailler avec ses agents dans Teams : disposer d’une intégration Microsoft Teams.",
+          "quote": "Une intégration avec Teams serait appréciée par nos agents."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [
+        "integrations"
+      ],
+      "rationale": "Le message demande une intégration Teams qui n’existe pas dans les intégrations livrées (Slack, Google Drive, imports), donc une feature_request sans enjeu chiffré ni blocage ni menace.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000198,
+      "durationMs": 1988,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0139",
+      "language": "fr",
+      "summary": "L'appli iOS n'affiche plus rien sur les chantiers sans réseau ; le client demande au minimum de garder le planning en mémoire.",
+      "requests": [
+        {
+          "id": "FB-0139:r1",
+          "statement": "Consulter le planning sur les chantiers sans réseau : conserver le planning en mémoire hors connexion",
+          "quote": "faudrait au moins garder le planning en mémoire"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": [
+        "mobile",
+        "gantt"
+      ],
+      "rationale": "Le client décrit une appli inutilisable hors réseau, donc une absence de mode hors connexion plutôt qu'une régression, et demande la mise en cache du planning. La gêne est forte sur le terrain mais un contournement existe encore (zone couverte), d'où une urgence haute et non critique.",
+      "confidence": 0.7,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000475,
+      "durationMs": 4090,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0141",
+      "language": "en",
+      "summary": "Régression du Gantt depuis la dernière mise à jour : sur un planning d'environ 2 400 tâches, l'affichage prend plus d'une minute et l'onglet plante au zoom arrière sur les trimestres, ce qui bloque une revue client.",
+      "requests": [
+        {
+          "id": "FB-0141:r1",
+          "statement": "Pouvoir afficher le planning de 2 400 tâches sans blocage : corriger la lenteur et le plantage du Gantt au zoom arrière sur les trimestres, traités en priorité.",
+          "quote": "Expected: the timeline displays as before. Actual: the tab freezes, then crashes."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "critical",
+      "areas": [
+        "gantt",
+        "plateforme"
+      ],
+      "rationale": "Le client décrit une régression après la mise à jour, reproductible en étapes, qui empêche la revue hebdomadaire de programme avec son client : le travail est bloqué maintenant. Le chiffre de 2 400 tâches mesure l'enjeu, sans menace de départ.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000574,
+      "durationMs": 4742,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0143",
+      "language": "fr",
+      "summary": "Facture de novembre comptant 41 sièges au lieu de 38 après la désactivation de 3 sièges le 2 novembre ; demande de correction.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Question de facturation, hors périmètre produit, donc type noise et aucune demande produit ; le chiffre de 41 sièges quantifie l'erreur sans constituer un enjeu commercial.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000179,
+      "durationMs": 1830,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0146",
+      "language": "fr",
+      "summary": "Client NPS (note 5/10) signalant une lenteur du nouveau Gantt sur les gros chantiers.",
+      "requests": [
+        {
+          "id": "FB-0146:r1",
+          "statement": "Corriger la lenteur du nouveau Gantt sur les gros chantiers.",
+          "quote": "Depuis le nouveau Gantt tout est lent sur nos gros chantiers"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "gantt"
+      ],
+      "rationale": "La lenteur depuis la sortie du Gantt v2 est un défaut sur les gros projets, gênant mais avec contournement ; le reste du retour est positif sans demande.",
+      "confidence": 0.8,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.0002,
+      "durationMs": 1417,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0148",
+      "language": "fr",
+      "summary": "Client demandant comment passer de la facturation mensuelle à annuelle lors du renouvellement du 1er décembre.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "noise",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": [],
+      "rationale": "Question de facturation et d'abonnement, sans rapport avec une fonctionnalité du produit ; les règles classent ce cas en bruit, sans demande produit ni signal.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.00017,
+      "durationMs": 1225,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0149",
+      "language": "fr",
+      "summary": "Remerciement NPS (9/10) saluant la version gratuite et le Kanban, sans demande produit.",
+      "requests": [],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "praise",
+      "signals": [],
+      "sentiment": 1,
+      "urgency": "low",
+      "areas": [
+        "kanban"
+      ],
+      "rationale": "Le client remercie et juge le Kanban suffisant pour son association, sans demande ni problème. Aucun signal commercial ou de départ n'apparaît.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000159,
+      "durationMs": 1832,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0152",
+      "language": "fr",
+      "summary": "Planning Gantt de 1 950 tâches figé depuis la veille au soir, réunion de chantier ce matin avec 14 entreprises.",
+      "requests": [
+        {
+          "id": "FB-0152:r1",
+          "statement": "Pouvoir ouvrir le planning de 1 950 tâches avant la réunion de chantier : corriger la page figée du Gantt v2.",
+          "quote": "Planning \"Écoquartier Confluence - îlot C\" (1 950 tâches) bloqué depuis hier soir, page figée."
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [
+        "quantified"
+      ],
+      "sentiment": -1,
+      "urgency": "critical",
+      "areas": [
+        "gantt"
+      ],
+      "rationale": "Le planning ne s'ouvre plus depuis la veille et bloque une réunion de chantier ce matin, donc urgence critique. Le ticket signale un défaut de performance du Gantt v2 sur un gros planning, et le chiffre de 1 950 tâches mesure l'enjeu.",
+      "confidence": 0.9,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000586,
+      "durationMs": 5132,
+      "promptVersion": "analyse-v3"
+    },
+    {
+      "feedbackId": "FB-0156",
+      "language": "fr",
+      "summary": "Le client ne reçoit plus aucun e-mail de notification depuis la veille, alors que ses collègues en reçoivent, sans changement de ses réglages.",
+      "requests": [
+        {
+          "id": "FB-0156:r1",
+          "statement": "Retrouver la réception des notifications par e-mail : vérifier pourquoi le client ne reçoit plus aucun mail de Jalon alors que ses collègues en reçoivent.",
+          "quote": "depuis hier je ne reçois plus aucun mail de notification de Jalon, alors que mes collègues oui. Mes réglages n'ont pas changé. Pouvez-vous vérifier ?"
+        }
+      ],
+      "injectionQuote": null,
+      "injectionDetectedBy": null,
+      "type": "bug",
+      "signals": [],
+      "sentiment": -1,
+      "urgency": "medium",
+      "areas": [
+        "notifications"
+      ],
+      "rationale": "Les notifications par e-mail ne fonctionnent plus pour ce compte depuis la veille alors que les collègues les reçoivent, ce qui relève d'un bug ; il existe un contournement possible en consultant l'appli, d'où une urgence moyenne.",
+      "confidence": 0.85,
+      "rejectedQuotes": [],
+      "analyzedAt": "2026-11-27T07:00:00.000Z",
+      "model": "claude-haiku-5-5",
+      "replayed": false,
+      "costUsd": 0.000265,
+      "durationMs": 1846,
+      "promptVersion": "analyse-v3"
+    }
+  ],
+  "analysisCalls": [
+    {
+      "feedbackId": "FB-0003",
+      "calls": 1,
+      "outputTokens": 714
+    },
+    {
+      "feedbackId": "FB-0004",
+      "calls": 1,
+      "outputTokens": 912
+    },
+    {
+      "feedbackId": "FB-0005",
+      "calls": 1,
+      "outputTokens": 208
+    },
+    {
+      "feedbackId": "FB-0007",
+      "calls": 1,
+      "outputTokens": 819
+    },
+    {
+      "feedbackId": "FB-0008",
+      "calls": 1,
+      "outputTokens": 1070
+    },
+    {
+      "feedbackId": "FB-0015",
+      "calls": 1,
+      "outputTokens": 307
+    },
+    {
+      "feedbackId": "FB-0017",
+      "calls": 1,
+      "outputTokens": 1099
+    },
+    {
+      "feedbackId": "FB-0020",
+      "calls": 1,
+      "outputTokens": 289
+    },
+    {
+      "feedbackId": "FB-0021",
+      "calls": 1,
+      "outputTokens": 350
+    },
+    {
+      "feedbackId": "FB-0022",
+      "calls": 1,
+      "outputTokens": 342
+    },
+    {
+      "feedbackId": "FB-0023",
+      "calls": 1,
+      "outputTokens": 253
+    },
+    {
+      "feedbackId": "FB-0027",
+      "calls": 1,
+      "outputTokens": 713
+    },
+    {
+      "feedbackId": "FB-0029",
+      "calls": 1,
+      "outputTokens": 161
+    },
+    {
+      "feedbackId": "FB-0030",
+      "calls": 1,
+      "outputTokens": 169
+    },
+    {
+      "feedbackId": "FB-0032",
+      "calls": 1,
+      "outputTokens": 473
+    },
+    {
+      "feedbackId": "FB-0033",
+      "calls": 1,
+      "outputTokens": 771
+    },
+    {
+      "feedbackId": "FB-0038",
+      "calls": 1,
+      "outputTokens": 275
+    },
+    {
+      "feedbackId": "FB-0040",
+      "calls": 1,
+      "outputTokens": 264
+    },
+    {
+      "feedbackId": "FB-0041",
+      "calls": 1,
+      "outputTokens": 707
+    },
+    {
+      "feedbackId": "FB-0042",
+      "calls": 1,
+      "outputTokens": 1136
+    },
+    {
+      "feedbackId": "FB-0043",
+      "calls": 1,
+      "outputTokens": 345
+    },
+    {
+      "feedbackId": "FB-0044",
+      "calls": 1,
+      "outputTokens": 189
+    },
+    {
+      "feedbackId": "FB-0045",
+      "calls": 1,
+      "outputTokens": 303
+    },
+    {
+      "feedbackId": "FB-0046",
+      "calls": 1,
+      "outputTokens": 328
+    },
+    {
+      "feedbackId": "FB-0050",
+      "calls": 1,
+      "outputTokens": 193
+    },
+    {
+      "feedbackId": "FB-0052",
+      "calls": 1,
+      "outputTokens": 202
+    },
+    {
+      "feedbackId": "FB-0054",
+      "calls": 1,
+      "outputTokens": 442
+    },
+    {
+      "feedbackId": "FB-0059",
+      "calls": 1,
+      "outputTokens": 1273
+    },
+    {
+      "feedbackId": "FB-0060",
+      "calls": 1,
+      "outputTokens": 315
+    },
+    {
+      "feedbackId": "FB-0061",
+      "calls": 1,
+      "outputTokens": 1141
+    },
+    {
+      "feedbackId": "FB-0064",
+      "calls": 1,
+      "outputTokens": 176
+    },
+    {
+      "feedbackId": "FB-0065",
+      "calls": 1,
+      "outputTokens": 746
+    },
+    {
+      "feedbackId": "FB-0066",
+      "calls": 1,
+      "outputTokens": 702
+    },
+    {
+      "feedbackId": "FB-0067",
+      "calls": 1,
+      "outputTokens": 626
+    },
+    {
+      "feedbackId": "FB-0068",
+      "calls": 1,
+      "outputTokens": 1014
+    },
+    {
+      "feedbackId": "FB-0069",
+      "calls": 1,
+      "outputTokens": 168
+    },
+    {
+      "feedbackId": "FB-0071",
+      "calls": 1,
+      "outputTokens": 663
+    },
+    {
+      "feedbackId": "FB-0072",
+      "calls": 1,
+      "outputTokens": 825
+    },
+    {
+      "feedbackId": "FB-0075",
+      "calls": 1,
+      "outputTokens": 332
+    },
+    {
+      "feedbackId": "FB-0077",
+      "calls": 1,
+      "outputTokens": 1054
+    },
+    {
+      "feedbackId": "FB-0078",
+      "calls": 1,
+      "outputTokens": 904
+    },
+    {
+      "feedbackId": "FB-0079",
+      "calls": 1,
+      "outputTokens": 965
+    },
+    {
+      "feedbackId": "FB-0084",
+      "calls": 1,
+      "outputTokens": 333
+    },
+    {
+      "feedbackId": "FB-0086",
+      "calls": 1,
+      "outputTokens": 338
+    },
+    {
+      "feedbackId": "FB-0087",
+      "calls": 1,
+      "outputTokens": 1124
+    },
+    {
+      "feedbackId": "FB-0088",
+      "calls": 1,
+      "outputTokens": 619
+    },
+    {
+      "feedbackId": "FB-0090",
+      "calls": 1,
+      "outputTokens": 174
+    },
+    {
+      "feedbackId": "FB-0091",
+      "calls": 1,
+      "outputTokens": 886
+    },
+    {
+      "feedbackId": "FB-0092",
+      "calls": 1,
+      "outputTokens": 1130
+    },
+    {
+      "feedbackId": "FB-0093",
+      "calls": 1,
+      "outputTokens": 336
+    },
+    {
+      "feedbackId": "FB-0094",
+      "calls": 1,
+      "outputTokens": 316
+    },
+    {
+      "feedbackId": "FB-0095",
+      "calls": 1,
+      "outputTokens": 412
+    },
+    {
+      "feedbackId": "FB-0097",
+      "calls": 1,
+      "outputTokens": 919
+    },
+    {
+      "feedbackId": "FB-0100",
+      "calls": 1,
+      "outputTokens": 274
+    },
+    {
+      "feedbackId": "FB-0105",
+      "calls": 1,
+      "outputTokens": 921
+    },
+    {
+      "feedbackId": "FB-0106",
+      "calls": 1,
+      "outputTokens": 1003
+    },
+    {
+      "feedbackId": "FB-0108",
+      "calls": 1,
+      "outputTokens": 209
+    },
+    {
+      "feedbackId": "FB-0110",
+      "calls": 1,
+      "outputTokens": 882
+    },
+    {
+      "feedbackId": "FB-0111",
+      "calls": 1,
+      "outputTokens": 810
+    },
+    {
+      "feedbackId": "FB-0116",
+      "calls": 1,
+      "outputTokens": 598
+    },
+    {
+      "feedbackId": "FB-0118",
+      "calls": 1,
+      "outputTokens": 339
+    },
+    {
+      "feedbackId": "FB-0119",
+      "calls": 1,
+      "outputTokens": 953
+    },
+    {
+      "feedbackId": "FB-0120",
+      "calls": 1,
+      "outputTokens": 294
+    },
+    {
+      "feedbackId": "FB-0124",
+      "calls": 1,
+      "outputTokens": 386
+    },
+    {
+      "feedbackId": "FB-0127",
+      "calls": 1,
+      "outputTokens": 685
+    },
+    {
+      "feedbackId": "FB-0128",
+      "calls": 1,
+      "outputTokens": 462
+    },
+    {
+      "feedbackId": "FB-0131",
+      "calls": 1,
+      "outputTokens": 1301
+    },
+    {
+      "feedbackId": "FB-0133",
+      "calls": 1,
+      "outputTokens": 1024
+    },
+    {
+      "feedbackId": "FB-0134",
+      "calls": 1,
+      "outputTokens": 380
+    },
+    {
+      "feedbackId": "FB-0136",
+      "calls": 1,
+      "outputTokens": 1472
+    },
+    {
+      "feedbackId": "FB-0137",
+      "calls": 1,
+      "outputTokens": 252
+    },
+    {
+      "feedbackId": "FB-0139",
+      "calls": 1,
+      "outputTokens": 795
+    },
+    {
+      "feedbackId": "FB-0141",
+      "calls": 1,
+      "outputTokens": 954
+    },
+    {
+      "feedbackId": "FB-0143",
+      "calls": 1,
+      "outputTokens": 200
+    },
+    {
+      "feedbackId": "FB-0146",
+      "calls": 1,
+      "outputTokens": 251
+    },
+    {
+      "feedbackId": "FB-0148",
+      "calls": 1,
+      "outputTokens": 177
+    },
+    {
+      "feedbackId": "FB-0149",
+      "calls": 1,
+      "outputTokens": 171
+    },
+    {
+      "feedbackId": "FB-0152",
+      "calls": 1,
+      "outputTokens": 998
+    },
+    {
+      "feedbackId": "FB-0156",
+      "calls": 1,
+      "outputTokens": 369
+    }
+  ],
+  "needs": [],
+  "notes": [],
+  "proposals": [],
+  "failures": [],
+  "cost": {
+    "analyse": {
+      "usd": 0.029904,
+      "calls": 79,
+      "replayed": 0,
+      "ms": 251474,
+      "cacheRead": 499359,
+      "input": 514962,
+      "output": 46685
+    },
+    "regroupement": {
+      "usd": 0,
+      "calls": 0,
+      "replayed": 0,
+      "ms": 0,
+      "cacheRead": 0,
+      "input": 0,
+      "output": 0
+    },
+    "fusions": {
+      "usd": 0,
+      "calls": 0,
+      "replayed": 0,
+      "ms": 0,
+      "cacheRead": 0,
+      "input": 0,
+      "output": 0
+    }
+  }
+}

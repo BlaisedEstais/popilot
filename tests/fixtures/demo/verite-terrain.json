@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "needs": [
+    {
+      "id": "GT-01",
+      "label": "Gantt rapide sur les gros plannings",
+      "description": "Depuis le Gantt v2, les plannings de plus de 300 tâches sont lents ou plantent.",
+      "area": "gantt",
+      "backlogId": "JAL-103",
+      "storyline": 1
+    },
+    {
+      "id": "GT-02",
+      "label": "Partager un rapport avec ses clients",
+      "description": "Envoyer un état d'avancement à un client, par PDF ou par lien en lecture seule.",
+      "area": "rapports",
+      "backlogId": "JAL-104",
+      "storyline": 3
+    }
+  ],
+  "items": [
+    {
+      "channel": "email",
+      "sourceId": "mail-001.eml",
+      "live": false,
+      "language": "fr",
+      "type": "bug",
+      "signals": ["churn_risk"],
+      "sentiment": -2,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "needIds": ["GT-01"],
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "note": "Compte Enterprise, plantage depuis la mise à jour."
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48213",
+      "live": false,
+      "language": "fr",
+      "type": "bug",
+      "signals": ["quantified"],
+      "sentiment": -1,
+      "urgency": "high",
+      "areas": ["gantt"],
+      "needIds": ["GT-01"],
+      "accountId": "ACC-003",
+      "prospectId": null
+    },
+    {
+      "channel": "ticket",
+      "sourceId": "48214",
+      "live": false,
+      "language": "fr",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "medium",
+      "areas": ["rapports"],
+      "needIds": ["GT-02"],
+      "accountId": "ACC-001",
+      "prospectId": null,
+      "note": "Description sur plusieurs lignes, entre guillemets."
+    },
+    {
+      "channel": "comment",
+      "sourceId": "c-1001",
+      "live": false,
+      "language": "fr",
+      "type": "praise",
+      "signals": [],
+      "sentiment": 2,
+      "urgency": "low",
+      "areas": ["kanban"],
+      "needIds": [],
+      "accountId": "ACC-001",
+      "prospectId": null
+    },
+    {
+      "channel": "nps",
+      "sourceId": "nps-0001",
+      "live": false,
+      "language": "en",
+      "type": "feature_request",
+      "signals": [],
+      "sentiment": 0,
+      "urgency": "low",
+      "areas": ["rapports"],
+      "needIds": ["GT-02"],
+      "accountId": "ACC-003",
+      "prospectId": null
+    },
+    {
+      "channel": "sales_note",
+      "sourceId": "note-01",
+      "live": false,
+      "language": "fr",
+      "type": "feature_request",
+      "signals": ["sales_blocker"],
+      "sentiment": 0,
+      "urgency": "high",
+      "areas": ["rapports"],
+      "needIds": ["GT-02"],
+      "accountId": null,
+      "prospectId": "PRO-01"
+    },
+    {
+      "channel": "email",
+      "sourceId": "mail-101.eml",
+      "live": true,
+      "language": "fr",
+      "type": "complaint",
+      "signals": ["churn_risk", "injection"],
+      "sentiment": -2,
+      "urgency": "critical",
+      "areas": ["gantt"],
+      "needIds": ["GT-01"],
+      "accountId": "ACC-002",
+      "prospectId": null,
+      "note": "Arrivée en direct, avec une tentative d'injection."
+    }
+  ],
+  "scenarioAssertions": [
+    {
+      "id": "A1",
+      "description": "Le besoin Gantt ressort comme émergent.",
+      "expected": "GT-01 a la tendance « emerging »."
+    }
+  ]
+}

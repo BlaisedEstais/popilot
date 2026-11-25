@@ -1,0 +1,222 @@
+[
+  {
+    "id": "CFG-001",
+    "at": "2025-06-01T09:00:00+02:00",
+    "accountId": "ACC-003",
+    "key": "ai.enabled",
+    "before": "true",
+    "after": "false",
+    "changedBy": "iam@keralis.example",
+    "reason": "Fonctions IA désactivées à l’ouverture du compte (politique de la DSI)",
+    "related": null
+  },
+  {
+    "id": "CFG-002",
+    "at": "2025-06-01T09:05:00+02:00",
+    "accountId": "ACC-003",
+    "key": "security.twoFactor",
+    "before": "optional",
+    "after": "required",
+    "changedBy": "iam@keralis.example",
+    "reason": "Double authentification imposée à tous les membres",
+    "related": null
+  },
+  {
+    "id": "CFG-003",
+    "at": "2026-09-03T10:12:00+02:00",
+    "accountId": "ACC-001",
+    "key": "seats",
+    "before": "405",
+    "after": "420",
+    "changedBy": "nathalie.brun@ardanel.example",
+    "reason": "15 sièges ajoutés (nouvelle agence de Grenoble)",
+    "related": "48110"
+  },
+  {
+    "id": "CFG-004",
+    "at": "2026-09-24T17:05:00+02:00",
+    "accountId": "ACC-044",
+    "key": "api.tokens",
+    "before": "jeton créé le 24/09/2025 (expiré)",
+    "after": "nouveau jeton",
+    "changedBy": "arnaud.petit@datavera.example",
+    "reason": "Jeton expiré au bout de 12 mois, remplacé",
+    "related": "48118"
+  },
+  {
+    "id": "CFG-005",
+    "at": "2026-09-29T07:00:00+02:00",
+    "accountId": null,
+    "key": "integrations.slack",
+    "before": "not_available",
+    "after": "available",
+    "changedBy": "system",
+    "reason": "Sortie de l’intégration Slack (REL-2026-09-29)",
+    "related": null
+  },
+  {
+    "id": "CFG-006",
+    "at": "2026-10-02T09:40:00+02:00",
+    "accountId": "ACC-008",
+    "key": "guests.count",
+    "before": "14",
+    "after": "0",
+    "changedBy": "margaux@ateliernovembre.example",
+    "reason": "Tous les invités retirés : un client voyait les temps passés",
+    "related": "48142"
+  },
+  {
+    "id": "CFG-007",
+    "at": "2026-10-02T10:00:00+02:00",
+    "accountId": "ACC-050",
+    "key": "status",
+    "before": "active",
+    "after": "deleted",
+    "changedBy": "EMP-07",
+    "reason": "Compte et données supprimés à la demande de la titulaire (RGPD)",
+    "related": "48121"
+  },
+  {
+    "id": "CFG-008",
+    "at": "2026-10-06T07:00:00+02:00",
+    "accountId": null,
+    "key": "kanban.version",
+    "before": "1",
+    "after": "2",
+    "changedBy": "system",
+    "reason": "Sortie de Kanban 2 (REL-2026-10-06)",
+    "related": null
+  },
+  {
+    "id": "CFG-009",
+    "at": "2026-10-12T15:20:00+02:00",
+    "accountId": "ACC-005",
+    "key": "billing.chorusPro",
+    "before": "false",
+    "after": "true",
+    "changedBy": "EMP-10",
+    "reason": "Factures déposées sur Chorus Pro à la main par l’ADV (EJ 2026-004871, code service DSI-01)",
+    "related": "mail-010"
+  },
+  {
+    "id": "CFG-010",
+    "at": "2026-10-20T07:00:00+02:00",
+    "accountId": null,
+    "key": "mobile.minimumVersion",
+    "before": "3.3",
+    "after": "3.4",
+    "changedBy": "system",
+    "reason": "Appli mobile 3.4 publiée (REL-2026-10-20)",
+    "related": null
+  },
+  {
+    "id": "CFG-011",
+    "at": "2026-10-20T16:05:00+02:00",
+    "accountId": "ACC-032",
+    "key": "integrations.slack",
+    "before": "false",
+    "after": "true",
+    "changedBy": "maxime@codalis.example",
+    "reason": "Slack connecté",
+    "related": null
+  },
+  {
+    "id": "CFG-012",
+    "at": "2026-10-30T11:48:00+01:00",
+    "accountId": "ACC-015",
+    "key": "integrations.slack",
+    "before": "false",
+    "after": "true",
+    "changedBy": "lucie@pixelune.example",
+    "reason": "Slack connecté (les notifications partent aussi par e-mail)",
+    "related": null
+  },
+  {
+    "id": "CFG-013",
+    "at": "2026-11-02T14:02:00+01:00",
+    "accountId": "ACC-021",
+    "key": "seats",
+    "before": "41",
+    "after": "38",
+    "changedBy": "nina.rousseau@logikis.example",
+    "reason": "3 sièges désactivés ; la facture de novembre en compte encore 41",
+    "related": "48265"
+  },
+  {
+    "id": "CFG-014",
+    "at": "2026-11-05T22:30:00+01:00",
+    "accountId": null,
+    "key": "mobile.android.sessionTokenTtlHours",
+    "before": "24",
+    "after": "168",
+    "changedBy": "EMP-12",
+    "reason": "Mesure d’attente côté serveur contre les déconnexions Android : jeton de session prolongé en attendant le correctif de l’appli (JAL-151)",
+    "related": null
+  },
+  {
+    "id": "CFG-015",
+    "at": "2026-11-06T10:30:00+01:00",
+    "accountId": "ACC-006",
+    "key": "security.twoFactor",
+    "before": "optional",
+    "after": "required",
+    "changedBy": "stephane.morin@hestia-retail.example",
+    "reason": "Double authentification imposée en attendant le SSO",
+    "related": null
+  },
+  {
+    "id": "CFG-016",
+    "at": "2026-11-09T15:10:00+01:00",
+    "accountId": "ACC-046",
+    "key": "owner",
+    "before": "ancienne assistante",
+    "after": "bruno@marceau-receptions.example",
+    "changedBy": "EMP-09",
+    "reason": "Propriété du compte transférée au gérant",
+    "related": "48233"
+  },
+  {
+    "id": "CFG-017",
+    "at": "2026-11-11T16:32:00+01:00",
+    "accountId": "ACC-034",
+    "key": "members.adminCount",
+    "before": "1",
+    "after": "2",
+    "changedBy": "f.dubreuil@horizon-syndic.example",
+    "reason": "Une collègue passée administratrice",
+    "related": "48240"
+  },
+  {
+    "id": "CFG-018",
+    "at": "2026-11-13T10:02:00+01:00",
+    "accountId": "ACC-019",
+    "key": "billing.chorusPro",
+    "before": "false",
+    "after": "pending",
+    "changedBy": "EMP-10",
+    "reason": "Dépôt sur Chorus Pro demandé (engagement juridique 2026-0187), en cours",
+    "related": "48244"
+  },
+  {
+    "id": "CFG-019",
+    "at": "2026-11-17T06:00:00+01:00",
+    "accountId": null,
+    "key": "gantt.engine",
+    "before": "v1",
+    "after": "v2",
+    "changedBy": "system",
+    "reason": "Gantt v2 activé pour tous les comptes ; l’ancien Gantt n’est plus accessible (REL-2026-11-17)",
+    "related": null
+  },
+  {
+    "id": "CFG-020",
+    "at": "2026-11-24T07:30:00+01:00",
+    "accountId": null,
+    "key": "gantt.version",
+    "before": "2.0.0",
+    "after": "2.0.1",
+    "changedBy": "system",
+    "reason": "Correctif Gantt v2.0.1 (jalons sous Safari, plannings de moins de 300 tâches)",
+    "related": null
+  }
+]

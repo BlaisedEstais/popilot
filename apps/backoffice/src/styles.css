@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "@popilot/ui/theme.css";
+
+/* The back-office's own sources. */
+@source "./";
+
+/*
+ * The back-office is an internal tool, plain on purpose (cahier V2, § 2): slate grey for its accent
+ * (the color of its tab, #5b6478), dense tables, few colors. The design system's accent scale is
+ * redrawn in slate; statuses keep their meaning colors (risk in red, watch in amber).
+ */
+:root {
+  --color-pilot-50: oklch(0.97 0.006 260);
+  --color-pilot-100: oklch(0.94 0.01 260);
+  --color-pilot-200: oklch(0.88 0.016 260);
+  --color-pilot-300: oklch(0.79 0.022 260);
+  --color-pilot-400: oklch(0.66 0.03 260);
+  --color-pilot-500: oklch(0.54 0.035 260);
+  --color-pilot-600: oklch(0.47 0.035 260);
+  --color-pilot-700: oklch(0.4 0.033 260);
+  --color-pilot-800: oklch(0.33 0.03 260);
+  --color-pilot-900: oklch(0.27 0.025 260);
+  --color-pilot-950: oklch(0.2 0.02 260);
+  --shadow-pilot: 0 1px 2px oklch(0.21 0.035 285 / 0.2);
+  --background: oklch(0.975 0.003 260);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-size: 13px;
+}

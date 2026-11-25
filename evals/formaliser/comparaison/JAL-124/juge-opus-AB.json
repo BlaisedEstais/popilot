@@ -1,0 +1,60 @@
+{
+  "judge": "claude-opus-5-5",
+  "order": "AB",
+  "verdict": {
+    "criteria": [
+      {
+        "criterion": "G1",
+        "better": "egalite",
+        "why": "A et B reprennent sous-sols, tunnels, perte de deux comptes rendus chez Ferrovia, 40 techniciens Domotiq, cocher sans 4G et planning en mémoire."
+      },
+      {
+        "criterion": "G2",
+        "better": "A",
+        "why": "B affirme « ces retours dégradent le NPS » et « 2 mois » sans preuve ; A soumet explicitement ses valeurs (14 jours, 24 h, 60 s) à l’équipe."
+      },
+      {
+        "criterion": "G3",
+        "better": "A",
+        "why": "A chiffre ses résultats (60 secondes, 14 jours) ; B multiplie les actions composées (« Quand je perds le réseau Et que j’ouvre ») et omet tout seuil de délai."
+      },
+      {
+        "criterion": "G4",
+        "better": "A",
+        "why": "A propose trois tranches livrables seules ; B transforme l’item en epic de sept stories, avec un spike, et impose une interface de choix des versions."
+      },
+      {
+        "criterion": "G5",
+        "better": "A",
+        "why": "A compare avec JAL-127, JAL-131 et JAL-121 et explique l’écart 13/18 ; B annonce 35 à 40 points sans aucune ancre de référence."
+      },
+      {
+        "criterion": "G6",
+        "better": "A",
+        "why": "A a un périmètre net, une dépendance JAL-151 et des questions ciblées ; B, sans dépendance, contredit sa règle de conflit et réclame un spike préalable."
+      }
+    ],
+    "overall": {
+      "better": "A",
+      "why": "A est fidèle aux retours, testable, estimée sur les ancres de l’équipe et découpée en tranches livrables. B, riche mais trop vaste, contient des affirmations non sourcées et ne s’appuie sur aucune ancre d’estimation."
+    }
+  },
+  "meta": {
+    "callId": "e29064c7-82d2-455f-be28-5bfaa8534238",
+    "task": "eval_formaliser",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "replayed": false,
+    "fallback": false,
+    "calls": 1,
+    "costUsd": 0.081749,
+    "durationMs": 6510,
+    "tokens": {
+      "input": 9296,
+      "output": 610,
+      "cacheRead": 0,
+      "cacheWrite": 6473,
+      "reasoning": 0
+    }
+  }
+}

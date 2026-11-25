@@ -1,0 +1,17 @@
+[
+  {
+    "id": "GRP-N1",
+    "name": "Niveau 1",
+    "description": "Questions d’usage, premières réponses, tri."
+  },
+  {
+    "id": "GRP-N2",
+    "name": "Niveau 2 (technique)",
+    "description": "Bugs, incidents, API, appli mobile, escalades vers l’équipe technique."
+  },
+  {
+    "id": "GRP-FAC",
+    "name": "Facturation",
+    "description": "Factures, sièges, moyens de paiement, Chorus Pro."
+  }
+]

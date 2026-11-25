@@ -1,0 +1,10 @@
+[
+  {
+    "id": "note-01",
+    "date": "2026-11-21T17:30:00+01:00",
+    "author": "Marc Lefèvre",
+    "author_role": "sales",
+    "prospect_id": "PRO-01",
+    "text": "Banque Ardent veut pouvoir partager des rapports de projet avec ses filiales sans leur créer de compte. Condition pour signer."
+  }
+]

@@ -1,0 +1,22 @@
+From: Laurent Ferrand <laurent.ferrand@keralis.example>
+To: Julien Morel <julien.morel@jalon.example>
+Cc: Sarah Benali <sarah.benali@jalon.example>
+Subject: Prérequis SSO avant extension aux filiales
+Date: Thu, 01 Oct 2026 10:14:00 +0200
+Message-ID: <202610011014.716df2ef162b@mail.keralis.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+Bonjour Julien,
+
+Suite à notre échange de la semaine dernière, je vous confirme la position de la DSI : nous ne pourrons pas ouvrir Jalon à nos trois filiales sans authentification SAML 2.0 via notre Entra ID. C'est une exigence de notre politique de sécurité pour toute application qui héberge des données projet.
+
+Pouvez-vous me dire si le SSO SAML est disponible, en préparation, ou inscrit sur une feuille de route datée ? J'aurais également besoin de savoir si un journal des connexions des utilisateurs peut être exporté.
+
+Cordialement,
+
+Laurent Ferrand
+Responsable de la sécurité des systèmes d'information
+Keralis Assurances
+01 99 00 72 64
